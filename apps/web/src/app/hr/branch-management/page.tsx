@@ -51,6 +51,16 @@ export default function BranchManagementPage() {
   const [newAddress, setNewAddress] = useState("");
   const [openTime, setOpenTime] = useState("09:00");
   const [closeTime, setCloseTime] = useState("20:30");
+  const DEFAULT_DAY_SCHEDULES = [
+    { day: "Mon", enabled: true, open: "09:00", close: "20:30" },
+    { day: "Tue", enabled: true, open: "09:00", close: "20:30" },
+    { day: "Wed", enabled: true, open: "09:00", close: "20:30" },
+    { day: "Thu", enabled: true, open: "09:00", close: "20:30" },
+    { day: "Fri", enabled: true, open: "09:00", close: "20:30" },
+    { day: "Sat", enabled: true, open: "09:00", close: "20:30" },
+    { day: "Sun", enabled: false, open: "09:00", close: "20:30" },
+  ];
+  const [daySchedules, setDaySchedules] = useState(DEFAULT_DAY_SCHEDULES);
   const [workingDays, setWorkingDays] = useState("Mon - Sat");
   const [newPhotoName, setNewPhotoName] = useState("");
   const [newPhotoUrl, setNewPhotoUrl] = useState("");
@@ -86,7 +96,30 @@ export default function BranchManagementPage() {
     return `${h.toString().padStart(2, "0")}:${m} ${ampm}`;
   };
 
-  const formattedTimings = `${formatTime12h(openTime)} - ${formatTime12h(closeTime)} (${workingDays})`;
+  const formatDaySchedules = (schedules: typeof DEFAULT_DAY_SCHEDULES) => {
+    const active = schedules.filter((s) => s.enabled);
+    if (active.length === 0) return "Closed";
+    const firstTime = `${formatTime12h(active[0].open)} - ${formatTime12h(active[0].close)}`;
+    const allSameTime = active.every(
+      (s) => `${formatTime12h(s.open)} - ${formatTime12h(s.close)}` === firstTime
+    );
+    if (allSameTime) {
+      const daysLabel =
+        active.length === 7
+          ? "Mon - Sun"
+          : active.length === 6 && !schedules[6].enabled
+          ? "Mon - Sat"
+          : active.length === 5 && !schedules[5].enabled && !schedules[6].enabled
+          ? "Mon - Fri"
+          : active.map((s) => s.day).join(", ");
+      return `${firstTime} (${daysLabel})`;
+    }
+    return active
+      .map((s) => `${s.day}: ${formatTime12h(s.open)} - ${formatTime12h(s.close)}`)
+      .join(" | ");
+  };
+
+  const formattedTimings = formatDaySchedules(daySchedules);
   const editFormattedTimings = `${formatTime12h(editOpenTime)} - ${formatTime12h(
     editCloseTime
   )} (${editWorkingDays})`;
@@ -204,6 +237,7 @@ export default function BranchManagementPage() {
         setNewAddress("");
         setOpenTime("09:00");
         setCloseTime("20:30");
+        setDaySchedules(DEFAULT_DAY_SCHEDULES);
         setWorkingDays("Mon - Sat");
         setNewPhotoName("");
         setNewPhotoUrl("");
@@ -546,81 +580,95 @@ export default function BranchManagementPage() {
                 />
               </div>
 
-              {/* Working Hours with Clock Pickers */}
+              {/* Working Hours per Day */}
               <div className="bg-slate-50 border border-slate-200/90 rounded-xl p-3 space-y-2">
-                <div className="flex items-center justify-between">
+                <div className="flex flex-wrap items-center justify-between gap-2">
                   <label className="text-[11px] font-bold text-slate-800 uppercase tracking-wider flex items-center gap-1.5">
                     <Clock className="w-3.5 h-3.5 text-[#268ec8]" />
-                    <span>Branch Timings (Clock) *</span>
+                    <span>Branch Timings (Day-wise) *</span>
                   </label>
-                  <span className="text-[11px] font-bold text-[#268ec8] bg-white border border-[#268ec8]/30 px-2 py-0.5 rounded-md shadow-xs">
-                    {formattedTimings}
-                  </span>
-                </div>
-
-                <div className="grid grid-cols-2 gap-3">
-                  <div>
-                    <label className="block text-[11px] font-semibold text-slate-600 mb-0.5 flex items-center gap-1">
-                      <Clock className="w-3 h-3 text-[#268ec8]" />
-                      Opening Time
-                    </label>
-                    <input
-                      type="time"
-                      required
-                      value={openTime}
-                      onChange={(e) => setOpenTime(e.target.value)}
-                      className="w-full px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8] cursor-pointer"
-                    />
-                  </div>
-
-                  <div>
-                    <label className="block text-[11px] font-semibold text-slate-600 mb-0.5 flex items-center gap-1">
-                      <Clock className="w-3 h-3 text-[#a8ce3a]" />
-                      Closing Time
-                    </label>
-                    <input
-                      type="time"
-                      required
-                      value={closeTime}
-                      onChange={(e) => setCloseTime(e.target.value)}
-                      className="w-full px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8] cursor-pointer"
-                    />
-                  </div>
-                </div>
-
-                {/* Days Selector & Presets */}
-                <div className="pt-1.5 border-t border-slate-200/60 flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex items-center gap-1">
-                    <span className="text-[11px] text-slate-500 font-medium">Days:</span>
-                    {["Mon - Sat", "Mon - Sun", "Mon - Fri"].map((dayOpt) => (
-                      <button
-                        key={dayOpt}
-                        type="button"
-                        onClick={() => setWorkingDays(dayOpt)}
-                        className={`text-[11px] px-2 py-0.5 rounded font-semibold transition-all ${
-                          workingDays === dayOpt
-                            ? "bg-[#268ec8] text-white"
-                            : "bg-white border border-slate-200 text-slate-600 hover:bg-slate-100"
-                        }`}
-                      >
-                        {dayOpt}
-                      </button>
-                    ))}
-                  </div>
-
-                  <div className="flex items-center gap-1">
+                  <div className="flex items-center gap-2">
                     <button
                       type="button"
                       onClick={() => {
-                        setOpenTime("09:00");
-                        setCloseTime("20:30");
-                        setWorkingDays("Mon - Sat");
+                        const mon = daySchedules[0];
+                        setDaySchedules((prev) =>
+                          prev.map((d) => ({ ...d, open: mon.open, close: mon.close }))
+                        );
                       }}
-                      className="text-[10px] text-[#268ec8] hover:underline font-semibold"
+                      className="text-[10px] font-semibold text-[#268ec8] bg-white border border-[#268ec8]/30 px-2 py-0.5 rounded hover:bg-[#268ec8]/10 transition-colors"
                     >
-                      Reset (9AM - 8:30PM)
+                      Copy Mon Time to All
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setDaySchedules(DEFAULT_DAY_SCHEDULES)}
+                      className="text-[10px] text-slate-500 hover:text-[#268ec8] hover:underline font-semibold"
+                    >
+                      Reset
                     </button>
                   </div>
+                </div>
+
+                <div className="divide-y divide-slate-200/70 bg-white border border-slate-200/80 rounded-lg px-2.5">
+                  {daySchedules.map((item, idx) => (
+                    <div key={item.day} className="flex items-center justify-between py-1.5 gap-2">
+                      <label className="flex items-center gap-2 cursor-pointer min-w-[64px]">
+                        <input
+                          type="checkbox"
+                          checked={item.enabled}
+                          onChange={(e) => {
+                            const checked = e.target.checked;
+                            setDaySchedules((prev) =>
+                              prev.map((d, i) => (i === idx ? { ...d, enabled: checked } : d))
+                            );
+                          }}
+                          className="w-3.5 h-3.5 accent-[#268ec8] rounded cursor-pointer"
+                        />
+                        <span
+                          className={`text-xs font-bold ${
+                            item.enabled ? "text-slate-800" : "text-slate-400 line-through"
+                          }`}
+                        >
+                          {item.day}
+                        </span>
+                      </label>
+
+                      {item.enabled ? (
+                        <div className="flex items-center gap-1.5">
+                          <input
+                            type="time"
+                            required
+                            value={item.open}
+                            onChange={(e) => {
+                              const val = e.target.value;
+                              setDaySchedules((prev) =>
+                                prev.map((d, i) => (i === idx ? { ...d, open: val } : d))
+                              );
+                            }}
+                            className="px-2 py-0.5 bg-slate-50 border border-slate-200 rounded text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#268ec8] cursor-pointer"
+                          />
+                          <span className="text-[11px] text-slate-400 font-semibold">to</span>
+                          <input
+                            type="time"
+                            required
+                            value={item.close}
+                            onChange={(e) => {
+                              const val = e.target.value;
+                              setDaySchedules((prev) =>
+                                prev.map((d, i) => (i === idx ? { ...d, close: val } : d))
+                              );
+                            }}
+                            className="px-2 py-0.5 bg-slate-50 border border-slate-200 rounded text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#268ec8] cursor-pointer"
+                          />
+                        </div>
+                      ) : (
+                        <span className="text-[11px] font-semibold text-slate-400 bg-slate-100 px-2.5 py-0.5 rounded">
+                          Closed
+                        </span>
+                      )}
+                    </div>
+                  ))}
                 </div>
               </div>
 
