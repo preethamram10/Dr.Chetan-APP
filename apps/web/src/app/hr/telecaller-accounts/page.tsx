@@ -28,26 +28,14 @@ interface TelecallerAccount {
   password?: string;
 }
 
-const BRANCH_OPTIONS = [
-  "All Branches",
-  "",
-  "",
-  "",
-  "",
-];
+const BRANCH_OPTIONS = ["All Branches"];
 
 export default function HRTelecallerAccountsPage() {
   const [telecallers, setTelecallers] = useState<TelecallerAccount[]>([]);
   const [loading, setLoading] = useState(true);
   const [searchTerm, setSearchTerm] = useState("");
   const [branchFilter, setBranchFilter] = useState("All");
-  const [branchOptions, setBranchOptions] = useState<string[]>([
-    "All Branches",
-    "",
-    "",
-    "",
-    "",
-  ]);
+  const [branchOptions, setBranchOptions] = useState<string[]>(["All Branches"]);
   const [nextId, setNextId] = useState("TC01");
 
   // Modal State

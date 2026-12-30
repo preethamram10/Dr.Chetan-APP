@@ -24,13 +24,7 @@ import {
 export default function ReceptionPackageMembersPage() {
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedBranch, setSelectedBranch] = useState("");
-  const [availableBranches, setAvailableBranches] = useState<string[]>([
-    "All Branches",
-    "",
-    "",
-    "",
-    "",
-  ]);
+  const [availableBranches, setAvailableBranches] = useState<string[]>(["All Branches"]);
   const [members, setMembers] = useState<any[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [selectedMember, setSelectedMember] = useState<any | null>(null);

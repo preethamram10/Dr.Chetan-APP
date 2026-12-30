@@ -75,13 +75,7 @@ export default function EmployeeAttendancePage() {
   const [previewPhoto, setPreviewPhoto] = useState<{ url: string; title: string; location?: string; time?: string; coords?: { lat: number; lng: number } } | null>(null);
   const [previewPunchesDay, setPreviewPunchesDay] = useState<any | null>(null);
 
-  const [branches, setBranches] = useState<string[]>([
-    "All Branches",
-    "",
-    "",
-    "",
-    "",
-  ]);
+  const [branches, setBranches] = useState<string[]>(["All Branches"]);
 
   useEffect(() => {
     setSelectedDate(new Date().toISOString().split("T")[0]);

@@ -56,13 +56,7 @@ export function MobileDailyWorkSubmissionsView() {
   const [periodFilter, setPeriodFilter] = useState<"today" | string>("today");
   const [selectedBranch, setSelectedBranch] = useState("All Branches");
   const [selectedStaffId, setSelectedStaffId] = useState("ALL");
-  const [branches, setBranches] = useState<string[]>([
-    "All Branches",
-    "",
-    "",
-    "",
-    "",
-  ]);
+  const [branches, setBranches] = useState<string[]>(["All Branches"]);
   const [staffOptions, setStaffOptions] = useState<{ id: string; name: string }[]>([]);
   const [reports, setReports] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);

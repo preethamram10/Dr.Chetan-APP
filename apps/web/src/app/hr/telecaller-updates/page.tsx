@@ -52,13 +52,7 @@ export default function HRTelecallerUpdatesPage() {
   const [searchTerm, setSearchTerm] = useState("");
   const [outcomeFilter, setOutcomeFilter] = useState("All");
   const [branchFilter, setBranchFilter] = useState("All");
-  const [branchOptions, setBranchOptions] = useState<string[]>([
-    "All Branches",
-    "",
-    "",
-    "",
-    "",
-  ]);
+  const [branchOptions, setBranchOptions] = useState<string[]>(["All Branches"]);
   const [sortBy, setSortBy] = useState<"newest" | "oldest" | "patient" | "outcome">("newest");
   const [datePeriod, setDatePeriod] = useState<
     "all" | "today" | "tomorrow" | "this_month" | "next_month" | "overdue" | "custom_month" | "custom"

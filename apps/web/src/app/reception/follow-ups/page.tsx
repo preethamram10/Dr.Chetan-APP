@@ -228,13 +228,7 @@ function isSlotBlocked(slotTime: string, noShow: any): boolean {
 function ReceptionFollowUpsContent() {
   const router = useRouter();
   const [followUps, setFollowUps] = useState<FollowUpItem[]>([]);
-  const [branches, setBranches] = useState<string[]>([
-    "All Branches",
-    "",
-    "",
-    "",
-    "",
-  ]);
+  const [branches, setBranches] = useState<string[]>(["All Branches"]);
   const [branchName, setBranchName] = useState("");
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedBranch, setSelectedBranch] = useState("");

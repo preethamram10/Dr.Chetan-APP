@@ -51,13 +51,7 @@ export interface PayCutItem {
 export default function AdminPayCutsPage() {
   const [payCuts, setPayCuts] = useState<PayCutItem[]>([]);
   const [employees, setEmployees] = useState<any[]>([]);
-  const [branches, setBranches] = useState<string[]>([
-    "All Branches",
-    "",
-    "",
-    "",
-    "",
-  ]);
+  const [branches, setBranches] = useState<string[]>(["All Branches"]);
 
   const [selectedBranch, setSelectedBranch] = useState("All Branches");
   const [searchTerm, setSearchTerm] = useState("");

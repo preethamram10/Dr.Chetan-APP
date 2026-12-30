@@ -56,13 +56,7 @@ export function EmployeeDailyWorksWebView({ sidebar }: EmployeeDailyWorksWebView
   const [searchTerm, setSearchTerm] = useState("");
   const [reports, setReports] = useState<DailyWorkReport[]>([]);
   const [staffOptions, setStaffOptions] = useState<{ id: string; name: string }[]>([]);
-  const [branches, setBranches] = useState<string[]>([
-    "All Branches",
-    "",
-    "",
-    "",
-    "",
-  ]);
+  const [branches, setBranches] = useState<string[]>(["All Branches"]);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {

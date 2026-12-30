@@ -461,13 +461,7 @@ function TelecallerDashboardContent() {
   }, [activeTab, fetchMyBookedAppointments]);
 
   const [followUps, setFollowUps] = useState<FollowUpItem[]>([]);
-  const [branches, setBranches] = useState<string[]>([
-    "All Branches",
-    "",
-    "",
-    "",
-    "",
-  ]);
+  const [branches, setBranches] = useState<string[]>(["All Branches"]);
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedBranch, setSelectedBranch] = useState("All Branches");
   const [statusFilter, setStatusFilter] = useState("All");

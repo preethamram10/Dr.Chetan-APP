@@ -54,13 +54,7 @@ export default function AdminPayrollPage() {
   // Selected Employee for Salary Slip Modal
   const [selectedPayslip, setSelectedPayslip] = useState<any | null>(null);
 
-  const [branches, setBranches] = useState<string[]>([
-    "All Branches",
-    "",
-    "",
-    "",
-    "",
-  ]);
+  const [branches, setBranches] = useState<string[]>(["All Branches"]);
 
   const fetchAllData = async () => {
     try {
