@@ -1,12 +1,12 @@
 services:
   postgres:
     image: postgres:16-alpine
-    container_name: spiritualhomeo-postgres
+    container_name: drchetan-postgres
     restart: always
     environment:
-      POSTGRES_USER: spiritualhomeo
-      POSTGRES_PASSWORD: spiritualhomeo_password
-      POSTGRES_DB: spiritualhomeo
+      POSTGRES_USER: drchetan
+      POSTGRES_PASSWORD: drchetan_password
+      POSTGRES_DB: drchetan
     ports:
       - "5432:5432"
     volumes:
