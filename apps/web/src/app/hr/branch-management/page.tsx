@@ -484,10 +484,10 @@ export default function BranchManagementPage() {
       {/* ADD BRANCH MODAL                                                          */}
       {/* ========================================================================= */}
       {isModalOpen && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 backdrop-blur-xs p-4 overflow-y-auto">
-          <div className="bg-white rounded-2xl shadow-xl w-full max-w-lg border border-slate-200 overflow-hidden animate-in fade-in zoom-in-95 duration-200 my-8">
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 backdrop-blur-xs p-3 overflow-y-auto">
+          <div className="bg-white rounded-2xl shadow-xl w-full max-w-xl border border-slate-200 overflow-hidden animate-in fade-in zoom-in-95 duration-200 my-2 max-h-[92vh] flex flex-col">
             {/* Modal Header */}
-            <div className="flex items-center justify-between px-6 py-4 border-b border-slate-100 bg-slate-50/50">
+            <div className="flex items-center justify-between px-5 py-3 border-b border-slate-100 bg-slate-50/50 shrink-0">
               <div className="flex items-center space-x-2">
                 <Building2 className="w-5 h-5 text-[#268ec8]" />
                 <h3 className="font-bold text-slate-900">Add New Clinic Branch</h3>
@@ -501,37 +501,39 @@ export default function BranchManagementPage() {
             </div>
 
             {/* Modal Form */}
-            <form onSubmit={handleCreateBranch} className="p-6 space-y-4">
-              <div>
-                <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
-                  Branch Name *
-                </label>
-                <input
-                  type="text"
-                  required
-                  value={newBranchName}
-                  onChange={(e) => setNewBranchName(e.target.value)}
-                  placeholder="e.g. Dr.Chetan's Homeo - Main Branch"
-                  className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8]"
-                />
+            <form onSubmit={handleCreateBranch} className="p-4 space-y-3 overflow-y-auto">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label className="block text-[11px] font-bold text-slate-700 uppercase tracking-wider mb-1">
+                    Branch Name *
+                  </label>
+                  <input
+                    type="text"
+                    required
+                    value={newBranchName}
+                    onChange={(e) => setNewBranchName(e.target.value)}
+                    placeholder="e.g. Dr.Chetan's Homeo - Main Branch"
+                    className="w-full px-3 py-1.5 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8]"
+                  />
+                </div>
+
+                <div>
+                  <label className="block text-[11px] font-bold text-slate-700 uppercase tracking-wider mb-1">
+                    Phone Number *
+                  </label>
+                  <input
+                    type="text"
+                    required
+                    value={newPhone}
+                    onChange={(e) => setNewPhone(e.target.value)}
+                    placeholder="e.g. +91 90301 76176"
+                    className="w-full px-3 py-1.5 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8]"
+                  />
+                </div>
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
-                  Phone Number *
-                </label>
-                <input
-                  type="text"
-                  required
-                  value={newPhone}
-                  onChange={(e) => setNewPhone(e.target.value)}
-                  placeholder="e.g. +91 90301 76176"
-                  className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8]"
-                />
-              </div>
-
-              <div>
-                <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
+                <label className="block text-[11px] font-bold text-slate-700 uppercase tracking-wider mb-1">
                   Full Address *
                 </label>
                 <textarea
@@ -540,15 +542,15 @@ export default function BranchManagementPage() {
                   value={newAddress}
                   onChange={(e) => setNewAddress(e.target.value)}
                   placeholder="Door/Plot No., Street, Landmark, City & PIN code"
-                  className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8]"
+                  className="w-full px-3 py-1.5 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8]"
                 />
               </div>
 
               {/* Working Hours with Clock Pickers */}
-              <div className="bg-slate-50 border border-slate-200/90 rounded-xl p-3.5 space-y-3">
+              <div className="bg-slate-50 border border-slate-200/90 rounded-xl p-3 space-y-2">
                 <div className="flex items-center justify-between">
-                  <label className="text-xs font-bold text-slate-800 uppercase tracking-wider flex items-center gap-1.5">
-                    <Clock className="w-4 h-4 text-[#268ec8]" />
+                  <label className="text-[11px] font-bold text-slate-800 uppercase tracking-wider flex items-center gap-1.5">
+                    <Clock className="w-3.5 h-3.5 text-[#268ec8]" />
                     <span>Branch Timings (Clock) *</span>
                   </label>
                   <span className="text-[11px] font-bold text-[#268ec8] bg-white border border-[#268ec8]/30 px-2 py-0.5 rounded-md shadow-xs">
@@ -558,7 +560,7 @@ export default function BranchManagementPage() {
 
                 <div className="grid grid-cols-2 gap-3">
                   <div>
-                    <label className="block text-[11px] font-semibold text-slate-600 mb-1 flex items-center gap-1">
+                    <label className="block text-[11px] font-semibold text-slate-600 mb-0.5 flex items-center gap-1">
                       <Clock className="w-3 h-3 text-[#268ec8]" />
                       Opening Time
                     </label>
@@ -567,12 +569,12 @@ export default function BranchManagementPage() {
                       required
                       value={openTime}
                       onChange={(e) => setOpenTime(e.target.value)}
-                      className="w-full px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8] cursor-pointer"
+                      className="w-full px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8] cursor-pointer"
                     />
                   </div>
 
                   <div>
-                    <label className="block text-[11px] font-semibold text-slate-600 mb-1 flex items-center gap-1">
+                    <label className="block text-[11px] font-semibold text-slate-600 mb-0.5 flex items-center gap-1">
                       <Clock className="w-3 h-3 text-[#a8ce3a]" />
                       Closing Time
                     </label>
@@ -581,13 +583,13 @@ export default function BranchManagementPage() {
                       required
                       value={closeTime}
                       onChange={(e) => setCloseTime(e.target.value)}
-                      className="w-full px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8] cursor-pointer"
+                      className="w-full px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8] cursor-pointer"
                     />
                   </div>
                 </div>
 
                 {/* Days Selector & Presets */}
-                <div className="pt-2 border-t border-slate-200/60 flex flex-wrap items-center justify-between gap-2">
+                <div className="pt-1.5 border-t border-slate-200/60 flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center gap-1">
                     <span className="text-[11px] text-slate-500 font-medium">Days:</span>
                     {["Mon - Sat", "Mon - Sun", "Mon - Fri"].map((dayOpt) => (
@@ -622,45 +624,19 @@ export default function BranchManagementPage() {
                 </div>
               </div>
 
-              <div>
-                <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
-                  Photo File Name
-                </label>
-                <input
-                  type="text"
-                  value={newPhotoName}
-                  onChange={(e) => setNewPhotoName(e.target.value)}
-                  placeholder="e.g. branch_exterior.jpg"
-                  className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8]"
-                />
-              </div>
-
-              <div>
-                <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
-                  Photo URL (Optional)
-                </label>
-                <input
-                  type="url"
-                  value={newPhotoUrl}
-                  onChange={(e) => setNewPhotoUrl(e.target.value)}
-                  placeholder="https://... (leave empty for default clinic image)"
-                  className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8]"
-                />
-              </div>
-
               {/* Action Buttons */}
-              <div className="flex items-center justify-end space-x-3 pt-3 border-t border-slate-100">
+              <div className="flex items-center justify-end space-x-3 pt-2.5 border-t border-slate-100">
                 <button
                   type="button"
                   onClick={() => setIsModalOpen(false)}
-                  className="px-4 py-2 border border-slate-200 text-slate-600 hover:bg-slate-50 rounded-lg text-sm font-semibold transition-colors"
+                  className="px-4 py-1.5 border border-slate-200 text-slate-600 hover:bg-slate-50 rounded-lg text-sm font-semibold transition-colors"
                 >
                   Cancel
                 </button>
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="flex items-center space-x-1.5 px-5 py-2 bg-[#268ec8] hover:bg-[#1f75a6] text-white rounded-lg text-sm font-semibold shadow transition-colors disabled:opacity-60"
+                  className="flex items-center space-x-1.5 px-5 py-1.5 bg-[#268ec8] hover:bg-[#1f75a6] text-white rounded-lg text-sm font-semibold shadow transition-colors disabled:opacity-60"
                 >
                   <CheckCircle className="w-4 h-4" />
                   <span>{submitting ? "Saving..." : "Save Branch"}</span>
