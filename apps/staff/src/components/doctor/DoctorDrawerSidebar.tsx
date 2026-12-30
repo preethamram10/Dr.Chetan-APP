@@ -194,7 +194,7 @@ export const DoctorDrawerSidebar: React.FC<DoctorDrawerSidebarProps> = ({
           <View style={styles.profileSection}>
             <View style={styles.profileTopRow}>
               <Image
-                source={require("../../../assets/App icon.png")}
+                source={require("../../../assets/SH logo.png")}
                 style={styles.drawerLogo}
                 resizeMode="contain"
               />

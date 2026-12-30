@@ -545,7 +545,7 @@ export default function StaffLoginScreen() {
           ]}
         >
           <Image
-            source={require("../../../assets/Noti icon.png")}
+            source={require("../../../assets/noti_icon.png")}
             style={[styles.logo, isKeyboardVisible && styles.logoCompact]}
             resizeMode="contain"
           />

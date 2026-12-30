@@ -33,7 +33,7 @@ export function AnimatedSplashOverlay() {
     },
   });
 
-  const image = <Image style={styles.image} source={require('@/assets/images/splash-icon.png')} />;
+  const image = <Image style={styles.image} source={require('@/assets/images/SH logo.png')} />;
 
   return animate ? (
     <Animated.View

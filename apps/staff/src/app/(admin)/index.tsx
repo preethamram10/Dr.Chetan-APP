@@ -474,7 +474,7 @@ export default function AdminDashboard() {
             <View style={styles.drawerHeader}>
               <View style={styles.drawerLogoRow}>
                 <Image
-                  source={require("../../../assets/images/logo.png")}
+                  source={require("../../../assets/images/SH logo.png")}
                   style={styles.drawerLogo}
                   resizeMode="contain"
                 />
