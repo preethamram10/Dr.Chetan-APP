@@ -589,7 +589,7 @@ export function confirmAndCancelAppointment(
                   onPress={() => setShowCalendar((prev) => !prev)}
                 >
                   <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
-                    <Ionicons name="calendar-outline" size={16} color="#268ec8" />
+                    <Ionicons name="calendar-outline" size={16} color="#d50f0e" />
                     <Text style={styles.datePickerText}>
                       {selectedDate ? `${getDayShortFromIso(selectedDate)}, ${formatDDMMYYYY(selectedDate)}` : "Select Date"}
                     </Text>
@@ -702,7 +702,7 @@ export function confirmAndCancelAppointment(
                           <Ionicons
                             name="medkit-outline"
                             size={14}
-                            color={active ? "#ffffff" : "#268ec8"}
+                            color={active ? "#ffffff" : "#d50f0e"}
                           />
                           <View>
                             <Text style={[styles.docChipName, active && { color: "#ffffff" }]}>
@@ -724,7 +724,7 @@ export function confirmAndCancelAppointment(
                 <Text style={styles.sectionLabel}>Available Time Slots (15 min)</Text>
                 {slotsLoading ? (
                   <View style={styles.loadingBox}>
-                    <ActivityIndicator size="small" color="#268ec8" />
+                    <ActivityIndicator size="small" color="#d50f0e" />
                     <Text style={styles.loadingText}>Checking doctor availability...</Text>
                   </View>
                 ) : slots.length === 0 ? (
@@ -907,7 +907,7 @@ export function confirmAndCancelAppointment(
       justifyContent: "center",
       borderRadius: 8,
     },
-    calCellSelected: { backgroundColor: "#268ec8" },
+    calCellSelected: { backgroundColor: "#d50f0e" },
     calCellPast: { opacity: 0.32 },
     calDayText: { fontSize: 12, fontWeight: "700", color: "#1e293b" },
     calDayTextSelected: { color: "#ffffff" },
@@ -925,8 +925,8 @@ export function confirmAndCancelAppointment(
       paddingVertical: 8,
     },
     docChipActive: {
-      backgroundColor: "#268ec8",
-      borderColor: "#268ec8",
+      backgroundColor: "#d50f0e",
+      borderColor: "#d50f0e",
     },
     docChipName: { fontSize: 12, fontWeight: "800", color: "#0f172a" },
     docChipSpec: { fontSize: 10.5, color: "#64748b" },
@@ -981,7 +981,7 @@ export function confirmAndCancelAppointment(
     modalCancelText: { fontSize: 13, fontWeight: "700", color: "#334155" },
     modalSaveBtn: {
       flex: 1.5,
-      backgroundColor: "#268ec8",
+      backgroundColor: "#d50f0e",
       borderRadius: 12,
       paddingVertical: 11,
       alignItems: "center",
@@ -1056,8 +1056,8 @@ export function confirmAndCancelAppointment(
       alignItems: "center",
     },
     modeChipActive: {
-      backgroundColor: "#268ec8",
-      borderColor: "#268ec8",
+      backgroundColor: "#d50f0e",
+      borderColor: "#d50f0e",
     },
     modeChipText: {
       fontSize: 12,

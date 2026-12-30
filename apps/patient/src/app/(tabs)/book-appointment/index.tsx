@@ -489,7 +489,7 @@ export default function BookAppointmentScreen() {
         <View style={styles.card}>
           <View style={styles.cardTitleRow}>
             <View style={styles.titleIconGroup}>
-              <Ionicons name="people-outline" size={18} color="#268ec8" />
+              <Ionicons name="people-outline" size={18} color="#d50f0e" />
               <Text style={styles.cardTitle}>Select Saved Profile</Text>
             </View>
             <TouchableOpacity style={styles.newProfileBtn} onPress={handleNewProfile}>
@@ -515,7 +515,7 @@ export default function BookAppointmentScreen() {
                     <Ionicons
                       name="person-circle"
                       size={18}
-                      color={active ? "#ffffff" : "#268ec8"}
+                      color={active ? "#ffffff" : "#d50f0e"}
                     />
                     <View>
                       <Text
@@ -569,7 +569,7 @@ export default function BookAppointmentScreen() {
               <Text style={styles.cardTitle}>Patient Details</Text>
             </View>
             <TouchableOpacity style={styles.saveLinkBtn} onPress={handleSaveProfileManual}>
-              <Ionicons name="bookmark-outline" size={13} color="#268ec8" />
+              <Ionicons name="bookmark-outline" size={13} color="#d50f0e" />
               <Text style={styles.saveLinkText}>Save Profile</Text>
             </TouchableOpacity>
           </View>
@@ -648,7 +648,7 @@ export default function BookAppointmentScreen() {
         {/* Consultation, Calendar, Branch, Doctor & Slots Card */}
         <View style={styles.card}>
           <View style={styles.titleIconGroup}>
-            <Ionicons name="calendar-outline" size={18} color="#268ec8" />
+            <Ionicons name="calendar-outline" size={18} color="#d50f0e" />
             <Text style={styles.cardTitle}>Appointment Details</Text>
           </View>
 
@@ -672,7 +672,7 @@ export default function BookAppointmentScreen() {
                       <Ionicons
                         name={item.icon}
                         size={18}
-                        color={active ? "#ffffff" : "#268ec8"}
+                        color={active ? "#ffffff" : "#d50f0e"}
                       />
                     </View>
                     <View style={{ flex: 1 }}>
@@ -699,7 +699,7 @@ export default function BookAppointmentScreen() {
                 onPress={() => setShowBranchModal(true)}
               >
                 <View style={styles.dropdownLeft}>
-                  <Ionicons name="location-outline" size={18} color="#268ec8" />
+                  <Ionicons name="location-outline" size={18} color="#d50f0e" />
                   <Text
                     style={[
                       styles.dropdownValue,
@@ -744,7 +744,7 @@ export default function BookAppointmentScreen() {
               onPress={() => setShowDoctorModal(true)}
             >
               <View style={styles.dropdownLeft}>
-                <Ionicons name="medkit-outline" size={18} color="#268ec8" />
+                <Ionicons name="medkit-outline" size={18} color="#d50f0e" />
                 <Text
                   style={[
                     styles.dropdownValue,
@@ -771,7 +771,7 @@ export default function BookAppointmentScreen() {
               </View>
             ) : slotsLoading ? (
               <View style={styles.placeholderSlotBox}>
-                <ActivityIndicator size="small" color="#268ec8" />
+                <ActivityIndicator size="small" color="#d50f0e" />
                 <Text style={styles.placeholderSlotText}>Loading 15-min slots...</Text>
               </View>
             ) : slotItems.length > 0 ? (
@@ -953,7 +953,7 @@ export default function BookAppointmentScreen() {
                   <Text style={[styles.modalOptionText, active && styles.modalOptionTextActive]}>
                     {b}
                   </Text>
-                  {active && <Ionicons name="checkmark" size={18} color="#268ec8" />}
+                  {active && <Ionicons name="checkmark" size={18} color="#d50f0e" />}
                 </TouchableOpacity>
               );
             })}
@@ -1124,7 +1124,7 @@ const styles = StyleSheet.create({
     paddingVertical: 4,
     borderRadius: 8,
   },
-  saveLinkText: { fontSize: 11.5, fontWeight: "700", color: "#268ec8" },
+  saveLinkText: { fontSize: 11.5, fontWeight: "700", color: "#d50f0e" },
   profileChipsRow: { gap: 8 },
   profileChip: {
     flexDirection: "row",
@@ -1138,8 +1138,8 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
   },
   profileChipActive: {
-    backgroundColor: "#268ec8",
-    borderColor: "#268ec8",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   profileChipName: { fontSize: 12.5, fontWeight: "800", color: "#1e293b" },
   profileChipNameActive: { color: "#ffffff" },
@@ -1273,7 +1273,7 @@ const styles = StyleSheet.create({
   },
   dropdownLeft: { flexDirection: "row", alignItems: "center", gap: 8, flex: 1 },
   dropdownValue: { fontSize: 13.5, fontWeight: "700", color: "#1e293b", flexShrink: 1 },
-  changeText: { fontSize: 12, fontWeight: "700", color: "#268ec8" },
+  changeText: { fontSize: 12, fontWeight: "700", color: "#d50f0e" },
   slotsGrid: {
     flexDirection: "row",
     flexWrap: "wrap",
@@ -1291,8 +1291,8 @@ const styles = StyleSheet.create({
     gap: 2,
   },
   slotChipActive: {
-    backgroundColor: "#268ec8",
-    borderColor: "#268ec8",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   slotChipFull: {
     backgroundColor: "#f8fafc",

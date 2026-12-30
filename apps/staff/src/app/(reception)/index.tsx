@@ -42,10 +42,10 @@ const DRAWER_WIDTH = Math.min(SCREEN_WIDTH * 0.78, 320);
 
 // Brand Colors
 const COLORS = {
-  blue: "#268ec8",
+  blue: "#d50f0e",
   themeBlue: "#0284c7",
   green: "#16a34a",
-  brandGreen: "#a8ce3a",
+  brandGreen: "#eab308",
   white: "#ffffff",
   textDark: "#0f172a",
   textMuted: "#64748b",

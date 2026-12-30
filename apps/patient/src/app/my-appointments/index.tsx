@@ -197,7 +197,7 @@ export default function MyAppointmentsScreen() {
       >
         {loading ? (
           <View style={styles.centerBox}>
-            <ActivityIndicator size="large" color="#268ec8" />
+            <ActivityIndicator size="large" color="#d50f0e" />
             <Text style={styles.loadingText}>Loading appointments...</Text>
           </View>
         ) : currentList.length === 0 ? (
@@ -266,7 +266,7 @@ export default function MyAppointmentsScreen() {
                     <Text style={styles.metaText}>{apt.timeSlot}</Text>
                   </View>
                   <View style={styles.metaItem}>
-                    <Ionicons name="location-outline" size={14} color="#268ec8" />
+                    <Ionicons name="location-outline" size={14} color="#d50f0e" />
                     <Text style={styles.metaText}>
                       {apt.consultationMode === "Online" ? "Online" : apt.branch || "Clinic"}
                     </Text>

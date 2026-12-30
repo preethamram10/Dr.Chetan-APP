@@ -37,8 +37,8 @@ import { showToast } from "../../components/ToastHost";
 type TabType = "doctor_reception" | "admin_hr" | "staff" | "telecaller";
 
 const COLORS = {
-  blue: "#268ec8",
-  green: "#a8ce3a",
+  blue: "#d50f0e",
+  green: "#eab308",
   white: "#ffffff",
   textDark: "#1e293b",
   textMuted: "#64748b",

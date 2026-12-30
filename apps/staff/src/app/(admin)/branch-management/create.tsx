@@ -19,8 +19,8 @@ import * as ImagePicker from "expo-image-picker";
 import { API_BASE_URL } from "../../../config/api";
 
 const COLORS = {
-  blue: "#268ec8",
-  green: "#a8ce3a",
+  blue: "#d50f0e",
+  green: "#eab308",
   white: "#ffffff",
   textDark: "#1e293b",
   textMuted: "#64748b",
@@ -412,7 +412,7 @@ const styles = StyleSheet.create({
     width: 40,
     height: 40,
     borderRadius: 12,
-    backgroundColor: "#f0f6fc",
+    backgroundColor: "#fef2f2",
     justifyContent: "center",
     alignItems: "center",
     marginRight: 12,

@@ -258,7 +258,7 @@ export default function DietPlanScreen() {
       >
         {loading ? (
           <View style={styles.centerBox}>
-            <ActivityIndicator size="large" color="#268ec8" />
+            <ActivityIndicator size="large" color="#d50f0e" />
             <Text style={styles.loadingText}>Loading diet plans...</Text>
           </View>
         ) : visiblePlans.length === 0 ? (

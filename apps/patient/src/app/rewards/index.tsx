@@ -126,7 +126,7 @@ export default function RewardsScreen() {
       >
         {loading ? (
           <View style={styles.centerBox}>
-            <ActivityIndicator size="large" color="#268ec8" />
+            <ActivityIndicator size="large" color="#d50f0e" />
             <Text style={styles.loadingText}>Loading your reward wallet...</Text>
           </View>
         ) : (

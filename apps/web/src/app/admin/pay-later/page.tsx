@@ -314,7 +314,7 @@ export default function AdminPayLaterPage() {
         <header className="bg-white border-b border-slate-200 px-6 py-3.5 sticky top-0 z-20 shadow-2xs">
           <div className="flex items-center justify-between flex-wrap gap-3">
             <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-lg bg-gradient-to-tr from-[#268ec8] to-[#a8ce3a] flex items-center justify-center text-white shadow-xs">
+              <div className="w-9 h-9 rounded-lg bg-gradient-to-tr from-[#d50f0e] to-[#eab308] flex items-center justify-center text-white shadow-xs">
                 <Clock className="w-4 h-4" />
               </div>
               <div>
@@ -362,7 +362,7 @@ export default function AdminPayLaterPage() {
                       onClick={() => setDatePreset(preset.key)}
                       className={`px-2.5 py-1 text-[11px] font-bold rounded-md transition-all ${
                         datePreset === preset.key
-                          ? "bg-[#268ec8] text-white shadow-2xs"
+                          ? "bg-[#d50f0e] text-white shadow-2xs"
                           : "text-slate-600 hover:text-slate-900"
                       }`}
                     >
@@ -502,7 +502,7 @@ export default function AdminPayLaterPage() {
                     onClick={() => setSelectedBranch(isSelected ? "All Branches" : branch)}
                     className={`p-2.5 rounded-lg border transition-all cursor-pointer ${
                       isSelected
-                        ? "border-[#268ec8] bg-sky-50 shadow-2xs"
+                        ? "border-[#d50f0e] bg-sky-50 shadow-2xs"
                         : "border-slate-100 bg-slate-50 hover:bg-slate-100/70"
                     }`}
                   >
@@ -530,7 +530,7 @@ export default function AdminPayLaterPage() {
                   onClick={() => setSelectedBranch(b)}
                   className={`px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all whitespace-nowrap ${
                     selectedBranch === b
-                      ? "bg-[#268ec8] text-white shadow-2xs"
+                      ? "bg-[#d50f0e] text-white shadow-2xs"
                       : "text-slate-600 hover:bg-slate-100"
                   }`}
                 >
@@ -564,7 +564,7 @@ export default function AdminPayLaterPage() {
                   placeholder="Search patient, phone..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="pl-8 pr-2.5 py-1 bg-slate-50 border border-slate-200 rounded-lg text-xs text-slate-800 placeholder-slate-400 focus:bg-white focus:outline-hidden focus:ring-1 focus:ring-[#268ec8] w-48"
+                  className="pl-8 pr-2.5 py-1 bg-slate-50 border border-slate-200 rounded-lg text-xs text-slate-800 placeholder-slate-400 focus:bg-white focus:outline-hidden focus:ring-1 focus:ring-[#d50f0e] w-48"
                 />
               </div>
             </div>
@@ -671,7 +671,7 @@ export default function AdminPayLaterPage() {
                               {isPending && (
                                 <button
                                   onClick={() => handleOpenSettleModal(r)}
-                                  className="px-2 py-1 rounded-md text-[11px] font-bold bg-[#268ec8] text-white hover:bg-[#0284c7] transition-all shadow-2xs"
+                                  className="px-2 py-1 rounded-md text-[11px] font-bold bg-[#d50f0e] text-white hover:bg-[#0284c7] transition-all shadow-2xs"
                                 >
                                   Settle
                                 </button>
@@ -751,7 +751,7 @@ export default function AdminPayLaterPage() {
                   type="number"
                   value={settleAmount}
                   onChange={(e) => setSettleAmount(e.target.value)}
-                  className="w-full px-3 py-1.5 border border-slate-200 rounded-lg text-xs font-bold text-slate-900 focus:outline-hidden focus:ring-1 focus:ring-[#268ec8]"
+                  className="w-full px-3 py-1.5 border border-slate-200 rounded-lg text-xs font-bold text-slate-900 focus:outline-hidden focus:ring-1 focus:ring-[#d50f0e]"
                 />
               </div>
 
@@ -767,7 +767,7 @@ export default function AdminPayLaterPage() {
                       onClick={() => setSettleMethod(mode)}
                       className={`py-1 text-[11px] font-bold rounded-lg border transition-all ${
                         settleMethod === mode
-                          ? "bg-[#268ec8] text-white border-[#268ec8] shadow-2xs"
+                          ? "bg-[#d50f0e] text-white border-[#d50f0e] shadow-2xs"
                           : "border-slate-200 text-slate-700 hover:bg-slate-50"
                       }`}
                     >
@@ -786,7 +786,7 @@ export default function AdminPayLaterPage() {
                   value={settleNotes}
                   onChange={(e) => setSettleNotes(e.target.value)}
                   placeholder="e.g. Cleared at reception counter"
-                  className="w-full px-3 py-1.5 border border-slate-200 rounded-lg text-xs text-slate-800 focus:outline-hidden focus:ring-1 focus:ring-[#268ec8]"
+                  className="w-full px-3 py-1.5 border border-slate-200 rounded-lg text-xs text-slate-800 focus:outline-hidden focus:ring-1 focus:ring-[#d50f0e]"
                 />
               </div>
             </div>
@@ -803,7 +803,7 @@ export default function AdminPayLaterPage() {
                 type="button"
                 disabled={isSubmittingSettle}
                 onClick={handleConfirmSettle}
-                className="px-4 py-1.5 text-xs font-bold bg-[#268ec8] text-white hover:bg-[#0284c7] rounded-lg transition-all shadow-xs"
+                className="px-4 py-1.5 text-xs font-bold bg-[#d50f0e] text-white hover:bg-[#0284c7] rounded-lg transition-all shadow-xs"
               >
                 {isSubmittingSettle ? "Settling..." : "Confirm Settlement ✓"}
               </button>

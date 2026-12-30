@@ -21,8 +21,8 @@ import { StatusBar } from "expo-status-bar";
 import { mergeAndSaveServerProfiles, patientFetch, savePatientSession } from "../../services/auth";
 
 const COLORS = {
-  blue: "#268ec8",
-  green: "#a8ce3a",
+  blue: "#d50f0e",
+  green: "#eab308",
   white: "#ffffff",
   textDark: "#1e293b",
   textMuted: "#64748b",

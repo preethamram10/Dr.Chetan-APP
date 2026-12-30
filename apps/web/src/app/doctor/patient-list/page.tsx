@@ -232,7 +232,7 @@ export default function DoctorPatientListPage() {
           <div className="flex items-center justify-between gap-4">
             <div>
               <div className="flex items-center gap-2">
-                <Users className="w-5 h-5 text-[#268ec8]" />
+                <Users className="w-5 h-5 text-[#d50f0e]" />
                 <h2 className="text-xl font-bold text-slate-900">All Patients Directory</h2>
                 <span className="bg-sky-50 text-[#0284c7] font-extrabold text-xs px-2.5 py-0.5 rounded-full border border-sky-200">
                   {totalCount} Total
@@ -310,7 +310,7 @@ export default function DoctorPatientListPage() {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search by name, MRN or mobile..."
-                className="w-full pl-10 pr-8 py-2 bg-white border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8] shadow-xs"
+                className="w-full pl-10 pr-8 py-2 bg-white border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 focus:border-[#d50f0e] shadow-xs"
               />
               {searchQuery && (
                 <button

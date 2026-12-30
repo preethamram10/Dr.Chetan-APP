@@ -111,7 +111,7 @@ export default function RootIndex() {
 
   return (
     <View style={styles.container}>
-      <ActivityIndicator size="large" color="#268ec8" />
+      <ActivityIndicator size="large" color="#d50f0e" />
     </View>
   );
 }

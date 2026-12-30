@@ -807,7 +807,7 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   dateChipActive: {
-    backgroundColor: "#268ec8",
+    backgroundColor: "#d50f0e",
     borderColor: "#0284c7",
   },
   dateChipText: {
@@ -939,7 +939,7 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   branchChipActive: {
-    backgroundColor: "#268ec8",
+    backgroundColor: "#d50f0e",
     borderColor: "#0284c7",
   },
   branchChipText: {
@@ -1139,7 +1139,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     gap: 4,
-    backgroundColor: "#268ec8",
+    backgroundColor: "#d50f0e",
     paddingVertical: 6.5,
     borderRadius: 8,
   },
@@ -1244,7 +1244,7 @@ const styles = StyleSheet.create({
     backgroundColor: "#ffffff",
   },
   modalMethodBtnActive: {
-    backgroundColor: "#268ec8",
+    backgroundColor: "#d50f0e",
     borderColor: "#0284c7",
   },
   modalMethodBtnText: {
@@ -1278,7 +1278,7 @@ const styles = StyleSheet.create({
     paddingVertical: 7,
     alignItems: "center",
     borderRadius: 8,
-    backgroundColor: "#268ec8",
+    backgroundColor: "#d50f0e",
   },
   modalConfirmText: {
     fontSize: 11,

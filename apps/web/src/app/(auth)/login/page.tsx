@@ -390,7 +390,7 @@ export default function WebLoginPage() {
             onClick={() => handleTabChange("doctor_reception")}
             className={`flex-1 flex items-center justify-center gap-1.5 py-2 px-1 rounded-lg text-[11.5px] font-semibold transition-all ${
               activeTab === "doctor_reception"
-                ? "bg-white text-[#268ec8] shadow-sm font-bold"
+                ? "bg-white text-[#d50f0e] shadow-sm font-bold"
                 : "text-slate-500 hover:text-slate-800"
             }`}
           >
@@ -404,7 +404,7 @@ export default function WebLoginPage() {
             onClick={() => handleTabChange("admin_hr")}
             className={`flex-1 flex items-center justify-center gap-1.5 py-2 px-1.5 rounded-lg text-xs font-semibold transition-all ${
               activeTab === "admin_hr"
-                ? "bg-white text-[#268ec8] shadow-sm font-bold"
+                ? "bg-white text-[#d50f0e] shadow-sm font-bold"
                 : "text-slate-500 hover:text-slate-800"
             }`}
           >
@@ -418,7 +418,7 @@ export default function WebLoginPage() {
             onClick={() => handleTabChange("telecaller")}
             className={`flex-1 flex items-center justify-center gap-1 py-2 px-1 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
               activeTab === "telecaller"
-                ? "bg-white text-[#268ec8] shadow-sm font-bold"
+                ? "bg-white text-[#d50f0e] shadow-sm font-bold"
                 : "text-slate-500 hover:text-slate-800"
             }`}
           >
@@ -444,8 +444,8 @@ export default function WebLoginPage() {
               <label className="block text-xs font-semibold text-slate-700 mb-1.5">
                 Admin / HR Email
               </label>
-              <div className="flex items-center bg-[#f0f6fc] border border-blue-100 rounded-xl px-3.5 py-2.5 focus-within:ring-2 focus-within:ring-[#268ec8] focus-within:border-transparent transition-all">
-                <Mail className="w-4 h-4 text-[#268ec8] mr-2.5 shrink-0" />
+              <div className="flex items-center bg-[#fef2f2] border border-red-100 rounded-xl px-3.5 py-2.5 focus-within:ring-2 focus-within:ring-[#d50f0e] focus-within:border-transparent transition-all">
+                <Mail className="w-4 h-4 text-[#d50f0e] mr-2.5 shrink-0" />
                 <input
                   type="email"
                   value={username}
@@ -461,8 +461,8 @@ export default function WebLoginPage() {
               <label className="block text-xs font-semibold text-slate-700 mb-1.5">
                 Password
               </label>
-              <div className="flex items-center bg-[#f0f6fc] border border-blue-100 rounded-xl px-3.5 py-2.5 focus-within:ring-2 focus-within:ring-[#268ec8] focus-within:border-transparent transition-all">
-                <Lock className="w-4 h-4 text-[#268ec8] mr-2.5 shrink-0" />
+              <div className="flex items-center bg-[#fef2f2] border border-red-100 rounded-xl px-3.5 py-2.5 focus-within:ring-2 focus-within:ring-[#d50f0e] focus-within:border-transparent transition-all">
+                <Lock className="w-4 h-4 text-[#d50f0e] mr-2.5 shrink-0" />
                 <input
                   type={showPassword ? "text" : "password"}
                   value={password}
@@ -483,7 +483,7 @@ export default function WebLoginPage() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full mt-2 bg-[#268ec8] hover:bg-[#1f75a6] text-white font-semibold py-3 px-4 rounded-xl text-sm transition-all duration-200 shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer disabled:opacity-70"
+              className="w-full mt-2 bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-semibold py-3 px-4 rounded-xl text-sm transition-all duration-200 shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer disabled:opacity-70"
             >
               {loading ? (
                 <>
@@ -499,14 +499,14 @@ export default function WebLoginPage() {
               <button
                 type="button"
                 onClick={() => openPwdModal("forgot")}
-                className="text-[#268ec8] hover:underline font-semibold cursor-pointer"
+                className="text-[#d50f0e] hover:underline font-semibold cursor-pointer"
               >
                 Forgot Password? (Email)
               </button>
               <button
                 type="button"
                 onClick={() => openPwdModal("change")}
-                className="text-slate-600 hover:text-[#268ec8] hover:underline font-semibold cursor-pointer"
+                className="text-slate-600 hover:text-[#d50f0e] hover:underline font-semibold cursor-pointer"
               >
                 Change Password
               </button>
@@ -558,7 +558,7 @@ export default function WebLoginPage() {
                     <button
                       type="submit"
                       disabled={pwdLoading}
-                      className="w-full bg-[#268ec8] hover:bg-[#1f75a6] text-white font-semibold py-2.5 rounded-xl text-sm disabled:opacity-60 cursor-pointer"
+                      className="w-full bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-semibold py-2.5 rounded-xl text-sm disabled:opacity-60 cursor-pointer"
                     >
                       {pwdLoading ? "Sending Email..." : "Send Reset Code to Email"}
                     </button>
@@ -626,7 +626,7 @@ export default function WebLoginPage() {
                     <button
                       type="submit"
                       disabled={pwdLoading}
-                      className="w-full bg-[#268ec8] hover:bg-[#1f75a6] text-white font-semibold py-2.5 rounded-xl text-sm disabled:opacity-60 cursor-pointer"
+                      className="w-full bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-semibold py-2.5 rounded-xl text-sm disabled:opacity-60 cursor-pointer"
                     >
                       {pwdLoading ? "Updating..." : "Update Password"}
                     </button>
@@ -647,11 +647,11 @@ export default function WebLoginPage() {
                       ? "Doctor or Reception Mobile Number"
                       : "Telecaller Mobile Number"}
                   </label>
-                  <div className="flex items-center bg-[#f0f6fc] border border-blue-100 rounded-xl px-3.5 py-2.5 focus-within:ring-2 focus-within:ring-[#268ec8] focus-within:border-transparent transition-all">
+                  <div className="flex items-center bg-[#fef2f2] border border-red-100 rounded-xl px-3.5 py-2.5 focus-within:ring-2 focus-within:ring-[#d50f0e] focus-within:border-transparent transition-all">
                     <span className="text-sm font-semibold text-slate-500 mr-2 border-r border-slate-300 pr-2">
                       +91
                     </span>
-                    <Phone className="w-4 h-4 text-[#268ec8] mr-2 shrink-0" />
+                    <Phone className="w-4 h-4 text-[#d50f0e] mr-2 shrink-0" />
                     <input
                       type="tel"
                       value={mobileNumber}
@@ -671,7 +671,7 @@ export default function WebLoginPage() {
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full mt-2 bg-[#268ec8] hover:bg-[#1f75a6] text-white font-semibold py-3 px-4 rounded-xl text-sm transition-all duration-200 shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer disabled:opacity-70"
+                  className="w-full mt-2 bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-semibold py-3 px-4 rounded-xl text-sm transition-all duration-200 shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer disabled:opacity-70"
                 >
                   {loading ? (
                     <>
@@ -694,14 +694,14 @@ export default function WebLoginPage() {
                     <button
                       type="button"
                       onClick={() => setStep("INPUT")}
-                      className="text-xs text-[#268ec8] hover:underline font-medium cursor-pointer"
+                      className="text-xs text-[#d50f0e] hover:underline font-medium cursor-pointer"
                     >
                       Change Number
                     </button>
                   </div>
 
-                  <div className="flex items-center bg-[#f0f6fc] border border-blue-100 rounded-xl px-3.5 py-2.5 focus-within:ring-2 focus-within:ring-[#268ec8] focus-within:border-transparent transition-all">
-                    <ShieldCheck className="w-4 h-4 text-[#268ec8] mr-2.5 shrink-0" />
+                  <div className="flex items-center bg-[#fef2f2] border border-red-100 rounded-xl px-3.5 py-2.5 focus-within:ring-2 focus-within:ring-[#d50f0e] focus-within:border-transparent transition-all">
+                    <ShieldCheck className="w-4 h-4 text-[#d50f0e] mr-2.5 shrink-0" />
                     <input
                       type="text"
                       maxLength={4}
@@ -723,7 +723,7 @@ export default function WebLoginPage() {
                       <button
                         type="button"
                         onClick={handleSendOtp}
-                        className="text-[#268ec8] hover:underline font-semibold cursor-pointer"
+                        className="text-[#d50f0e] hover:underline font-semibold cursor-pointer"
                       >
                         Resend Code
                       </button>
@@ -734,7 +734,7 @@ export default function WebLoginPage() {
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full mt-2 bg-[#268ec8] hover:bg-[#1f75a6] text-white font-semibold py-3 px-4 rounded-xl text-sm transition-all duration-200 shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer disabled:opacity-70"
+                  className="w-full mt-2 bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-semibold py-3 px-4 rounded-xl text-sm transition-all duration-200 shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer disabled:opacity-70"
                 >
                   {loading ? (
                     <>

@@ -19,8 +19,8 @@ import * as Location from "expo-location";
 import { API_BASE_URL } from "../../../config/api";
 
 const COLORS = {
-  blue: "#268ec8",
-  green: "#a8ce3a",
+  blue: "#d50f0e",
+  green: "#eab308",
   white: "#ffffff",
   textDark: "#1e293b",
   textMuted: "#64748b",
@@ -480,7 +480,7 @@ const styles = StyleSheet.create({
     width: 38,
     height: 38,
     borderRadius: 12,
-    backgroundColor: "#f0f6fc",
+    backgroundColor: "#fef2f2",
     justifyContent: "center",
     alignItems: "center",
   },
@@ -512,7 +512,7 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 10,
-    backgroundColor: "#f0f6fc",
+    backgroundColor: "#fef2f2",
     justifyContent: "center",
     alignItems: "center",
     borderWidth: 1,
@@ -642,7 +642,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 5,
-    backgroundColor: "#f0f6fc",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 8,
     paddingVertical: 4,
     borderRadius: 8,

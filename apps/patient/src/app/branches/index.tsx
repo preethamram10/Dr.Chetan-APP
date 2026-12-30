@@ -102,7 +102,7 @@ export default function BranchesScreen() {
         }
       >
         {loading && branches.length === 0 ? (
-          <ActivityIndicator size="large" color="#268ec8" style={{ marginTop: 32 }} />
+          <ActivityIndicator size="large" color="#d50f0e" style={{ marginTop: 32 }} />
         ) : (
           branches.map((b, idx) => (
             <View key={b.id || b.name || idx} style={styles.card}>
@@ -133,7 +133,7 @@ export default function BranchesScreen() {
                 </View>
 
                 <View style={styles.infoRow}>
-                  <Ionicons name="location-outline" size={15} color="#268ec8" />
+                  <Ionicons name="location-outline" size={15} color="#d50f0e" />
                   <Text style={styles.infoText}>
                     {b.address}
                     {b.city ? `, ${b.city}` : ""}

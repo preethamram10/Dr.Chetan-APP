@@ -227,11 +227,11 @@ export default function MyProfileScreen() {
               <Text style={styles.name} numberOfLines={1}>
                 {profile?.patientName || "Patient"}
               </Text>
-              <Ionicons name="checkmark-circle" size={16} color="#268ec8" />
+              <Ionicons name="checkmark-circle" size={16} color="#d50f0e" />
             </View>
 
             <View style={styles.phoneRow}>
-              <Ionicons name="call-outline" size={13} color="#268ec8" />
+              <Ionicons name="call-outline" size={13} color="#d50f0e" />
               <Text style={styles.phoneText}>
                 {profile?.phone ? `+91 ${profile.phone}` : "Mobile on record"}
               </Text>
@@ -467,7 +467,7 @@ const styles = StyleSheet.create({
     gap: 15,
     borderWidth: 1,
     borderColor: "#e2edf7",
-    shadowColor: "#268ec8",
+    shadowColor: "#d50f0e",
     shadowOpacity: 0.06,
     shadowOffset: { width: 0, height: 4 },
     shadowRadius: 12,
@@ -523,7 +523,7 @@ const styles = StyleSheet.create({
     width: 3.5,
     height: 18,
     borderRadius: 2,
-    backgroundColor: "#268ec8",
+    backgroundColor: "#d50f0e",
   },
   sectionTitle: { fontSize: 16, fontWeight: "800", color: "#1e293b" },
   quickCardsRow: {

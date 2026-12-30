@@ -14,7 +14,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { apiFetch } from "../../../services/auth";
 
 const COLORS = {
-  blue: "#268ec8",
+  blue: "#d50f0e",
   themeBlue: "#0284c7",
   themeBlueLight: "#e0f2fe",
   purple: "#8b5cf6",

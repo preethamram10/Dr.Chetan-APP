@@ -125,7 +125,7 @@ export default function RequestFormScreen() {
         {/* Requests List */}
         <Text style={styles.sectionTitle}>My Medical Requests ({requests.length})</Text>
         {loading ? (
-          <ActivityIndicator size="large" color="#268ec8" style={{ marginTop: 20 }} />
+          <ActivityIndicator size="large" color="#d50f0e" style={{ marginTop: 20 }} />
         ) : requests.length === 0 ? (
           <View style={styles.card}>
             <Text style={styles.cardMuted}>No medical requests yet.</Text>

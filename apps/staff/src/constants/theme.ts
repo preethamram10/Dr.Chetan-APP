@@ -8,8 +8,8 @@ import '@/global.css';
 import { Platform } from 'react-native';
 
 export const BrandColors = {
-  blue: '#268ec8',
-  green: '#a8ce3a',
+  blue: '#d50f0e',
+  green: '#eab308',
   white: '#ffffff',
 } as const;
 

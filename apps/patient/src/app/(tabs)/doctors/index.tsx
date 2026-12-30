@@ -165,7 +165,7 @@ export default function DoctorsScreen() {
         contentContainerStyle={styles.scrollContent}
         showsVerticalScrollIndicator={false}
         refreshControl={
-          <RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#268ec8"]} />
+          <RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#d50f0e"]} />
         }
       >
         {/* Clean Header matching reference */}
@@ -182,7 +182,7 @@ export default function DoctorsScreen() {
         {/* Doctor List */}
         {loading ? (
           <View style={styles.centerBox}>
-            <ActivityIndicator size="large" color="#268ec8" />
+            <ActivityIndicator size="large" color="#d50f0e" />
             <Text style={styles.loadingText}>Loading doctors...</Text>
           </View>
         ) : filteredDoctors.length === 0 ? (
@@ -360,7 +360,7 @@ const styles = StyleSheet.create({
   sub: {
     fontSize: 12,
     fontWeight: "600",
-    color: "#268ec8",
+    color: "#d50f0e",
   },
   searchBox: {
     flexDirection: "row",
@@ -466,7 +466,7 @@ const styles = StyleSheet.create({
   },
   specialty: {
     fontSize: 12,
-    color: "#268ec8",
+    color: "#d50f0e",
     fontWeight: "600",
   },
   actionsRow: {
@@ -477,7 +477,7 @@ const styles = StyleSheet.create({
     flex: 1,
     height: 35,
     borderRadius: 10,
-    backgroundColor: "#268ec8",
+    backgroundColor: "#d50f0e",
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "center",

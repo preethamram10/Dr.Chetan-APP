@@ -992,7 +992,7 @@ export default function ReceptionDashboardPage() {
             <div>
               <div className="flex items-center gap-2">
                 <h2 className="text-sm font-bold text-slate-900">Reception Dashboard</h2>
-                <span className="bg-[#a8ce3a]/20 text-[#268ec8] font-bold text-[9.5px] px-2 py-0.5 rounded-full border border-[#a8ce3a]/40">
+                <span className="bg-[#eab308]/20 text-[#d50f0e] font-bold text-[9.5px] px-2 py-0.5 rounded-full border border-[#eab308]/40">
                   Front Desk Active
                 </span>
               </div>
@@ -1008,13 +1008,13 @@ export default function ReceptionDashboardPage() {
                 href="/reception/appointments"
                 className="flex items-center space-x-1.5 px-2.5 py-1.5 text-[11px] font-semibold rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 shadow-xs transition-all"
               >
-                <Calendar className="w-3 h-3 text-[#268ec8]" />
+                <Calendar className="w-3 h-3 text-[#d50f0e]" />
                 <span>View Appointments</span>
               </Link>
 
               <Link
                 href="/reception/all-patients"
-                className="flex items-center space-x-1.5 bg-[#268ec8] hover:bg-[#1f75a6] text-white px-2.5 py-1.5 rounded-lg text-[11px] font-semibold shadow-xs transition-colors"
+                className="flex items-center space-x-1.5 bg-[#d50f0e] hover:bg-[#b00c0b] text-white px-2.5 py-1.5 rounded-lg text-[11px] font-semibold shadow-xs transition-colors"
               >
                 <Plus className="w-3 h-3" />
                 <span>Register Patient</span>

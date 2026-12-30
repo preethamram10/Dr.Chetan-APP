@@ -357,7 +357,7 @@ export default function PatientDashboardScreen() {
         contentContainerStyle={styles.scrollContent}
         showsVerticalScrollIndicator={false}
         refreshControl={
-          <RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#268ec8"]} />
+          <RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#d50f0e"]} />
         }
       >
         {/* Greeting + Points */}
@@ -1133,7 +1133,7 @@ const styles = StyleSheet.create({
     width: 7,
     height: 7,
     borderRadius: 4,
-    backgroundColor: "#268ec8",
+    backgroundColor: "#d50f0e",
   },
   avatarBtn: {
     width: 38,
@@ -1211,7 +1211,7 @@ const styles = StyleSheet.create({
   bannerSub: { color: "#e2e8f0", fontSize: 11.5, marginTop: 2 },
   dotsRow: { flexDirection: "row", justifyContent: "center", gap: 6, marginTop: 9 },
   dot: { width: 6, height: 6, borderRadius: 3, backgroundColor: "#cbd5e1" },
-  dotActive: { width: 20, backgroundColor: "#268ec8" },
+  dotActive: { width: 20, backgroundColor: "#d50f0e" },
   fallbackBanner: {
     backgroundColor: "#0d5c63",
     borderRadius: 20,
@@ -1277,7 +1277,7 @@ const styles = StyleSheet.create({
     marginTop: 6,
   },
   fallbackPillBtn: {
-    backgroundColor: "#a8ce3a",
+    backgroundColor: "#eab308",
     paddingHorizontal: 13,
     paddingVertical: 7,
     borderRadius: 14,
@@ -1317,7 +1317,7 @@ const styles = StyleSheet.create({
     width: 3.5,
     height: 30,
     borderRadius: 2,
-    backgroundColor: "#268ec8",
+    backgroundColor: "#d50f0e",
   },
   sectionHeading: {
     fontSize: 16.5,
@@ -1527,14 +1527,14 @@ const styles = StyleSheet.create({
     lineHeight: 17,
   },
   bookBtn: {
-    backgroundColor: "#a8ce3a",
+    backgroundColor: "#eab308",
     borderRadius: 14,
     height: 46,
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "center",
     gap: 6,
-    shadowColor: "#a8ce3a",
+    shadowColor: "#eab308",
     shadowOpacity: 0.25,
     shadowOffset: { width: 0, height: 4 },
     shadowRadius: 8,

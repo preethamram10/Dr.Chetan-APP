@@ -23,8 +23,8 @@ const { width: SCREEN_WIDTH } = Dimensions.get("window");
 const DRAWER_WIDTH = Math.min(SCREEN_WIDTH * 0.78, 320);
 
 const COLORS = {
-  blue: "#268ec8",
-  green: "#a8ce3a",
+  blue: "#d50f0e",
+  green: "#eab308",
   white: "#ffffff",
   textDark: "#1e293b",
   textMuted: "#64748b",
@@ -969,7 +969,7 @@ const styles = StyleSheet.create({
     width: 42,
     height: 42,
     borderRadius: 12,
-    backgroundColor: "#f0f6fc",
+    backgroundColor: "#fef2f2",
     justifyContent: "center",
     alignItems: "center",
     marginRight: 12,

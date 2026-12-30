@@ -359,9 +359,9 @@ export default function BranchManagementPage() {
           <div className="flex items-center justify-between">
             <div>
               <div className="flex items-center space-x-2">
-                <Building2 className="w-6 h-6 text-[#268ec8]" />
+                <Building2 className="w-6 h-6 text-[#d50f0e]" />
                 <h2 className="text-xl font-bold text-slate-900">Branch Management</h2>
-                <span className="bg-[#a8ce3a]/20 text-[#268ec8] font-semibold text-xs px-2.5 py-0.5 rounded-full border border-[#a8ce3a]/40">
+                <span className="bg-[#eab308]/20 text-[#d50f0e] font-semibold text-xs px-2.5 py-0.5 rounded-full border border-[#eab308]/40">
                   {branches.length} Locations
                 </span>
               </div>
@@ -391,14 +391,14 @@ export default function BranchManagementPage() {
                 title="Refresh branches data from database"
               >
                 <RefreshCw
-                  className={`w-3.5 h-3.5 text-[#268ec8] ${isRefreshing ? "animate-spin" : ""}`}
+                  className={`w-3.5 h-3.5 text-[#d50f0e] ${isRefreshing ? "animate-spin" : ""}`}
                 />
                 <span>{isRefreshing ? "Refreshing..." : "Refresh"}</span>
               </button>
 
               <button
                 onClick={() => setIsModalOpen(true)}
-                className="flex items-center space-x-2 bg-[#268ec8] hover:bg-[#1f75a6] text-white px-4 py-2 rounded-lg text-sm font-semibold shadow transition-colors"
+                className="flex items-center space-x-2 bg-[#d50f0e] hover:bg-[#b00c0b] text-white px-4 py-2 rounded-lg text-sm font-semibold shadow transition-colors"
               >
                 <Plus className="w-4 h-4" />
                 <span>Add New Branch</span>
@@ -418,7 +418,7 @@ export default function BranchManagementPage() {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search branch name, phone or address..."
-                className="w-full pl-10 pr-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8] transition-all shadow-sm"
+                className="w-full pl-10 pr-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 focus:border-[#d50f0e] transition-all shadow-sm"
               />
               {searchQuery && (
                 <button
@@ -431,7 +431,7 @@ export default function BranchManagementPage() {
             </div>
 
             <div className="flex items-center gap-2 text-xs text-slate-500 bg-white border border-slate-200 px-3.5 py-2 rounded-xl shadow-sm">
-              <Shield className="w-4 h-4 text-[#a8ce3a]" />
+              <Shield className="w-4 h-4 text-[#eab308]" />
               <span>Automatic 5s Background Sync with Staff Mobile App</span>
             </div>
           </div>
@@ -439,7 +439,7 @@ export default function BranchManagementPage() {
           {/* Branches Grid */}
           {loading && branches.length === 0 ? (
             <div className="flex flex-col items-center justify-center py-20 text-slate-400">
-              <RefreshCw className="w-8 h-8 text-[#268ec8] animate-spin mb-3" />
+              <RefreshCw className="w-8 h-8 text-[#d50f0e] animate-spin mb-3" />
               <p className="text-sm">Loading clinic branches...</p>
             </div>
           ) : filteredBranches.length === 0 ? (
@@ -479,20 +479,20 @@ export default function BranchManagementPage() {
 
                       <div className="space-y-2 text-xs text-slate-600 mb-4">
                         <div className="flex items-center space-x-2">
-                          <Phone className="w-3.5 h-3.5 text-[#268ec8] shrink-0" />
+                          <Phone className="w-3.5 h-3.5 text-[#d50f0e] shrink-0" />
                           <span className="font-semibold text-slate-800">{branch.phone}</span>
                         </div>
                         <div className="flex items-start space-x-2">
-                          <MapPin className="w-3.5 h-3.5 text-[#268ec8] shrink-0 mt-0.5" />
+                          <MapPin className="w-3.5 h-3.5 text-[#d50f0e] shrink-0 mt-0.5" />
                           <span className="line-clamp-2">{branch.address}</span>
                         </div>
                         <div className="flex items-center space-x-2">
-                          <Clock className="w-3.5 h-3.5 text-[#a8ce3a] shrink-0" />
+                          <Clock className="w-3.5 h-3.5 text-[#eab308] shrink-0" />
                           <span className="text-slate-600 font-medium">{branch.timings}</span>
                         </div>
                       </div>
 
-                      <div className="inline-block text-xs bg-[#268ec8]/10 text-[#268ec8] font-semibold px-2.5 py-1 rounded-md">
+                      <div className="inline-block text-xs bg-[#d50f0e]/10 text-[#d50f0e] font-semibold px-2.5 py-1 rounded-md">
                         {branch.doctorsCount} Doctors Available
                       </div>
                     </div>
@@ -523,7 +523,7 @@ export default function BranchManagementPage() {
             {/* Modal Header */}
             <div className="flex items-center justify-between px-5 py-3 border-b border-slate-100 bg-slate-50/50 shrink-0">
               <div className="flex items-center space-x-2">
-                <Building2 className="w-5 h-5 text-[#268ec8]" />
+                <Building2 className="w-5 h-5 text-[#d50f0e]" />
                 <h3 className="font-bold text-slate-900">Add New Clinic Branch</h3>
               </div>
               <button
@@ -547,7 +547,7 @@ export default function BranchManagementPage() {
                     value={newBranchName}
                     onChange={(e) => setNewBranchName(e.target.value)}
                     placeholder="e.g. Dr.Chetan's Homeo - Main Branch"
-                    className="w-full px-3 py-1.5 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8]"
+                    className="w-full px-3 py-1.5 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 focus:border-[#d50f0e]"
                   />
                 </div>
 
@@ -561,7 +561,7 @@ export default function BranchManagementPage() {
                     value={newPhone}
                     onChange={(e) => setNewPhone(e.target.value)}
                     placeholder="e.g. +91 90301 76176"
-                    className="w-full px-3 py-1.5 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8]"
+                    className="w-full px-3 py-1.5 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 focus:border-[#d50f0e]"
                   />
                 </div>
               </div>
@@ -576,7 +576,7 @@ export default function BranchManagementPage() {
                   value={newAddress}
                   onChange={(e) => setNewAddress(e.target.value)}
                   placeholder="Door/Plot No., Street, Landmark, City & PIN code"
-                  className="w-full px-3 py-1.5 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8]"
+                  className="w-full px-3 py-1.5 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 focus:border-[#d50f0e]"
                 />
               </div>
 
@@ -584,7 +584,7 @@ export default function BranchManagementPage() {
               <div className="bg-slate-50 border border-slate-200/90 rounded-xl p-3 space-y-2">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <label className="text-[11px] font-bold text-slate-800 uppercase tracking-wider flex items-center gap-1.5">
-                    <Clock className="w-3.5 h-3.5 text-[#268ec8]" />
+                    <Clock className="w-3.5 h-3.5 text-[#d50f0e]" />
                     <span>Branch Timings (Day-wise) *</span>
                   </label>
                   <div className="flex items-center gap-2">
@@ -596,14 +596,14 @@ export default function BranchManagementPage() {
                           prev.map((d) => ({ ...d, open: mon.open, close: mon.close }))
                         );
                       }}
-                      className="text-[10px] font-semibold text-[#268ec8] bg-white border border-[#268ec8]/30 px-2 py-0.5 rounded hover:bg-[#268ec8]/10 transition-colors"
+                      className="text-[10px] font-semibold text-[#d50f0e] bg-white border border-[#d50f0e]/30 px-2 py-0.5 rounded hover:bg-[#d50f0e]/10 transition-colors"
                     >
                       Copy Mon Time to All
                     </button>
                     <button
                       type="button"
                       onClick={() => setDaySchedules(DEFAULT_DAY_SCHEDULES)}
-                      className="text-[10px] text-slate-500 hover:text-[#268ec8] hover:underline font-semibold"
+                      className="text-[10px] text-slate-500 hover:text-[#d50f0e] hover:underline font-semibold"
                     >
                       Reset
                     </button>
@@ -623,7 +623,7 @@ export default function BranchManagementPage() {
                               prev.map((d, i) => (i === idx ? { ...d, enabled: checked } : d))
                             );
                           }}
-                          className="w-3.5 h-3.5 accent-[#268ec8] rounded cursor-pointer"
+                          className="w-3.5 h-3.5 accent-[#d50f0e] rounded cursor-pointer"
                         />
                         <span
                           className={`text-xs font-bold ${
@@ -646,7 +646,7 @@ export default function BranchManagementPage() {
                                 prev.map((d, i) => (i === idx ? { ...d, open: val } : d))
                               );
                             }}
-                            className="px-2 py-0.5 bg-slate-50 border border-slate-200 rounded text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#268ec8] cursor-pointer"
+                            className="px-2 py-0.5 bg-slate-50 border border-slate-200 rounded text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e] cursor-pointer"
                           />
                           <span className="text-[11px] text-slate-400 font-semibold">to</span>
                           <input
@@ -659,7 +659,7 @@ export default function BranchManagementPage() {
                                 prev.map((d, i) => (i === idx ? { ...d, close: val } : d))
                               );
                             }}
-                            className="px-2 py-0.5 bg-slate-50 border border-slate-200 rounded text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#268ec8] cursor-pointer"
+                            className="px-2 py-0.5 bg-slate-50 border border-slate-200 rounded text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e] cursor-pointer"
                           />
                         </div>
                       ) : (
@@ -684,7 +684,7 @@ export default function BranchManagementPage() {
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="flex items-center space-x-1.5 px-5 py-1.5 bg-[#268ec8] hover:bg-[#1f75a6] text-white rounded-lg text-sm font-semibold shadow transition-colors disabled:opacity-60"
+                  className="flex items-center space-x-1.5 px-5 py-1.5 bg-[#d50f0e] hover:bg-[#b00c0b] text-white rounded-lg text-sm font-semibold shadow transition-colors disabled:opacity-60"
                 >
                   <CheckCircle className="w-4 h-4" />
                   <span>{submitting ? "Saving..." : "Save Branch"}</span>

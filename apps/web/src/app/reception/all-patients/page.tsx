@@ -341,7 +341,7 @@ export default function ReceptionAllPatientsPage() {
           <div className="flex items-center justify-between gap-4">
             <div>
               <div className="flex items-center gap-2">
-                <Users className="w-5 h-5 text-[#268ec8]" />
+                <Users className="w-5 h-5 text-[#d50f0e]" />
                 <h2 className="text-xl font-bold text-slate-900">All Patients Directory</h2>
                 <span className="bg-sky-50 text-[#0284c7] font-extrabold text-xs px-2.5 py-0.5 rounded-full border border-sky-200">
                   {totalCount} Total
@@ -369,7 +369,7 @@ export default function ReceptionAllPatientsPage() {
               <button
                 type="button"
                 onClick={() => setIsModalOpen(true)}
-                className="flex items-center space-x-2 bg-[#268ec8] hover:bg-[#1f75a6] text-white px-4 py-2 rounded-lg text-sm font-semibold shadow transition-colors"
+                className="flex items-center space-x-2 bg-[#d50f0e] hover:bg-[#b00c0b] text-white px-4 py-2 rounded-lg text-sm font-semibold shadow transition-colors"
               >
                 <Plus className="w-4 h-4" />
                 <span>Register Patient</span>
@@ -429,7 +429,7 @@ export default function ReceptionAllPatientsPage() {
                   setCurrentPage(1);
                 }}
                 aria-label="Filter by branch"
-                className="px-3 py-2 bg-white border border-slate-200 rounded-xl text-xs font-bold text-slate-700 focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8] shadow-xs cursor-pointer"
+                className="px-3 py-2 bg-white border border-slate-200 rounded-xl text-xs font-bold text-slate-700 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 focus:border-[#d50f0e] shadow-xs cursor-pointer"
               >
                 <option value="ALL">All Branches</option>
                 {branches.map((b) => (
@@ -449,7 +449,7 @@ export default function ReceptionAllPatientsPage() {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search by name, MRN or mobile..."
-                className="w-full pl-10 pr-4 py-2 bg-white border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8] shadow-xs"
+                className="w-full pl-10 pr-4 py-2 bg-white border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 focus:border-[#d50f0e] shadow-xs"
               />
               {searchQuery && (
                 <button
@@ -791,7 +791,7 @@ export default function ReceptionAllPatientsPage() {
           <div className="bg-white rounded-2xl shadow-xl w-full max-w-lg border border-slate-200 overflow-hidden animate-in fade-in zoom-in-95 duration-200">
             <div className="flex items-center justify-between px-6 py-4 border-b border-slate-100 bg-slate-50/50">
               <div className="flex items-center space-x-2">
-                <Users className="w-5 h-5 text-[#268ec8]" />
+                <Users className="w-5 h-5 text-[#d50f0e]" />
                 <h3 className="font-bold text-slate-900">Register New Patient</h3>
               </div>
               <button
@@ -814,7 +814,7 @@ export default function ReceptionAllPatientsPage() {
                   value={newName}
                   onChange={(e) => setNewName(e.target.value)}
                   placeholder="e.g. Ramesh Chandra"
-                  className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8]"
+                  className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 focus:border-[#d50f0e]"
                 />
               </div>
 
@@ -828,7 +828,7 @@ export default function ReceptionAllPatientsPage() {
                   value={newPhone}
                   onChange={(e) => setNewPhone(e.target.value)}
                   placeholder="e.g. +91 98480 12345"
-                  className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8]"
+                  className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 focus:border-[#d50f0e]"
                 />
               </div>
 
@@ -841,7 +841,7 @@ export default function ReceptionAllPatientsPage() {
                   value={newDiseases}
                   onChange={(e) => setNewDiseases(e.target.value)}
                   placeholder="e.g. Chronic Migraine, Hair Fall, Skin Allergy"
-                  className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8]"
+                  className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 focus:border-[#d50f0e]"
                 />
               </div>
 
@@ -856,7 +856,7 @@ export default function ReceptionAllPatientsPage() {
                 <button
                   type="submit"
                   disabled={isRegistering}
-                  className="flex items-center space-x-1.5 px-5 py-2 bg-[#268ec8] hover:bg-[#1f75a6] text-white rounded-lg text-sm font-semibold shadow transition-colors disabled:opacity-50"
+                  className="flex items-center space-x-1.5 px-5 py-2 bg-[#d50f0e] hover:bg-[#b00c0b] text-white rounded-lg text-sm font-semibold shadow transition-colors disabled:opacity-50"
                 >
                   <CheckCircle className="w-4 h-4" />
                   <span>{isRegistering ? "Registering..." : "Register & Generate MRN"}</span>
