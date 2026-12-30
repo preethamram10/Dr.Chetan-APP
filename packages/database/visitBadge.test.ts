@@ -9,7 +9,7 @@ import { computePatientVisitBadge, decorateAppointmentWithVisitInfo } from "./in
     name: "test",
     phone: "5123517980",
     completedVisitsCount: 1,
-    branch: "Chandanagar Branch",
+    branch: "",
   } as any;
 
   const firstAppt = {

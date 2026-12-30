@@ -73,12 +73,7 @@ interface Props {
   currentUserName: string;
 }
 
-const DEFAULT_BRANCHES = [
-  "Kphb Branch",
-  "Chandanagar Branch",
-  "Dilshuknagar Branch",
-  "Nallagandla Branch",
-];
+const DEFAULT_BRANCHES = [];
 
 const PRESET_AREAS = [
   "Bathroom / Restroom",
@@ -101,7 +96,7 @@ export default function CleaningAdminHrView({ currentRole, currentUserName }: Pr
 
   // Schedule Modal
   const [isScheduleOpen, setIsScheduleOpen] = useState(false);
-  const [newBranch, setNewBranch] = useState("Kphb Branch");
+  const [newBranch, setNewBranch] = useState("");
   const [newDateInput, setNewDateInput] = useState(""); // Hydrated in useEffect to prevent Next.js prerender date warning
   const [newFields, setNewFields] = useState<string[]>([
     "Bathroom / Restroom",

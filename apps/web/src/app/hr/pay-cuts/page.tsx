@@ -53,10 +53,10 @@ export default function AdminPayCutsPage() {
   const [employees, setEmployees] = useState<any[]>([]);
   const [branches, setBranches] = useState<string[]>([
     "All Branches",
-    "KPHB Branch",
-    "Chandanagar Branch",
-    "Nallagandla Branch",
-    "Dilshuknagar Branch",
+    "",
+    "",
+    "",
+    "",
   ]);
 
   const [selectedBranch, setSelectedBranch] = useState("All Branches");
@@ -228,7 +228,7 @@ ${selectedSlip.image ? `Proof: ${selectedSlip.image}` : ""}`;
       const payload = {
         employeeId: selectedEmpId,
         employeeName: emp?.name || "Staff Member",
-        branch: emp?.branchName || "KPHB Branch",
+        branch: emp?.branchName || "",
         amount: Number(cutAmount),
         reason: cutReason.trim(),
         month: cutMonth,

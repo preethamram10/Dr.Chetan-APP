@@ -366,16 +366,11 @@ export default function HRAppointmentsPage() {
         if (data.success && Array.isArray(data.data) && data.data.length > 0) {
           const allBranchNames: string[] = data.data.map((b: any) => b.name);
           setBranchesList(allBranchNames);
-          const initialBranch = allBranchNames[0] || "KPHB Branch";
+          const initialBranch = allBranchNames[0] || "";
           setBranchName(initialBranch);
           fetchDoctorsAndNoShows(initialBranch, appointmentDate);
         } else {
-          const fallbackBranches = [
-            "KPHB Branch",
-            "Chandanagar Branch",
-            "Dilsukhnagar Branch",
-            "Nallagandla Branch",
-          ];
+          const fallbackBranches = [];
           setBranchesList(fallbackBranches);
           setBranchName(fallbackBranches[0]);
           fetchDoctorsAndNoShows(fallbackBranches[0], appointmentDate);
@@ -383,7 +378,7 @@ export default function HRAppointmentsPage() {
       })
       .catch((err) => {
         console.warn("Failed to fetch branches:", err);
-        const fallback = "KPHB Branch";
+        const fallback = "";
         setBranchName(fallback);
         setBranchesList([fallback]);
         fetchDoctorsAndNoShows(fallback, appointmentDate);

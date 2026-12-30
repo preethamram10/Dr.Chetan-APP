@@ -48,10 +48,10 @@ export interface FollowUpItem {
 
 const DEFAULT_BRANCH_OPTIONS = [
   "All Branches",
-  "Kphb Branch",
-  "Chandanagar Branch",
-  "Nallagandla Branch",
-  "Dilshuknagar Branch",
+  "",
+  "",
+  "",
+  "",
 ];
 
 const STANDARD_TIME_SLOTS = [
@@ -247,9 +247,9 @@ export default function MobileAllFollowUpsScreen({ portalRole }: AdminFollowUpsP
 
   // Book Appointment Modal State
   const [bookingItem, setBookingItem] = useState<FollowUpItem | null>(null);
-  const [bookBranch, setBookBranch] = useState("KPHB Branch");
+  const [bookBranch, setBookBranch] = useState("");
   const [bookDoctorId, setBookDoctorId] = useState("1793864791241");
-  const [bookDoctorName, setBookDoctorName] = useState("Dr. Prashant K Vaidya");
+  const [bookDoctorName, setBookDoctorName] = useState("");
   const [bookDate, setBookDate] = useState("");
   const [bookTimeSlot, setBookTimeSlot] = useState("");
   const [bookMode, setBookMode] = useState<"In-Clinic" | "Online">("In-Clinic");
@@ -413,10 +413,10 @@ export default function MobileAllFollowUpsScreen({ portalRole }: AdminFollowUpsP
     setBookingItem(item);
     const initialBranch =
       item.branch ||
-      (selectedBranch !== "All Branches" ? selectedBranch : "KPHB Branch");
+      (selectedBranch !== "All Branches" ? selectedBranch : "");
     setBookBranch(initialBranch.includes("Branch") ? initialBranch : `${initialBranch} Branch`);
     setBookDoctorId(item.doctorId || "1793864791241");
-    setBookDoctorName(item.doctorName || "Dr. Prashant K Vaidya");
+    setBookDoctorName(item.doctorName || "Doctor");
     setBookDate(item.dueDate || todayStr);
     setBookTimeSlot("");
     setBookMode("In-Clinic");
@@ -701,7 +701,7 @@ export default function MobileAllFollowUpsScreen({ portalRole }: AdminFollowUpsP
           registrationId: bookingItem.mrn,
           patientName: bookingItem.patientName,
           phoneNumber: bookingItem.phone,
-          branch: bookBranch || "KPHB Branch",
+          branch: bookBranch || "",
           doctorId: bookDoctorId,
           doctorName: bookDoctorName,
           appointmentDate: bookDate,

@@ -340,7 +340,7 @@ export default function StaffLoginScreen() {
         // Record Staff App User Login Activity (12-hour IST)
         try {
           const stName = validatedData?.staff?.name || validatedData?.user?.name || "Staff Member";
-          const bName = validatedData?.staff?.branchName || validatedData?.user?.branchName || "KPHB Branch";
+          const bName = validatedData?.staff?.branchName || validatedData?.user?.branchName || "";
           const actRes = await fetch(`${API_BASE_URL}/auth/login-activity`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },

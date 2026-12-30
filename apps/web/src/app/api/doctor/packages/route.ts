@@ -95,7 +95,7 @@ export async function POST(req: NextRequest) {
       registrationId: registrationId || "",
       patientName,
       phone,
-      branch: branch || "KPHB Branch",
+      branch: branch || "",
       durationMonths: duration,
       totalAmount: total,
     });

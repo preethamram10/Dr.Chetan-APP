@@ -70,21 +70,16 @@ const STANDARD_TIME_SLOTS = [
   "08:00 PM",
 ];
 
-const DOCTOR_OPTIONS = [
-  { id: "1793864791241", name: "Dr. Prashant K Vaidya" },
-  { id: "doc-padma", name: "Dr. Padma Priya" },
-  { id: "doc-jobeadh", name: "Dr. Jobeadh Parveej" },
-  { id: "doc-ramakrishna", name: "Dr. Ramakrishna Chanduri" },
-];
+const DOCTOR_OPTIONS = [];
 
 function AllFollowUpsContent() {
   const [followUps, setFollowUps] = useState<FollowUpItem[]>([]);
   const [branches, setBranches] = useState<string[]>([
     "All Branches",
-    "Kphb Branch",
-    "Chandanagar Branch",
-    "Nallagandla Branch",
-    "Dilshuknagar Branch",
+    "",
+    "",
+    "",
+    "",
   ]);
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedBranch, setSelectedBranch] = useState("All Branches");
@@ -115,9 +110,9 @@ function AllFollowUpsContent() {
   const [savingReschedule, setSavingReschedule] = useState(false);
 
   // Form state for Book Appointment
-  const [bookBranch, setBookBranch] = useState("KPHB Branch");
+  const [bookBranch, setBookBranch] = useState("");
   const [bookDoctorId, setBookDoctorId] = useState("1793864791241");
-  const [bookDoctorName, setBookDoctorName] = useState("Dr. Prashant K Vaidya");
+  const [bookDoctorName, setBookDoctorName] = useState("");
   const [bookDate, setBookDate] = useState("");
   const [bookTimeSlot, setBookTimeSlot] = useState("11:00 AM");
   const [bookMode, setBookMode] = useState<"In-Clinic" | "Video Call">("In-Clinic");
@@ -274,9 +269,9 @@ function AllFollowUpsContent() {
   // Open Book Appointment Modal
   const openBookingModal = (item: FollowUpItem) => {
     setBookingItem(item);
-    setBookBranch(item.branch || "KPHB Branch");
+    setBookBranch(item.branch || "");
     setBookDoctorId(item.doctorId || "1793864791241");
-    setBookDoctorName(item.doctorName || "Dr. Prashant K Vaidya");
+    setBookDoctorName(item.doctorName || "Doctor");
 
     // Default booking date to tomorrow or follow-up date
     const parts = (item.dueDate || "").split("-");

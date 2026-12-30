@@ -68,12 +68,7 @@ const STANDARD_TIME_SLOTS = [
   "08:00 PM",
 ];
 
-const DOCTOR_OPTIONS = [
-  { id: "1793864791241", name: "Dr. Prashant K Vaidya" },
-  { id: "doc-padma", name: "Dr. Padma Priya" },
-  { id: "doc-jobeadh", name: "Dr. Jobeadh Parveej" },
-  { id: "doc-ramakrishna", name: "Dr. Ramakrishna Chanduri" },
-];
+const DOCTOR_OPTIONS = [];
 
 const CONSULTATION_MODES = [
   { id: "In-Clinic", label: "In-Clinic Consultation" },
@@ -235,14 +230,14 @@ function ReceptionFollowUpsContent() {
   const [followUps, setFollowUps] = useState<FollowUpItem[]>([]);
   const [branches, setBranches] = useState<string[]>([
     "All Branches",
-    "KPHB Branch",
-    "Chandanagar Branch",
-    "Nallagandla Branch",
-    "Dilshuknagar Branch",
+    "",
+    "",
+    "",
+    "",
   ]);
-  const [branchName, setBranchName] = useState("KPHB Branch");
+  const [branchName, setBranchName] = useState("");
   const [searchTerm, setSearchTerm] = useState("");
-  const [selectedBranch, setSelectedBranch] = useState("KPHB Branch");
+  const [selectedBranch, setSelectedBranch] = useState("");
   const [statusFilter, setStatusFilter] = useState("All");
 
   // Period / Month Filters: "all", "overdue", "this_month", "next_month", "due_today", "due_tomorrow", "month", "range"
@@ -269,9 +264,9 @@ function ReceptionFollowUpsContent() {
   const [savingReschedule, setSavingReschedule] = useState(false);
 
   // Form state for Book Appointment
-  const [bookBranch, setBookBranch] = useState("KPHB Branch");
+  const [bookBranch, setBookBranch] = useState("");
   const [bookDoctorId, setBookDoctorId] = useState("1793864791241");
-  const [bookDoctorName, setBookDoctorName] = useState("Dr. Prashant K Vaidya");
+  const [bookDoctorName, setBookDoctorName] = useState("");
   const [bookDate, setBookDate] = useState("");
   const [bookTimeSlot, setBookTimeSlot] = useState("");
   const [bookMode, setBookMode] = useState<"In-Clinic" | "Online">("In-Clinic");
@@ -310,11 +305,11 @@ function ReceptionFollowUpsContent() {
       localStorage.getItem("user_branch") ||
       localStorage.getItem("branch_name");
     if (saved && saved.toLowerCase().includes("chandanagar nagar")) {
-      saved = "Chandanagar Branch";
+      saved = "";
       try {
-        localStorage.setItem("user_assigned_branch", "Chandanagar Branch");
-        localStorage.setItem("user_branch", "Chandanagar Branch");
-        localStorage.setItem("branch_name", "Chandanagar Branch");
+        localStorage.setItem("user_assigned_branch", "");
+        localStorage.setItem("user_branch", "");
+        localStorage.setItem("branch_name", "");
       } catch {}
     }
     if (saved) {
@@ -476,10 +471,10 @@ function ReceptionFollowUpsContent() {
       item.branch ||
       (branchName && branchName !== "Dr.Chetan's Homeo" && branchName !== "All Branches"
         ? branchName
-        : "KPHB Branch");
+        : "");
     setBookBranch(initialBranch);
     setBookDoctorId(item.doctorId || "1793864791241");
-    setBookDoctorName(item.doctorName || "Dr. Prashant K Vaidya");
+    setBookDoctorName(item.doctorName || "Doctor");
 
     // Convert DD-MM-YYYY to YYYY-MM-DD
     let initDate = "";
@@ -798,7 +793,7 @@ function ReceptionFollowUpsContent() {
           registrationId: bookingItem.mrn,
           patientName: bookingItem.patientName,
           phoneNumber: bookingItem.phone,
-          branch: bookBranch || "KPHB Branch",
+          branch: bookBranch || "",
           doctorId: bookDoctorId,
           doctorName: bookDoctorName,
           appointmentDate: dtFormatted,

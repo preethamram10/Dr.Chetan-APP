@@ -77,10 +77,10 @@ export default function HREmployeeAttendancePage() {
 
   const [branches, setBranches] = useState<string[]>([
     "All Branches",
-    "Kphb Branch",
-    "Chandanagar Branch",
-    "Nallagandla Branch",
-    "Dilshuknagar Branch",
+    "",
+    "",
+    "",
+    "",
   ]);
 
   useEffect(() => {

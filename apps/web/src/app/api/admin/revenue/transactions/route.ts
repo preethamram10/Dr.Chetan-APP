@@ -178,20 +178,20 @@ function isHistoricalOrUploadPlaceholder(a: any): boolean {
 }
 
 function normalizeDoctorDisplayName(doc?: string): string {
-  if (!doc || typeof doc !== "string") return "Dr. Prashant K Vaidya";
+  if (!doc || typeof doc !== "string") return "Doctor";
   const trimmed = doc.trim();
   const lower = trimmed.toLowerCase();
   if (lower.includes("vaidya") || lower.includes("prashant") || lower.includes("Prashant")) {
-    return "Dr. Prashant K Vaidya";
+    return "Doctor";
   }
   if (lower.includes("ramakrishna") || lower.includes("chanduri")) {
-    return "Dr. Ramakrishna Chanduri";
+    return "Doctor";
   }
   if (lower.includes("jobeadh") || lower.includes("parveej")) {
-    return "Dr. Jobeadh Parveej";
+    return "Doctor";
   }
   if (lower.includes("padma") || lower.includes("priya")) {
-    return "Dr. Padma Priya";
+    return "Doctor";
   }
   return trimmed;
 }

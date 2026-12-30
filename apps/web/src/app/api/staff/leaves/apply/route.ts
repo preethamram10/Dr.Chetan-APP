@@ -25,7 +25,7 @@ export async function POST(req: Request) {
     const saved = await staffLeaveService.applyLeave({
       staffId,
       staffName: staffName || "Staff Member",
-      branch: branch || "KPHB Branch",
+      branch: branch || "",
       leaveType,
       permissionFromTime: permissionFromTime || undefined,
       permissionToTime: permissionToTime || undefined,

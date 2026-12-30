@@ -81,7 +81,7 @@ export default function HRPayCutsScreen() {
         body: JSON.stringify({
           employeeId: selectedEmp.id,
           employeeName: selectedEmp.name,
-          branch: selectedEmp.branchName || selectedEmp.branch || "KPHB Branch",
+          branch: selectedEmp.branchName || selectedEmp.branch || "",
           amount: amt,
           reason: reason.trim(),
           issuedBy: "HR",

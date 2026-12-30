@@ -61,13 +61,8 @@ export default function AdminTelecallersManagementScreen() {
   // New Telecaller Form
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
-  const [branch, setBranch] = useState("KPHB Branch");
-  const [availableBranches, setAvailableBranches] = useState<string[]>([
-    "KPHB Branch",
-    "Chandanagar Branch",
-    "Dilshuknagar Branch",
-    "Nallagandla Branch",
-  ]);
+  const [branch, setBranch] = useState("");
+  const [availableBranches, setAvailableBranches] = useState<string[]>([]);
   const [quota, setQuota] = useState("60 calls/day");
   const [suggestedId, setSuggestedId] = useState("");
 
@@ -122,7 +117,7 @@ export default function AdminTelecallersManagementScreen() {
       const payload = {
         name: name.trim(),
         phone: phone.trim().startsWith("+91") ? phone.trim() : `+91 ${phone.trim()}`,
-        branchName: branch.trim() || "KPHB Branch",
+        branchName: branch.trim() || "",
         category: "TELECALLER",
         telecallerId: suggestedId || `TC${String(telecallers.length + 1).padStart(2, "0")}`,
         targetQuota: quota.trim() || "60 calls/day",

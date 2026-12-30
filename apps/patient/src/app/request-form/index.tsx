@@ -60,7 +60,7 @@ export default function RequestFormScreen() {
         body: JSON.stringify({
           patientName: profile.patientName,
           phone: profile.phone,
-          branchName: profile.branch || "KPHB Branch",
+          branchName: profile.branch || "",
           registrationId: profile.registrationId,
           deliveryAddress: address.trim(),
           notes: notes.trim(),

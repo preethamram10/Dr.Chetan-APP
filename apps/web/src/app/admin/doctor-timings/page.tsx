@@ -147,12 +147,7 @@ export default function DoctorTimingsPage() {
   // Real backend data states
   const [doctorSchedules, setDoctorSchedules] = useState<DoctorScheduleRecord[]>([]);
   const [availableDoctors, setAvailableDoctors] = useState<DoctorUser[]>([]);
-  const [branchesList, setBranchesList] = useState<string[]>([
-    "KPHB Branch",
-    "Chandanagar Branch",
-    "Nallagandla Branch",
-    "Dilshuknagar Branch",
-  ]);
+  const [branchesList, setBranchesList] = useState<string[]>([]);
   const [loading, setLoading] = useState(true);
 
   // Success Toast state
@@ -198,7 +193,7 @@ export default function DoctorTimingsPage() {
 
         return {
           id: bs.id || `bs-${Date.now()}-${Math.random()}`,
-          targetBranch: bs.targetBranch || bs.branchName || "KPHB Branch",
+          targetBranch: bs.targetBranch || bs.branchName || "",
           selectedDay: bs.selectedDay || "Mon",
           daySchedules: dayScheds,
         };
@@ -296,7 +291,7 @@ export default function DoctorTimingsPage() {
 
   const handleAddBranchSchedule = () => {
     if (!currentDoctor) return;
-    const targetBranch = branchesList[0] || "KPHB Branch";
+    const targetBranch = branchesList[0] || "";
     const newBs: BranchScheduleItem = {
       id: `bs-${Date.now()}`,
       targetBranch,
@@ -509,7 +504,7 @@ export default function DoctorTimingsPage() {
     const doc = availableDoctors.find((d) => d.id === selectedDocForNewProfile);
     if (!doc) return;
 
-    const defaultBranch = branchesList[0] || "KPHB Branch";
+    const defaultBranch = branchesList[0] || "";
 
     const newProfile: DoctorScheduleRecord = {
       id: doc.id,

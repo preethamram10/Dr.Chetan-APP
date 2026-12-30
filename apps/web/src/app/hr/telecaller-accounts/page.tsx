@@ -30,10 +30,10 @@ interface TelecallerAccount {
 
 const BRANCH_OPTIONS = [
   "All Branches",
-  "KPHB Branch",
-  "Chandanagar Branch",
-  "Dilshuknagar Branch",
-  "Nallagandla Branch",
+  "",
+  "",
+  "",
+  "",
 ];
 
 export default function HRTelecallerAccountsPage() {
@@ -43,10 +43,10 @@ export default function HRTelecallerAccountsPage() {
   const [branchFilter, setBranchFilter] = useState("All");
   const [branchOptions, setBranchOptions] = useState<string[]>([
     "All Branches",
-    "KPHB Branch",
-    "Chandanagar Branch",
-    "Dilshuknagar Branch",
-    "Nallagandla Branch",
+    "",
+    "",
+    "",
+    "",
   ]);
   const [nextId, setNextId] = useState("TC01");
 

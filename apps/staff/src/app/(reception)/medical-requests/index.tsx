@@ -60,12 +60,7 @@ export const DURATION_OPTIONS = [
   "6 Months",
 ];
 
-export const BRANCH_OPTIONS = [
-  "KPHB Branch",
-  "Chandanagar Branch",
-  "Dilshuknagar Branch",
-  "Nallagandla Branch",
-];
+export const BRANCH_OPTIONS = [];
 
 export interface MedicineItem {
   id: string;
@@ -107,7 +102,7 @@ export default function MedicalRequestsScreen() {
   const [phone, setPhone] = useState("");
   const [age, setAge] = useState("");
   const [gender, setGender] = useState("Mr.");
-  const [branchName, setBranchName] = useState("KPHB Branch");
+  const [branchName, setBranchName] = useState("");
   const [requestBillType, setRequestBillType] = useState<"consultation" | "consult_and_med" | "medicine">("medicine");
   const [duration, setDuration] = useState("1 Month");
   const [totalAmount, setTotalAmount] = useState<number>(0);
@@ -978,7 +973,7 @@ export default function MedicalRequestsScreen() {
                 <View style={styles.certBody}>
                   <View style={{ flexDirection: "row", justifyContent: "space-between", marginBottom: 6 }}>
                     <Text style={{ fontSize: 8.5, fontWeight: "800", color: "#475569" }}>
-                      BRANCH: {(sharePopupData?.branchName || "KPHB Branch").toUpperCase()}
+                      BRANCH: {(sharePopupData?.branchName || "").toUpperCase()}
                     </Text>
                     <Text style={styles.certDateText}>
                       DATE: {new Date().toLocaleDateString("en-GB")}

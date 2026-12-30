@@ -61,7 +61,7 @@ export default function HRDoctorNoShowPage() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [selectedDoctorId, setSelectedDoctorId] = useState("");
   const [branchScope, setBranchScope] = useState<"SPECIFIC" | "ALL">("ALL");
-  const [targetSpecificBranch, setTargetSpecificBranch] = useState<string>("KPHB Branch");
+  const [targetSpecificBranch, setTargetSpecificBranch] = useState<string>("");
   const [dateRangeMode, setDateRangeMode] = useState<"SINGLE" | "RANGE">("SINGLE");
   const [startDate, setStartDate] = useState("");
   const [endDate, setEndDate] = useState("");
@@ -120,13 +120,13 @@ export default function HRDoctorNoShowPage() {
             setTargetSpecificBranch(names[0]);
           }
         } else {
-          const fallback = ["KPHB Branch", "Chandanagar Branch", "Dilsukhnagar Branch", "Nallagandla Branch"];
+          const fallback = [];
           setBranchesList(fallback);
           setTargetSpecificBranch(fallback[0]);
         }
       })
       .catch(() => {
-        const fallback = ["KPHB Branch", "Chandanagar Branch", "Dilsukhnagar Branch", "Nallagandla Branch"];
+        const fallback = [];
         setBranchesList(fallback);
         setTargetSpecificBranch(fallback[0]);
       });

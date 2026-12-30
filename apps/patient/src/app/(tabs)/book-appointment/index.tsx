@@ -23,12 +23,7 @@ import {
   syncPatientProfilesFromServer,
 } from "../../../services/auth";
 
-const DEFAULT_BRANCHES = [
-  "KPHB Branch",
-  "Chandanagar Branch",
-  "Dilshuknagar Branch",
-  "Nallagandla Branch",
-];
+const DEFAULT_BRANCHES: string[] = [];
 
 const HEAR_ABOUT_SOURCES = [
   "Google Search",
@@ -427,7 +422,7 @@ export default function BookAppointmentScreen() {
       const activeProfile = savedProfiles.find((p) => p.id === selectedProfileId);
       const regIdToSend = selectedRegistrationId || activeProfile?.registrationId || "";
 
-      const resolvedBranch = selectedBranch || branches[0] || "KPHB Branch";
+      const resolvedBranch = selectedBranch || branches[0] || "";
       const res = await patientFetch<any>("/patient-app/appointments", {
         method: "POST",
         body: JSON.stringify({

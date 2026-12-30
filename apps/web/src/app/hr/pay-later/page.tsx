@@ -149,7 +149,7 @@ export default function AdminPayLaterPage() {
       }
     });
     if (map.size === 0) {
-      ["Kphb Branch", "Chandanagar Branch", "Dilshuknagar Branch", "Nallagandla Branch"].forEach((b) => {
+      [].forEach((b) => {
         map.set(normalizeBranchKey(b), b);
       });
     }
@@ -610,7 +610,7 @@ export default function AdminPayLaterPage() {
 
                           {/* Branch & Doctor */}
                           <td className="py-2 px-3">
-                            <span className="font-semibold text-slate-800 text-[11px]">{r.branch || "KPHB"}</span>
+                            <span className="font-semibold text-slate-800 text-[11px]">{r.branch || ""}</span>
                             {r.doctorName && (
                               <div className="text-[10px] text-slate-500">
                                 {r.doctorName?.startsWith("Dr.") ? r.doctorName : `Dr. ${r.doctorName || "Doctor"}`}

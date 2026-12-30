@@ -63,7 +63,7 @@ export default function ReceptionDashboard() {
   const router = useRouter();
   const queryClient = useQueryClient();
   const { isOnline, checkConnection } = useNetwork();
-  const [activeBranch, setActiveBranch] = useState<any>({ name: "Kphb Branch" });
+  const [activeBranch, setActiveBranch] = useState<any>({ name: "" });
 
   // Date Helpers (DD-MM-YYYY)
   const getYesterdayStr = () => {
@@ -166,7 +166,7 @@ export default function ReceptionDashboard() {
 
   const fetchBranchTarget = async (bName: string) => {
     try {
-      const cleanBranch = (bName || "KPHB")
+      const cleanBranch = (bName || "")
         .toLowerCase()
         .replace(/spiritual|homeopathy|clinic|branch/gi, "")
         .replace(/[^a-z0-9]/g, "")
@@ -229,12 +229,12 @@ export default function ReceptionDashboard() {
               checkCleaningAuditLockout(defaultBranch.name);
               fetchBranchTarget(defaultBranch.name);
             } else {
-              const fallback = { name: "Kphb Branch" };
+              const fallback = { name: "" };
               await saveActiveBranch(fallback);
               setActiveBranch(fallback);
             }
           } catch {
-            const fallback = { name: "Kphb Branch" };
+            const fallback = { name: "" };
             await saveActiveBranch(fallback);
             setActiveBranch(fallback);
           }
@@ -568,7 +568,7 @@ export default function ReceptionDashboard() {
         name: appt.patientName || appt.name,
         phone: appt.phoneNumber || appt.phone,
         registrationId: appt.registrationId || appt.patientId || "SPH-GEN",
-        branch: activeBranch?.name || "KPHB",
+        branch: activeBranch?.name || "",
       },
     } as any);
   };
@@ -755,7 +755,7 @@ export default function ReceptionDashboard() {
     const totalPaidNum = Number(appt.totalPaid ?? appt.totalAmountDue ?? appt.consultationFee ?? 0).toFixed(2);
     const dateStr = appt.appointmentDate || selectedDate || new Date().toISOString().slice(0, 10);
     const timeStr = appt.timeSlot ? ` at ${appt.timeSlot}` : "";
-    const targetBranch = appt.branch || activeBranch?.name || "KPHB Branch";
+    const targetBranch = appt.branch || activeBranch?.name || "";
 
     const msg =
       `*DR.CHETAN'S HOMEO - PAYMENT RECEIPT*\n` +
@@ -763,7 +763,7 @@ export default function ReceptionDashboard() {
       `Receipt No: ${invoiceNum}\n` +
       `Patient Name: ${appt.patientName || "Patient"}\n` +
       `Phone: +91 ${cleanPhone}\n` +
-      `Doctor: ${appt.doctorName || "Dr. Prashant K Vaidya"}\n` +
+      `Doctor: ${appt.doctorName || "Doctor"}\n` +
       `Branch: ${targetBranch}\n` +
       `Schedule: ${dateStr}${timeStr}\n` +
       `Specialty: Homeopathy\n` +
@@ -1016,14 +1016,14 @@ export default function ReceptionDashboard() {
       }
     }
 
-    const bName = activeBranch?.name || appt.branch || "KPHB";
+    const bName = activeBranch?.name || appt.branch || "";
     fetchRescheduleDoctors(bName, initialDt, appt.doctorName, initMode);
   };
 
   const handleSelectRescheduleDate = (dt: string) => {
     setRescheduleDate(dt);
     setRescheduleShowCalendar(false);
-    const bName = activeBranch?.name || rescheduleTargetAppt?.branch || "KPHB";
+    const bName = activeBranch?.name || rescheduleTargetAppt?.branch || "";
     fetchRescheduleDoctors(
       bName,
       dt,
@@ -1142,7 +1142,7 @@ export default function ReceptionDashboard() {
     }, "Are you sure you want to log out of Reception?");
   };
 
-  const branchShortName = cleanBranchName || "KPHB";
+  const branchShortName = cleanBranchName || "";
 
   const navMenuItems = [
     { id: "dashboard", title: "Dashboard", icon: "grid-outline", route: "/(reception)" },
@@ -1816,7 +1816,7 @@ export default function ReceptionDashboard() {
                             key={modeOpt}
                             onPress={() => {
                               setRescheduleMode(modeOpt);
-                              const bName = activeBranch?.name || rescheduleTargetAppt?.branch || "KPHB";
+                              const bName = activeBranch?.name || rescheduleTargetAppt?.branch || "";
                               fetchRescheduleDoctors(
                                 bName,
                                 rescheduleDate,

@@ -68,13 +68,8 @@ export default function AdminStaffManagementScreen() {
   // Staff Form
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
-  const [branch, setBranch] = useState("Kphb Branch");
-  const [availableBranches, setAvailableBranches] = useState<string[]>([
-    "Kphb Branch",
-    "Chandanagar Branch",
-    "Dilshuknagar Branch",
-    "Nallagandla Branch",
-  ]);
+  const [branch, setBranch] = useState("");
+  const [availableBranches, setAvailableBranches] = useState<string[]>([]);
   const [role, setRole] = useState(ROLES[0]);
   const [shift, setShift] = useState("09:00 AM - 06:00 PM");
   const [salary, setSalary] = useState("20000");
@@ -123,7 +118,7 @@ export default function AdminStaffManagementScreen() {
     setEditingStaff(null);
     setName("");
     setPhone("");
-    setBranch(availableBranches[0] || "Kphb Branch");
+    setBranch(availableBranches[0] || "");
     setRole(ROLES[0]);
     setShift("09:00 AM - 06:00 PM");
     setSalary("20000");
@@ -134,7 +129,7 @@ export default function AdminStaffManagementScreen() {
     setEditingStaff(item);
     setName(item.name);
     setPhone(item.phone ? item.phone.replace("+91", "").trim() : "");
-    setBranch(item.branchName || availableBranches[0] || "Kphb Branch");
+    setBranch(item.branchName || availableBranches[0] || "");
     setRole(item.category === "RECEPTION" ? ROLES[0] : ROLES[2]);
     setShift(item.shiftHours || "09:00 AM - 06:00 PM");
     setSalary(item.salary ? String(item.salary) : "20000");
@@ -153,7 +148,7 @@ export default function AdminStaffManagementScreen() {
         id: editingStaff ? editingStaff.id : undefined,
         name: name.trim(),
         phone: phone.trim().startsWith("+91") ? phone.trim() : `+91 ${phone.trim()}`,
-        branchName: branch.trim() || "Kphb Branch",
+        branchName: branch.trim() || "",
         category: role.toLowerCase().includes("reception") ? "RECEPTION" : "STAFF",
         shiftHours: shift.trim() || "09:00 AM - 06:00 PM",
         salary: Number(salary) || 20000,

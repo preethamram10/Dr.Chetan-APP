@@ -88,7 +88,7 @@ export default function DoctorDashboard() {
         const lower = d.name.toLowerCase();
         const fixed =
           lower.includes("vaidya") || lower.includes("Prashant") || lower.includes("prashant")
-            ? "Dr. Prashant K Vaidya"
+            ? "Doctor"
             : d.name;
         setDoctorName(fixed);
       }
@@ -279,7 +279,7 @@ export default function DoctorDashboard() {
       Alert.alert("No Phone", "This patient has no valid phone number.");
       return;
     }
-    const msg = `Hello ${patientName || "Patient"}, Dr. Prashant K Vaidya is reviewing your consultation slot (${slot || "today"}). Please be seated outside the doctor cabin.`;
+    const msg = `Hello ${patientName || "Patient"}, The doctor is reviewing your consultation slot (${slot || "today"}). Please be seated outside the doctor cabin.`;
     Linking.openURL(`https://wa.me/91${clean}?text=${encodeURIComponent(msg)}`);
   };
 

@@ -58,10 +58,10 @@ export function EmployeeDailyWorksWebView({ sidebar }: EmployeeDailyWorksWebView
   const [staffOptions, setStaffOptions] = useState<{ id: string; name: string }[]>([]);
   const [branches, setBranches] = useState<string[]>([
     "All Branches",
-    "Kphb Branch",
-    "Chandanagar Branch",
-    "Nallagandla Branch",
-    "Dilshuknagar Branch",
+    "",
+    "",
+    "",
+    "",
   ]);
   const [loading, setLoading] = useState(true);
 

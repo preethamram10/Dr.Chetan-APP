@@ -147,12 +147,7 @@ export default function ReceptionBookAppointmentScreen() {
   const [isModeOpen, setIsModeOpen] = useState(false);
   const [isSourceOpen, setIsSourceOpen] = useState(false);
   const [isDoctorOpen, setIsDoctorOpen] = useState(false);
-  const [branchesList, setBranchesList] = useState<string[]>([
-    "Kphb Branch",
-    "Chandanagar Branch",
-    "Dilshuknagar Branch",
-    "Nallagandla Branch",
-  ]);
+  const [branchesList, setBranchesList] = useState<string[]>([]);
 
   // Calendar Modal State
   const [calendarModalOpen, setCalendarModalOpen] = useState(false);
@@ -165,7 +160,7 @@ export default function ReceptionBookAppointmentScreen() {
   const fadeAnim = useRef(new Animated.Value(0)).current;
   const searchDebounceRef = useRef<any>(null);
 
-  const currentBranchName = activeBranch?.name || "KPHB Branch";
+  const currentBranchName = activeBranch?.name || "";
 
   const handleSelectBranch = (bName: string) => {
     const newBranch = { name: bName };
@@ -380,7 +375,7 @@ export default function ReceptionBookAppointmentScreen() {
       if (b && b.name) {
         let name = b.name;
         if (name.toLowerCase().includes("chandanagar nagar")) {
-          name = "Chandanagar Branch";
+          name = "";
           b = { ...b, name };
         }
         setActiveBranch(b);
@@ -396,7 +391,7 @@ export default function ReceptionBookAppointmentScreen() {
             }
           })
           .catch(() => {
-            const def = "Kphb Branch";
+            const def = "";
             setActiveBranch({ name: def });
             setBranchesList([def]);
           });
@@ -413,7 +408,7 @@ export default function ReceptionBookAppointmentScreen() {
 
   // Fetch temporary slots and existing appointments count for this branch, doctor, and date
   useEffect(() => {
-    const bName = activeBranch?.name || "KPHB Branch";
+    const bName = activeBranch?.name || "";
     if (bName && selectedDoctor && appointmentDate) {
       const docId = selectedDoctor.id || selectedDoctor.doctorId || "";
       fetch(
@@ -653,7 +648,7 @@ export default function ReceptionBookAppointmentScreen() {
   }, [slotSessions]);
 
   const handleAddSessionSlot = async (sessionIdx: number, slotTime: string) => {
-    const bName = activeBranch?.name || "KPHB Branch";
+    const bName = activeBranch?.name || "";
     if (!selectedDoctor || !bName || !appointmentDate || !slotTime) return;
     const docId = selectedDoctor.id || selectedDoctor.doctorId || "";
     try {
@@ -679,7 +674,7 @@ export default function ReceptionBookAppointmentScreen() {
   };
 
   const handleRemoveTemporarySlot = async (slotTime: string) => {
-    const bName = activeBranch?.name || "KPHB Branch";
+    const bName = activeBranch?.name || "";
     if (!selectedDoctor || !bName || !appointmentDate) return;
     const docId = selectedDoctor.id || selectedDoctor.doctorId || "";
     try {
@@ -1081,7 +1076,7 @@ export default function ReceptionBookAppointmentScreen() {
         handleClearForm();
 
         // Refresh booked appointments list to update slot capacities immediately
-        const bName = activeBranch?.name || "KPHB Branch";
+        const bName = activeBranch?.name || "";
         const docId = selectedDoctor.id || selectedDoctor.doctorId || "";
         fetch(
           `${API_BASE_URL}/reception/appointments?branch=${encodeURIComponent(bName)}&date=${encodeURIComponent(appointmentDate)}&doctorId=${encodeURIComponent(docId)}`
@@ -1379,7 +1374,7 @@ export default function ReceptionBookAppointmentScreen() {
                             setSelectedDoctor(null);
                             setSelectedSlot("");
                             setIsModeOpen(false);
-                            const bName = activeBranch?.name || "KPHB Branch";
+                            const bName = activeBranch?.name || "";
                             fetchDoctorsAndNoShows(bName, appointmentDate, mode.id);
                           }}
                           activeOpacity={0.7}

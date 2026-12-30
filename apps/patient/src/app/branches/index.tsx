@@ -28,32 +28,7 @@ interface BranchDetail {
   photoUrl?: string;
 }
 
-const FALLBACK_BRANCHES: BranchDetail[] = [
-  {
-    name: "Kphb Branch",
-    address: "Plot no 27, near Ideal Kitchen, KPHB Phase 1, Hyderabad",
-    timings: "10:00 AM - 8:30 PM",
-    phone: "+919000000001",
-  },
-  {
-    name: "Chandanagar Branch",
-    address: "Main Road, Chandanagar, Hyderabad",
-    timings: "10:00 AM - 8:30 PM",
-    phone: "+919000000002",
-  },
-  {
-    name: "Dilshuknagar Branch",
-    address: "Near Metro Station, Dilshuknagar, Hyderabad",
-    timings: "10:00 AM - 8:30 PM",
-    phone: "+919000000003",
-  },
-  {
-    name: "Nallagandla Branch",
-    address: "Nallagandla Main Road, Hyderabad",
-    timings: "10:00 AM - 8:30 PM",
-    phone: "+919000000004",
-  },
-];
+const FALLBACK_BRANCHES: BranchDetail[] = [];
 
 export default function BranchesScreen() {
   const router = useRouter();

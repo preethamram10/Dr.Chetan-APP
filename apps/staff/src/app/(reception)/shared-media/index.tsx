@@ -46,7 +46,7 @@ export default function ReceptionSharedMediaScreen() {
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
   const [search, setSearch] = useState("");
-  const [activeBranchName, setActiveBranchName] = useState("KPHB Branch");
+  const [activeBranchName, setActiveBranchName] = useState("");
 
   // Expanded folders
   const [expandedFolderIds, setExpandedFolderIds] = useState<Record<string, boolean>>({});

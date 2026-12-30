@@ -63,7 +63,7 @@ export async function POST(req: NextRequest) {
 
       // Resolve patient name and branch from feedback context or recent records
       let patientName = "Patient";
-      let branch = "Kphb Branch";
+      let branch = "";
 
       const ctx = getFeedbackContext(fromPhone);
       if (ctx) {

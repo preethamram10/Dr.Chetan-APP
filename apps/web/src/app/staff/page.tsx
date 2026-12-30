@@ -53,7 +53,7 @@ export default function StaffDashboardPage() {
   }>({
     id: "staff-01",
     name: "Staff Member",
-    branch: "KPHB Branch",
+    branch: "",
     shiftStartTime: "09:00 AM",
     isAccessGranted: true,
   });
@@ -75,7 +75,7 @@ export default function StaffDashboardPage() {
     try {
       const storedId = localStorage.getItem("staff_id") || "staff-01";
       const storedName = localStorage.getItem("staff_name") || "Staff Member";
-      const storedBranch = localStorage.getItem("staff_branch") || localStorage.getItem("user_branch") || "KPHB Branch";
+      const storedBranch = localStorage.getItem("staff_branch") || localStorage.getItem("user_branch") || "";
       const shiftStart = localStorage.getItem("shift_start_time") || "09:00 AM";
 
       setStaff({

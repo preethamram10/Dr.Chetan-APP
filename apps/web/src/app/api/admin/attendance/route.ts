@@ -152,7 +152,7 @@ export async function GET(req: Request) {
           punchOutPhoto: punch.punchOutPhoto,
           punches: punch.punches || [],
           role: emp.category === "DOCTOR" ? "Doctor" : emp.category === "HR" ? "HR Staff" : emp.category || "Staff Member",
-          branch: punch.branch || emp.branchName || "KPHB Branch",
+          branch: punch.branch || emp.branchName || "",
         });
       } else {
         // Check if on approved leave
@@ -170,7 +170,7 @@ export async function GET(req: Request) {
           staffId: emp.id,
           staffName: emp.name,
           role: emp.category === "DOCTOR" ? "Doctor" : emp.category === "HR" ? "HR Staff" : emp.category || "Staff Member",
-          branch: emp.branchName || emp.branch || "KPHB Branch",
+          branch: emp.branchName || emp.branch || "",
           reportTime,
           shiftStartTime: reportTime,
           shiftType: emp.shiftType || "SINGLE_STRICT",
@@ -230,7 +230,7 @@ export async function GET(req: Request) {
         name: e.name,
         category: e.category,
         role: e.category === "DOCTOR" ? "Doctor" : e.category === "HR" ? "HR Staff" : e.category || "Staff Member",
-        branch: e.branchName || e.branch || "KPHB Branch",
+        branch: e.branchName || e.branch || "",
         shiftType: e.shiftType || "SINGLE_STRICT",
         shiftHours: e.shiftHours || (e.shiftType === "MULTI_STRICT" ? "09:00 AM - 01:00 PM & 04:30 PM - 08:30 PM" : "09:00 AM - 06:00 PM"),
         dailyHours: e.dailyHours || (e.shiftType === "MULTI_STRICT" ? "8 hrs/day" : "9 hrs/day"),

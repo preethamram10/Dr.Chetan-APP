@@ -222,7 +222,7 @@ export async function POST(request: Request) {
         rawDocName.toLowerCase().includes("vaidya") ||
           rawDocName.toLowerCase().includes("Prashant") ||
           rawDocName.toLowerCase().includes("prashant")
-          ? "Dr. Prashant K Vaidya"
+          ? "Doctor"
           : rawDocName;
       const docId =
         matchedSchedule?.doctorId ||
@@ -276,7 +276,7 @@ export async function POST(request: Request) {
             doctorCategory,
             phone: matchedSchedule?.phone || matchedEmployee?.phone || clean10,
             specialty: matchedSchedule?.specialty || "Consultant Homeopath",
-            branch: matchedEmployee?.branchName || "KPHB Branch",
+            branch: matchedEmployee?.branchName || "",
           },
         }),
         token
@@ -405,7 +405,7 @@ export async function POST(request: Request) {
 
       const staffName = matchedEmployee?.name || dbUser?.name || "Staff Member";
       const staffId = matchedEmployee?.id || dbUser?.id || `staff-${clean10}`;
-      const branchName = matchedEmployee?.branchName || "KPHB Branch";
+      const branchName = matchedEmployee?.branchName || "";
 
       const token = signSessionToken({
         userId: staffId,

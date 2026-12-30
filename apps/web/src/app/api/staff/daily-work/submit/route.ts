@@ -51,7 +51,7 @@ export async function POST(req: Request) {
     const saved = await staffDailyWorkService.submitReport({
       staffId: String(staffId),
       staffName: staffName || "Staff Member",
-      branch: branch || "KPHB Branch",
+      branch: branch || "",
       date: reportDate,
       totalCalls: Number(totalCalls) || 0,
       followUps: Number(followUps) || 0,

@@ -54,10 +54,10 @@ export default function HRTelecallerUpdatesPage() {
   const [branchFilter, setBranchFilter] = useState("All");
   const [branchOptions, setBranchOptions] = useState<string[]>([
     "All Branches",
-    "KPHB Branch",
-    "Chandanagar Branch",
-    "Dilshuknagar Branch",
-    "Nallagandla Branch",
+    "",
+    "",
+    "",
+    "",
   ]);
   const [sortBy, setSortBy] = useState<"newest" | "oldest" | "patient" | "outcome">("newest");
   const [datePeriod, setDatePeriod] = useState<

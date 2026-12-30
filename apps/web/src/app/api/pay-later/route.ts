@@ -132,7 +132,7 @@ export async function POST(req: NextRequest) {
       const newRecord = await payLaterService.createPayLater({
         patientName,
         phone,
-        branch: branch || "KPHB Branch",
+        branch: branch || "",
         registrationId,
         appointmentId,
         invoiceId,

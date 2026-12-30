@@ -77,32 +77,7 @@ interface BranchCardItem {
   photoUrls?: string[];
 }
 
-const BRANCH_CARDS: BranchCardItem[] = [
-  {
-    name: "Kphb Branch",
-    address: "Plot no 27, near Ideal Kitchen, KPHB Phase...",
-    timings: "10:00 AM - 8:30 PM",
-    phone: "+91 90301 76176",
-  },
-  {
-    name: "Chandanagar Branch",
-    address: "Main Road, Chandanagar, Hyderabad...",
-    timings: "10:00 AM - 8:30 PM",
-    phone: "+91 95531 76176",
-  },
-  {
-    name: "Dilshuknagar Branch",
-    address: "Near Metro Station, Dilshuknagar...",
-    timings: "10:00 AM - 8:30 PM",
-    phone: "+91 98041 76176",
-  },
-  {
-    name: "Nallagandla Branch",
-    address: "Nallagandla Main Road, Hyderabad...",
-    timings: "10:00 AM - 8:30 PM",
-    phone: "+91 91321 76176",
-  },
-];
+const BRANCH_CARDS: BranchCardItem[] = [];
 
 export default function PatientDashboardScreen() {
   const router = useRouter();

@@ -544,7 +544,7 @@ export default function BranchManagementPage() {
                   required
                   value={newBranchName}
                   onChange={(e) => setNewBranchName(e.target.value)}
-                  placeholder="e.g. Dr.Chetan's Homeo - Gachibowli Branch"
+                  placeholder="e.g. Dr.Chetan's Homeo - Main Branch"
                   className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#268ec8]/30 focus:border-[#268ec8]"
                 />
               </div>

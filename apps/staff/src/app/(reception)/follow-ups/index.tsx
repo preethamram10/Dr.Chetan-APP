@@ -63,24 +63,14 @@ const STANDARD_TIME_SLOTS = [
   "08:00 PM",
 ];
 
-const DOCTOR_OPTIONS = [
-  { id: "1793864791241", name: "Dr. Prashant K Vaidya" },
-  { id: "doc-padma", name: "Dr. Padma Priya" },
-  { id: "doc-jobeadh", name: "Dr. Jobeadh Parveej" },
-  { id: "doc-ramakrishna", name: "Dr. Ramakrishna Chanduri" },
-];
+const DOCTOR_OPTIONS = [];
 
 const CONSULTATION_MODES = [
   { id: "In-Clinic", label: "In-Clinic Consultation" },
   { id: "Online", label: "Online Consultation" },
 ];
 
-const BRANCH_OPTIONS = [
-  "KPHB Branch",
-  "Chandanagar Branch",
-  "Nallagandla Branch",
-  "Dilshuknagar Branch",
-];
+const BRANCH_OPTIONS = [];
 
 const INTERVAL_OPTIONS = [
   "1 Week",
@@ -292,9 +282,9 @@ export default function ReceptionFollowUpsScreen() {
 
   // Book Appointment Modal State
   const [bookingItem, setBookingItem] = useState<FollowUpItem | null>(null);
-  const [bookBranch, setBookBranch] = useState("KPHB Branch");
+  const [bookBranch, setBookBranch] = useState("");
   const [bookDoctorId, setBookDoctorId] = useState("1793864791241");
-  const [bookDoctorName, setBookDoctorName] = useState("Dr. Prashant K Vaidya");
+  const [bookDoctorName, setBookDoctorName] = useState("");
   const [bookDate, setBookDate] = useState("");
   const [bookTimeSlot, setBookTimeSlot] = useState("");
   const [bookMode, setBookMode] = useState<"In-Clinic" | "Online">("In-Clinic");
@@ -350,7 +340,7 @@ export default function ReceptionFollowUpsScreen() {
           setSelectedBranch(b.name);
           setBookBranch(b.name);
         } else {
-          branchName = "KPHB Branch";
+          branchName = "";
         }
       }
 
@@ -457,10 +447,10 @@ export default function ReceptionFollowUpsScreen() {
       item.branch ||
       (activeBranch?.name
         ? activeBranch.name.replace(/Spiritual Homeopathy/gi, "").trim()
-        : "KPHB Branch");
+        : "");
     setBookBranch(initialBranch.includes("Branch") ? initialBranch : `${initialBranch} Branch`);
     setBookDoctorId(item.doctorId || "1793864791241");
-    setBookDoctorName(item.doctorName || "Dr. Prashant K Vaidya");
+    setBookDoctorName(item.doctorName || "Doctor");
     setBookDate(item.dueDate || todayStr);
     setBookTimeSlot("");
     setBookMode("In-Clinic");
@@ -745,7 +735,7 @@ export default function ReceptionFollowUpsScreen() {
           registrationId: bookingItem.mrn,
           patientName: bookingItem.patientName,
           phoneNumber: bookingItem.phone,
-          branch: bookBranch || "KPHB Branch",
+          branch: bookBranch || "",
           doctorId: bookDoctorId,
           doctorName: bookDoctorName,
           appointmentDate: bookDate,
@@ -1236,7 +1226,7 @@ export default function ReceptionFollowUpsScreen() {
                     </View>
 
                     <Text style={styles.metaBranchText} numberOfLines={1}>
-                      📍 {item.branch || "KPHB"}
+                      📍 {item.branch || ""}
                     </Text>
                   </View>
 

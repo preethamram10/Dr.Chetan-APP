@@ -47,10 +47,10 @@ export interface MonthlyFeeSpreadPanelProps {
 
 const BRANCHES = [
   { id: "ALL", label: "All Branches" },
-  { id: "KPHB Branch", label: "KPHB Branch" },
-  { id: "Chandanagar Branch", label: "Chandanagar Branch" },
-  { id: "Nallagandla Branch", label: "Nallagandla Branch" },
-  { id: "Dilshuknagar Branch", label: "Dilshuknagar Branch" },
+  { id: "", label: "" },
+  { id: "", label: "" },
+  { id: "", label: "" },
+  { id: "", label: "" },
 ];
 
 function getISTCurrentMonth(): string {

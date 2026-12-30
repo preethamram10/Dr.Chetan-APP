@@ -28,7 +28,7 @@ export async function POST(req: Request) {
       );
     }
 
-    const holidayCheck = await branchHolidayService.isBranchHoliday(branch || "KPHB Branch");
+    const holidayCheck = await branchHolidayService.isBranchHoliday(branch || "");
     if (holidayCheck.isHoliday) {
       return NextResponse.json(
         {
@@ -103,7 +103,7 @@ export async function POST(req: Request) {
     const record = await staffAttendanceService.recordPunch({
       staffId,
       staffName: staffName || "Staff Member",
-      branch: branch || "KPHB Branch",
+      branch: branch || "",
       type,
       photo: finalPhotoUrl,
       location: resolvedLocation || "Clinic Location",

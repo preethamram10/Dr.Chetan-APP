@@ -305,7 +305,7 @@ export default function DoctorTotalRevenuePage() {
     });
 
     if (candidates.length === 0) {
-      return ["Dr. Jobeadh Parveej", "Dr. Padma Priya", "Dr. Prashant K Vaidya", "Dr. Ramakrishna Chanduri"];
+      return [];
     }
 
     candidates.forEach((raw) => {

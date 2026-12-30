@@ -13,7 +13,7 @@ export async function GET(req: NextRequest) {
       rawBranch === "ALL" || rawBranch === "All Branches" || rawBranch?.toLowerCase() === "all";
     let cleanBranch = (rawBranch || "").replace(/Spiritual Homeopathy/gi, "").trim();
     if (!isExplicitAll && (!cleanBranch || cleanBranch.toLowerCase() === "clinic")) {
-      cleanBranch = "Kphb Branch";
+      cleanBranch = "";
     }
 
     const branch = isExplicitAll ? undefined : cleanBranch;

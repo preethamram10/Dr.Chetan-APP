@@ -480,7 +480,7 @@ export default function HRLoginActivityPage() {
                               </span>
                               <div className="text-[11px] text-slate-600 font-medium flex items-center gap-1">
                                 <Building2 className="w-3 h-3 text-slate-400 shrink-0" />
-                                <span className="truncate">{act.branchName || "KPHB Branch"}</span>
+                                <span className="truncate">{act.branchName || ""}</span>
                               </div>
                             </div>
                           </td>

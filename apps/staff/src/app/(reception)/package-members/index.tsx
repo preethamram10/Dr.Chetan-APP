@@ -55,7 +55,7 @@ export default function ReceptionPackageMembersScreen() {
       setLoading(true);
       const active = await getActiveBranch();
       const assigned = active?.name ? active : await getAssignedBranch();
-      const resolvedBranch = assigned?.name || "Kphb Branch";
+      const resolvedBranch = assigned?.name || "";
       setBranchName(resolvedBranch);
 
       const res = await fetch(`${API_BASE_URL}/package-members?branch=${encodeURIComponent(resolvedBranch)}`);
@@ -146,7 +146,7 @@ export default function ReceptionPackageMembersScreen() {
           patientName: patientName.trim(),
           phone: phone.trim(),
           registrationId: registrationId.trim(),
-          branch: branchName || "Kphb Branch",
+          branch: branchName || "",
           durationMonths,
           totalAmount: tot,
           initialPaidAmount: parseFloat(initialPaidAmount) || 0,

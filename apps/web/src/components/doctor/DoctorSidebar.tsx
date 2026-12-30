@@ -30,7 +30,7 @@ export default function DoctorSidebar({ activePage }: DoctorSidebarProps) {
       rawDoc.toLowerCase().includes("vaidya") ||
         rawDoc.toLowerCase().includes("Prashant") ||
         rawDoc.toLowerCase().includes("prashant")
-        ? "Dr. Prashant K Vaidya"
+        ? "Doctor"
         : rawDoc;
     const savedIsHead = localStorage.getItem("is_head_doctor");
     const savedCategory = localStorage.getItem("doctor_category");

@@ -127,7 +127,7 @@ export default function SharedMediaPage() {
   const [newLinkUrl, setNewLinkUrl] = useState("");
   const [savingLink, setSavingLink] = useState(false);
 
-  const [currentBranch, setCurrentBranch] = useState("KPHB Branch");
+  const [currentBranch, setCurrentBranch] = useState("");
 
   useEffect(() => {
     try {

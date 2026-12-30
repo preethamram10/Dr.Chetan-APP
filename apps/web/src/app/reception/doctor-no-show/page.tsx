@@ -43,7 +43,7 @@ interface DoctorNoShowRecord {
 }
 
 export default function DoctorNoShowPage() {
-  const [branchName, setBranchName] = useState<string>("KPHB Branch");
+  const [branchName, setBranchName] = useState<string>("");
   const [noShows, setNoShows] = useState<DoctorNoShowRecord[]>([]);
   const [branchDoctors, setBranchDoctors] = useState<DoctorOption[]>([]);
   const [loading, setLoading] = useState(true);
@@ -123,7 +123,7 @@ export default function DoctorNoShowPage() {
     setStartDate(today);
     setEndDate(today);
     const saved = localStorage.getItem("branch_name");
-    const active = saved || "KPHB Branch";
+    const active = saved || "";
     setBranchName(active);
     loadData(active);
   }, []);

@@ -14,7 +14,7 @@ export async function GET(req: NextRequest) {
 
     let cleanBranch = (rawBranch || "").replace(/Spiritual Homeopathy/gi, "").trim();
     if (!cleanBranch || cleanBranch.toLowerCase() === "clinic") {
-      cleanBranch = "Kphb Branch";
+      cleanBranch = "";
     }
 
     const cacheKey = `${cleanBranch.toLowerCase()}:${date || "all"}`;

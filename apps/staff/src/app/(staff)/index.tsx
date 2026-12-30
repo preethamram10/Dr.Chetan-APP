@@ -98,7 +98,7 @@ export default function MobileStaffDashboard() {
   // Staff Session State
   const [staffId, setStaffId] = useState("EMP-003");
   const [staffName, setStaffName] = useState("Staff Member");
-  const [branchName, setBranchName] = useState("KPHB Branch");
+  const [branchName, setBranchName] = useState("");
   const [shiftStart, setShiftStart] = useState("09:00 AM");
   const [shiftHoursText, setShiftHoursText] = useState("");
   const [shift1Range, setShift1Range] = useState("");

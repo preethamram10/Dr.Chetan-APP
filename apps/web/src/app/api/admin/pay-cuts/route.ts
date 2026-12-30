@@ -44,7 +44,7 @@ export async function POST(req: Request) {
     const created = await payCutService.createPayCut({
       employeeId,
       employeeName: employeeName || "Staff Member",
-      branch: branch || "KPHB Branch",
+      branch: branch || "",
       amount: Number(amount),
       reason,
       month: month || new Date().toLocaleString("en-US", { month: "short", year: "numeric" }),
@@ -57,7 +57,7 @@ export async function POST(req: Request) {
       title: "Miscellaneous Charge / Pay Cut",
       body: `₹${Number(amount)} charge recorded: ${reason}`,
       roles: ["STAFF", "HR", "ADMIN"],
-      branch: branch || "KPHB Branch",
+      branch: branch || "",
       userIds: [employeeId],
       data: { type: "STAFF_PAY_CUT", employeeId: String(employeeId), amount: String(amount) },
     }).catch(() => {});

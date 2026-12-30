@@ -57,13 +57,7 @@ export interface Doctor {
   status?: string;
 }
 
-const DEFAULT_BRANCHES = [
-  "Kphb Branch",
-  "Chandanagar Branch",
-  "Dilshuknagar Branch",
-  "Nallagandla Branch",
-  "All Branches",
-];
+const DEFAULT_BRANCHES = [];
 
 export default function AdminDoctorsManagementScreen() {
   const router = useRouter();
@@ -88,7 +82,7 @@ export default function AdminDoctorsManagementScreen() {
   const [formName, setFormName] = useState("");
   const [formDoctorCategory, setFormDoctorCategory] = useState<"HEAD" | "EMPLOYEE">("EMPLOYEE");
   const [formPhone, setFormPhone] = useState("");
-  const [formBranch, setFormBranch] = useState("Kphb Branch");
+  const [formBranch, setFormBranch] = useState("");
   const [formQualification, setFormQualification] = useState("");
   const [formSpecialty, setFormSpecialty] = useState("");
   const [formShiftHours, setFormShiftHours] = useState("10:00 AM - 08:00 PM");
@@ -142,7 +136,7 @@ export default function AdminDoctorsManagementScreen() {
     setFormName("");
     setFormDoctorCategory("EMPLOYEE");
     setFormPhone("");
-    setFormBranch(branches[0] || "Kphb Branch");
+    setFormBranch(branches[0] || "");
     setFormQualification("");
     setFormSpecialty("");
     setFormShiftHours("10:00 AM - 08:00 PM");
@@ -157,7 +151,7 @@ export default function AdminDoctorsManagementScreen() {
     setFormName(doc.name);
     setFormDoctorCategory(doc.doctorCategory === "HEAD" ? "HEAD" : "EMPLOYEE");
     setFormPhone(doc.phone.replace("+91", "").trim());
-    setFormBranch(doc.branchName || branches[0] || "Kphb Branch");
+    setFormBranch(doc.branchName || branches[0] || "");
     setFormQualification(doc.qualification || "");
     setFormSpecialty(doc.specialty || "");
     setFormShiftHours(doc.shiftHours && doc.shiftHours !== "-" ? doc.shiftHours : "10:00 AM - 08:00 PM");
@@ -182,7 +176,7 @@ export default function AdminDoctorsManagementScreen() {
         category: "DOCTOR",
         doctorCategory: formDoctorCategory,
         phone: formPhone.trim().startsWith("+91") ? formPhone.trim() : `+91 ${formPhone.trim()}`,
-        branchName: formBranch.trim() || "Kphb Branch",
+        branchName: formBranch.trim() || "",
         qualification: formQualification.trim() || (isHead ? "Chief Consultant" : "BHMS / MD (Hom)"),
         specialty: formSpecialty.trim() || (isHead ? "Chief Homeopath & Case Supervisor" : "Classical Homeopathy"),
         salary: isHead ? 0 : (Number(formSalary) || 0),

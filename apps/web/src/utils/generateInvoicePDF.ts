@@ -96,9 +96,9 @@ function rightAlignedText(
 export function buildInvoicePDFBlob(inv: InvoiceReceiptPDFData): Blob {
   const invoiceNum = inv.invoiceId || "INV-RECEIPT";
   const cleanPhone = String(inv.phone || "").replace(/\D/g, "").slice(-10) || "On Record";
-  const branchName = inv.branch || "KPHB Branch";
+  const branchName = inv.branch || "";
   const branchPhone = getBranchPhone(branchName);
-  const doctorName = inv.doctorName || "Dr. Prashant K Vaidya";
+  const doctorName = inv.doctorName || "Doctor";
   const dateStr = inv.appointmentDate || new Date().toISOString().slice(0, 10);
   const timeStr = inv.timeSlot ? ` at ${inv.timeSlot}` : "";
   const paymentModeStr = formatPaymentMode(inv.paymentMode || inv.paymentMethod || "UPI");

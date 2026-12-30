@@ -559,7 +559,7 @@ export default function TelecallerPortalScreen() {
 
   // Fetch branch/date/mode-aware Doctor Availability & No-Shows for Book Appointment
   useEffect(() => {
-    const targetBranch = bookBranch || bookingBranches[0] || "Kphb Branch";
+    const targetBranch = bookBranch || bookingBranches[0] || "";
     if (!targetBranch || !bookDate) return;
 
     let cancelled = false;
@@ -660,7 +660,7 @@ export default function TelecallerPortalScreen() {
 
   // Fetch existing appointments for selected branch + date + doctor for live slot capacity
   useEffect(() => {
-    const targetBranch = bookBranch || bookingBranches[0] || "Kphb Branch";
+    const targetBranch = bookBranch || bookingBranches[0] || "";
     if (!targetBranch || !bookDate || bookMode === "Online") {
       setBookedAppointments([]);
       return;
@@ -1358,11 +1358,11 @@ export default function TelecallerPortalScreen() {
         availableDoctors.find((d) => d.name === bookDoctor) ||
         availableDoctors[0];
 
-      const targetBranch = bookBranch || "KPHB Branch";
+      const targetBranch = bookBranch || "";
       const finalRegId =
         bookRegId && bookRegId !== "SPH-GEN"
           ? bookRegId
-          : await generateRegistrationId(targetBranch || "KPHB Branch", API_BASE_URL);
+          : await generateRegistrationId(targetBranch || "", API_BASE_URL);
 
       const endpoint = bookFollowUpId
         ? `${API_BASE_URL}/reception/follow-ups`

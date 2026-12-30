@@ -368,11 +368,11 @@ export default function ReceptionAppointmentsPage() {
       : "";
 
     if (assigned && assigned.toLowerCase().includes("chandanagar nagar")) {
-      assigned = "Chandanagar Branch";
+      assigned = "";
       try {
-        localStorage.setItem("user_assigned_branch", "Chandanagar Branch");
-        localStorage.setItem("user_branch", "Chandanagar Branch");
-        localStorage.setItem("branch_name", "Chandanagar Branch");
+        localStorage.setItem("user_assigned_branch", "");
+        localStorage.setItem("user_branch", "");
+        localStorage.setItem("branch_name", "");
       } catch {}
     }
 
@@ -394,7 +394,7 @@ export default function ReceptionAppointmentsPage() {
             const isChandaMatch = cleanAssigned.includes("chanda") && cb.includes("chanda");
             return cb === cleanAssigned || isKpbMatch || isChandaMatch;
           });
-          const validBranch = matchedBranch || allBranchNames[0] || assigned || "Kphb Branch";
+          const validBranch = matchedBranch || allBranchNames[0] || assigned || "";
 
           if (typeof window !== "undefined" && matchedBranch && matchedBranch !== assigned) {
             try {
@@ -423,7 +423,7 @@ export default function ReceptionAppointmentsPage() {
       })
       .catch((err) => {
         console.warn("Failed to fetch branches:", err);
-        const fallback = assigned || "KPHB Branch";
+        const fallback = assigned || "";
         setBranchName(fallback);
         setBranchesList([fallback]);
         fetchDoctorsAndNoShows(fallback, appointmentDate);

@@ -83,12 +83,7 @@ interface Props {
   onBack?: () => void;
 }
 
-const DEFAULT_BRANCHES = [
-  "Kphb Branch",
-  "Chandanagar Branch",
-  "Dilshuknagar Branch",
-  "Nallagandla Branch",
-];
+const DEFAULT_BRANCHES = [];
 
 const PRESET_AREAS = [
   "Bathroom / Restroom",
@@ -117,7 +112,7 @@ export default function CleaningAdminHrMobileView({ role, userName, onBack }: Pr
 
   // Schedule Modal
   const [isScheduleOpen, setIsScheduleOpen] = useState(false);
-  const [newBranch, setNewBranch] = useState("Kphb Branch");
+  const [newBranch, setNewBranch] = useState("");
   const [newDateStr, setNewDateStr] = useState(getTodayDDMMYYYY());
   const [newFields, setNewFields] = useState<string[]>([
     "Bathroom / Restroom",

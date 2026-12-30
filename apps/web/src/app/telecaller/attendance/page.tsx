@@ -16,7 +16,7 @@ import TelecallerSidebar from "@/components/telecaller/TelecallerSidebar";
 export default function TelecallerAttendancePage() {
   const [staffId, setStaffId] = useState("");
   const [staffName, setStaffName] = useState("Telecaller");
-  const [branch, setBranch] = useState("KPHB Branch");
+  const [branch, setBranch] = useState("");
 
   const [currentTime, setCurrentTime] = useState("--:--:--");
   const [currentDate, setCurrentDate] = useState("");
@@ -78,7 +78,7 @@ export default function TelecallerAttendancePage() {
       setBranch(
         localStorage.getItem("branch_name") ||
           localStorage.getItem("user_assigned_branch") ||
-          "KPHB Branch"
+          ""
       );
     } catch {}
   }, []);

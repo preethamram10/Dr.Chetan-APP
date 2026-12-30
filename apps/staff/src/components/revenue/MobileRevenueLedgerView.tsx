@@ -262,7 +262,7 @@ export function MobileRevenueLedgerView({
     allRegisteredBranches.forEach((b) => {
       let bName = b;
       if (bName && bName.toLowerCase().includes("chandanagar nagar")) {
-        bName = "Chandanagar Branch";
+        bName = "";
       }
       const k = normalizeBranchKey(bName);
       if (k) map.set(k, bName);
@@ -272,7 +272,7 @@ export function MobileRevenueLedgerView({
     transactions.forEach((t) => {
       let bName = t.branchName;
       if (bName && bName.toLowerCase().includes("chandanagar nagar")) {
-        bName = "Chandanagar Branch";
+        bName = "";
       }
       if (bName && bName !== "Clinic Branch") {
         const k = normalizeBranchKey(bName);
@@ -284,7 +284,7 @@ export function MobileRevenueLedgerView({
 
     // 3. Fallbacks only if list is empty
     if (map.size === 0) {
-      ["Kphb Branch", "Chandanagar Branch", "Dilshuknagar Branch", "Nallagandla Branch"].forEach((b) => {
+      [].forEach((b) => {
         map.set(normalizeBranchKey(b), b);
       });
     }
@@ -295,7 +295,7 @@ export function MobileRevenueLedgerView({
   // Doctor List
   const doctorList = useMemo(() => {
     const set = new Set<string>();
-    set.add("Dr. Prashant K Vaidya");
+    
     registeredDoctors.forEach((d) => set.add(d));
     transactions.forEach((t) => {
       if (t.doctorName) set.add(t.doctorName);

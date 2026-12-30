@@ -15,12 +15,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { Ionicons } from "@expo/vector-icons";
 import { API_BASE_URL } from "../../../config/api";
 
-const DEFAULT_BRANCH_LIST = [
-  "Kphb Branch",
-  "Chandanagar Branch",
-  "Dilshuknagar Branch",
-  "Nallagandla Branch",
-];
+const DEFAULT_BRANCH_LIST = [];
 
 const DAYS_LIST = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 
@@ -44,7 +39,7 @@ export default function AdminDoctorTimingsScreen() {
   const [editModalVisible, setEditModalVisible] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [selectedDoctor, setSelectedDoctor] = useState<any>(null);
-  const [targetBranch, setTargetBranch] = useState("KPHB Branch");
+  const [targetBranch, setTargetBranch] = useState("");
   const [selectedDay, setSelectedDay] = useState("Mon");
   const [dayStatus, setDayStatus] = useState<"Available" | "Closed">("Available");
   const [activeSlots, setActiveSlots] = useState<string[]>(["10:00 AM - 01:00 PM", "05:00 PM - 08:00 PM"]);
@@ -94,7 +89,7 @@ export default function AdminDoctorTimingsScreen() {
 
   const openEditModal = (doctor: any, branchName?: string) => {
     setSelectedDoctor(doctor);
-    const bName = branchName || doctor.branchName || "KPHB Branch";
+    const bName = branchName || doctor.branchName || "";
     setTargetBranch(bName);
     setSelectedDay("Mon");
     setDayStatus("Available");

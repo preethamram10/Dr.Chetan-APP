@@ -72,12 +72,7 @@ export default function HRDoctorNoShowScreen() {
 
   // Branch filter state
   const [selectedBranchFilter, setSelectedBranchFilter] = useState<string>("ALL");
-  const [branchesList, setBranchesList] = useState<string[]>([
-    "KPHB Branch",
-    "Chandanagar Branch",
-    "Dilsukhnagar Branch",
-    "Nallagandla Branch",
-  ]);
+  const [branchesList, setBranchesList] = useState<string[]>([]);
   const [showBranchFilterModal, setShowBranchFilterModal] = useState(false);
 
   // Data state
@@ -94,7 +89,7 @@ export default function HRDoctorNoShowScreen() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [selectedDoctor, setSelectedDoctor] = useState<DoctorOption | null>(null);
   const [branchScope, setBranchScope] = useState<"SPECIFIC" | "ALL">("ALL");
-  const [targetSpecificBranch, setTargetSpecificBranch] = useState<string>("KPHB Branch");
+  const [targetSpecificBranch, setTargetSpecificBranch] = useState<string>("");
   const [showTargetBranchModal, setShowTargetBranchModal] = useState(false);
   const [dateRangeMode, setDateRangeMode] = useState<"SINGLE" | "RANGE">("SINGLE");
   const [startDate, setStartDate] = useState("05-11-2026");

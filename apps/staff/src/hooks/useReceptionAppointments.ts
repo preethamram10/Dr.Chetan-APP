@@ -23,7 +23,7 @@ export interface ChangesData {
 export function useAppointmentsSummary(branch: string | undefined, date: string | undefined) {
   let cleanBranch = (branch || "").replace(/Spiritual Homeopathy/gi, "").trim();
   if (!cleanBranch || cleanBranch.toLowerCase() === "clinic") {
-    cleanBranch = "Kphb Branch";
+    cleanBranch = "";
   }
 
   return useQuery<AppointmentsSummaryData>({
@@ -73,7 +73,7 @@ export function useAppointmentsList(
 ) {
   let cleanBranch = (branch || "").replace(/Spiritual Homeopathy/gi, "").trim();
   if (!cleanBranch || cleanBranch.toLowerCase() === "clinic") {
-    cleanBranch = "Kphb Branch";
+    cleanBranch = "";
   }
 
   return useQuery<any[]>({
@@ -106,7 +106,7 @@ export async function checkAppointmentsChanges(
 ): Promise<ChangesData | null> {
   let cleanBranch = (branch || "").replace(/Spiritual Homeopathy/gi, "").trim();
   if (!cleanBranch || cleanBranch.toLowerCase() === "clinic") {
-    cleanBranch = "Kphb Branch";
+    cleanBranch = "";
   }
   if (!cleanBranch || !date) return null;
   try {
@@ -132,7 +132,7 @@ export async function checkAppointmentsChanges(
 export async function prefetchDateAppointments(queryClient: any, branch: string, date: string) {
   let cleanBranch = branch.replace(/Spiritual Homeopathy/gi, "").trim();
   if (!cleanBranch || cleanBranch.toLowerCase() === "clinic") {
-    cleanBranch = "Kphb Branch";
+    cleanBranch = "";
   }
   if (!cleanBranch || !date) return;
 

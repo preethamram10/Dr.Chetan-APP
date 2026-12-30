@@ -31,7 +31,7 @@ export default function BranchHolidayPanel({
 }) {
   const realBranches = branches.filter((b) => b && b !== "All Branches");
   const [targetBranch, setTargetBranch] = useState<string>(
-    selectedBranch !== "All Branches" ? selectedBranch : realBranches[0] || "KPHB Branch"
+    selectedBranch !== "All Branches" ? selectedBranch : realBranches[0] || ""
   );
   const [config, setConfig] = useState<BranchHolidayConfig>({
     weeklyHolidays: {},

@@ -58,10 +58,10 @@ export function MobileDailyWorkSubmissionsView() {
   const [selectedStaffId, setSelectedStaffId] = useState("ALL");
   const [branches, setBranches] = useState<string[]>([
     "All Branches",
-    "Kphb Branch",
-    "Chandanagar Branch",
-    "Nallagandla Branch",
-    "Dilshuknagar Branch",
+    "",
+    "",
+    "",
+    "",
   ]);
   const [staffOptions, setStaffOptions] = useState<{ id: string; name: string }[]>([]);
   const [reports, setReports] = useState<any[]>([]);

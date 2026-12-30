@@ -204,7 +204,7 @@ export async function GET(req: NextRequest) {
               (normRb.startsWith(normA) || normA.startsWith(normRb)))
           );
         });
-        const cleanBranch = matchedBranch ? matchedBranch.name : String(a.branch || "Kphb Branch");
+        const cleanBranch = matchedBranch ? matchedBranch.name : String(a.branch || "");
 
         let dueDate = "";
         let interval = String(a.followUpInterval || "").trim();
@@ -525,10 +525,10 @@ export async function POST(req: NextRequest) {
       marketingSource: "Old Patient",
       consultationMode: consultationMode || "In-Clinic",
       doctorId: doctorId || "1793864791241",
-      doctorName: doctorName || "Dr. Prashant K Vaidya",
+      doctorName: doctorName || "Doctor",
       appointmentDate: normDate,
       timeSlot: selectedTimeSlot,
-      branch: branch || "KPHB Branch",
+      branch: branch || "",
       isReback: true,
       notes: notes || "Booked from follow-up queue",
       bookedByTelecallerId: bookedByTelecallerId || undefined,

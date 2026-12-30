@@ -149,7 +149,7 @@ function saveBranchesToDisk(branches: BranchRecord[]): void {
 const DEFAULT_BRANCHES_STORE: BranchRecord[] = [
   {
     id: "b-kphb",
-    name: "KPHB Branch",
+    name: "",
     phone: "+91 90301 76176",
     address: "Road No. 1, KPHB Colony",
     city: "Hyderabad",
@@ -161,7 +161,7 @@ const DEFAULT_BRANCHES_STORE: BranchRecord[] = [
   },
   {
     id: "b-chn",
-    name: "Chandanagar Branch",
+    name: "",
     phone: "+91 95531 76176",
     address: "Main Road, Chandanagar",
     city: "Hyderabad",
@@ -173,7 +173,7 @@ const DEFAULT_BRANCHES_STORE: BranchRecord[] = [
   },
   {
     id: "b-dil",
-    name: "Dilshuknagar Branch",
+    name: "",
     phone: "+91 98041 76176",
     address: "Near Metro, Dilshuknagar",
     city: "Hyderabad",
@@ -190,7 +190,7 @@ const DEFAULT_BRANCHES_STORE: BranchRecord[] = [
   },
   {
     id: "b-ngl",
-    name: "Nallagandla Branch",
+    name: "",
     phone: "+91 91321 76176",
     address: "HUDA Layout, Nallagandla",
     city: "Hyderabad",
@@ -207,7 +207,7 @@ async function cascadeBranchRename(oldName: string, newName: string): Promise<vo
   const cleanOld = normalizeBranchName(oldName);
   const cleanNew = normalizeBranchName(newName);
   const isChandanagar = cleanOld.includes("chanda") || cleanNew.includes("chanda") || oldName.toLowerCase().includes("chanda");
-  const targetNewName = isChandanagar ? "Chandanagar Branch" : newName;
+  const targetNewName = isChandanagar ? "" : newName;
 
   // 1. Update Branch table via prisma
   try {
@@ -508,7 +508,7 @@ export const branchService = {
     const seen = new Map<string, BranchRecord>();
     branches.forEach((b) => {
       if (b.name && b.name.toLowerCase().includes("chandanagar nagar")) {
-        b.name = "Chandanagar Branch";
+        b.name = "";
       }
       const key = normalizeBranchName(b.name);
       if (key === "dilshuknagar" || key === "dilsukhnagar") {
@@ -718,12 +718,12 @@ export const branchService = {
   // Synchronize and clean all branches across all cache stores
   async syncAllStoresToCanonicalBranches(): Promise<void> {
     try {
-      await cascadeBranchRename("Chandanagar Nagar", "Chandanagar Branch");
-      await cascadeBranchRename("Chandanagar Nagar Branch", "Chandanagar Branch");
+      await cascadeBranchRename("Chandanagar Nagar", "");
+      await cascadeBranchRename("Chandanagar Nagar Branch", "");
       const branches = getMemoryStore();
       for (const b of branches) {
         if (b.name && b.name.toLowerCase().includes("chandanagar nagar")) {
-          b.name = "Chandanagar Branch";
+          b.name = "";
         }
         await cascadeBranchRename(b.name, b.name);
       }
@@ -891,7 +891,7 @@ export const employeeService = {
       email: input.email ? input.email.trim() : undefined,
       password: input.password ? input.password.trim() : undefined,
       phone: input.phone?.trim().startsWith("+91") ? input.phone.trim() : `+91 ${input.phone?.trim() || ""}`,
-      branchName: input.category === "DOCTOR" ? (input.branchName?.trim() || "") : (input.branchName?.trim() || "KPHB"),
+      branchName: input.category === "DOCTOR" ? (input.branchName?.trim() || "") : (input.branchName?.trim() || ""),
       branchId: input.branchId,
       salary: input.doctorCategory === "HEAD" ? 0 : (Number(input.salary) || (input.category === "DOCTOR" ? 0 : 20000)),
       shiftType: input.shiftType || "SINGLE_STRICT",
@@ -1126,69 +1126,7 @@ function getDefaultDoctorSchedules(): DoctorScheduleRecord[] {
     return map;
   };
 
-  return [
-    {
-      id: "doc-1",
-      doctorId: "doc-1",
-      doctorName: "Dr. Prashant K Vaidya",
-      phone: "+91 81252 60176",
-      specialty: "Senior Chief Homeopath",
-      branchSchedules: [
-        {
-          id: "bs-kphb-1",
-          branchName: "KPHB Branch",
-          days: makeWeekDays(["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]),
-        },
-        {
-          id: "bs-chn-1",
-          branchName: "Chandanagar Branch",
-          days: makeWeekDays(["Mon", "Wed", "Fri", "Sat", "Sun"]),
-        },
-      ],
-    },
-    {
-      id: "doc-2",
-      doctorId: "doc-2",
-      doctorName: "Dr. Jobeadh Begum",
-      phone: "+91 99031 19766",
-      specialty: "Senior Consultant Homeopath",
-      branchSchedules: [
-        {
-          id: "bs-dil-1",
-          branchName: "Dilshuknagar Branch",
-          days: makeWeekDays(["Mon", "Tue", "Wed", "Thu", "Sun"]),
-        },
-      ],
-    },
-    {
-      id: "doc-3",
-      doctorId: "doc-3",
-      doctorName: "Dr. Padma Priya",
-      phone: "+91 94908 08582",
-      specialty: "Women Specialist Homeopath",
-      branchSchedules: [
-        {
-          id: "bs-ngl-1",
-          branchName: "Nallagandla Branch",
-          days: makeWeekDays(["Mon", "Wed", "Fri", "Sat"]),
-        },
-      ],
-    },
-    {
-      id: "doc-4",
-      doctorId: "doc-4",
-      doctorName: "Dr. Ramakrishna Chanduri",
-      phone: "+91 11111 11111",
-      specialty: "Chronic Care Specialist",
-      branchSchedules: [
-        {
-          id: "bs-dil-2",
-          branchName: "Dilshuknagar Branch",
-          days: makeWeekDays(["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]),
-        },
-      ],
-    },
-  ];
+  return [];
 }
 
 function loadSchedulesFromDisk(): DoctorScheduleRecord[] {
@@ -2388,7 +2326,7 @@ export const patientService = {
         regId: reg,
         name: a.patientName || "Patient",
         phone: a.phone || last10,
-        branch: a.branch || "Kphb Branch",
+        branch: a.branch || "",
         diseases: a.diseases || "",
         isDeleted: !!a.isDeleted,
         deletedAt: a.deletedAt,
@@ -3337,7 +3275,7 @@ function loadAppointmentsFromDisk(): AppointmentRecord[] {
         let modified = false;
         parsed.forEach((a: any) => {
           if (a.branch === "Kphb" || a.branch === "KPHB") {
-            a.branch = "Kphb Branch";
+            a.branch = "";
             modified = true;
           }
           if (a.appointmentDate) {
@@ -3358,13 +3296,13 @@ function loadAppointmentsFromDisk(): AppointmentRecord[] {
           if (a.doctorName) {
             const docLower = String(a.doctorName).toLowerCase();
             if (docLower.includes("vaidya") || docLower.includes("prasanth") || docLower.includes("prashant")) {
-              if (a.doctorName !== "Dr. Prashant K Vaidya") {
-                a.doctorName = "Dr. Prashant K Vaidya";
+              if (a.doctorName !== "Doctor") {
+                a.doctorName = "Doctor";
                 modified = true;
               }
             } else if (docLower.includes("ramakrishna") || docLower.includes("chanduri")) {
-              if (a.doctorName !== "Dr. Ramakrishna Chanduri") {
-                a.doctorName = "Dr. Ramakrishna Chanduri";
+              if (a.doctorName !== "Doctor") {
+                a.doctorName = "Doctor";
                 modified = true;
               }
             }
@@ -3959,7 +3897,7 @@ export const appointmentService = {
         const planDur = durMonths >= 1 ? Math.round(durMonths) : 1;
         await planSpreadService.recordPlanPayment({
           planId: store[idx].id,
-          branch: (store[idx] as any).branchName || store[idx].branch || "KPHB Branch",
+          branch: (store[idx] as any).branchName || store[idx].branch || "",
           patientId: store[idx].registrationId || store[idx].phone,
           amount: Number(store[idx].totalPaid) || 0,
           durationMonths: planDur,
@@ -4281,7 +4219,7 @@ export const appointmentService = {
         registrationId: appt.registrationId,
         patientName: appt.patientName,
         phone: appt.phone,
-        branch: (appt as any).branchName || appt.branch || "KPHB Branch",
+        branch: (appt as any).branchName || appt.branch || "",
         appointmentId: appt.id,
         invoiceId: appt.invoiceId,
         originalBillAmount: data.totalAmountDue || 0,
@@ -4335,7 +4273,7 @@ export const appointmentService = {
         );
         if (paidAmt > 0 || durMonths > 0 || appt.status === "COMPLETED") {
           await revenueQualityService.recordPayment({
-            branch: (appt as any).branchName || appt.branch || "KPHB Branch",
+            branch: (appt as any).branchName || appt.branch || "",
             patientId: appt.registrationId || appt.phone,
             amount: paidAmt,
             durationMonths: durMonths,
@@ -4347,7 +4285,7 @@ export const appointmentService = {
           const planDur = durMonths >= 1 ? Math.round(durMonths) : 1;
           await planSpreadService.recordPlanPayment({
             planId: appt.id,
-            branch: (appt as any).branchName || appt.branch || "KPHB Branch",
+            branch: (appt as any).branchName || appt.branch || "",
             patientId: appt.registrationId || appt.phone,
             amount: paidAmt,
             durationMonths: planDur,
@@ -5218,7 +5156,7 @@ function loadBranchTargetsFromDisk(): BranchTargetRecord[] {
         let modified = false;
         parsed.forEach((t: any) => {
           if (t.branch === "Kphb" || t.branch === "KPHB") {
-            t.branch = "Kphb Branch";
+            t.branch = "";
             modified = true;
           }
         });
@@ -6496,7 +6434,7 @@ export const staffAttendanceService = {
     employees.forEach((e) => {
       const info = {
         shiftStartTime: formatToIST12Hour(e.shiftStartTime || "09:00 AM"),
-        branch: e.branchName || (e as any).branch || "KPHB Branch",
+        branch: e.branchName || (e as any).branch || "",
         role: e.category === "DOCTOR" ? "Doctor" : e.category === "HR" ? "HR Staff" : e.category || "Staff Member",
         name: e.name,
         shiftType: e.shiftType || "SINGLE_STRICT",
@@ -6557,7 +6495,7 @@ export const staffAttendanceService = {
         punchOutTime: resolvedPunchOut,
         punches: r.punches || [],
         role: r.role || empInfo?.role || "Staff Member",
-        branch: r.branch || empInfo?.branch || "KPHB Branch",
+        branch: r.branch || empInfo?.branch || "",
       };
     });
   },
@@ -6846,7 +6784,7 @@ export const staffAttendanceService = {
     );
 
     const empName = emp?.name || staffId;
-    const branch = emp?.branchName || (emp as any)?.branch || "KPHB Branch";
+    const branch = emp?.branchName || (emp as any)?.branch || "";
     const role = emp?.category === "DOCTOR" ? "Doctor" : emp?.category === "HR" ? "HR Staff" : emp?.category || "Staff Member";
     const shiftType = (emp?.shiftType === "MULTI_STRICT" ? "MULTI_STRICT" : "SINGLE_STRICT") as "SINGLE_STRICT" | "MULTI_STRICT";
     const shift1Start = formatToIST12Hour(emp?.shift1Start || emp?.shiftStartTime || "09:00 AM");
@@ -7229,48 +7167,7 @@ function getStaffLeavesCachePath(): string {
   return path.join(rootCache, "staff_leaves_store.json");
 }
 
-export const INITIAL_STAFF_LEAVES: StaffLeaveRecord[] = [
-  {
-    id: "LV-101",
-    staffId: "STF-01",
-    staffName: "Anil Kumar M",
-    branch: "KPHB Branch",
-    leaveType: "Sick",
-    fromDate: "12-11-2026",
-    toDate: "13-11-2026",
-    joiningDate: "14-11-2026",
-    reason: "Severe viral fever, doctor advised 2 days bed rest",
-    status: "Pending",
-    createdAt: new Date().toISOString(),
-  },
-  {
-    id: "LV-102",
-    staffId: "DOC-02",
-    staffName: "Dr. Padma Priya",
-    branch: "KPHB Branch",
-    leaveType: "Casual",
-    fromDate: "15-11-2026",
-    toDate: "16-11-2026",
-    joiningDate: "17-11-2026",
-    reason: "Family wedding event in native village",
-    status: "Pending",
-    createdAt: new Date(Date.now() - 3600000).toISOString(),
-  },
-  {
-    id: "LV-103",
-    staffId: "STF-04",
-    staffName: "P. Sunitha",
-    branch: "Chandanagar Branch",
-    leaveType: "Privilege",
-    fromDate: "18-11-2026",
-    toDate: "20-11-2026",
-    joiningDate: "21-11-2026",
-    reason: "Annual privilege leave for child examinations",
-    status: "Approved",
-    reviewedBy: "Admin",
-    createdAt: new Date(Date.now() - 86400000).toISOString(),
-  },
-];
+export const INITIAL_STAFF_LEAVES: StaffLeaveRecord[] = [];
 
 function loadStaffLeavesFromDisk(): StaffLeaveRecord[] {
   try {
@@ -7822,7 +7719,7 @@ function resolvePackageBranch(branch?: string, regId?: string, phone?: string): 
     }
   } catch { }
 
-  return b || "Kphb Branch";
+  return b || "";
 }
 
 function syncPackagesFromAppointmentsAndPatients(store: PackageMemberRecord[]): boolean {
@@ -8680,16 +8577,16 @@ export const payLaterService = {
     const uniquePatients = new Set<string>();
 
     const branchMap: Record<string, { pending: number; cleared: number; count: number }> = {
-      "KPHB Branch": { pending: 0, cleared: 0, count: 0 },
-      "Chandanagar Branch": { pending: 0, cleared: 0, count: 0 },
-      "Dilshuknagar Branch": { pending: 0, cleared: 0, count: 0 },
-      "Nallagandla Branch": { pending: 0, cleared: 0, count: 0 },
+      "": { pending: 0, cleared: 0, count: 0 },
+      "": { pending: 0, cleared: 0, count: 0 },
+      "": { pending: 0, cleared: 0, count: 0 },
+      "": { pending: 0, cleared: 0, count: 0 },
     };
 
     for (const r of filtered) {
       const bName = Object.keys(branchMap).find((k) =>
         k.toLowerCase().includes(r.branch.toLowerCase().replace(/branch/gi, "").trim())
-      ) || "KPHB Branch";
+      ) || "";
 
       if (r.status !== "CLEARED") {
         totalPendingAmount += r.pendingAmount;
@@ -8742,73 +8639,7 @@ export interface TelecallerCallLogRecord {
   updateHistory?: TelecallerCallLogHistoryEntry[];
 }
 
-export const INITIAL_CALL_LOGS: TelecallerCallLogRecord[] = [
-  {
-    id: "LOG-901",
-    telecallerId: "TC01",
-    agentName: "Srikanth Reddy",
-    patientName: "K. Ramesh Kumar",
-    phone: "9848012345",
-    branch: "KPHB Branch",
-    callOutcome: "Interested",
-    notes: "Patient interested in chronic sinusitis consultation. Recommended Friday 5:00 PM slot.",
-    dateTime: "11/11/2026 11:24 AM",
-    duration: "3m 45s",
-    createdAt: new Date().toISOString(),
-  },
-  {
-    id: "LOG-902",
-    telecallerId: "TC02",
-    agentName: "Salman Khan",
-    patientName: "G. Srilatha",
-    phone: "9700112233",
-    branch: "Chandanagar Branch",
-    callOutcome: "Callback Requested",
-    notes: "Currently out of station. Requested call back tomorrow after 3:00 PM.",
-    dateTime: "11/11/2026 10:50 AM",
-    duration: "2m 10s",
-    createdAt: new Date(Date.now() - 3600000).toISOString(),
-  },
-  {
-    id: "LOG-903",
-    telecallerId: "TC03",
-    agentName: "K. Bhavani",
-    patientName: "M. Vijay",
-    phone: "9911882233",
-    branch: "Nallagandla Branch",
-    callOutcome: "Not Interested",
-    notes: "Current homeopathic course ended, symptoms resolved for now.",
-    dateTime: "11/11/2026 10:15 AM",
-    duration: "45s",
-    createdAt: new Date(Date.now() - 7200000).toISOString(),
-  },
-  {
-    id: "LOG-904",
-    telecallerId: "TC01",
-    agentName: "Srikanth Reddy",
-    patientName: "P. Rajesh",
-    phone: "9876543210",
-    branch: "Dilshuknagar Branch",
-    callOutcome: "Interested",
-    notes: "Ready for 6-month skin allergy package renewal. Consultation booked.",
-    dateTime: "11/11/2026 09:40 AM",
-    duration: "4m 10s",
-    createdAt: new Date(Date.now() - 10800000).toISOString(),
-  },
-  {
-    id: "LOG-905",
-    telecallerId: "TC02",
-    agentName: "Salman Khan",
-    patientName: "T. Ananya",
-    phone: "9440112244",
-    branch: "KPHB Branch",
-    callOutcome: "No Response",
-    notes: "Called 2 times, phone ringing no answer. Will retry in evening.",
-    dateTime: "11/11/2026 09:10 AM",
-    duration: "30s",
-    createdAt: new Date(Date.now() - 14400000).toISOString(),
-  },
-];
+export const INITIAL_CALL_LOGS: TelecallerCallLogRecord[] = [];
 
 declare global {
   var __sphCallLogsStore: TelecallerCallLogRecord[] | undefined;
@@ -8926,7 +8757,7 @@ export const telecallerCallLogService = {
       agentName,
       patientName: input.patientName ? input.patientName.trim() : "Patient",
       phone: cleanPhone,
-      branch: input.branch ? input.branch.trim() : "KPHB Branch",
+      branch: input.branch ? input.branch.trim() : "",
       callOutcome,
       followUpDate,
       followUpTime,
@@ -9330,7 +9161,7 @@ export function canonicalBranchName(raw?: string): string {
   if (norm.includes("nalla") || norm.includes("nlg")) return "Nallagandla Branch";
   if (norm.includes("dilshuk") || norm.includes("dilsukh") || norm.includes("dsnr")) return "Dilshuknagar Branch";
   const trimmed = (raw || "").trim();
-  return trimmed || "KPHB Branch";
+  return trimmed || "";
 }
 
 /**
@@ -9838,7 +9669,7 @@ export const revenueQualityService = {
       if (!isPaid) continue;
 
       const dateStr = a.paidAt || a.appointmentDate || a.createdAt;
-      const branch = (a as any).branchName || a.branch || "KPHB Branch";
+      const branch = (a as any).branchName || a.branch || "";
       const patientId = a.registrationId || a.phone;
       if (!patientId) continue;
 
@@ -9862,7 +9693,7 @@ export const revenueQualityService = {
 
     // 2. Process package registrations and installments (skip ones already counted via an appointment)
     for (const p of pkgs) {
-      const branch = p.branch || "KPHB Branch";
+      const branch = p.branch || "";
       const patientId = p.registrationId || p.phone;
       if (!patientId) continue;
 
@@ -9907,7 +9738,7 @@ export const revenueQualityService = {
       const cleared = Number(r.clearedAmount) || 0;
       if (cleared > 0 && !r.clearedAppointmentId) {
         await this.recordPayment({
-          branch: r.branch || "KPHB Branch",
+          branch: r.branch || "",
           patientId: r.registrationId || r.phone,
           amount: cleared,
           durationMonths: 0,
@@ -10603,7 +10434,7 @@ export const planSpreadService = {
       if (!isPaid) continue;
 
       const dateStr = a.paidAt || a.updatedAt || a.appointmentDate || a.createdAt;
-      const branch = (a as any).branchName || a.branch || "KPHB Branch";
+      const branch = (a as any).branchName || a.branch || "";
       const patientId = a.registrationId || a.phone;
       if (!patientId) continue;
 
@@ -10626,7 +10457,7 @@ export const planSpreadService = {
 
     // 2. Packages
     for (const p of pkgs) {
-      const branch = p.branch || "KPHB Branch";
+      const branch = p.branch || "";
       const patientId = p.registrationId || p.phone;
       if (!patientId) continue;
 
@@ -10956,7 +10787,7 @@ export const loginActivityService = {
       userName: params.userName || `${role} User`,
       userRole: role,
       phone: params.phone || "",
-      branchName: params.branchName || "KPHB Branch",
+      branchName: params.branchName || "",
       platform: params.platform || "WEB",
       deviceInfo: params.deviceInfo || "Standard Client",
       ipAddress: params.ipAddress || "127.0.0.1",
@@ -12030,7 +11861,7 @@ export const websiteEnquiryService = {
       id: `web_${Date.now()}_${Math.random().toString(36).substring(2, 6)}`,
       patientName: String(input.patientName || "").trim(),
       phone: cleanPhone,
-      branch: String(input.branch || "").trim() || "KPHB Branch",
+      branch: String(input.branch || "").trim() || "",
       doctorId: input.doctorId ? String(input.doctorId).trim() : undefined,
       doctorName: input.doctorName ? String(input.doctorName).trim() : undefined,
       appointmentDate: String(input.appointmentDate || "").trim(),

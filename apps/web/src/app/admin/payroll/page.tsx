@@ -56,10 +56,10 @@ export default function AdminPayrollPage() {
 
   const [branches, setBranches] = useState<string[]>([
     "All Branches",
-    "Kphb Branch",
-    "Chandanagar Branch",
-    "Nallagandla Branch",
-    "Dilshuknagar Branch",
+    "",
+    "",
+    "",
+    "",
   ]);
 
   const fetchAllData = async () => {
@@ -352,7 +352,7 @@ export default function AdminPayrollPage() {
                           {item.name}
                         </td>
                         <td className="py-3.5 px-4 text-slate-600 whitespace-nowrap">
-                          {item.branchName || "KPHB Branch"}
+                          {item.branchName || ""}
                         </td>
                         <td className="py-3.5 px-4 text-right font-bold text-slate-900 whitespace-nowrap">
                           ₹{item.baseSalary.toLocaleString("en-IN")}
@@ -564,7 +564,7 @@ export default function AdminPayrollPage() {
                   <p className="text-[10px] text-slate-500 font-bold mt-1">Dr.Chetan's Homeo</p>
                 </div>
                 <div className="text-right text-[10px] text-slate-600">
-                  <div className="font-extrabold uppercase text-slate-900">{selectedPayslip.branchName || "KPHB Branch"}</div>
+                  <div className="font-extrabold uppercase text-slate-900">{selectedPayslip.branchName || ""}</div>
                   <div>support@spiritualhomeo.com</div>
                 </div>
               </div>
@@ -584,7 +584,7 @@ export default function AdminPayrollPage() {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-slate-500">Branch Location:</span>
-                  <span className="font-bold text-slate-800">{selectedPayslip.branchName || "KPHB"}</span>
+                  <span className="font-bold text-slate-800">{selectedPayslip.branchName || ""}</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-slate-500">Late Days Logged:</span>

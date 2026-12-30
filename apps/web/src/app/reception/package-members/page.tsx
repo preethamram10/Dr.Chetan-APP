@@ -23,13 +23,13 @@ import {
 
 export default function ReceptionPackageMembersPage() {
   const [searchTerm, setSearchTerm] = useState("");
-  const [selectedBranch, setSelectedBranch] = useState("Kphb Branch");
+  const [selectedBranch, setSelectedBranch] = useState("");
   const [availableBranches, setAvailableBranches] = useState<string[]>([
     "All Branches",
-    "Kphb Branch",
-    "Chandanagar Branch",
-    "Dilshuknagar Branch",
-    "Nallagandla Branch",
+    "",
+    "",
+    "",
+    "",
   ]);
   const [members, setMembers] = useState<any[]>([]);
   const [isLoading, setIsLoading] = useState(true);
@@ -44,7 +44,7 @@ export default function ReceptionPackageMembersPage() {
     patientName: "",
     phone: "",
     registrationId: "",
-    branch: "Kphb Branch",
+    branch: "",
     durationMonths: 3,
     totalAmount: "",
     initialPaidAmount: "",
@@ -81,7 +81,7 @@ export default function ReceptionPackageMembersPage() {
       localStorage.getItem("user_assigned_branch") ||
       localStorage.getItem("user_branch") ||
       localStorage.getItem("branch_name") ||
-      "Kphb Branch";
+      "";
     setSelectedBranch(savedBranch);
     setRegForm((prev) => ({ ...prev, branch: savedBranch }));
     fetchMembers(savedBranch);
@@ -136,7 +136,7 @@ export default function ReceptionPackageMembersPage() {
       patientName: p.patientName || "",
       phone: p.phone || "",
       registrationId: p.registrationId || "",
-      branch: p.branch || selectedBranch || "Kphb Branch",
+      branch: p.branch || selectedBranch || "",
     }));
     setPatientSuggestions([]);
     setPatientLookupQuery(p.patientName ? `${p.patientName} (${p.phone})` : p.phone);
@@ -172,7 +172,7 @@ export default function ReceptionPackageMembersPage() {
           registrationId: regForm.registrationId,
           patientName: regForm.patientName,
           phone: regForm.phone,
-          branch: regForm.branch || selectedBranch || "Kphb Branch",
+          branch: regForm.branch || selectedBranch || "",
           durationMonths: regForm.durationMonths,
           totalAmount: total,
           initialPaidAmount: initialPaid,
@@ -421,7 +421,7 @@ export default function ReceptionPackageMembersPage() {
                           </span>
                         </td>
                         <td className="py-3.5 px-4">
-                          <span className="text-[11px] font-semibold text-slate-600">{m.branch || "Kphb Branch"}</span>
+                          <span className="text-[11px] font-semibold text-slate-600">{m.branch || ""}</span>
                         </td>
                         <td className="py-3.5 px-4">
                           <div className="font-bold text-slate-800">{m.packageName}</div>

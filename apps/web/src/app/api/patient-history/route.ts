@@ -277,7 +277,7 @@ export async function POST(req: NextRequest) {
           marketingSource: "Old Patient",
           consultationMode: "In-Clinic",
           doctorId: "doc-1",
-          doctorName: "Dr. Prashant K Vaidya",
+          doctorName: "Doctor",
           appointmentDate: new Date().toISOString().slice(0, 10),
           timeSlot: "10:00 AM - 01:00 PM",
           isReback: false,

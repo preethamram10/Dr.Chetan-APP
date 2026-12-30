@@ -65,7 +65,7 @@ export async function POST(req: NextRequest) {
       patientName: cleanName,
       phone: cleanPhone,
       gender: "Mr.",
-      branchName: String(branchName || "KPHB Branch").trim(),
+      branchName: String(branchName || "").trim(),
       duration: "",
       totalAmount: 0,
       medicines: validMeds,

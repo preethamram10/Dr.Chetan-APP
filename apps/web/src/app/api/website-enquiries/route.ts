@@ -63,7 +63,7 @@ export async function POST(req: NextRequest) {
 
     const patientName = String(body?.patientName || enquiry.patientName || "").trim();
     const phoneNumber = String(body?.phoneNumber || body?.phone || enquiry.phone || "").trim();
-    const branch = String(body?.branch || enquiry.branch || "KPHB Branch").trim();
+    const branch = String(body?.branch || enquiry.branch || "").trim();
     const appointmentDate = String(body?.appointmentDate || enquiry.appointmentDate || "").trim();
     const selectedTimeSlot = String(body?.selectedTimeSlot || body?.timeSlot || enquiry.timeSlot || "10:00 AM").trim();
     const selectedDoctor = String(body?.selectedDoctor || body?.doctorId || enquiry.doctorId || "doc-1").trim();

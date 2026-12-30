@@ -971,7 +971,7 @@ export default function PatientHistoryWebView({ role, sidebar }: PatientHistoryW
                       <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
                         <div className="flex items-center gap-2 text-slate-700 font-semibold">
                           <Activity className="w-3.5 h-3.5 text-[#0284c7]" />
-                          <span>Doctor: {item.doctorName || "Dr. Prashant K Vaidya"}</span>
+                          <span>Doctor: {item.doctorName || "Doctor"}</span>
                         </div>
 
                         <div className="flex items-center gap-2 text-slate-700 font-semibold">
@@ -1250,7 +1250,7 @@ export default function PatientHistoryWebView({ role, sidebar }: PatientHistoryW
                               <td className="py-3 px-4 font-bold text-slate-900">
                                 {formatDDMMYYYY(a.appointmentDate) || "Date N/A"}
                               </td>
-                              <td className="py-3 px-4 text-slate-700">{a.doctorName || "Dr. Prashant K Vaidya"}</td>
+                              <td className="py-3 px-4 text-slate-700">{a.doctorName || "Doctor"}</td>
                               <td className="py-3 px-4 text-slate-500">{a.branch || patient.branch}</td>
                               <td className="py-3 px-4">
                                 <span

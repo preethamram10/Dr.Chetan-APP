@@ -114,7 +114,7 @@ export default function WebLoginPage() {
       if (data.doctor) {
         localStorage.setItem("doctor_id", data.doctor.id);
         localStorage.setItem("doctor_name", data.doctor.name);
-        localStorage.setItem("branch_name", data.doctor.branch || "KPHB Branch");
+        localStorage.setItem("branch_name", data.doctor.branch || "");
         localStorage.setItem("is_head_doctor", String(Boolean(data.doctor.isHeadDoctor)));
         localStorage.setItem("doctor_category", data.doctor.doctorCategory || (data.doctor.isHeadDoctor ? "HEAD" : "EMPLOYEE"));
       }

@@ -173,7 +173,7 @@ export default function IncompleteAppointmentsView({ role }: Props) {
 
   useEffect(() => {
     if (isReception) {
-      const b = localStorage.getItem("branch_name") || "Kphb Branch";
+      const b = localStorage.getItem("branch_name") || "";
       setLockedBranch(b);
       setSelectedBranch(b);
     }

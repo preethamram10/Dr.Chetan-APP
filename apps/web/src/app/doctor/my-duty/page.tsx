@@ -37,7 +37,7 @@ export default function DoctorMyDutyPage() {
   }>({
     id: "",
     name: "Doctor",
-    branch: "KPHB Branch",
+    branch: "",
     shiftStartTime: "09:00 AM",
   });
 
@@ -50,7 +50,7 @@ export default function DoctorMyDutyPage() {
       try {
         const storedName = localStorage.getItem("doctor_name") || "";
         const storedId = localStorage.getItem("doctor_id") || "";
-        const storedBranch = localStorage.getItem("branch_name") || "KPHB Branch";
+        const storedBranch = localStorage.getItem("branch_name") || "";
         const savedIsHead = localStorage.getItem("is_head_doctor") === "true";
         const savedCat = localStorage.getItem("doctor_category") || "";
         const nameLower = storedName.toLowerCase();

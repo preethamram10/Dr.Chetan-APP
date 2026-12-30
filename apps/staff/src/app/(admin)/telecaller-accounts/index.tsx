@@ -17,10 +17,10 @@ import { API_BASE_URL } from "../../../config/api";
 
 const DEFAULT_BRANCH_OPTIONS = [
   "All Branches",
-  "Kphb Branch",
-  "Chandanagar Branch",
-  "Dilshuknagar Branch",
-  "Nallagandla Branch",
+  "",
+  "",
+  "",
+  "",
 ];
 
 export default function MobileTelecallerAccountsScreen() {

@@ -2216,7 +2216,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
 
     const method = formatPaymentMethod(completedInvoice?.paymentMode || completedInvoice?.paymentMethod || selectedMethod || "Counter UPI");
 
-    const targetBranch = completedInvoice?.branch || appointment?.branch || "KPHB Branch";
+    const targetBranch = completedInvoice?.branch || appointment?.branch || "";
     const branchPhone = getBranchPhone(targetBranch);
 
     const rawMeds = completedInvoice?.medicines || completedInvoice?.medicinesList || appointment?.medicines || appointment?.medicinesList || medicines || [];
@@ -2235,7 +2235,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
       `Receipt No: ${invoiceNum}\n` +
       `Patient Name: ${completedInvoice?.patientName || appointment?.patientName}\n` +
       `Phone: +91 ${phone}\n` +
-      `Doctor: ${completedInvoice?.doctorName || appointment?.doctorName || "Dr. Prashant K Vaidya"}\n` +
+      `Doctor: ${completedInvoice?.doctorName || appointment?.doctorName || "Doctor"}\n` +
       `Branch: ${targetBranch}\n` +
       `Schedule: ${dateStr}${timeStr}\n` +
       `Specialty: Homeopathy\n` +
@@ -2297,7 +2297,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
     const dateStr = completedInvoice?.appointmentDate || appointment?.appointmentDate || new Date().toISOString().slice(0, 10);
     const method = formatPaymentMethod(completedInvoice?.paymentMode || completedInvoice?.paymentMethod || selectedMethod || "Counter UPI");
 
-    const targetBranch = completedInvoice?.branch || appointment?.branch || "KPHB Branch";
+    const targetBranch = completedInvoice?.branch || appointment?.branch || "";
     const branchPhone = getBranchPhone(targetBranch);
 
     const rawMeds = completedInvoice?.medicines || completedInvoice?.medicinesList || appointment?.medicines || appointment?.medicinesList || medicines || [];
@@ -2339,7 +2339,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
       `DR.CHETAN'S HOMEO - PAYMENT RECEIPT\n` +
       `Receipt No: ${invoiceNum}\n` +
       `Patient: ${completedInvoice?.patientName || appointment?.patientName} (+91 ${phone})\n` +
-      `Doctor: ${completedInvoice?.doctorName || appointment?.doctorName || "Dr. Prashant K Vaidya"}\n` +
+      `Doctor: ${completedInvoice?.doctorName || appointment?.doctorName || "Doctor"}\n` +
       `Branch: ${targetBranch}\n` +
       `Date: ${dateStr}\n` +
       feeBreakdownText +
@@ -2641,7 +2641,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
 
                   <View style={{ flex: 1, marginLeft: 8 }}>
                     <Text style={styles.receiptTopBarTitle}>Receipt &amp; Tax Invoice</Text>
-                    <Text style={styles.receiptTopBarSub}>{completedInvoice?.patientName || appointment.patientName} • {completedInvoice?.branch || appointment.branch || "KPHB"}</Text>
+                    <Text style={styles.receiptTopBarSub}>{completedInvoice?.patientName || appointment.patientName} • {completedInvoice?.branch || appointment.branch || ""}</Text>
                   </View>
 
                   <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
@@ -2740,7 +2740,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
 
                             <View style={styles.receiptFieldGroup}>
                               <Text style={styles.receiptFieldLabel}>CONSULTANT DOCTOR</Text>
-                              <Text style={styles.receiptFieldValueBold}>{completedInvoice?.doctorName || appointment.doctorName || "Dr. Prashant K Vaidya"}</Text>
+                              <Text style={styles.receiptFieldValueBold}>{completedInvoice?.doctorName || appointment.doctorName || "Doctor"}</Text>
                             </View>
                             <View style={styles.receiptDividerLine} />
 
@@ -2763,7 +2763,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
 
                             <View style={styles.receiptFieldGroup}>
                               <Text style={styles.receiptFieldLabel}>CLINIC BRANCH</Text>
-                              <Text style={styles.receiptFieldValueBold}>{completedInvoice?.branch || appointment.branch || "KPHB Branch"}</Text>
+                              <Text style={styles.receiptFieldValueBold}>{completedInvoice?.branch || appointment.branch || ""}</Text>
                             </View>
                             <View style={styles.receiptDividerLine} />
 
@@ -3100,7 +3100,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                       <View style={styles.receiptFooterItem}>
                         <Ionicons name="call" size={10} color="#ffffff" />
                         <Text style={styles.receiptFooterItemText}>
-                          {getBranchPhone(completedInvoice?.branch || appointment?.branch || "KPHB Branch")}
+                          {getBranchPhone(completedInvoice?.branch || appointment?.branch || "")}
                         </Text>
                       </View>
                       <View style={styles.receiptFooterItem}>
@@ -3113,7 +3113,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                       </View>
                       <View style={styles.receiptFooterItem}>
                         <Ionicons name="location" size={10} color="#ffffff" />
-                        <Text style={styles.receiptFooterItemText}>{(completedInvoice?.branch || appointment?.branch || "KPHB Branch").toUpperCase()}</Text>
+                        <Text style={styles.receiptFooterItemText}>{(completedInvoice?.branch || appointment?.branch || "").toUpperCase()}</Text>
                       </View>
                     </View>
                   </View>

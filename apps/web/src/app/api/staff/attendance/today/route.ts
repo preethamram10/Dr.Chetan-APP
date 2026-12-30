@@ -29,7 +29,7 @@ export async function GET(req: Request) {
         (cleanTarget.length >= 10 && String(e.phone || "").replace(/\D/g, "").slice(-10) === cleanTarget)
     );
 
-    const resolvedBranch = String((emp as any)?.branch || branchParam || "KPHB Branch").trim();
+    const resolvedBranch = String((emp as any)?.branch || branchParam || "").trim();
     const holidayCheck = await branchHolidayService.isBranchHoliday(resolvedBranch, date).catch(() => ({ isHoliday: false, reason: undefined }));
 
     const employeeShift = emp

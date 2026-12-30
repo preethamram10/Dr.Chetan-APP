@@ -61,12 +61,7 @@ const DURATION_OPTIONS = [
   "6 Months",
 ];
 
-const BRANCH_OPTIONS = [
-  "KPHB Branch",
-  "Chandanagar Branch",
-  "Dilshuknagar Branch",
-  "Nallagandla Branch",
-];
+const BRANCH_OPTIONS = [];
 
 export interface MedicineItem {
   id: string;
@@ -96,7 +91,7 @@ export interface MedicineRequestPayload {
 }
 
 function MedicalRequestsContent() {
-  const [currentBranch, setCurrentBranch] = useState("KPHB Branch");
+  const [currentBranch, setCurrentBranch] = useState("");
   const [viewMode, setViewMode] = useState<"list" | "form">("list");
   const [activeTab, setActiveTab] = useState<"pending" | "completed" | "rejected">("pending");
   const [editingAppRequestId, setEditingAppRequestId] = useState<string | null>(null);
@@ -112,7 +107,7 @@ function MedicalRequestsContent() {
   const [phone, setPhone] = useState("");
   const [age, setAge] = useState("");
   const [gender, setGender] = useState("Mr.");
-  const [branchName, setBranchName] = useState("KPHB Branch");
+  const [branchName, setBranchName] = useState("");
   const [requestBillType, setRequestBillType] = useState<"consultation" | "consult_and_med" | "medicine">("medicine");
   const [duration, setDuration] = useState("1 Month");
   const [totalAmount, setTotalAmount] = useState<number>(0);
@@ -1160,7 +1155,7 @@ function MedicalRequestsContent() {
                     {/* Certificate Body */}
                     <div className="p-6 flex-1 text-[11px] leading-relaxed space-y-3">
                       <div className="flex justify-between items-center font-bold text-slate-800 text-[10.5px]">
-                        <span>CLINIC BRANCH: <strong>{(sharePopupData.branchName || "KPHB Branch").toUpperCase()}</strong></span>
+                        <span>CLINIC BRANCH: <strong>{(sharePopupData.branchName || "").toUpperCase()}</strong></span>
                         <span>DATE: <strong>{new Date().toLocaleDateString("en-GB")}</strong></span>
                       </div>
 
@@ -1252,7 +1247,7 @@ function MedicalRequestsContent() {
                       <span>•</span>
                       <span>✉️ support@spiritualhomeo.com</span>
                       <span>•</span>
-                      <span>📍 Branch: {(sharePopupData.branchName || "KPHB Branch").toUpperCase()}</span>
+                      <span>📍 Branch: {(sharePopupData.branchName || "").toUpperCase()}</span>
                     </div>
                   </div>
                 </div>

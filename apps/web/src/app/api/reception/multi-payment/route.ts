@@ -74,7 +74,7 @@ export async function POST(req: NextRequest) {
           await payLaterService.createPayLater({
             patientName: m.patientName || appt.patientName || "Patient",
             phone: m.phone || appt.phone || "",
-            branch: appt.branch || "Kphb Branch",
+            branch: appt.branch || "",
             registrationId: m.registrationId || appt.registrationId,
             appointmentId: m.appointmentId,
             invoiceId: memberInvId,

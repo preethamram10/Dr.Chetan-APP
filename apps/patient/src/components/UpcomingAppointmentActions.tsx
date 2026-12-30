@@ -71,13 +71,7 @@ function getDayShortFromIso(iso: string): string {
   return DAY_SHORT[new Date(y, m - 1, d).getDay()];
 }
 
-const DEFAULT_BRANCH_PHONES: Record<string, string> = {
-  kphb: "+91 90301 76176",
-  chandanagar: "+91 95531 76176",
-  dilshuknagar: "+91 98041 76176",
-  dilsukhnagar: "+91 98041 76176",
-  nallagandla: "+91 91321 76176",
-};
+const DEFAULT_BRANCH_PHONES: Record<string, string> = {};
 
 function normalizeBranchKey(name?: string): string {
   const key = String(name || "")
@@ -194,7 +188,7 @@ export function confirmAndCancelAppointment(
       }
     };
 
-    const branchLabel = appointment.branch || "Kphb Branch";
+    const branchLabel = appointment.branch || "Main Branch";
     const branchPhone = getBranchPhone(branchLabel, branchPhones);
 
     return (
@@ -324,14 +318,9 @@ export function confirmAndCancelAppointment(
     const [showCalendar, setShowCalendar] = useState(false);
 
     const [doctors, setDoctors] = useState<DoctorItem[]>([]);
-    const [branches, setBranches] = useState<string[]>([
-      "KPHB Branch",
-      "Chandanagar Branch",
-      "Dilshuknagar Branch",
-      "Nallagandla Branch",
-    ]);
+    const [branches, setBranches] = useState<string[]>([]);
     const [rescheduleMode, setRescheduleMode] = useState<"In-Clinic" | "Online">("In-Clinic");
-    const [rescheduleBranch, setRescheduleBranch] = useState("KPHB Branch");
+    const [rescheduleBranch, setRescheduleBranch] = useState("");
     const [selectedDoctorId, setSelectedDoctorId] = useState("");
     const [slots, setSlots] = useState<SlotItem[]>([]);
     const [slotsLoading, setSlotsLoading] = useState(false);
@@ -378,7 +367,7 @@ export function confirmAndCancelAppointment(
         const initBranch =
           appointment.branch && appointment.branch !== "Online"
             ? appointment.branch
-            : docFirstBranch || "KPHB Branch";
+            : docFirstBranch || "";
         setRescheduleBranch(initBranch);
         setShowCalendar(false);
         setSelectedDoctorId(appointment.doctorId || "");
@@ -457,7 +446,7 @@ export function confirmAndCancelAppointment(
       let active = true;
       setSlotsLoading(true);
       const mode = rescheduleMode;
-      const branch = mode === "Online" ? "Online" : rescheduleBranch || "KPHB Branch";
+      const branch = mode === "Online" ? "Online" : rescheduleBranch || "";
       const qs = new URLSearchParams({
         branch,
         date: selectedDate,
@@ -490,7 +479,7 @@ export function confirmAndCancelAppointment(
       try {
         setSaving(true);
         const targetBranch =
-          rescheduleMode === "Online" ? "Online" : rescheduleBranch || "KPHB Branch";
+          rescheduleMode === "Online" ? "Online" : rescheduleBranch || "";
         const res = await patientFetch<any>("/patient-app/appointments", {
           method: "PATCH",
           body: JSON.stringify({

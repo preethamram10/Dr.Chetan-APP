@@ -177,7 +177,7 @@ export async function POST(req: NextRequest) {
       phone: cleanPhone,
       gender: gender || "Mr.",
       age: age ? String(age).trim() : undefined,
-      branchName: branchName || "KPHB Branch",
+      branchName: branchName || "",
       duration: duration || (source === "PATIENT_APP" ? "" : "1 Month"),
       totalAmount: typeof totalAmount === "number" ? totalAmount : parseFloat(totalAmount) || 0,
       medicines: validMedicines,

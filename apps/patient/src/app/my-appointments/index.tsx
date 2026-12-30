@@ -432,8 +432,8 @@ export default function MyAppointmentsScreen() {
                         phone: profile?.phone || "",
                         branchName:
                           requestTarget.consultationMode === "Online"
-                            ? "KPHB Branch"
-                            : requestTarget.branch || "KPHB Branch",
+                            ? "Online"
+                            : requestTarget.branch || "",
                         appointmentId: requestTarget.id,
                         registrationId: profile?.registrationId,
                       }),

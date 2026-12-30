@@ -49,10 +49,10 @@ function normalizeBranchKey(str: string): string {
 
 const DEFAULT_BRANCHES = [
   "All",
-  "Kphb Branch",
-  "Chandanagar Branch",
-  "Dilshuknagar Branch",
-  "Nallagandla Branch",
+  "",
+  "",
+  "",
+  "",
 ];
 
 type DateFilterPreset = "THIS_MONTH" | "LAST_MONTH" | "ALL_HISTORY" | "CUSTOM";
@@ -116,7 +116,7 @@ export default function MobilePayLaterScreen() {
     const addBranch = (b: string) => {
       let trimmed = (b || "").trim();
       if (trimmed.toLowerCase().includes("chandanagar nagar")) {
-        trimmed = "Chandanagar Branch";
+        trimmed = "";
       }
       if (!trimmed || trimmed === "All" || trimmed === "All Branches") return;
       const key = normalizeBranchKey(trimmed);
@@ -131,10 +131,10 @@ export default function MobilePayLaterScreen() {
       if (r.branch) addBranch(r.branch);
     });
 
-    if (!seen.has("kphb")) addBranch("Kphb Branch");
-    if (!seen.has("chandanagar")) addBranch("Chandanagar Branch");
-    if (!seen.has("dilshuknagar")) addBranch("Dilshuknagar Branch");
-    if (!seen.has("nallagandla")) addBranch("Nallagandla Branch");
+    if (!seen.has("kphb")) addBranch("");
+    if (!seen.has("chandanagar")) addBranch("");
+    if (!seen.has("dilshuknagar")) addBranch("");
+    if (!seen.has("nallagandla")) addBranch("");
 
     return list;
   }, [dynamicBranches, records]);
@@ -586,7 +586,7 @@ export default function MobilePayLaterScreen() {
                 <View style={styles.infoRow}>
                   <View style={styles.infoCol}>
                     <Text style={styles.infoLabel}>Branch</Text>
-                    <Text style={styles.infoVal}>{r.branch || "KPHB"}</Text>
+                    <Text style={styles.infoVal}>{r.branch || ""}</Text>
                   </View>
                   <View style={styles.infoCol}>
                     <Text style={styles.infoLabel}>Doctor</Text>

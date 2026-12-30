@@ -113,9 +113,9 @@ export default function ReceptionDoctorNoShowScreen() {
   };
 
   const getBranchCleanName = (branchObj: any) => {
-    if (!branchObj?.name) return "KPHB Branch";
+    if (!branchObj?.name) return "";
     const clean = branchObj.name.replace(/Spiritual Homeopathy/gi, "").trim();
-    return clean || "KPHB Branch";
+    return clean || "";
   };
 
   const loadData = async (bName: string) => {

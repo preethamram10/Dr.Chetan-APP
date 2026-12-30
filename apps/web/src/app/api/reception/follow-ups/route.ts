@@ -228,7 +228,7 @@ interface FollowUpRecordItem {
               (normRb.startsWith(normA) || normA.startsWith(normRb)))
           );
         });
-        const branchName = matchedBranch ? matchedBranch.name : String(a.branch || "Kphb Branch");
+        const branchName = matchedBranch ? matchedBranch.name : String(a.branch || "");
 
         const normFollowUp = normalizeToDDMMYYYY(a.followUpDate || a.appointmentDate || todayDDMMYYYY);
         const dueTime = parseDDMMYYYYToTime(normFollowUp);
@@ -532,10 +532,10 @@ export async function POST(req: NextRequest) {
       marketingSource: followUpSrcInfo.preserveOriginalSource ? followUpSrcInfo.nextAppointmentSource : "Old Patient",
       consultationMode: consultationMode || "In-Clinic",
       doctorId: doctorId || "1793864791241",
-      doctorName: doctorName || "Dr. Prashant K Vaidya",
+      doctorName: doctorName || "Doctor",
       appointmentDate: normDate,
       timeSlot: selectedTimeSlot,
-      branch: branch || "KPHB Branch",
+      branch: branch || "",
       isReback: true,
       notes: notes || "Booked from reception follow-up queue",
       followUpAppointmentId: sourceFollowUpId,

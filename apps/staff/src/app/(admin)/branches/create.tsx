@@ -147,7 +147,7 @@ export default function CreateBranchScreen() {
                 <Ionicons name="business-outline" size={19} color={COLORS.blue} style={styles.inputIcon} />
                 <TextInput
                   style={styles.textInput}
-                  placeholder="e.g. Dr.Chetan's Homeo - Kukatpally Branch"
+                  placeholder="e.g. Dr.Chetan's Homeo - Main Branch"
                   placeholderTextColor={COLORS.textLight}
                   value={branchName}
                   onChangeText={setBranchName}

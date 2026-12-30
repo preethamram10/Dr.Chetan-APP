@@ -84,7 +84,7 @@ export const generateMedicineRequestHTML = (req: MedicineRequest): string => {
   const rawPatUpper = (req.patientName || "PATIENT").toUpperCase().trim();
   const patUpper = title === "DR." ? rawPatUpper.replace(/^DR\.?\s+/i, "") : rawPatUpper;
   const ageVal = req.age ? req.age.trim() : "";
-  const branchDisplay = (req.branchName || "KPHB Branch").toUpperCase();
+  const branchDisplay = (req.branchName || "").toUpperCase();
   const cleanDuration = (req.duration || "1 Month").replace(/months?/gi, "").trim();
   const formattedDate = new Date().toLocaleDateString("en-GB");
   const branchPhone = req.receptionPhone || getBranchPhone(req.branchName);

@@ -118,12 +118,12 @@ export default function WebsiteEnquiriesView({ role }: WebsiteEnquiriesViewProps
   useEffect(() => {
     if (role === "RECEPTION") {
       try {
-        const b = localStorage.getItem("branch_name") || "KPHB Branch";
+        const b = localStorage.getItem("branch_name") || "";
         setReceptionBranch(b);
         setBranchFilter(b);
       } catch {
-        setReceptionBranch("KPHB Branch");
-        setBranchFilter("KPHB Branch");
+        setReceptionBranch("");
+        setBranchFilter("");
       }
     }
     fetch("/api/branches")
@@ -233,7 +233,7 @@ export default function WebsiteEnquiriesView({ role }: WebsiteEnquiriesViewProps
     setBookError("");
     setFormName(enq.patientName || "");
     setFormPhone(enq.phone || "");
-    setFormBranch(enq.branch || receptionBranch || "KPHB Branch");
+    setFormBranch(enq.branch || receptionBranch || "");
     setFormMode(enq.consultationMode || "In-Clinic");
     const ymdDate = enq.appointmentDate ? enq.appointmentDate.split("T")[0] : new Date().toISOString().split("T")[0];
     setFormDate(ymdDate);

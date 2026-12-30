@@ -93,7 +93,7 @@ function saveBranchesToDisk(branches) {
 const DEFAULT_BRANCHES_STORE = [
     {
         id: "b-kphb",
-        name: "KPHB Branch",
+        name: "",
         phone: "+91 90301 76176",
         address: "Road No. 1, KPHB Colony",
         city: "Hyderabad",
@@ -105,7 +105,7 @@ const DEFAULT_BRANCHES_STORE = [
     },
     {
         id: "b-chn",
-        name: "Chandanagar Branch",
+        name: "",
         phone: "+91 95531 76176",
         address: "Main Road, Chandanagar",
         city: "Hyderabad",
@@ -117,7 +117,7 @@ const DEFAULT_BRANCHES_STORE = [
     },
     {
         id: "b-dil",
-        name: "Dilshuknagar Branch",
+        name: "",
         phone: "+91 98041 76176",
         address: "Near Metro, Dilshuknagar",
         city: "Hyderabad",
@@ -129,7 +129,7 @@ const DEFAULT_BRANCHES_STORE = [
     },
     {
         id: "b-ngl",
-        name: "Nallagandla Branch",
+        name: "",
         phone: "+91 91321 76176",
         address: "HUDA Layout, Nallagandla",
         city: "Hyderabad",
@@ -146,7 +146,7 @@ async function cascadeBranchRename(oldName, newName) {
     const cleanOld = normalizeBranchName(oldName);
     const cleanNew = normalizeBranchName(newName);
     const isChandanagar = cleanOld.includes("chanda") || cleanNew.includes("chanda") || oldName.toLowerCase().includes("chanda");
-    const targetNewName = isChandanagar ? "Chandanagar Branch" : newName;
+    const targetNewName = isChandanagar ? "" : newName;
     // 1. Update Branch table via prisma
     try {
         await exports.prisma.branch.updateMany({
@@ -432,7 +432,7 @@ exports.branchService = {
         const seen = new Map();
         branches.forEach((b) => {
             if (b.name && b.name.toLowerCase().includes("chandanagar nagar")) {
-                b.name = "Chandanagar Branch";
+                b.name = "";
             }
             const key = normalizeBranchName(b.name);
             if (!seen.has(key)) {
@@ -577,12 +577,12 @@ exports.branchService = {
     // Synchronize and clean all branches across all cache stores
     async syncAllStoresToCanonicalBranches() {
         try {
-            await cascadeBranchRename("Chandanagar Nagar", "Chandanagar Branch");
-            await cascadeBranchRename("Chandanagar Nagar Branch", "Chandanagar Branch");
+            await cascadeBranchRename("Chandanagar Nagar", "");
+            await cascadeBranchRename("Chandanagar Nagar Branch", "");
             const branches = getMemoryStore();
             for (const b of branches) {
                 if (b.name && b.name.toLowerCase().includes("chandanagar nagar")) {
-                    b.name = "Chandanagar Branch";
+                    b.name = "";
                 }
                 await cascadeBranchRename(b.name, b.name);
             }
@@ -705,7 +705,7 @@ exports.employeeService = {
             email: input.email ? input.email.trim() : undefined,
             password: input.password ? input.password.trim() : undefined,
             phone: input.phone?.trim().startsWith("+91") ? input.phone.trim() : `+91 ${input.phone?.trim() || ""}`,
-            branchName: input.category === "DOCTOR" ? (input.branchName?.trim() || "") : (input.branchName?.trim() || "KPHB"),
+            branchName: input.category === "DOCTOR" ? (input.branchName?.trim() || "") : (input.branchName?.trim() || ""),
             branchId: input.branchId,
             salary: input.doctorCategory === "HEAD" ? 0 : (Number(input.salary) || (input.category === "DOCTOR" ? 0 : 20000)),
             shiftType: input.shiftType || "SINGLE_STRICT",
@@ -838,69 +838,7 @@ function getDefaultDoctorSchedules() {
         }
         return map;
     };
-    return [
-        {
-            id: "doc-1",
-            doctorId: "doc-1",
-            doctorName: "Dr. Prashant K Vaidya",
-            phone: "+91 81252 60176",
-            specialty: "Senior Chief Homeopath",
-            branchSchedules: [
-                {
-                    id: "bs-kphb-1",
-                    branchName: "KPHB Branch",
-                    days: makeWeekDays(["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]),
-                },
-                {
-                    id: "bs-chn-1",
-                    branchName: "Chandanagar Branch",
-                    days: makeWeekDays(["Mon", "Wed", "Fri", "Sat", "Sun"]),
-                },
-            ],
-        },
-        {
-            id: "doc-2",
-            doctorId: "doc-2",
-            doctorName: "Dr. Jobeadh Begum",
-            phone: "+91 99031 19766",
-            specialty: "Senior Consultant Homeopath",
-            branchSchedules: [
-                {
-                    id: "bs-dil-1",
-                    branchName: "Dilshuknagar Branch",
-                    days: makeWeekDays(["Mon", "Tue", "Wed", "Thu", "Sun"]),
-                },
-            ],
-        },
-        {
-            id: "doc-3",
-            doctorId: "doc-3",
-            doctorName: "Dr. Padma Priya",
-            phone: "+91 94908 08582",
-            specialty: "Women Specialist Homeopath",
-            branchSchedules: [
-                {
-                    id: "bs-ngl-1",
-                    branchName: "Nallagandla Branch",
-                    days: makeWeekDays(["Mon", "Wed", "Fri", "Sat"]),
-                },
-            ],
-        },
-        {
-            id: "doc-4",
-            doctorId: "doc-4",
-            doctorName: "Dr. Ramakrishna Chanduri",
-            phone: "+91 11111 11111",
-            specialty: "Chronic Care Specialist",
-            branchSchedules: [
-                {
-                    id: "bs-dil-2",
-                    branchName: "Dilshuknagar Branch",
-                    days: makeWeekDays(["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]),
-                },
-            ],
-        },
-    ];
+    return [];
 }
 function loadSchedulesFromDisk() {
     try {
@@ -2037,7 +1975,7 @@ function loadAppointmentsFromDisk() {
                 let modified = false;
                 parsed.forEach((a) => {
                     if (a.branch === "Kphb" || a.branch === "KPHB") {
-                        a.branch = "Kphb Branch";
+                        a.branch = "";
                         modified = true;
                     }
                     if (a.appointmentDate) {
@@ -2585,7 +2523,7 @@ exports.appointmentService = {
                 registrationId: appt.registrationId,
                 patientName: appt.patientName,
                 phone: appt.phone,
-                branch: appt.branchName || appt.branch || "KPHB Branch",
+                branch: appt.branchName || appt.branch || "",
                 appointmentId: appt.id,
                 invoiceId: appt.invoiceId,
                 originalBillAmount: data.totalAmountDue || 0,
@@ -3250,7 +3188,7 @@ function loadBranchTargetsFromDisk() {
                 let modified = false;
                 parsed.forEach((t) => {
                     if (t.branch === "Kphb" || t.branch === "KPHB") {
-                        t.branch = "Kphb Branch";
+                        t.branch = "";
                         modified = true;
                     }
                 });
@@ -4106,7 +4044,7 @@ exports.INITIAL_STAFF_LEAVES = [
         id: "LV-101",
         staffId: "STF-01",
         staffName: "Anil Kumar M",
-        branch: "KPHB Branch",
+        branch: "",
         leaveType: "Sick",
         fromDate: "12-11-2026",
         toDate: "13-11-2026",
@@ -4118,8 +4056,8 @@ exports.INITIAL_STAFF_LEAVES = [
     {
         id: "LV-102",
         staffId: "DOC-02",
-        staffName: "Dr. Padma Priya",
-        branch: "KPHB Branch",
+        staffName: "Doctor",
+        branch: "",
         leaveType: "Casual",
         fromDate: "15-11-2026",
         toDate: "16-11-2026",
@@ -4132,7 +4070,7 @@ exports.INITIAL_STAFF_LEAVES = [
         id: "LV-103",
         staffId: "STF-04",
         staffName: "P. Sunitha",
-        branch: "Chandanagar Branch",
+        branch: "",
         leaveType: "Privilege",
         fromDate: "18-11-2026",
         toDate: "20-11-2026",
@@ -4838,10 +4776,10 @@ exports.payLaterService = {
         let totalClearedAmount = 0;
         const uniquePatients = new Set();
         const branchMap = {
-            "KPHB Branch": { pending: 0, cleared: 0, count: 0 },
-            "Chandanagar Branch": { pending: 0, cleared: 0, count: 0 },
-            "Dilshuknagar Branch": { pending: 0, cleared: 0, count: 0 },
-            "Nallagandla Branch": { pending: 0, cleared: 0, count: 0 },
+            "": { pending: 0, cleared: 0, count: 0 },
+            "": { pending: 0, cleared: 0, count: 0 },
+            "": { pending: 0, cleared: 0, count: 0 },
+            "": { pending: 0, cleared: 0, count: 0 },
         };
         for (const r of filtered) {
             const bName = Object.keys(branchMap).find((k) => k.toLowerCase().includes(r.branch.toLowerCase().replace(/branch/gi, "").trim())) || "KPHB Branch";
@@ -4869,7 +4807,7 @@ exports.INITIAL_CALL_LOGS = [
         agentName: "Srikanth Reddy",
         patientName: "K. Ramesh Kumar",
         phone: "9848012345",
-        branch: "KPHB Branch",
+        branch: "",
         callOutcome: "Interested",
         notes: "Patient interested in chronic sinusitis consultation. Recommended Friday 5:00 PM slot.",
         dateTime: "11/11/2026 11:24 AM",
@@ -4882,7 +4820,7 @@ exports.INITIAL_CALL_LOGS = [
         agentName: "Salman Khan",
         patientName: "G. Srilatha",
         phone: "9700112233",
-        branch: "Chandanagar Branch",
+        branch: "",
         callOutcome: "Callback Requested",
         notes: "Currently out of station. Requested call back tomorrow after 3:00 PM.",
         dateTime: "11/11/2026 10:50 AM",
@@ -4895,7 +4833,7 @@ exports.INITIAL_CALL_LOGS = [
         agentName: "K. Bhavani",
         patientName: "M. Vijay",
         phone: "9911882233",
-        branch: "Nallagandla Branch",
+        branch: "",
         callOutcome: "Not Interested",
         notes: "Current homeopathic course ended, symptoms resolved for now.",
         dateTime: "11/11/2026 10:15 AM",
@@ -4908,7 +4846,7 @@ exports.INITIAL_CALL_LOGS = [
         agentName: "Srikanth Reddy",
         patientName: "P. Rajesh",
         phone: "9876543210",
-        branch: "Dilshuknagar Branch",
+        branch: "",
         callOutcome: "Interested",
         notes: "Ready for 6-month skin allergy package renewal. Consultation booked.",
         dateTime: "11/11/2026 09:40 AM",
@@ -4921,7 +4859,7 @@ exports.INITIAL_CALL_LOGS = [
         agentName: "Salman Khan",
         patientName: "T. Ananya",
         phone: "9440112244",
-        branch: "KPHB Branch",
+        branch: "",
         callOutcome: "No Response",
         notes: "Called 2 times, phone ringing no answer. Will retry in evening.",
         dateTime: "11/11/2026 09:10 AM",
@@ -5015,7 +4953,7 @@ exports.telecallerCallLogService = {
             agentName: input.agentName ? input.agentName.trim() : "Telecaller",
             patientName: input.patientName ? input.patientName.trim() : "Patient",
             phone: cleanPhone,
-            branch: input.branch ? input.branch.trim() : "KPHB Branch",
+            branch: input.branch ? input.branch.trim() : "",
             callOutcome: input.callOutcome || "Interested",
             notes: input.notes ? input.notes.trim() : "",
             dateTime: input.dateTime || new Date().toLocaleString("en-IN", { dateStyle: "short", timeStyle: "short" }),

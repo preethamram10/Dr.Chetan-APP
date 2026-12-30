@@ -46,7 +46,7 @@ export default function DoctorPackagesScreen() {
   const [patientName, setPatientName] = useState("");
   const [phone, setPhone] = useState("");
   const [registrationId, setRegistrationId] = useState("");
-  const [selectedBranch, setSelectedBranch] = useState("Kphb Branch");
+  const [selectedBranch, setSelectedBranch] = useState("");
   const [durationMonths, setDurationMonths] = useState(3);
   const [totalAmount, setTotalAmount] = useState("");
   const [initialPaidAmount, setInitialPaidAmount] = useState("");
@@ -138,7 +138,7 @@ export default function DoctorPackagesScreen() {
       }
     });
     if (map.size === 0) {
-      ["Kphb Branch", "Chandanagar Branch", "Dilshuknagar Branch", "Nallagandla Branch"].forEach((b) => {
+      [].forEach((b) => {
         map.set(normalizeBranchKey(b), b);
       });
     }
@@ -189,7 +189,7 @@ export default function DoctorPackagesScreen() {
           patientName: patientName.trim(),
           phone: phone.trim(),
           registrationId: registrationId.trim(),
-          branch: selectedBranch || "Kphb Branch",
+          branch: selectedBranch || "",
           durationMonths,
           totalAmount: tot,
           initialPaidAmount: parseFloat(initialPaidAmount) || 0,
@@ -392,7 +392,7 @@ export default function DoctorPackagesScreen() {
                   <View style={{ flex: 1 }}>
                     <Text style={styles.memberName}>{m.patientName}</Text>
                     <Text style={styles.regText}>
-                      ID: {m.registrationId || "SPH-GEN"} • {m.branch || "Kphb Branch"}
+                      ID: {m.registrationId || "SPH-GEN"} • {m.branch || ""}
                     </Text>
                   </View>
 

@@ -29,11 +29,11 @@ export async function GET(req: NextRequest) {
     // Robust branch resolution:
     // If branch is explicitly "ALL" or "All Branches", return all branches.
     // If no branch provided or it's a generic placeholder like "Dr.Chetan's Homeo",
-    // fallback cleanly to primary "Kphb Branch" so valid clinic appointments always load on initial mount.
+    // fallback cleanly to primary "" so valid clinic appointments always load on initial mount.
     const isExplicitAll = rawBranch === "ALL" || rawBranch === "All Branches" || rawBranch?.toLowerCase() === "all";
     let cleanBranch = (rawBranch || "").replace(/Spiritual Homeopathy/gi, "").trim();
     if (!isExplicitAll && (!cleanBranch || cleanBranch.toLowerCase() === "clinic")) {
-      cleanBranch = "Kphb Branch";
+      cleanBranch = "";
     }
 
     const includeHistorical = searchParams.get("includeHistorical") === "true";
@@ -178,7 +178,7 @@ export async function POST(req: NextRequest) {
       doctorName: doctorName || "Consultant Doctor",
       appointmentDate,
       timeSlot: selectedTimeSlot,
-      branch: branch && branch.toLowerCase() !== "clinic" ? branch : "Kphb Branch",
+      branch: branch && branch.toLowerCase() !== "clinic" ? branch : "",
       isReback: finalIsReback,
       notes,
       ...(telecallerId ? { telecallerId: String(telecallerId).trim() } : {}),

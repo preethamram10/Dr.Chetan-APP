@@ -55,9 +55,9 @@ export async function POST(req: NextRequest) {
     const cleanPhone = String(phone || "").replace(/\D/g, "").slice(-10);
     const cleanDiseases = String(diseases || "").trim();
     const cleanMode = String(consultationMode || "In-Clinic").trim();
-    const rawBranch = String(branch || "KPHB Branch").trim();
+    const rawBranch = String(branch || "").trim();
     const cleanBranch =
-      !rawBranch || rawBranch.toLowerCase() === "online" ? "KPHB Branch" : rawBranch;
+      !rawBranch || rawBranch.toLowerCase() === "online" ? "" : rawBranch;
     const cleanDate = String(appointmentDate || "").trim();
     const cleanSlot = String(timeSlot || "10:00 AM - 01:00 PM").trim();
     const cleanSource = String(source || "Patient App").trim();
@@ -203,7 +203,7 @@ export async function PATCH(req: NextRequest) {
           ? String(branch).trim()
           : targetMode === "Online"
             ? "Online"
-            : existing.branch || "KPHB Branch";
+            : existing.branch || "";
 
       const isOnline = targetMode.toLowerCase() === "online";
       if (!isOnline) {

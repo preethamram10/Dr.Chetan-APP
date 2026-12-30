@@ -38,28 +38,23 @@ export interface TransactionRecord {
   status: "PAID" | "PENDING" | "COMPLETED";
 }
 
-export const BRANCH_CONFIG = [
-  { id: "kphb", name: "KPHB Branch", short: "KPHB", color: "#0284c7" },
-  { id: "nallagandla", name: "Nallagandla Branch", short: "NLG", color: "#10b981" },
-  { id: "chandanagar", name: "Chandanagar Branch", short: "CNGR", color: "#f59e0b" },
-  { id: "dilshuknagar", name: "Dilshuknagar Branch", short: "DSNR", color: "#8b5cf6" },
-];
+export const BRANCH_CONFIG = [];
 
 export function normalizeDoctorName(name?: string): string {
-  if (!name || typeof name !== "string") return "Dr. Prashant K Vaidya";
+  if (!name || typeof name !== "string") return "Doctor";
   const trimmed = name.trim();
   const lower = trimmed.toLowerCase();
   if (lower.includes("vaidya") || lower.includes("prashant") || lower.includes("Prashant")) {
-    return "Dr. Prashant K Vaidya";
+    return "Doctor";
   }
   if (lower.includes("ramakrishna") || lower.includes("chanduri")) {
     return "Dr. RamaKrishna Chanduri";
   }
   if (lower.includes("jobeadh") || lower.includes("parveej")) {
-    return "Dr. Jobeadh Parveej";
+    return "Doctor";
   }
   if (lower.includes("padma") || lower.includes("priya")) {
-    return "Dr. Padma Priya";
+    return "Doctor";
   }
   return trimmed;
 }

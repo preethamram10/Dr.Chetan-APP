@@ -85,7 +85,7 @@ export async function POST(req: NextRequest) {
     const created = await telecallerCallLogService.createLog({
       patientName: String(patientName).trim(),
       phone: cleanPhone,
-      branch: branch || "KPHB Branch",
+      branch: branch || "",
       dateTime: dateTime || new Date().toLocaleString("en-IN", { dateStyle: "short", timeStyle: "short" }),
       callOutcome: callOutcome || "Interested",
       followUpDate: followUpDate ? String(followUpDate).trim() : undefined,

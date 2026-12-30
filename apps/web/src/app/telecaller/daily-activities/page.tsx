@@ -12,7 +12,7 @@ function getTodayYMD() {
 export default function TelecallerDailyActivitiesPage() {
   const [staffId, setStaffId] = useState("");
   const [staffName, setStaffName] = useState("Telecaller");
-  const [branch, setBranch] = useState("KPHB Branch");
+  const [branch, setBranch] = useState("");
   const [date, setDate] = useState(getTodayYMD());
 
   const [totalCalls, setTotalCalls] = useState("0");
@@ -38,7 +38,7 @@ export default function TelecallerDailyActivitiesPage() {
       setBranch(
         localStorage.getItem("branch_name") ||
           localStorage.getItem("user_assigned_branch") ||
-          "KPHB Branch"
+          ""
       );
     } catch {}
   }, []);

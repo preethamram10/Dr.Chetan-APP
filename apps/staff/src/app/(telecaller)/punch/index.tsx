@@ -45,7 +45,7 @@ export default function TelecallerPunchScreen() {
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [staffId, setStaffId] = useState("");
   const [staffName, setStaffName] = useState("Telecaller");
-  const [branch, setBranch] = useState("KPHB Branch");
+  const [branch, setBranch] = useState("");
 
   const [currentTime, setCurrentTime] = useState("");
   const [currentDate, setCurrentDate] = useState("");

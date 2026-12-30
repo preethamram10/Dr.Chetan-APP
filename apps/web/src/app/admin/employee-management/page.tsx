@@ -278,7 +278,7 @@ export default function StaffManagementPage() {
       email: formEmail.trim() || "",
       password: formPassword.trim() || "",
       phone: formPhone.trim().startsWith("+91") ? formPhone.trim() : `+91 ${formPhone.trim()}`,
-      branchName: (categoryToSave === "STAFF" || categoryToSave === "DOCTOR") ? (formBranch?.trim() || "KPHB") : "",
+      branchName: (categoryToSave === "STAFF" || categoryToSave === "DOCTOR") ? (formBranch?.trim() || "") : "",
       salary: (isHeadDoctor || isHR) ? 0 : (parseInt(formSalary, 10) || 0),
       shiftType: (isHeadDoctor || isHR) ? "SINGLE_STRICT" : shiftType,
       shiftHours: (isHeadDoctor || isHR) ? "-" : formattedShiftHours,

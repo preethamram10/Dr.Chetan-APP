@@ -463,10 +463,10 @@ function TelecallerDashboardContent() {
   const [followUps, setFollowUps] = useState<FollowUpItem[]>([]);
   const [branches, setBranches] = useState<string[]>([
     "All Branches",
-    "KPHB Branch",
-    "Chandanagar Branch",
-    "Nallagandla Branch",
-    "Dilshuknagar Branch",
+    "",
+    "",
+    "",
+    "",
   ]);
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedBranch, setSelectedBranch] = useState("All Branches");
@@ -496,7 +496,7 @@ function TelecallerDashboardContent() {
   const [savingReschedule, setSavingReschedule] = useState(false);
 
   // Form state for Book Appointment (Modal & Desk)
-  const [bookBranch, setBookBranch] = useState("KPHB Branch");
+  const [bookBranch, setBookBranch] = useState("");
   const [bookDoctorId, setBookDoctorId] = useState("");
   const [bookDoctorName, setBookDoctorName] = useState("");
   const [bookDate, setBookDate] = useState("");
@@ -879,7 +879,7 @@ function TelecallerDashboardContent() {
         ? item.branch
         : selectedBranch !== "All Branches"
         ? selectedBranch
-        : "KPHB Branch";
+        : "";
     setBookBranch(initialBranch);
     setBookDoctorId(item.doctorId || "");
     setBookDoctorName(item.doctorName || "");
@@ -1383,7 +1383,7 @@ function TelecallerDashboardContent() {
           appointmentId: bookingItem.appointmentId,
           patientName: bookingItem.patientName,
           phoneNumber: bookingItem.phone,
-          branch: bookBranch || "KPHB Branch",
+          branch: bookBranch || "",
           doctorId: bookDoctorId,
           doctorName: bookDoctorName,
           appointmentDate: dtFormatted,
@@ -1460,11 +1460,11 @@ function TelecallerDashboardContent() {
         }
       }
 
-      const targetBranch = deskBranch || "KPHB Branch";
+      const targetBranch = deskBranch || "";
       const finalRegId =
         deskRegId && deskRegId !== "SPH-GEN"
           ? deskRegId
-          : await generateRegistrationId(targetBranch || "KPHB Branch");
+          : await generateRegistrationId(targetBranch || "");
 
       const res = await fetch("/api/reception/appointments", {
         method: "POST",

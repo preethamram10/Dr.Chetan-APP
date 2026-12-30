@@ -140,7 +140,7 @@ export async function POST(req: NextRequest) {
         rawDocName.toLowerCase().includes("vaidya") ||
           rawDocName.toLowerCase().includes("Prashant") ||
           rawDocName.toLowerCase().includes("prashant")
-          ? "Dr. Prashant K Vaidya"
+          ? "Doctor"
           : rawDocName;
       const docId =
         matchedSchedule?.doctorId ||
@@ -151,7 +151,7 @@ export async function POST(req: NextRequest) {
       const specialty =
         matchedSchedule?.specialty || "Consultant Homeopath";
       const branchName =
-        matchedEmployee?.branchName || "KPHB Branch";
+        matchedEmployee?.branchName || "";
 
       const isHead =
         matchedEmployee?.doctorCategory === "HEAD" ||
@@ -348,14 +348,14 @@ export async function POST(req: NextRequest) {
         user: {
           id: matchedEmployee?.id || `staff-${clean10}`,
           name: matchedEmployee?.name || "Staff Member",
-          branch: matchedEmployee?.branchName || "KPHB Branch",
+          branch: matchedEmployee?.branchName || "",
           shiftStartTime: matchedEmployee?.shiftStartTime || "09:00 AM",
           graceMinutes: matchedEmployee?.graceMinutes || 15,
         },
         staff: {
           id: matchedEmployee?.id || `staff-${clean10}`,
           name: matchedEmployee?.name || "Staff Member",
-          branch: matchedEmployee?.branchName || "KPHB Branch",
+          branch: matchedEmployee?.branchName || "",
           shiftStartTime: matchedEmployee?.shiftStartTime || "09:00 AM",
           graceMinutes: matchedEmployee?.graceMinutes || 15,
         },
@@ -376,7 +376,7 @@ export async function POST(req: NextRequest) {
           rawDocName.toLowerCase().includes("vaidya") ||
             rawDocName.toLowerCase().includes("Prashant") ||
             rawDocName.toLowerCase().includes("prashant")
-            ? "Dr. Prashant K Vaidya"
+            ? "Doctor"
             : rawDocName;
         const docId =
           matchedSchedule?.doctorId ||
@@ -385,7 +385,7 @@ export async function POST(req: NextRequest) {
           dbUser?.id ||
           `doc-${clean10}`;
         const specialty = matchedSchedule?.specialty || "Consultant Homeopath";
-        const branchName = matchedEmployee?.branchName || "KPHB Branch";
+        const branchName = matchedEmployee?.branchName || "";
 
         const isHead =
           matchedEmployee?.doctorCategory === "HEAD" ||

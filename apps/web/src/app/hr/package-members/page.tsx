@@ -36,7 +36,7 @@ export default function HRPackageMembersPage() {
     patientName: "",
     phone: "",
     registrationId: "",
-    branch: "Kphb Branch",
+    branch: "",
     durationMonths: 3,
     totalAmount: "",
     initialPaidAmount: "",
@@ -111,7 +111,7 @@ export default function HRPackageMembersPage() {
       patientName: p.patientName || "",
       phone: p.phone || "",
       registrationId: p.registrationId || "",
-      branch: p.branch || "Kphb Branch",
+      branch: p.branch || "",
     }));
     setPatientSuggestions([]);
     setPatientLookupQuery(p.patientName ? `${p.patientName} (${p.phone})` : p.phone);
@@ -147,7 +147,7 @@ export default function HRPackageMembersPage() {
           registrationId: regForm.registrationId,
           patientName: regForm.patientName,
           phone: regForm.phone,
-          branch: regForm.branch || "Kphb Branch",
+          branch: regForm.branch || "",
           durationMonths: regForm.durationMonths,
           totalAmount: total,
           initialPaidAmount: initialPaid,
@@ -163,7 +163,7 @@ export default function HRPackageMembersPage() {
           patientName: "",
           phone: "",
           registrationId: "",
-          branch: "Kphb Branch",
+          branch: "",
           durationMonths: 3,
           totalAmount: "",
           initialPaidAmount: "",
@@ -243,7 +243,7 @@ export default function HRPackageMembersPage() {
       if (bName) set.add(bName);
     });
     if (set.size === 0) {
-      ["Kphb Branch", "Chandanagar Branch", "Dilshuknagar Branch", "Nallagandla Branch"].forEach((b) => set.add(b));
+      [].forEach((b) => set.add(b));
     }
     return ["All Branches", ...Array.from(set)];
   }, [availableBranches, members]);
@@ -415,7 +415,7 @@ export default function HRPackageMembersPage() {
                         <td className="py-3.5 px-4">
                           <div className="flex items-center gap-1 text-slate-600 font-bold text-[11px]">
                             <Building2 className="w-3 h-3 text-slate-400" />
-                            <span>{m.branch || "Kphb Branch"}</span>
+                            <span>{m.branch || ""}</span>
                           </div>
                         </td>
                         <td className="py-3.5 px-4">

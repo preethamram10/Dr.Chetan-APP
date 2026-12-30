@@ -77,7 +77,7 @@ export async function GET(req: NextRequest) {
       const visitedAppts = sortedAppts.filter(isVisitedAppt);
       const latest = visitedAppts[0] || sortedAppts[0];
 
-      const rawB = String(p.branch || latest?.branch || "Kphb Branch");
+      const rawB = String(p.branch || latest?.branch || "");
       const normB = rawB.toLowerCase().replace(/spiritual\s*homeopathy/gi, "").replace(/\bbranch\b/gi, "").replace(/[^a-z0-9]/g, "").trim();
       const matchedB = rawBranches.find((rb) => {
         const normRb = (rb.name || "").toLowerCase().replace(/spiritual\s*homeopathy/gi, "").replace(/\bbranch\b/gi, "").replace(/[^a-z0-9]/g, "").trim();
@@ -94,7 +94,7 @@ export async function GET(req: NextRequest) {
           (p as any).ageGender ||
           ((latest as any)?.age ? `${(latest as any).age} / ${(latest as any).gender || "General"}` : "General"),
         registeredBranch: cleanBranch,
-        lastDoctor: String(latest?.doctorName || "Dr. Prashant K Vaidya"),
+        lastDoctor: String(latest?.doctorName || "Doctor"),
         totalVisits: visitedAppts.length,
         lastVisitDate: normalizeDateStr(String(latest?.appointmentDate || p.createdAt?.slice(0, 10) || "Recent")),
         condition: String(p.diseases || (p as any).subject || latest?.diseases || latest?.diagnosisNotes || "Homeopathy Care"),
@@ -147,7 +147,7 @@ export async function GET(req: NextRequest) {
         const visitedAppts = sortedAppts.filter(isVisitedAppt);
         const latest = visitedAppts[0] || sortedAppts[0] || a;
 
-        let rawB = String(a.branch || "Kphb Branch");
+        let rawB = String(a.branch || "");
         if (rawB.toLowerCase().includes("chandanagar nagar")) rawB = "Chandanagar Branch";
         let normB = rawB.toLowerCase().replace(/spiritual\s*homeopathy/gi, "").replace(/\bbranch\b/gi, "").replace(/[^a-z0-9]/g, "").trim();
         if (normB.includes("chandanagar") || normB.includes("chanda")) normB = "chandanagar";
@@ -165,7 +165,7 @@ export async function GET(req: NextRequest) {
           phone: String(a.phone || "N/A"),
           ageGender: "General",
           registeredBranch: cleanBranch,
-          lastDoctor: String(latest.doctorName || "Dr. Prashant K Vaidya"),
+          lastDoctor: String(latest.doctorName || "Doctor"),
           totalVisits: visitedAppts.length,
           lastVisitDate: normalizeDateStr(String(latest.appointmentDate || "Recent")),
           condition: String(a.diseases || a.diagnosisNotes || "General Consultation"),

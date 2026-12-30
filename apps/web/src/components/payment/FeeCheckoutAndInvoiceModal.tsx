@@ -1602,8 +1602,8 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
         phoneNumber: phoneNum,
         phone: phoneNum,
         registrationId: appointment.registrationId || appointment.patientId || "SPH-REC-001",
-        doctorName: appointment.doctorName || "Dr. Prashant K Vaidya",
-        branch: appointment.branch || "KPHB Branch",
+        doctorName: appointment.doctorName || "Doctor",
+        branch: appointment.branch || "",
         appointmentDate: appointment.appointmentDate || nowIso.split("T")[0],
         timeSlot: appointment.timeSlot || "02:30 PM",
         paymentType: isPackageMode ? "package" : paymentType,
@@ -1751,8 +1751,8 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
         invoiceId: activeInvoice.invoiceId || "INV-RECEIPT",
         patientName: activeInvoice.patientName || appointment.patientName || "Patient",
         phone: cleanPhone,
-        doctorName: activeInvoice.doctorName || appointment.doctorName || "Dr. Prashant K Vaidya",
-        branch: activeInvoice.branch || appointment.branch || "KPHB Branch",
+        doctorName: activeInvoice.doctorName || appointment.doctorName || "Doctor",
+        branch: activeInvoice.branch || appointment.branch || "",
         appointmentDate: activeInvoice.appointmentDate || appointment.appointmentDate,
         timeSlot: activeInvoice.timeSlot || appointment.timeSlot,
         totalPaid: activeInvoice.totalPaid ?? activeInvoice.totalAmountDue ?? grandTotalDue,
@@ -1789,8 +1789,8 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
       invoiceId: activeInvoice.invoiceId || "INV-RECEIPT",
       patientName: activeInvoice.patientName || appointment.patientName || "Patient",
       phone: cleanPhone,
-      doctorName: activeInvoice.doctorName || appointment.doctorName || "Dr. Prashant K Vaidya",
-      branch: activeInvoice.branch || appointment.branch || "KPHB Branch",
+      doctorName: activeInvoice.doctorName || appointment.doctorName || "Doctor",
+      branch: activeInvoice.branch || appointment.branch || "",
       appointmentDate: activeInvoice.appointmentDate || appointment.appointmentDate,
       timeSlot: activeInvoice.timeSlot || appointment.timeSlot,
       totalPaid: activeInvoice.totalPaid ?? activeInvoice.totalAmountDue ?? grandTotalDue,
@@ -2775,7 +2775,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                   {currentStep === "collect_fee" ? "Appointment Payment" : "Payment Receipt & Tax Invoice"}
                 </h2>
                 <p className="text-[11px] text-slate-500 font-medium">
-                  {currentStep === "collect_fee" ? "Review and complete payment • " : ""}{appointment.patientName} • {appointment.doctorName || "Dr. Prashant K Vaidya"} • {appointment.appointmentDate || ""}
+                  {currentStep === "collect_fee" ? "Review and complete payment • " : ""}{appointment.patientName} • {appointment.doctorName || "Doctor"} • {appointment.appointmentDate || ""}
                 </p>
               </div>
             </div>
@@ -4517,7 +4517,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                         ))}
                       </div>
                       <div className="text-[11px] text-slate-500 pt-1 flex items-center justify-between border-t border-slate-200">
-                        <span>Clinic Branch: <strong className="text-slate-800">{activeInvoice.branch || "KPHB Branch"}</strong></span>
+                        <span>Clinic Branch: <strong className="text-slate-800">{activeInvoice.branch || ""}</strong></span>
                         <span>Date: <strong className="text-slate-800">{activeInvoice.appointmentDate || new Date().toISOString().slice(0, 10)}</strong></span>
                       </div>
                     </div>
@@ -4540,7 +4540,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                         <div className="pb-1.5 border-b border-slate-100">
                           <div className="text-[10px] font-extrabold uppercase text-slate-400">CONSULTANT DOCTOR</div>
                           <div className="font-extrabold text-slate-900">
-                            {activeInvoice.doctorName || "Dr. Prashant K Vaidya"}
+                            {activeInvoice.doctorName || "Doctor"}
                           </div>
                         </div>
 
@@ -4565,7 +4565,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                         <div className="pb-1.5 border-b border-slate-100">
                           <div className="text-[10px] font-extrabold uppercase text-slate-400">CLINIC BRANCH</div>
                           <div className="font-extrabold text-slate-900">
-                            {activeInvoice.branch || "KPHB Branch"}
+                            {activeInvoice.branch || ""}
                           </div>
                         </div>
 
@@ -4955,7 +4955,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                 <div className="rounded-lg bg-[#84cc16] px-4 py-2 text-white flex flex-wrap items-center justify-between text-[11px] font-extrabold tracking-tight">
                   <div className="flex items-center gap-1.5">
                     <Phone size={12} className="fill-white" />
-                    <span>{getBranchPhone(activeInvoice.branch || appointment?.branch || "KPHB Branch")}</span>
+                    <span>{getBranchPhone(activeInvoice.branch || appointment?.branch || "")}</span>
                   </div>
 
                   <div className="flex items-center gap-1.5">
@@ -4970,7 +4970,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
 
                   <div className="flex items-center gap-1.5 uppercase">
                     <MapPin size={12} />
-                    <span>{(activeInvoice.branch || appointment?.branch || "KPHB Branch").toUpperCase()}</span>
+                    <span>{(activeInvoice.branch || appointment?.branch || "").toUpperCase()}</span>
                   </div>
                 </div>
 

@@ -97,7 +97,7 @@ export function MobileWebsiteEnquiriesView({ role }: { role: "RECEPTION" | "ADMI
         getActiveStaff(),
       ]);
       if (role === "RECEPTION") {
-        const b = activeBranch?.name || activeStaff?.branchName || "KPHB Branch";
+        const b = activeBranch?.name || activeStaff?.branchName || "";
         setReceptionBranch(b);
         setBranchFilter(b);
       }
@@ -201,7 +201,7 @@ export function MobileWebsiteEnquiriesView({ role }: { role: "RECEPTION" | "ADMI
     setBookingEnquiry(enq);
     setFormName(enq.patientName || "");
     setFormPhone(enq.phone || "");
-    const b = enq.branch || receptionBranch || "KPHB Branch";
+    const b = enq.branch || receptionBranch || "";
     setFormBranch(b);
     const m = enq.consultationMode || "In-Clinic";
     setFormMode(m);

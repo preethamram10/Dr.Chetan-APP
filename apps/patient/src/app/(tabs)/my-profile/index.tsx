@@ -413,9 +413,8 @@ export default function MyProfileScreen() {
               <>
                 <Text style={styles.modalTitle}>About Dr.Chetan's Homeo</Text>
                 <Text style={styles.modalBody}>
-                  Dr.Chetan's Homeo provides classical, individualized homeopathic care across
-                  KPHB, Chandanagar, Dilshuknagar, and Nallagandla branches with holistic follow-up
-                  and nutrition guidance.
+                  Dr.Chetan's Homeo provides classical, individualized homeopathic care with
+                  holistic follow-up and nutrition guidance.
                 </Text>
               </>
             )}

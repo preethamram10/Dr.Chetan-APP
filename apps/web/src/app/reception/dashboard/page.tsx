@@ -137,7 +137,7 @@ export default function ReceptionDashboardPage() {
   };
 
   const [isMounted, setIsMounted] = useState(false);
-  const [branchName, setBranchName] = useState("Kphb Branch");
+  const [branchName, setBranchName] = useState("");
   const [currentDate, setCurrentDate] = useState("");
 
   const toISODate = (ddmmyyyy: string) => {
@@ -668,7 +668,7 @@ export default function ReceptionDashboardPage() {
     setTomorrowStr(tomorrow);
     setSelectedDate(today);
 
-    const saved = localStorage.getItem("branch_name") || "Kphb Branch";
+    const saved = localStorage.getItem("branch_name") || "";
     setBranchName(saved);
     fetch("/api/branches")
       .then((res) => res.json())
@@ -716,7 +716,7 @@ export default function ReceptionDashboardPage() {
   const fetchAppointments = async (branch: string, dt: string, isSilent: boolean = false) => {
     const safeBranch = branch && branch.toLowerCase() !== "clinic" && branch !== "Dr.Chetan's Homeo"
       ? branch
-      : "Kphb Branch";
+      : "";
     const safeDt = dt || getTodayStr();
     const cleanBranch = safeBranch.replace(/Spiritual Homeopathy/gi, "").trim() || "Kphb Branch";
     if (!isSilent) {
@@ -744,12 +744,12 @@ export default function ReceptionDashboardPage() {
   // Fetch branch target & live revenue
   const fetchBranchTarget = async (bName: string) => {
     try {
-      const cleanBranch = (bName || "KPHB")
+      const cleanBranch = (bName || "")
         .toLowerCase()
         .replace(/spiritual|homeopathy|clinic|branch/gi, "")
         .replace(/[^a-z0-9]/g, "")
         .trim();
-      const res = await fetch(`/api/admin/targets?branch=${encodeURIComponent(bName || "KPHB Branch")}`);
+      const res = await fetch(`/api/admin/targets?branch=${encodeURIComponent(bName || "")}`);
       if (!res.ok) return;
       const data = await res.json();
       if (data && data.success && Array.isArray(data.branches)) {
@@ -773,7 +773,7 @@ export default function ReceptionDashboardPage() {
   useEffect(() => {
     const activeBranchToUse = branchName && branchName.toLowerCase() !== "clinic" && branchName !== "Dr.Chetan's Homeo"
       ? branchName
-      : "Kphb Branch";
+      : "";
     const dateToUse = selectedDate || getTodayStr();
 
     // Initial fetch for the selected date & branch target
@@ -997,7 +997,7 @@ export default function ReceptionDashboardPage() {
                 </span>
               </div>
               <p suppressHydrationWarning className="text-[10.5px] text-slate-400 mt-0.5">
-                {isMounted ? branchName : "Kphb Branch"} • {currentDate}
+                {isMounted ? branchName : ""} • {currentDate}
               </p>
             </div>
 

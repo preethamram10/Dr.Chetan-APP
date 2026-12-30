@@ -25,7 +25,7 @@ export default function MobileDeleteProfilesScreen() {
       setFound({
         name: "K. Ramesh Kumar",
         phone: "+91 " + phone.replace(/\D/g, ""),
-        branch: "KPHB Branch",
+        branch: "",
         visits: "6 clinic visits on record",
       });
     } else {
