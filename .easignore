@@ -1,0 +1,7 @@
+.gradle/
+**/.gradle/
+**/build/
+**/.cxx/
+**/intermediates/
+*.lock
+

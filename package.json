@@ -1,0 +1,24 @@
+{
+  "name": "spiritualhomeo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=apps/web",
+    "build:web": "npm run build --workspace=apps/web",
+    "dev:web": "npm run dev --workspace=apps/web",
+    "dev:staff": "npm run start --workspace=apps/staff",
+    "dev:patient": "npm run start --workspace=apps/patient",
+    "db:generate": "npm run db:generate --workspace=@spiritualhomeo/database",
+    "db:push": "npm run db:push --workspace=@spiritualhomeo/database",
+    "db:studio": "npm run db:studio --workspace=@spiritualhomeo/database",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down",
+    "fix:ids": "node scripts/fix-patient-ids.js",
+    "test": "node --test apps/web/tests/*.test.mjs"
+  }
+}
+
