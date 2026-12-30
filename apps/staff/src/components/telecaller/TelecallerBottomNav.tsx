@@ -34,7 +34,7 @@ export const TelecallerBottomNav: React.FC<TelecallerBottomNavProps> = ({
         <Ionicons
           name={activeTab === "dashboard" ? "grid" : "grid-outline"}
           size={21}
-          color={activeTab === "dashboard" ? "#0284c7" : "#64748b"}
+          color={activeTab === "dashboard" ? "#d50f0e" : "#64748b"}
         />
         <Text
           style={[
@@ -55,7 +55,7 @@ export const TelecallerBottomNav: React.FC<TelecallerBottomNavProps> = ({
         <Ionicons
           name={activeTab === "followups" ? "call" : "call-outline"}
           size={22}
-          color={activeTab === "followups" ? "#0284c7" : "#64748b"}
+          color={activeTab === "followups" ? "#d50f0e" : "#64748b"}
         />
         <Text
           style={[
@@ -76,7 +76,7 @@ export const TelecallerBottomNav: React.FC<TelecallerBottomNavProps> = ({
         <Ionicons
           name={activeTab === "log_call" ? "create" : "create-outline"}
           size={22}
-          color={activeTab === "log_call" ? "#0284c7" : "#64748b"}
+          color={activeTab === "log_call" ? "#d50f0e" : "#64748b"}
         />
         <Text
           style={[
@@ -97,7 +97,7 @@ export const TelecallerBottomNav: React.FC<TelecallerBottomNavProps> = ({
         <Ionicons
           name={activeTab === "logged_calls" ? "list" : "list-outline"}
           size={22}
-          color={activeTab === "logged_calls" ? "#0284c7" : "#64748b"}
+          color={activeTab === "logged_calls" ? "#d50f0e" : "#64748b"}
         />
         <Text
           style={[
@@ -118,7 +118,7 @@ export const TelecallerBottomNav: React.FC<TelecallerBottomNavProps> = ({
         <Ionicons
           name={activeTab === "book_appointment" ? "calendar" : "calendar-outline"}
           size={22}
-          color={activeTab === "book_appointment" ? "#0284c7" : "#64748b"}
+          color={activeTab === "book_appointment" ? "#d50f0e" : "#64748b"}
         />
         <Text
           style={[
@@ -158,7 +158,7 @@ const styles = StyleSheet.create({
     letterSpacing: 0.2,
   },
   tabLabelActive: {
-    color: "#0284c7",
+    color: "#d50f0e",
     fontWeight: "700",
   },
   tabLabelInactive: {

@@ -506,7 +506,7 @@ function MedicalRequestsContent() {
                       ? "Send Medical Request PDF to Patient App"
                       : "Only enabled for requests submitted from the Patient App"
                   }
-                  className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-xl text-xs font-black text-white bg-sky-600 hover:bg-sky-700 disabled:opacity-40 disabled:cursor-not-allowed shadow-sm transition-all cursor-pointer active:scale-95"
+                  className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-xl text-xs font-black text-white bg-[#d50f0e] hover:bg-[#b00c0b] disabled:opacity-40 disabled:cursor-not-allowed shadow-sm transition-all cursor-pointer active:scale-95"
                 >
                   <span>{sendingToApp ? "Sending..." : "Send to Patient App"}</span>
                 </button>
@@ -609,7 +609,7 @@ function MedicalRequestsContent() {
                               <span className="font-mono font-bold text-slate-900 block">
                                 {r.requestId || "MED-REQ"}
                                 {r.source === "PATIENT_APP" && (
-                                  <span className="ml-1.5 px-1.5 py-0.5 rounded bg-sky-100 text-sky-800 text-[9px] font-black uppercase">
+                                  <span className="ml-1.5 px-1.5 py-0.5 rounded bg-red-100 text-sky-800 text-[9px] font-black uppercase">
                                     Patient App
                                   </span>
                                 )}
@@ -646,7 +646,7 @@ function MedicalRequestsContent() {
                                   </div>
                                 ))}
                                 {r.notes && (
-                                  <div className="text-[10.5px] text-sky-800 bg-sky-50 border border-sky-200/60 rounded px-1.5 py-0.5 mt-1 truncate">
+                                  <div className="text-[10.5px] text-sky-800 bg-red-50 border border-red-200/60 rounded px-1.5 py-0.5 mt-1 truncate">
                                     <span className="font-bold">Note:</span> {r.notes}
                                   </div>
                                 )}
@@ -685,7 +685,7 @@ function MedicalRequestsContent() {
                                       notes: r.notes,
                                     })
                                   }
-                                  className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-bold text-sky-700 bg-sky-50 hover:bg-sky-100 border border-sky-200 transition cursor-pointer"
+                                  className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-bold text-[#b00c0b] bg-red-50 hover:bg-red-100 border border-red-200 transition cursor-pointer"
                                   title="Print Medicine Certificate PDF"
                                 >
                                   <Printer className="w-3.5 h-3.5" />
@@ -706,7 +706,7 @@ function MedicalRequestsContent() {
                                       <button
                                         type="button"
                                         onClick={() => handleAcceptAppRequest(r)}
-                                        className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-bold text-white bg-sky-600 hover:bg-sky-700 shadow-xs transition cursor-pointer"
+                                        className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-bold text-white bg-[#d50f0e] hover:bg-[#b00c0b] shadow-xs transition cursor-pointer"
                                       >
                                         <Check className="w-3.5 h-3.5" />
                                         <span>Accept</span>
@@ -759,8 +759,8 @@ function MedicalRequestsContent() {
                 </p>
               </div>
               <div className="flex items-center gap-2">
-                <span className="px-3 py-1 rounded-full text-[11px] font-extrabold bg-sky-50 text-sky-800 border border-sky-200 flex items-center gap-1.5">
-                  <Building2 className="w-3.5 h-3.5 text-sky-600" />
+                <span className="px-3 py-1 rounded-full text-[11px] font-extrabold bg-red-50 text-sky-800 border border-red-200 flex items-center gap-1.5">
+                  <Building2 className="w-3.5 h-3.5 text-[#d50f0e]" />
                   {branchName}
                 </span>
               </div>
@@ -769,7 +769,7 @@ function MedicalRequestsContent() {
             {/* FORM CARD 1: PATIENT & CLINIC DETAILS */}
             <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs mb-6">
               <div className="flex items-center gap-2 mb-4 border-b border-slate-100 pb-3">
-                <div className="flex h-6 w-6 items-center justify-center rounded-md bg-sky-600 text-white font-extrabold text-xs">
+                <div className="flex h-6 w-6 items-center justify-center rounded-md bg-[#d50f0e] text-white font-extrabold text-xs">
                   1
                 </div>
                 <h2 className="text-sm font-extrabold text-slate-800 uppercase tracking-wide">
@@ -787,7 +787,7 @@ function MedicalRequestsContent() {
                     <select
                       value={gender}
                       onChange={(e) => setGender(e.target.value)}
-                      className="w-24 rounded-xl border border-slate-300 bg-slate-50 px-2.5 py-2 text-xs font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
+                      className="w-24 rounded-xl border border-slate-300 bg-slate-50 px-2.5 py-2 text-xs font-bold text-slate-800 focus:border-[#d50f0e] focus:outline-none"
                     >
                       <option value="Mr.">Mr.</option>
                       <option value="Mrs.">Mrs.</option>
@@ -800,7 +800,7 @@ function MedicalRequestsContent() {
                       placeholder="Enter patient full name"
                       value={patientName}
                       onChange={(e) => setPatientName(e.target.value)}
-                      className="flex-1 rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-900 focus:border-sky-500 focus:ring-1 focus:ring-sky-500 focus:outline-none"
+                      className="flex-1 rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-900 focus:border-[#d50f0e] focus:ring-1 focus:ring-[#d50f0e] focus:outline-none"
                     />
                   </div>
                 </div>
@@ -816,7 +816,7 @@ function MedicalRequestsContent() {
                     maxLength={10}
                     value={phone}
                     onChange={(e) => setPhone(e.target.value.replace(/\D/g, ""))}
-                    className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-900 focus:border-sky-500 focus:ring-1 focus:ring-sky-500 focus:outline-none"
+                    className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-900 focus:border-[#d50f0e] focus:ring-1 focus:ring-[#d50f0e] focus:outline-none"
                   />
                 </div>
 
@@ -830,7 +830,7 @@ function MedicalRequestsContent() {
                     placeholder="e.g. 32"
                     value={age}
                     onChange={(e) => setAge(e.target.value)}
-                    className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-900 focus:border-sky-500 focus:ring-1 focus:ring-sky-500 focus:outline-none"
+                    className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-900 focus:border-[#d50f0e] focus:ring-1 focus:ring-[#d50f0e] focus:outline-none"
                   />
                 </div>
               </div>
@@ -870,7 +870,7 @@ function MedicalRequestsContent() {
                       type="button"
                       onClick={() => setRequestBillType(opt.key)}
                       className={`py-2 px-3 rounded-xl text-xs font-extrabold border-2 transition cursor-pointer ${requestBillType === opt.key
-                        ? "bg-sky-50 border-[#0284c7] text-[#0284c7]"
+                        ? "bg-red-50 border-[#d50f0e] text-[#d50f0e]"
                         : "bg-white border-slate-200 text-slate-700 hover:bg-slate-50"
                         }`}
                     >
@@ -889,7 +889,7 @@ function MedicalRequestsContent() {
                     <select
                       value={duration}
                       onChange={(e) => setDuration(e.target.value)}
-                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs font-bold text-slate-800 focus:border-[#d50f0e] focus:outline-none"
                     >
                       <option value="">Select Duration...</option>
                       {DURATION_OPTIONS.map((d) => (
@@ -914,7 +914,7 @@ function MedicalRequestsContent() {
                     placeholder="e.g. 500"
                     value={totalAmount || ""}
                     onChange={(e) => handleTotalAmountChange(Math.max(0, Number(e.target.value)))}
-                    className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-black text-emerald-700 focus:border-sky-500 focus:ring-1 focus:ring-sky-500 focus:outline-none"
+                    className="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-black text-emerald-700 focus:border-[#d50f0e] focus:ring-1 focus:ring-[#d50f0e] focus:outline-none"
                   />
                 </div>
               </div>
@@ -936,7 +936,7 @@ function MedicalRequestsContent() {
                   <button
                     type="button"
                     onClick={handleAddMedicineRow}
-                    className="flex items-center gap-1.5 rounded-lg border border-sky-300 bg-sky-50 px-3 py-1.5 text-xs font-extrabold text-sky-700 hover:bg-sky-100 transition cursor-pointer"
+                    className="flex items-center gap-1.5 rounded-lg border border-red-300 bg-red-50 px-3 py-1.5 text-xs font-extrabold text-[#b00c0b] hover:bg-red-100 transition cursor-pointer"
                   >
                     <Plus size={14} /> Add Medicine
                   </button>
@@ -988,7 +988,7 @@ function MedicalRequestsContent() {
                               placeholder="e.g. Arsenicum Album 200CH"
                               value={m.name}
                               onChange={(e) => handleUpdateMedicine(m.id, "name", e.target.value)}
-                              className="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
+                              className="w-full rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs font-bold text-slate-800 focus:border-[#d50f0e] focus:outline-none"
                             />
                           </td>
 
@@ -997,7 +997,7 @@ function MedicalRequestsContent() {
                             <select
                               value={m.type}
                               onChange={(e) => handleUpdateMedicine(m.id, "type", e.target.value)}
-                              className="w-full rounded-lg border border-slate-300 bg-white px-2 py-1.5 text-xs font-semibold text-slate-700 focus:border-sky-500 focus:outline-none"
+                              className="w-full rounded-lg border border-slate-300 bg-white px-2 py-1.5 text-xs font-semibold text-slate-700 focus:border-[#d50f0e] focus:outline-none"
                             >
                               {MEDICINE_TYPE_OPTIONS.map((opt) => (
                                 <option key={opt.value} value={opt.value}>
@@ -1012,7 +1012,7 @@ function MedicalRequestsContent() {
                             <select
                               value={m.timing}
                               onChange={(e) => handleUpdateMedicine(m.id, "timing", e.target.value)}
-                              className="w-full rounded-lg border border-slate-300 bg-white px-2 py-1.5 text-xs font-semibold text-slate-700 focus:border-sky-500 focus:outline-none"
+                              className="w-full rounded-lg border border-slate-300 bg-white px-2 py-1.5 text-xs font-semibold text-slate-700 focus:border-[#d50f0e] focus:outline-none"
                             >
                               {DOSAGE_TIMING_OPTIONS.map((opt) => (
                                 <option key={opt.value} value={opt.value}>
@@ -1031,7 +1031,7 @@ function MedicalRequestsContent() {
                               onChange={(e) =>
                                 handleUpdateMedicine(m.id, "amount", Number(e.target.value))
                               }
-                              className="w-20 rounded-lg border border-slate-300 px-2 py-1.5 text-right text-xs font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
+                              className="w-20 rounded-lg border border-slate-300 px-2 py-1.5 text-right text-xs font-bold text-slate-800 focus:border-[#d50f0e] focus:outline-none"
                             />
                           </td>
 
@@ -1057,7 +1057,7 @@ function MedicalRequestsContent() {
             {/* FORM CARD 3: CLINICAL NOTES / SPECIAL INSTRUCTIONS */}
             <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs mb-6">
               <div className="flex items-center gap-2 mb-3 border-b border-slate-100 pb-3">
-                <div className="flex h-6 w-6 items-center justify-center rounded-md bg-sky-600 text-white font-extrabold text-xs">
+                <div className="flex h-6 w-6 items-center justify-center rounded-md bg-[#d50f0e] text-white font-extrabold text-xs">
                   3
                 </div>
                 <h2 className="text-sm font-extrabold text-slate-800 uppercase tracking-wide">
@@ -1072,7 +1072,7 @@ function MedicalRequestsContent() {
                 placeholder="e.g. Avoid coffee and raw onion for 30 minutes before and after taking medicine. Review after 1 month..."
                 value={notes}
                 onChange={(e) => setNotes(e.target.value)}
-                className="w-full rounded-xl border border-slate-300 p-3 text-xs font-medium text-slate-900 focus:border-sky-500 focus:ring-1 focus:ring-sky-500 focus:outline-none resize-y"
+                className="w-full rounded-xl border border-slate-300 p-3 text-xs font-medium text-slate-900 focus:border-[#d50f0e] focus:ring-1 focus:ring-[#d50f0e] focus:outline-none resize-y"
               />
             </div>
 
@@ -1225,7 +1225,7 @@ function MedicalRequestsContent() {
                                 <td className="py-1.5 px-1 text-center text-slate-400 font-bold">{idx + 1}</td>
                                 <td className="py-1.5 px-2 font-bold text-slate-800">{m.name}</td>
                                 <td className="py-1.5 px-2 text-center">
-                                  <span className="bg-sky-50 text-sky-700 px-1.5 py-0.5 rounded text-[9.5px] font-semibold border border-sky-200">
+                                  <span className="bg-red-50 text-[#b00c0b] px-1.5 py-0.5 rounded text-[9.5px] font-semibold border border-red-200">
                                     {m.type || "Pills"}
                                   </span>
                                 </td>
@@ -1343,7 +1343,7 @@ function MedicalRequestsContent() {
         {printCertificateData && (
           <div className="hidden print:block font-serif text-slate-900 p-8 min-h-screen bg-white">
             {/* Banner */}
-            <div className="flex justify-between items-center border-b-2 border-sky-600 pb-4 mb-6">
+            <div className="flex justify-between items-center border-b-2 border-[#d50f0e] pb-4 mb-6">
               <div>
                 <h1 className="text-2xl font-black tracking-tight text-slate-900 font-sans">
                   DR.CHETAN'S HOMEO

@@ -76,11 +76,11 @@ export const SOURCE_COLORS: Record<string, string> = {
   "Old Patient": "#10b981",
   Referral: "#8b5cf6",
   Google: "#f59e0b",
-  Website: "#0ea5e9",
+  Website: "#d50f0e",
   Youtube: "#ef4444",
-  "Walk-in": "#0284c7",
+  "Walk-in": "#d50f0e",
   Practo: "#06b6d4",
-  Facebook: "#3b82f6",
+  Facebook: "#d50f0e",
   Instagram: "#ec4899",
   Other: "#64748b",
 };
@@ -765,7 +765,7 @@ export const ReportsAnalyticsDashboard: React.FC<ReportsDashboardProps> = ({
       {/* Header Banner (Compact) */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 bg-white px-4 py-3 rounded-xl border border-slate-200 shadow-2xs">
         <div className="flex items-center gap-2.5">
-          <div className="w-8 h-8 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center shrink-0">
+          <div className="w-8 h-8 rounded-lg bg-red-100 text-[#b00c0b] flex items-center justify-center shrink-0">
             <BarChart3 className="w-4 h-4" />
           </div>
           <div>
@@ -773,7 +773,7 @@ export const ReportsAnalyticsDashboard: React.FC<ReportsDashboardProps> = ({
               <h1 className="text-sm font-bold text-slate-800 tracking-tight">
                 Reports &amp; Visual Analytics Dashboard
               </h1>
-              <span className="text-[10px] font-bold px-2 py-0.2 rounded-full bg-sky-50 text-sky-700 border border-sky-200">
+              <span className="text-[10px] font-bold px-2 py-0.2 rounded-full bg-red-50 text-[#b00c0b] border border-red-200">
                 MoM &amp; Trends
               </span>
             </div>
@@ -827,18 +827,18 @@ export const ReportsAnalyticsDashboard: React.FC<ReportsDashboardProps> = ({
           <div>
             <div className="flex items-center justify-between text-[10.5px] font-bold text-slate-500 uppercase tracking-wider">
               <span>Top Branch</span>
-              <div className="p-1 bg-sky-50 text-sky-600 rounded-md">
+              <div className="p-1 bg-red-50 text-[#d50f0e] rounded-md">
                 <Building2 className="w-3.5 h-3.5" />
               </div>
             </div>
             <div className="text-sm font-bold text-slate-900 mt-1 truncate">{topBranch.name}</div>
-            <div className="text-[10.5px] font-semibold text-sky-700 mt-0.5 truncate">
+            <div className="text-[10.5px] font-semibold text-[#b00c0b] mt-0.5 truncate">
               ₹{topBranch.amount.toLocaleString("en-IN")} ({topBranch.percentage.toFixed(1)}% of total)
             </div>
           </div>
           <div className="w-full bg-slate-100 rounded-full h-1 mt-2 overflow-hidden">
             <div
-              className="bg-sky-600 h-full rounded-full transition-all duration-500"
+              className="bg-[#d50f0e] h-full rounded-full transition-all duration-500"
               style={{ width: `${Math.min(100, topBranch.percentage)}%` }}
             />
           </div>
@@ -893,7 +893,7 @@ export const ReportsAnalyticsDashboard: React.FC<ReportsDashboardProps> = ({
                 <h3 className="font-bold text-slate-900 text-sm">
                   6-Month Revenue Spike &amp; Trajectory
                 </h3>
-                <span className="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-sky-50 text-sky-700 border border-sky-200">
+                <span className="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-red-50 text-[#b00c0b] border border-red-200">
                   {last6Months[0]?.short} - {last6Months[last6Months.length - 1]?.short}
                 </span>
               </div>
@@ -932,7 +932,7 @@ export const ReportsAnalyticsDashboard: React.FC<ReportsDashboardProps> = ({
                 className="p-1.5 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-lg text-slate-600 transition"
                 title="Refresh live graph"
               >
-                <RefreshCw className={`w-3.5 h-3.5 text-sky-600 ${loading ? "animate-spin" : ""}`} />
+                <RefreshCw className={`w-3.5 h-3.5 text-[#d50f0e] ${loading ? "animate-spin" : ""}`} />
               </button>
             </div>
           </div>
@@ -945,15 +945,15 @@ export const ReportsAnalyticsDashboard: React.FC<ReportsDashboardProps> = ({
             >
               <defs>
                 <linearGradient id="spikeGrad" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stopColor="#0284c7" stopOpacity="0.32" />
-                  <stop offset="70%" stopColor="#0284c7" stopOpacity="0.08" />
-                  <stop offset="100%" stopColor="#0284c7" stopOpacity="0.0" />
+                  <stop offset="0%" stopColor="#d50f0e" stopOpacity="0.32" />
+                  <stop offset="70%" stopColor="#d50f0e" stopOpacity="0.08" />
+                  <stop offset="100%" stopColor="#d50f0e" stopOpacity="0.0" />
                 </linearGradient>
 
                 <linearGradient id="strokeGrad" x1="0" y1="0" x2="1" y2="0">
-                  <stop offset="0%" stopColor="#38bdf8" />
-                  <stop offset="50%" stopColor="#0284c7" />
-                  <stop offset="100%" stopColor="#0369a1" />
+                  <stop offset="0%" stopColor="#eab308" />
+                  <stop offset="50%" stopColor="#d50f0e" />
+                  <stop offset="100%" stopColor="#b00c0b" />
                 </linearGradient>
 
                 <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
@@ -1026,7 +1026,7 @@ export const ReportsAnalyticsDashboard: React.FC<ReportsDashboardProps> = ({
                         y1={pt.y}
                         x2={pt.x}
                         y2={spikeGraph.h - spikeGraph.padB}
-                        stroke={pt.isPeak ? "#0284c7" : "#94a3b8"}
+                        stroke={pt.isPeak ? "#d50f0e" : "#94a3b8"}
                         strokeDasharray="3 3"
                         strokeWidth="1.5"
                         opacity={isHovered ? 1 : 0.6}
@@ -1041,7 +1041,7 @@ export const ReportsAnalyticsDashboard: React.FC<ReportsDashboardProps> = ({
                       cx={pt.x}
                       cy={pt.y}
                       r={isHovered ? 12 : pt.isPeak ? 8 : 6}
-                      fill="#0284c7"
+                      fill="#d50f0e"
                       fillOpacity={isHovered ? 0.35 : pt.isPeak ? 0.2 : 0.1}
                       className="transition-all duration-200"
                     />
@@ -1052,7 +1052,7 @@ export const ReportsAnalyticsDashboard: React.FC<ReportsDashboardProps> = ({
                       cy={pt.y}
                       r={isHovered ? 6 : pt.isPeak ? 5 : 4}
                       fill="#ffffff"
-                      stroke="#0284c7"
+                      stroke="#d50f0e"
                       strokeWidth={isHovered ? 3.5 : 2.5}
                       className="transition-all duration-200"
                     />
@@ -1061,7 +1061,7 @@ export const ReportsAnalyticsDashboard: React.FC<ReportsDashboardProps> = ({
                     <text
                       x={pt.x}
                       y={pt.y - 12}
-                      fill={pt.isPeak ? "#0369a1" : isHovered ? "#0f172a" : "#64748b"}
+                      fill={pt.isPeak ? "#b00c0b" : isHovered ? "#0f172a" : "#64748b"}
                       fontSize={pt.isPeak || isHovered ? "11" : "10"}
                       fontWeight={pt.isPeak || isHovered ? "800" : "600"}
                       textAnchor="middle"
@@ -1082,7 +1082,7 @@ export const ReportsAnalyticsDashboard: React.FC<ReportsDashboardProps> = ({
                           width="44"
                           height="15"
                           rx="7.5"
-                          fill="#0284c7"
+                          fill="#d50f0e"
                           className="shadow-sm"
                         />
                         <text
@@ -1102,7 +1102,7 @@ export const ReportsAnalyticsDashboard: React.FC<ReportsDashboardProps> = ({
                     <text
                       x={pt.x}
                       y={spikeGraph.h - 15}
-                      fill={isHovered ? "#0284c7" : "#475569"}
+                      fill={isHovered ? "#d50f0e" : "#475569"}
                       fontSize="11"
                       fontWeight={isHovered ? "800" : "700"}
                       textAnchor="middle"
@@ -1210,7 +1210,7 @@ export const ReportsAnalyticsDashboard: React.FC<ReportsDashboardProps> = ({
               Quarterly trajectory across each of the 4 clinical branches
             </p>
           </div>
-          <span className="self-start sm:self-auto px-3 py-1 rounded-md bg-[#e0f2fe] text-[#0284c7] text-xs font-bold">
+          <span className="self-start sm:self-auto px-3 py-1 rounded-md bg-[#fef2f2] text-[#d50f0e] text-xs font-bold">
             Multi-Bar Benchmark
           </span>
         </div>
@@ -1381,7 +1381,7 @@ export const ReportsAnalyticsDashboard: React.FC<ReportsDashboardProps> = ({
                   <th className="py-3 px-4">Doctor Name</th>
                   <th className="py-3 px-4 text-center">
                     <span className="inline-flex items-center gap-1">
-                      <span className="w-2 h-2 rounded-full bg-sky-600" />
+                      <span className="w-2 h-2 rounded-full bg-[#d50f0e]" />
                       KPHB
                     </span>
                   </th>
@@ -1430,7 +1430,7 @@ export const ReportsAnalyticsDashboard: React.FC<ReportsDashboardProps> = ({
                       <tr key={doc.doctorName} className="hover:bg-slate-50/80 transition">
                         <td className="py-3 px-4">
                           <div className="flex items-center gap-2.5">
-                            <div className="w-7 h-7 rounded-full bg-sky-50 text-sky-700 border border-sky-200 flex items-center justify-center font-black text-xs shrink-0">
+                            <div className="w-7 h-7 rounded-full bg-red-50 text-[#b00c0b] border border-red-200 flex items-center justify-center font-black text-xs shrink-0">
                               {doc.doctorName.replace("Dr.", "").trim().charAt(0) || "D"}
                             </div>
                             <div>
@@ -1745,7 +1745,7 @@ export const ReportsAnalyticsDashboard: React.FC<ReportsDashboardProps> = ({
                   </div>
 
                   <div className="mt-3 pt-2 border-t border-slate-200/70 flex items-center justify-between">
-                    <span className="text-[11.5px] font-extrabold text-sky-700">
+                    <span className="text-[11.5px] font-extrabold text-[#b00c0b]">
                       {item.totalPatients} pts
                     </span>
                     <span className="text-[10px] text-slate-400 font-semibold">
@@ -1768,7 +1768,7 @@ export const ReportsAnalyticsDashboard: React.FC<ReportsDashboardProps> = ({
                 <h3 className="font-extrabold text-slate-800 text-sm">
                   All Branches &amp; Sources Matrix ({periodLabel})
                 </h3>
-                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md bg-sky-50 text-sky-700 text-[11px] font-bold border border-sky-200">
+                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md bg-red-50 text-[#b00c0b] text-[11px] font-bold border border-red-200">
                   👥 Number of Patients Matrix
                 </span>
               </div>

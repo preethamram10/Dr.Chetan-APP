@@ -232,7 +232,7 @@ export default function DietPlanTemplatesEditor() {
               type="button"
               onClick={handleSaveCombination}
               disabled={saving || loading || !comboKey}
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-extrabold shadow-xs cursor-pointer disabled:opacity-50"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-extrabold shadow-xs cursor-pointer disabled:opacity-50"
             >
               <Save className="w-3.5 h-3.5" />
               <span>{saving ? "Saving..." : "Save Plan for Selected Combination"}</span>
@@ -307,7 +307,7 @@ export default function DietPlanTemplatesEditor() {
                   onClick={() => setActiveCategory(cat.id)}
                   className={`px-3 py-1.5 rounded-lg text-[11px] font-bold cursor-pointer ${
                     activeCategory === cat.id
-                      ? "bg-[#0284c7] text-white"
+                      ? "bg-[#d50f0e] text-white"
                       : "bg-slate-100 text-slate-600 hover:bg-slate-200"
                   }`}
                 >
@@ -336,12 +336,12 @@ export default function DietPlanTemplatesEditor() {
                   onClick={() => toggleCondition(cond.id)}
                   className={`flex items-start gap-2.5 p-3 rounded-xl border text-left transition cursor-pointer ${
                     checked
-                      ? "bg-sky-50 border-[#0284c7] shadow-xs"
+                      ? "bg-red-50 border-[#d50f0e] shadow-xs"
                       : "bg-white border-slate-200 hover:bg-slate-50"
                   }`}
                 >
                   {checked ? (
-                    <CheckSquare className="w-4 h-4 text-[#0284c7] shrink-0 mt-0.5" />
+                    <CheckSquare className="w-4 h-4 text-[#d50f0e] shrink-0 mt-0.5" />
                   ) : (
                     <Square className="w-4 h-4 text-slate-300 shrink-0 mt-0.5" />
                   )}
@@ -470,7 +470,7 @@ export default function DietPlanTemplatesEditor() {
                               rows={2}
                               value={row[mealKey]}
                               onChange={(e) => handleCellChange(row.day, mealKey, e.target.value)}
-                              className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500 resize-y"
+                              className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e] resize-y"
                             />
                           </td>
                         ))}
@@ -485,7 +485,7 @@ export default function DietPlanTemplatesEditor() {
               rows={22}
               value={planText}
               onChange={(e) => setPlanText(e.target.value)}
-              className="w-full p-4 rounded-xl border border-slate-200 font-mono text-xs text-slate-800 leading-relaxed focus:outline-none focus:ring-2 focus:ring-sky-500"
+              className="w-full p-4 rounded-xl border border-slate-200 font-mono text-xs text-slate-800 leading-relaxed focus:outline-none focus:ring-2 focus:ring-[#d50f0e]"
             />
           )}
         </div>

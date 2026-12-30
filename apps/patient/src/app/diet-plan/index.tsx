@@ -231,7 +231,7 @@ export default function DietPlanScreen() {
                     {pt.name}
                   </Text>
                   {pt.regId ? (
-                    <Text style={[styles.profileChipId, active && { color: "#e0f2fe" }]}>
+                    <Text style={[styles.profileChipId, active && { color: "#fef2f2" }]}>
                       {pt.regId}
                     </Text>
                   ) : null}
@@ -440,7 +440,7 @@ export default function DietPlanScreen() {
                       )
                     }
                   >
-                    <Ionicons name="download-outline" size={16} color="#0369a1" />
+                    <Ionicons name="download-outline" size={16} color="#b00c0b" />
                     <Text style={styles.dlBtnText}>Download</Text>
                   </TouchableOpacity>
                 </View>
@@ -495,8 +495,8 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   profileChipActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   profileChipText: { fontSize: 12, fontWeight: "800", color: "#1e293b" },
   profileChipId: { fontSize: 10, fontWeight: "700", color: "#64748b", marginTop: 1 },
@@ -534,7 +534,7 @@ const styles = StyleSheet.create({
   cardHeader: { flexDirection: "row", alignItems: "center", gap: 10 },
   patName: { fontSize: 15.5, fontWeight: "800", color: "#0f172a" },
   meta: { fontSize: 12, color: "#475569", fontWeight: "600" },
-  regIdText: { fontSize: 11, fontWeight: "800", color: "#0369a1" },
+  regIdText: { fontSize: 11, fontWeight: "800", color: "#b00c0b" },
   problemPill: {
     flexDirection: "row",
     alignItems: "center",
@@ -564,7 +564,7 @@ const styles = StyleSheet.create({
   summaryHeading: {
     fontSize: 12.5,
     fontWeight: "800",
-    color: "#0369a1",
+    color: "#b00c0b",
     marginBottom: 4,
   },
   summarySubHeading: {
@@ -593,8 +593,8 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   filterPillActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   filterPillText: { fontSize: 11, fontWeight: "700", color: "#475569" },
   filterPillTextActive: { color: "#ffffff" },
@@ -644,7 +644,7 @@ const styles = StyleSheet.create({
   },
   colDay: { width: 68 },
   colMeal: { width: 155 },
-  dayBadgeText: { fontSize: 11.5, fontWeight: "800", color: "#0369a1" },
+  dayBadgeText: { fontSize: 11.5, fontWeight: "800", color: "#b00c0b" },
   planText: { fontSize: 12.5, color: "#1e293b", lineHeight: 19 },
   pdfRow: { flexDirection: "row", gap: 8 },
   pdfBtn: {
@@ -652,7 +652,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     gap: 6,
-    backgroundColor: "#0369a1",
+    backgroundColor: "#b00c0b",
     borderRadius: 10,
     paddingVertical: 10,
   },
@@ -662,12 +662,12 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     gap: 5,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     borderRadius: 10,
     paddingHorizontal: 12,
     paddingVertical: 10,
   },
-  dlBtnText: { color: "#0369a1", fontSize: 12, fontWeight: "800" },
+  dlBtnText: { color: "#b00c0b", fontSize: 12, fontWeight: "800" },
 });

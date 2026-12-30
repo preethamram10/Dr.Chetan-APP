@@ -171,7 +171,7 @@ export default function MobileTargetManagementScreen({
           onPress={() => fetchTargets(selectedMonth)}
           disabled={isLoading}
         >
-          <Ionicons name="refresh" size={19} color="#0284c7" />
+          <Ionicons name="refresh" size={19} color="#d50f0e" />
         </TouchableOpacity>
       </View>
 
@@ -308,7 +308,7 @@ export default function MobileTargetManagementScreen({
                       b.status === "Achieved"
                         ? { color: "#16a34a" }
                         : b.status === "On Track"
-                        ? { color: "#0284c7" }
+                        ? { color: "#d50f0e" }
                         : b.status === "In Progress"
                         ? { color: "#d97706" }
                         : b.status === "Not Set"
@@ -337,7 +337,7 @@ export default function MobileTargetManagementScreen({
                 </View>
                 <View style={styles.metricItem}>
                   <Text style={styles.metricLabel}>Progress</Text>
-                  <Text style={[styles.metricVal, { color: "#0284c7" }]}>
+                  <Text style={[styles.metricVal, { color: "#d50f0e" }]}>
                     {b.percentage}%
                   </Text>
                 </View>
@@ -354,7 +354,7 @@ export default function MobileTargetManagementScreen({
                         b.percentage >= 100
                           ? "#16a34a"
                           : b.percentage >= 75
-                          ? "#0284c7"
+                          ? "#d50f0e"
                           : b.percentage >= 40
                           ? "#f59e0b"
                           : "#ef4444",
@@ -498,11 +498,11 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "#e2e8f0",
   },
-  roleToggleText: { fontSize: 10, fontWeight: "800", color: "#0284c7" },
+  roleToggleText: { fontSize: 10, fontWeight: "800", color: "#d50f0e" },
   refreshBtn: {
     padding: 6,
     borderRadius: 8,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
   },
   monthBar: {
     backgroundColor: "#ffffff",
@@ -525,8 +525,8 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   monthChipActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   monthChipText: {
     fontSize: 11,
@@ -601,13 +601,13 @@ const styles = StyleSheet.create({
   },
   progressBarFill: {
     height: "100%",
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     borderRadius: 4,
   },
   progressPct: {
     fontSize: 12,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   subMetricsRow: {
     flexDirection: "row",
@@ -669,7 +669,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
   },
   badgeGreen: { backgroundColor: "#dcfce7", borderColor: "#bbf7d0" },
-  badgeSky: { backgroundColor: "#e0f2fe", borderColor: "#bae6fd" },
+  badgeSky: { backgroundColor: "#fef2f2", borderColor: "#fecaca" },
   badgeAmber: { backgroundColor: "#fef3c7", borderColor: "#fde68a" },
   badgeSlate: { backgroundColor: "#f1f5f9", borderColor: "#e2e8f0" },
   badgeRed: { backgroundColor: "#fee2e2", borderColor: "#fecaca" },
@@ -714,7 +714,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 12,
     paddingVertical: 6,
     borderRadius: 8,
@@ -816,7 +816,7 @@ const styles = StyleSheet.create({
     flex: 1,
     paddingVertical: 9,
     borderRadius: 8,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     alignItems: "center",
   },
   modalSaveText: { fontSize: 12, fontWeight: "700", color: "#ffffff" },

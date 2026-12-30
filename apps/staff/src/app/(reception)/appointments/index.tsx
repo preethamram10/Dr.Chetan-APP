@@ -31,7 +31,7 @@ const { width: SCREEN_WIDTH } = Dimensions.get("window");
 const DRAWER_WIDTH = Math.min(SCREEN_WIDTH * 0.78, 320);
 
 // Dynamic Doctor Color Palette
-const DOCTOR_COLORS = ["#0284c7", "#059669", "#7c3aed", "#d97706", "#dc2626", "#0891b2"];
+const DOCTOR_COLORS = ["#d50f0e", "#059669", "#7c3aed", "#d97706", "#dc2626", "#0891b2"];
 
 export const DEFAULT_CLINIC_DOCTORS: DoctorOption[] = [];
 
@@ -1285,16 +1285,16 @@ export default function ReceptionBookAppointmentScreen() {
                       flexDirection: "row",
                       alignItems: "center",
                       gap: 3,
-                      backgroundColor: "#f0f9ff",
+                      backgroundColor: "#fef2f2",
                       borderWidth: 1,
-                      borderColor: "#bae6fd",
+                      borderColor: "#fecaca",
                       paddingHorizontal: 6,
                       paddingVertical: 2,
                       borderRadius: 6,
                     }}
                   >
-                    <Ionicons name="people" size={11} color="#0284c7" />
-                    <Text style={{ fontSize: 9.5, fontWeight: "700", color: "#0284c7" }}>Profiles</Text>
+                    <Ionicons name="people" size={11} color="#d50f0e" />
+                    <Text style={{ fontSize: 9.5, fontWeight: "700", color: "#d50f0e" }}>Profiles</Text>
                   </TouchableOpacity>
                 </View>
                 <View style={styles.inputContainer}>
@@ -1382,7 +1382,7 @@ export default function ReceptionBookAppointmentScreen() {
                           <Text
                             style={[
                               styles.inlineDropdownText,
-                              selected && { color: "#0284c7", fontWeight: "800" },
+                              selected && { color: "#d50f0e", fontWeight: "800" },
                               { flex: 1 },
                             ]}
                             numberOfLines={1}
@@ -1458,8 +1458,8 @@ export default function ReceptionBookAppointmentScreen() {
                 <Text style={{ fontSize: 13.5, fontWeight: "800", color: "#0f172a", flex: 1 }}>
                   {currentBranchName}
                 </Text>
-                <View style={{ backgroundColor: "#e0f2fe", paddingHorizontal: 7, paddingVertical: 2, borderRadius: 5 }}>
-                  <Text style={{ fontSize: 9.5, fontWeight: "900", color: "#0284c7" }}>LOCKED</Text>
+                <View style={{ backgroundColor: "#fef2f2", paddingHorizontal: 7, paddingVertical: 2, borderRadius: 5 }}>
+                  <Text style={{ fontSize: 9.5, fontWeight: "900", color: "#d50f0e" }}>LOCKED</Text>
                 </View>
               </View>
             </View>
@@ -1494,7 +1494,7 @@ export default function ReceptionBookAppointmentScreen() {
 
               {loadingDoctors ? (
                 <View style={styles.loadingBox}>
-                  <ActivityIndicator size="small" color="#0284c7" />
+                  <ActivityIndicator size="small" color="#d50f0e" />
                   <Text style={styles.loadingText}>Checking doctor availability...</Text>
                 </View>
               ) : (
@@ -1561,7 +1561,7 @@ export default function ReceptionBookAppointmentScreen() {
                                 <Text
                                   style={[
                                     styles.inlineDoctorName,
-                                    isSelected && { color: "#0284c7", fontWeight: "800" },
+                                    isSelected && { color: "#d50f0e", fontWeight: "800" },
                                     { flex: 1 },
                                   ]}
                                   numberOfLines={1}
@@ -1627,7 +1627,7 @@ export default function ReceptionBookAppointmentScreen() {
                             }}
                           >
                             <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
-                              <View style={{ width: 8, height: 8, borderRadius: 4, backgroundColor: "#0284c7" }} />
+                              <View style={{ width: 8, height: 8, borderRadius: 4, backgroundColor: "#d50f0e" }} />
                               <Text style={{ fontSize: 11.5, fontWeight: "800", color: "#1e293b" }}>
                                 {session.title}
                               </Text>
@@ -1743,7 +1743,7 @@ export default function ReceptionBookAppointmentScreen() {
                                             <Text style={{ fontSize: 6.5, fontWeight: "900", color: "#ffffff" }}>EXTRA</Text>
                                           </View>
                                         )}
-                                        <Text style={{ fontSize: 8, color: selected ? "#e0f2fe" : "#94a3b8" }}>
+                                        <Text style={{ fontSize: 8, color: selected ? "#fef2f2" : "#94a3b8" }}>
                                           ({slot.bookedCount}/3)
                                         </Text>
                                       </View>
@@ -1787,14 +1787,14 @@ export default function ReceptionBookAppointmentScreen() {
                                     gap: 4,
                                     paddingHorizontal: 8,
                                     paddingVertical: 5,
-                                    backgroundColor: "#f0f9ff",
-                                    borderColor: "#bae6fd",
+                                    backgroundColor: "#fef2f2",
+                                    borderColor: "#fecaca",
                                     borderWidth: 1,
                                     borderRadius: 8,
                                   }}
                                 >
-                                  <Feather name="plus" size={11} color="#0284c7" />
-                                  <Text style={{ fontSize: 10.5, fontWeight: "700", color: "#0284c7" }}>
+                                  <Feather name="plus" size={11} color="#d50f0e" />
+                                  <Text style={{ fontSize: 10.5, fontWeight: "700", color: "#d50f0e" }}>
                                     Add Slot Before ({session.suggestedBeforeTime})
                                   </Text>
                                 </TouchableOpacity>
@@ -1932,12 +1932,12 @@ export default function ReceptionBookAppointmentScreen() {
                       width: 36,
                       height: 36,
                       borderRadius: 12,
-                      backgroundColor: "#f0f9ff",
+                      backgroundColor: "#fef2f2",
                       alignItems: "center",
                       justifyContent: "center",
                     }}
                   >
-                    <Ionicons name="megaphone-outline" size={18} color="#0284c7" />
+                    <Ionicons name="megaphone-outline" size={18} color="#d50f0e" />
                   </View>
                   <View>
                     <Text style={{ fontSize: 14.5, fontWeight: "800", color: "#0f172a" }}>
@@ -1992,7 +1992,7 @@ export default function ReceptionBookAppointmentScreen() {
                         style={[
                           styles.inlineDropdownText,
                           { fontSize: 13.5 },
-                          selected && { color: "#0284c7", fontWeight: "800" },
+                          selected && { color: "#d50f0e", fontWeight: "800" },
                         ]}
                       >
                         {source}
@@ -2041,7 +2041,7 @@ export default function ReceptionBookAppointmentScreen() {
                       }}
                       style={{ padding: 4, opacity: isCurrentMonthOrPast ? 0.25 : 1 }}
                     >
-                      <Feather name="chevron-left" size={20} color={isCurrentMonthOrPast ? "#94a3b8" : "#0284c7"} />
+                      <Feather name="chevron-left" size={20} color={isCurrentMonthOrPast ? "#94a3b8" : "#d50f0e"} />
                     </TouchableOpacity>
                   );
                 })()}
@@ -2061,7 +2061,7 @@ export default function ReceptionBookAppointmentScreen() {
                   }}
                   style={{ padding: 4 }}
                 >
-                  <Feather name="chevron-right" size={20} color="#0284c7" />
+                  <Feather name="chevron-right" size={20} color="#d50f0e" />
                 </TouchableOpacity>
               </View>
 
@@ -2146,7 +2146,7 @@ export default function ReceptionBookAppointmentScreen() {
                   <View style={styles.tokenBadge}>
                     <Text style={styles.tokenText}>{bookedDetails.regId}</Text>
                   </View>
-                  <Text style={{ fontSize: 11, fontWeight: "700", color: "#0284c7", marginTop: 6 }}>
+                  <Text style={{ fontSize: 11, fontWeight: "700", color: "#d50f0e", marginTop: 6 }}>
                     Patient ID
                   </Text>
                   <View style={{ width: "100%", height: 1, backgroundColor: "#e2e8f0", marginVertical: 10 }} />
@@ -2224,12 +2224,12 @@ export default function ReceptionBookAppointmentScreen() {
                       width: 36,
                       height: 36,
                       borderRadius: 12,
-                      backgroundColor: "#f0f9ff",
+                      backgroundColor: "#fef2f2",
                       alignItems: "center",
                       justifyContent: "center",
                     }}
                   >
-                    <Ionicons name="people" size={20} color="#0284c7" />
+                    <Ionicons name="people" size={20} color="#d50f0e" />
                   </View>
                   <View>
                     <Text style={{ fontSize: 14, fontWeight: "800", color: "#0f172a" }}>
@@ -2265,16 +2265,16 @@ export default function ReceptionBookAppointmentScreen() {
                 style={{
                   flexDirection: "row",
                   alignItems: "center",
-                  backgroundColor: "#f0f9ff",
+                  backgroundColor: "#fef2f2",
                   borderWidth: 1,
-                  borderColor: "#bae6fd",
+                  borderColor: "#fecaca",
                   borderRadius: 14,
                   paddingHorizontal: 10,
                   paddingVertical: 2,
                   gap: 8,
                 }}
               >
-                <Ionicons name="call-outline" size={16} color="#0284c7" />
+                <Ionicons name="call-outline" size={16} color="#d50f0e" />
                 <TextInput
                   placeholder="Enter 10-digit Phone or Patient ID..."
                   placeholderTextColor="#94a3b8"
@@ -2299,7 +2299,7 @@ export default function ReceptionBookAppointmentScreen() {
                   onPress={() => fetchAndOpenProfiles(modalSearchInput, true)}
                   disabled={!modalSearchInput.trim() || isLoadingProfiles}
                   style={{
-                    backgroundColor: "#0284c7",
+                    backgroundColor: "#d50f0e",
                     paddingHorizontal: 12,
                     paddingVertical: 6,
                     borderRadius: 10,
@@ -2314,7 +2314,7 @@ export default function ReceptionBookAppointmentScreen() {
               <ScrollView style={{ maxHeight: 380 }} contentContainerStyle={{ paddingBottom: 16 }} showsVerticalScrollIndicator={true} keyboardShouldPersistTaps="handled">
                 {isLoadingProfiles ? (
                   <View style={{ padding: 24, alignItems: "center" }}>
-                    <ActivityIndicator size="small" color="#0284c7" />
+                    <ActivityIndicator size="small" color="#d50f0e" />
                     <Text style={{ fontSize: 12, color: "#64748b", marginTop: 8 }}>
                       Loading patient profiles...
                     </Text>
@@ -2372,7 +2372,7 @@ export default function ReceptionBookAppointmentScreen() {
                               padding: 10,
                               backgroundColor: isTarget ? "#ffffff" : "#fef3c7",
                               borderWidth: 1,
-                              borderColor: isTarget ? "#0284c7" : "#fcd34d",
+                              borderColor: isTarget ? "#d50f0e" : "#fcd34d",
                               borderRadius: 10,
                             }}
                           >
@@ -2384,7 +2384,7 @@ export default function ReceptionBookAppointmentScreen() {
                                 {p.regId} • {p.branch}
                               </Text>
                             </View>
-                            {isTarget && <Ionicons name="checkmark-circle" size={18} color="#0284c7" />}
+                            {isTarget && <Ionicons name="checkmark-circle" size={18} color="#d50f0e" />}
                           </TouchableOpacity>
                         );
                       })}
@@ -2434,9 +2434,9 @@ export default function ReceptionBookAppointmentScreen() {
                           key={p.regId}
                           style={{
                             padding: 12,
-                            backgroundColor: isCurrent ? "#f0f9ff" : "#f8fafc",
+                            backgroundColor: isCurrent ? "#fef2f2" : "#f8fafc",
                             borderWidth: 1,
-                            borderColor: isEditing ? "#0284c7" : isCurrent ? "#0284c7" : "#e2e8f0",
+                            borderColor: isEditing ? "#d50f0e" : isCurrent ? "#d50f0e" : "#e2e8f0",
                             borderRadius: 14,
                             gap: 8,
                           }}
@@ -2454,7 +2454,7 @@ export default function ReceptionBookAppointmentScreen() {
                                       fontWeight: "800",
                                       color: "#0f172a",
                                       borderWidth: 1.5,
-                                      borderColor: "#0284c7",
+                                      borderColor: "#d50f0e",
                                       borderRadius: 8,
                                       paddingHorizontal: 10,
                                       paddingVertical: 7,
@@ -2467,7 +2467,7 @@ export default function ReceptionBookAppointmentScreen() {
                                   />
                                   <TouchableOpacity
                                     onPress={() => handleSaveEditedName(p.regId)}
-                                    style={{ backgroundColor: "#0284c7", paddingHorizontal: 12, paddingVertical: 8, borderRadius: 8 }}
+                                    style={{ backgroundColor: "#d50f0e", paddingHorizontal: 12, paddingVertical: 8, borderRadius: 8 }}
                                   >
                                     <Text style={{ fontSize: 11.5, fontWeight: "800", color: "#ffffff" }}>Save</Text>
                                   </TouchableOpacity>
@@ -2487,8 +2487,8 @@ export default function ReceptionBookAppointmentScreen() {
                               )}
 
                               <View style={{ flexDirection: "row", alignItems: "center", gap: 6, marginTop: 6, flexWrap: "wrap" }}>
-                                <View style={{ backgroundColor: "#ffffff", borderWidth: 1, borderColor: "#bae6fd", paddingHorizontal: 6, paddingVertical: 2, borderRadius: 5 }}>
-                                  <Text style={{ fontSize: 10, fontWeight: "800", color: "#0284c7" }}>{p.regId}</Text>
+                                <View style={{ backgroundColor: "#ffffff", borderWidth: 1, borderColor: "#fecaca", paddingHorizontal: 6, paddingVertical: 2, borderRadius: 5 }}>
+                                  <Text style={{ fontSize: 10, fontWeight: "800", color: "#d50f0e" }}>{p.regId}</Text>
                                 </View>
                                 <View style={{ backgroundColor: "#e2e8f0", paddingHorizontal: 6, paddingVertical: 2, borderRadius: 5 }}>
                                   <Text style={{ fontSize: 10, fontWeight: "700", color: "#475569" }}>{p.branch}</Text>
@@ -2526,7 +2526,7 @@ export default function ReceptionBookAppointmentScreen() {
                                     gap: 3,
                                   }}
                                 >
-                                  <Feather name="edit-2" size={11} color="#0284c7" />
+                                  <Feather name="edit-2" size={11} color="#d50f0e" />
                                   <Text style={{ fontSize: 10, fontWeight: "800", color: "#334155" }}>
                                     Edit
                                   </Text>
@@ -2535,7 +2535,7 @@ export default function ReceptionBookAppointmentScreen() {
                                 <TouchableOpacity
                                   onPress={() => handleSelectProfile(p)}
                                   style={{
-                                    backgroundColor: "#0284c7",
+                                    backgroundColor: "#d50f0e",
                                     paddingHorizontal: 9,
                                     paddingVertical: 5,
                                     borderRadius: 8,
@@ -2629,8 +2629,8 @@ export default function ReceptionBookAppointmentScreen() {
           </TouchableOpacity>
 
           <TouchableOpacity style={styles.tabItem} activeOpacity={0.8}>
-            <Ionicons name="calendar" size={22} color="#0284c7" />
-            <Text style={[styles.tabLabel, { color: "#0284c7", fontWeight: "700" }]}>Book Appt</Text>
+            <Ionicons name="calendar" size={22} color="#d50f0e" />
+            <Text style={[styles.tabLabel, { color: "#d50f0e", fontWeight: "700" }]}>Book Appt</Text>
           </TouchableOpacity>
 
           <TouchableOpacity
@@ -2697,7 +2697,7 @@ export default function ReceptionBookAppointmentScreen() {
                     activeOpacity={0.75}
                   >
                     <View style={styles.drawerIconBox}>
-                      <Ionicons name={item.icon as any} size={20} color="#0284c7" />
+                      <Ionicons name={item.icon as any} size={20} color="#d50f0e" />
                     </View>
                     <Text style={styles.drawerMenuText}>{item.title}</Text>
                     <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -2767,13 +2767,13 @@ const styles = StyleSheet.create({
     backgroundColor: "#ffffff",
   },
   radioCircleActive: {
-    borderColor: "#0284c7",
+    borderColor: "#d50f0e",
   },
   radioDot: {
     width: 8,
     height: 8,
     borderRadius: 4,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
   },
   headerTitle: {
     fontSize: 16,
@@ -2783,7 +2783,7 @@ const styles = StyleSheet.create({
   headerSubtitle: {
     fontSize: 11,
     fontWeight: "600",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   rebackToggleBtn: {
     flexDirection: "row",
@@ -2793,17 +2793,17 @@ const styles = StyleSheet.create({
     paddingVertical: 6,
     borderRadius: 10,
     borderWidth: 1,
-    borderColor: "#0284c7",
-    backgroundColor: "#f0f9ff",
+    borderColor: "#d50f0e",
+    backgroundColor: "#fef2f2",
   },
   rebackToggleBtnActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   rebackToggleText: {
     fontSize: 11.5,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   card: {
     backgroundColor: "#ffffff",
@@ -2826,7 +2826,7 @@ const styles = StyleSheet.create({
     width: 24,
     height: 24,
     borderRadius: 8,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -2928,7 +2928,7 @@ const styles = StyleSheet.create({
     letterSpacing: 0.5,
   },
   suggestionsCountBadge: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 6,
     paddingVertical: 1,
     borderRadius: 8,
@@ -2936,7 +2936,7 @@ const styles = StyleSheet.create({
   suggestionsCountText: {
     fontSize: 10,
     fontWeight: "800",
-    color: "#0369a1",
+    color: "#b00c0b",
   },
   suggestionItem: {
     flexDirection: "row",
@@ -2951,21 +2951,21 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: "#eff6ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#dbeafe",
+    borderColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
   },
   suggestionAvatarText: {
-    color: "#0284c7",
+    color: "#d50f0e",
     fontWeight: "800",
     fontSize: 13,
   },
   suggestionRegIdBadge: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 6,
     paddingVertical: 2,
     borderRadius: 6,
@@ -2973,7 +2973,7 @@ const styles = StyleSheet.create({
   suggestionRegIdText: {
     fontSize: 10.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   dropdownTrigger: {
     flexDirection: "row",
@@ -2994,9 +2994,9 @@ const styles = StyleSheet.create({
     width: 26,
     height: 26,
     borderRadius: 7,
-    backgroundColor: "#eff6ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#dbeafe",
+    borderColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -3030,8 +3030,8 @@ const styles = StyleSheet.create({
     backgroundColor: "#ffffff",
   },
   dropdownItemCardSelected: {
-    borderColor: "#0284c7",
-    backgroundColor: "#f0f9ff",
+    borderColor: "#d50f0e",
+    backgroundColor: "#fef2f2",
   },
   dropdownItemText: {
     fontSize: 13,
@@ -3042,7 +3042,7 @@ const styles = StyleSheet.create({
     width: 30,
     height: 30,
     borderRadius: 15,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -3130,7 +3130,7 @@ const styles = StyleSheet.create({
     gap: 8,
   },
   inlineDropdownItemSelected: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
   },
   inlineDropdownText: {
     flex: 1,
@@ -3177,7 +3177,7 @@ const styles = StyleSheet.create({
     marginVertical: 1,
   },
   inlineDoctorItemSelected: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
   },
   inlineDoctorName: {
     fontSize: 13,
@@ -3207,8 +3207,8 @@ const styles = StyleSheet.create({
     color: "#16a34a",
   },
   doctorCardSelected: {
-    borderColor: "#0284c7",
-    backgroundColor: "#f0f9ff",
+    borderColor: "#d50f0e",
+    backgroundColor: "#fef2f2",
   },
   docAvatar: {
     width: 36,
@@ -3274,8 +3274,8 @@ const styles = StyleSheet.create({
     minHeight: 33,
   },
   slotItemSelected: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   slotItemText: {
     fontSize: 9.5,
@@ -3283,7 +3283,7 @@ const styles = StyleSheet.create({
     color: "#334155",
   },
   confirmBtn: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingVertical: 14,
     borderRadius: 12,
     alignItems: "center",
@@ -3340,7 +3340,7 @@ const styles = StyleSheet.create({
     marginVertical: 2,
   },
   calDayCellSelected: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
   },
   calDayText: {
     fontSize: 13,
@@ -3366,7 +3366,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   tokenBadge: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 12,
     paddingVertical: 4,
     borderRadius: 8,
@@ -3378,7 +3378,7 @@ const styles = StyleSheet.create({
   },
   doneBtn: {
     width: "100%",
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingVertical: 12,
     borderRadius: 10,
     alignItems: "center",
@@ -3454,7 +3454,7 @@ const styles = StyleSheet.create({
     color: "#0f172a",
   },
   drawerRoleBadge: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 6,
     paddingVertical: 2,
     borderRadius: 4,
@@ -3464,7 +3464,7 @@ const styles = StyleSheet.create({
   drawerRoleText: {
     fontSize: 8.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   drawerBranchBox: {
     backgroundColor: "#f8fafc",

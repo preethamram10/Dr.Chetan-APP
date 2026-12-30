@@ -281,7 +281,7 @@ export default function DoctorPackagesPage() {
           <div className="flex items-center justify-between flex-wrap gap-4">
             <div>
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold">
+                <div className="w-8 h-8 rounded-lg bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                   <Crown className="w-4 h-4" />
                 </div>
                 <h1 className="text-base font-extrabold text-slate-900">Package Members &amp; Subscriptions</h1>
@@ -299,14 +299,14 @@ export default function DoctorPackagesPage() {
                   placeholder="Search member, phone, or ID..."
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
-                  className="pl-8 pr-3 py-1.5 rounded-lg border border-slate-200 text-xs font-bold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500"
+                  className="pl-8 pr-3 py-1.5 rounded-lg border border-slate-200 text-xs font-bold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                 />
               </div>
 
               <select
                 value={selectedBranch}
                 onChange={(e) => setSelectedBranch(e.target.value)}
-                className="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-bold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500 cursor-pointer"
+                className="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-bold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e] cursor-pointer"
               >
                 {branchOptions.map((b: string) => (
                   <option key={b} value={b}>
@@ -320,7 +320,7 @@ export default function DoctorPackagesPage() {
                   setRegError("");
                   setIsRegisterModalOpen(true);
                 }}
-                className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold shadow-xs transition-colors cursor-pointer"
+                className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-bold shadow-xs transition-colors cursor-pointer"
               >
                 <Plus className="w-4 h-4" />
                 <span>Register Package</span>
@@ -374,7 +374,7 @@ export default function DoctorPackagesPage() {
                 <p>No package members found.</p>
                 <button
                   onClick={() => setIsRegisterModalOpen(true)}
-                  className="px-3.5 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold shadow-xs transition-colors"
+                  className="px-3.5 py-1.5 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-bold shadow-xs transition-colors"
                 >
                   + Register Package Member
                 </button>
@@ -407,7 +407,7 @@ export default function DoctorPackagesPage() {
                           </div>
                         </td>
                         <td className="py-3.5 px-4">
-                          <span className="px-2 py-0.5 rounded bg-sky-50 text-sky-700 font-bold text-[11px] border border-sky-200">
+                          <span className="px-2 py-0.5 rounded bg-red-50 text-[#b00c0b] font-bold text-[11px] border border-red-200">
                             {m.registrationId || "SPH-PAT"}
                           </span>
                         </td>
@@ -450,7 +450,7 @@ export default function DoctorPackagesPage() {
                           <div className="flex items-center justify-center gap-1.5">
                             <button
                               onClick={() => setSelectedMember(m)}
-                              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md border border-slate-200 hover:border-sky-400 bg-white hover:bg-sky-50 text-slate-700 hover:text-sky-800 text-[11px] font-bold transition-colors cursor-pointer"
+                              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md border border-slate-200 hover:border-sky-400 bg-white hover:bg-red-50 text-slate-700 hover:text-sky-800 text-[11px] font-bold transition-colors cursor-pointer"
                               title="View installment history"
                             >
                               <Eye className="w-3 h-3" />
@@ -486,9 +486,9 @@ export default function DoctorPackagesPage() {
         {isRegisterModalOpen && (
           <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
             <div className="bg-white rounded-2xl border border-slate-200 w-full max-w-lg shadow-2xl overflow-hidden animate-in fade-in zoom-in-95 duration-150">
-              <div className="px-5 py-4 border-b border-slate-100 flex items-center justify-between bg-sky-50/50">
+              <div className="px-5 py-4 border-b border-slate-100 flex items-center justify-between bg-red-50/50">
                 <div className="flex items-center gap-2">
-                  <div className="w-8 h-8 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center font-black text-xs">
+                  <div className="w-8 h-8 rounded-lg bg-red-100 text-[#b00c0b] flex items-center justify-center font-black text-xs">
                     <Crown className="w-4 h-4" />
                   </div>
                   <div>
@@ -523,7 +523,7 @@ export default function DoctorPackagesPage() {
                       placeholder="Type phone or SPH-KPB ID to auto-fill..."
                       value={patientLookupQuery}
                       onChange={(e) => setPatientLookupQuery(e.target.value)}
-                      className="w-full pl-8 pr-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-sky-500"
+                      className="w-full pl-8 pr-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                     />
                     {isSearchingPatient && (
                       <span className="absolute right-3 top-1/2 -translate-y-1/2 text-[10px] text-slate-400">
@@ -538,7 +538,7 @@ export default function DoctorPackagesPage() {
                         <div
                           key={idx}
                           onClick={() => selectPatientSuggestion(p)}
-                          className="p-2 hover:bg-sky-50 cursor-pointer flex items-center justify-between text-xs transition-colors"
+                          className="p-2 hover:bg-red-50 cursor-pointer flex items-center justify-between text-xs transition-colors"
                         >
                           <div>
                             <span className="font-bold text-slate-800">{p.patientName}</span>
@@ -564,7 +564,7 @@ export default function DoctorPackagesPage() {
                       placeholder="e.g. V. Keerthana"
                       value={regForm.patientName}
                       onChange={(e) => setRegForm({ ...regForm, patientName: e.target.value })}
-                      className="w-full px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-sky-500"
+                      className="w-full px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                     />
                   </div>
 
@@ -578,7 +578,7 @@ export default function DoctorPackagesPage() {
                       placeholder="10 digit mobile"
                       value={regForm.phone}
                       onChange={(e) => setRegForm({ ...regForm, phone: e.target.value })}
-                      className="w-full px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-sky-500"
+                      className="w-full px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                     />
                   </div>
                 </div>
@@ -591,7 +591,7 @@ export default function DoctorPackagesPage() {
                       placeholder="e.g. SPH-KPB-17818"
                       value={regForm.registrationId}
                       onChange={(e) => setRegForm({ ...regForm, registrationId: e.target.value })}
-                      className="w-full px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-sky-500"
+                      className="w-full px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                     />
                   </div>
 
@@ -600,7 +600,7 @@ export default function DoctorPackagesPage() {
                     <select
                       value={regForm.branch}
                       onChange={(e) => setRegForm({ ...regForm, branch: e.target.value })}
-                      className="w-full px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-sky-500 bg-white"
+                      className="w-full px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e] bg-white"
                     >
                       {branchOptions
                         .filter((b) => b !== "All Branches")
@@ -622,7 +622,7 @@ export default function DoctorPackagesPage() {
                         key={m}
                         onClick={() => setRegForm({ ...regForm, durationMonths: m })}
                         className={`py-2 rounded-lg text-xs font-bold border transition-all cursor-pointer ${regForm.durationMonths === m
-                          ? "bg-sky-600 text-white border-sky-600 shadow-xs"
+                          ? "bg-[#d50f0e] text-white border-[#d50f0e] shadow-xs"
                           : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
                           }`}
                       >
@@ -630,7 +630,7 @@ export default function DoctorPackagesPage() {
                       </button>
                     ))}
                   </div>
-                  <p className="text-[11px] text-sky-700 font-medium mt-1">
+                  <p className="text-[11px] text-[#b00c0b] font-medium mt-1">
                     Selected: {regForm.durationMonths} Month{regForm.durationMonths > 1 ? "s" : ""} Treatment Package
                   </p>
                 </div>
@@ -648,7 +648,7 @@ export default function DoctorPackagesPage() {
                       placeholder="e.g. 10000"
                       value={regForm.totalAmount}
                       onChange={(e) => setRegForm({ ...regForm, totalAmount: e.target.value })}
-                      className="w-full px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-black text-slate-800 focus:outline-none focus:ring-1 focus:ring-sky-500"
+                      className="w-full px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-black text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                     />
                   </div>
 
@@ -661,7 +661,7 @@ export default function DoctorPackagesPage() {
                       placeholder="0 if pay later"
                       value={regForm.initialPaidAmount}
                       onChange={(e) => setRegForm({ ...regForm, initialPaidAmount: e.target.value })}
-                      className="w-full px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-black text-emerald-700 focus:outline-none focus:ring-1 focus:ring-sky-500"
+                      className="w-full px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-black text-emerald-700 focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                     />
                   </div>
                 </div>
@@ -672,7 +672,7 @@ export default function DoctorPackagesPage() {
                     <select
                       value={regForm.paymentMethod}
                       onChange={(e) => setRegForm({ ...regForm, paymentMethod: e.target.value })}
-                      className="w-full px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-sky-500 bg-white"
+                      className="w-full px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e] bg-white"
                     >
                       <option value="CASH">CASH</option>
                       <option value="UPI">UPI</option>
@@ -688,12 +688,12 @@ export default function DoctorPackagesPage() {
                       placeholder="Optional notes"
                       value={regForm.notes}
                       onChange={(e) => setRegForm({ ...regForm, notes: e.target.value })}
-                      className="w-full px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-sky-500"
+                      className="w-full px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                     />
                   </div>
                 </div>
 
-                <div className="p-3 bg-sky-50/70 rounded-xl border border-sky-200 flex items-center justify-between text-xs">
+                <div className="p-3 bg-red-50/70 rounded-xl border border-red-200 flex items-center justify-between text-xs">
                   <div>
                     <span className="text-slate-600">Pending Balance: </span>
                     <span className="font-extrabold text-sky-900">
@@ -704,7 +704,7 @@ export default function DoctorPackagesPage() {
                       ).toLocaleString()}
                     </span>
                   </div>
-                  <div className="text-[11px] text-sky-700 font-semibold">
+                  <div className="text-[11px] text-[#b00c0b] font-semibold">
                     Valid for {regForm.durationMonths} Months
                   </div>
                 </div>
@@ -720,7 +720,7 @@ export default function DoctorPackagesPage() {
                   <button
                     type="submit"
                     disabled={isSubmittingReg}
-                    className="px-5 py-2 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold shadow-xs transition-colors disabled:opacity-50 cursor-pointer"
+                    className="px-5 py-2 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-bold shadow-xs transition-colors disabled:opacity-50 cursor-pointer"
                   >
                     {isSubmittingReg ? "Registering..." : "Confirm & Enroll Member"}
                   </button>
@@ -837,7 +837,7 @@ export default function DoctorPackagesPage() {
             <div className="bg-white rounded-2xl border border-slate-200 w-full max-w-lg shadow-2xl overflow-hidden animate-in fade-in zoom-in-95 duration-150">
               <div className="px-5 py-4 border-b border-slate-100 flex items-center justify-between bg-slate-50/50">
                 <div className="flex items-center gap-2">
-                  <div className="w-8 h-8 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center font-black text-xs">
+                  <div className="w-8 h-8 rounded-lg bg-red-100 text-[#b00c0b] flex items-center justify-center font-black text-xs">
                     PKG
                   </div>
                   <div>

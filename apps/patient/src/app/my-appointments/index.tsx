@@ -241,7 +241,7 @@ export default function MyAppointmentsScreen() {
                         <Text
                           style={[
                             styles.statusText,
-                            isCompleted ? { color: "#15803d" } : { color: "#0369a1" },
+                            isCompleted ? { color: "#15803d" } : { color: "#b00c0b" },
                           ]}
                         >
                           {apt.status || "SCHEDULED"}
@@ -318,7 +318,7 @@ export default function MyAppointmentsScreen() {
                           )
                         }
                       >
-                        <Ionicons name="download-outline" size={16} color="#0369a1" />
+                        <Ionicons name="download-outline" size={16} color="#b00c0b" />
                       </TouchableOpacity>
 
                       <TouchableOpacity
@@ -578,7 +578,7 @@ const styles = StyleSheet.create({
   },
   tokenText: { fontSize: 11.5, fontWeight: "800", color: "#3f6212" },
   statusPill: { paddingHorizontal: 9, paddingVertical: 3, borderRadius: 8 },
-  statusUpcoming: { backgroundColor: "#e0f2fe" },
+  statusUpcoming: { backgroundColor: "#fef2f2" },
   statusCompleted: { backgroundColor: "#dcfce7" },
   statusText: { fontSize: 10.5, fontWeight: "800" },
   patientName: { fontSize: 15, fontWeight: "800", color: "#1e293b" },
@@ -620,7 +620,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     gap: 5,
-    backgroundColor: "#0369a1",
+    backgroundColor: "#b00c0b",
     paddingVertical: 9,
     paddingHorizontal: 8,
     borderRadius: 10,
@@ -639,9 +639,9 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 10,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     alignItems: "center",
     justifyContent: "center",
   },

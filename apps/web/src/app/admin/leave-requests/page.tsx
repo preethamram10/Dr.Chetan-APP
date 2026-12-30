@@ -48,7 +48,7 @@ export default function LeaveRequestsPage() {
           <div className="flex items-center justify-between flex-wrap gap-4">
             <div>
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold">
+                <div className="w-8 h-8 rounded-lg bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                   <CalendarX className="w-4 h-4" />
                 </div>
                 <h1 className="text-base font-extrabold text-slate-900">Staff Leave Requests</h1>
@@ -65,7 +65,7 @@ export default function LeaveRequestsPage() {
                 type="button"
                 onClick={() => setActiveTab("leaves")}
                 className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-extrabold cursor-pointer transition ${
-                  activeTab === "leaves" ? "bg-sky-600 text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
+                  activeTab === "leaves" ? "bg-[#d50f0e] text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
                 }`}
               >
                 <CalendarX className="w-3.5 h-3.5" />

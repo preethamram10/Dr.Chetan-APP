@@ -82,7 +82,7 @@ export default function AnalogClockPicker({
       <View style={styles.headerRow}>
         <View style={styles.headerLeft}>
           <View style={styles.iconCircle}>
-            <Feather name="clock" size={14} color="#0284c7" />
+            <Feather name="clock" size={14} color="#d50f0e" />
           </View>
           <View style={{ flex: 1 }}>
             <Text style={styles.headerTitle}>Online Consultation Time (Clock)</Text>
@@ -279,11 +279,11 @@ const styles = StyleSheet.create({
   card: {
     backgroundColor: "#ffffff",
     borderWidth: 1,
-    borderColor: "#e0f2fe",
+    borderColor: "#fef2f2",
     borderRadius: 20,
     padding: 16,
     marginVertical: 12,
-    shadowColor: "#0284c7",
+    shadowColor: "#d50f0e",
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.05,
     shadowRadius: 8,
@@ -308,7 +308,7 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 10,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -326,9 +326,9 @@ const styles = StyleSheet.create({
     marginTop: 1,
   },
   selectedBadge: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 10,
     paddingVertical: 5,
     borderRadius: 10,
@@ -342,7 +342,7 @@ const styles = StyleSheet.create({
   selectedBadgeValue: {
     fontSize: 12,
     fontWeight: "900",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   digitalBar: {
     flexDirection: "row",
@@ -370,9 +370,9 @@ const styles = StyleSheet.create({
     minWidth: 54,
   },
   timeBoxActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
-    shadowColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
+    shadowColor: "#d50f0e",
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.25,
     shadowRadius: 4,
@@ -393,7 +393,7 @@ const styles = StyleSheet.create({
     marginTop: 1,
   },
   timeBoxLabelActive: {
-    color: "#e0f2fe",
+    color: "#fef2f2",
   },
   timeColon: {
     fontSize: 20,
@@ -415,7 +415,7 @@ const styles = StyleSheet.create({
     borderRadius: 9,
   },
   amPmBtnActive: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
   },
   amPmText: {
     fontSize: 12,
@@ -431,7 +431,7 @@ const styles = StyleSheet.create({
     marginBottom: 6,
   },
   modePill: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 12,
     paddingVertical: 5,
     borderRadius: 20,
@@ -439,7 +439,7 @@ const styles = StyleSheet.create({
   modePillText: {
     fontSize: 11,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   clockContainer: {
     alignItems: "center",
@@ -476,7 +476,7 @@ const styles = StyleSheet.create({
     width: 14,
     height: 14,
     borderRadius: 7,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     borderWidth: 2,
     borderColor: "#ffffff",
     top: 113,
@@ -491,7 +491,7 @@ const styles = StyleSheet.create({
   },
   pointerHand: {
     width: 3,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     borderRadius: 2,
   },
   knobShadow: {
@@ -513,8 +513,8 @@ const styles = StyleSheet.create({
     zIndex: 25,
   },
   numButtonSelected: {
-    backgroundColor: "#0284c7",
-    shadowColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    shadowColor: "#d50f0e",
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.4,
     shadowRadius: 4,

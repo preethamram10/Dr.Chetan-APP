@@ -121,8 +121,8 @@ export default function MyProfileScreen() {
       label: "My Wallet",
       sub: "Points & Credits",
       icon: "wallet-outline" as const,
-      color: "#0284c7",
-      bg: "#f0f9ff",
+      color: "#d50f0e",
+      bg: "#fef2f2",
       onPress: () => router.push("/rewards" as any),
     },
     {
@@ -140,8 +140,8 @@ export default function MyProfileScreen() {
       label: "Personal Info",
       sub: "Name, mobile, address & saved profiles",
       icon: "account-outline" as const,
-      color: "#0284c7",
-      bg: "#f0f9ff",
+      color: "#d50f0e",
+      bg: "#fef2f2",
       onPress: () => setInfoModal("PERSONAL"),
     },
     {
@@ -156,8 +156,8 @@ export default function MyProfileScreen() {
       label: "My Packages",
       sub: "Validity, visits & payment balance",
       icon: "package-variant-closed" as const,
-      color: "#0284c7",
-      bg: "#f0f9ff",
+      color: "#d50f0e",
+      bg: "#fef2f2",
       onPress: () => router.push("/packages" as any),
     },
     {
@@ -180,8 +180,8 @@ export default function MyProfileScreen() {
       label: "Help & Support",
       sub: "Talk to our clinic support desk",
       icon: "headset" as const,
-      color: "#0284c7",
-      bg: "#f0f9ff",
+      color: "#d50f0e",
+      bg: "#fef2f2",
       onPress: () => setInfoModal("HELP"),
     },
     {
@@ -208,7 +208,7 @@ export default function MyProfileScreen() {
           activeOpacity={0.8}
           onPress={() => router.push("/rewards" as any)}
         >
-          <Ionicons name="wallet-outline" size={13} color="#0369a1" />
+          <Ionicons name="wallet-outline" size={13} color="#b00c0b" />
           <Text style={styles.pointsText}>{rewardPoints} pts</Text>
         </TouchableOpacity>
       </View>
@@ -239,7 +239,7 @@ export default function MyProfileScreen() {
 
             {(profile?.registrationId || savedProfiles[0]?.registrationId) ? (
               <View style={styles.idPill}>
-                <Ionicons name="card-outline" size={12} color="#0369a1" />
+                <Ionicons name="card-outline" size={12} color="#b00c0b" />
                 <Text style={styles.idPillText}>
                   ID: {profile?.registrationId || savedProfiles[0]?.registrationId}
                 </Text>
@@ -505,13 +505,13 @@ const styles = StyleSheet.create({
     alignItems: "center",
     alignSelf: "flex-start",
     gap: 4,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 8,
     paddingVertical: 3,
     borderRadius: 8,
     marginTop: 2,
   },
-  idPillText: { fontSize: 11, fontWeight: "800", color: "#0369a1" },
+  idPillText: { fontSize: 11, fontWeight: "800", color: "#b00c0b" },
   addressText: { fontSize: 12, color: "#64748b", flex: 1 },
   sectionBlock: { gap: 10 },
   accentHeadingRow: {

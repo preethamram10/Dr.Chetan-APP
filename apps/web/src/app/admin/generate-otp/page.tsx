@@ -229,7 +229,7 @@ export default function AdminGenerateOtpPage() {
         <header className="sticky top-0 z-10 bg-white border-b border-slate-200 px-7 py-4 shadow-xs">
           <div className="flex items-center justify-between flex-wrap gap-4">
             <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-xl bg-sky-50 text-[#0284c7] flex items-center justify-center">
+              <div className="w-9 h-9 rounded-xl bg-red-50 text-[#d50f0e] flex items-center justify-center">
                 <Shield className="w-4.5 h-4.5" />
               </div>
               <div>
@@ -247,7 +247,7 @@ export default function AdminGenerateOtpPage() {
                   onClick={() => setActiveTab("otp")}
                   className={`px-3.5 py-1.5 rounded-lg text-xs font-extrabold flex items-center gap-1.5 transition cursor-pointer ${
                     activeTab === "otp"
-                      ? "bg-[#0284c7] text-white shadow-xs"
+                      ? "bg-[#d50f0e] text-white shadow-xs"
                       : "text-slate-600 hover:text-slate-900"
                   }`}
                 >
@@ -259,7 +259,7 @@ export default function AdminGenerateOtpPage() {
                   onClick={() => setActiveTab("geo")}
                   className={`px-3.5 py-1.5 rounded-lg text-xs font-extrabold flex items-center gap-1.5 transition cursor-pointer ${
                     activeTab === "geo"
-                      ? "bg-[#0284c7] text-white shadow-xs"
+                      ? "bg-[#d50f0e] text-white shadow-xs"
                       : "text-slate-600 hover:text-slate-900"
                   }`}
                 >
@@ -274,7 +274,7 @@ export default function AdminGenerateOtpPage() {
                 disabled={loading || loadingGeo}
                 className="px-3.5 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-xs font-extrabold text-slate-700 flex items-center gap-1.5 cursor-pointer"
               >
-                <RefreshCw className={`w-3.5 h-3.5 ${(loading || loadingGeo) ? "animate-spin text-sky-600" : ""}`} />
+                <RefreshCw className={`w-3.5 h-3.5 ${(loading || loadingGeo) ? "animate-spin text-[#d50f0e]" : ""}`} />
                 <span>Refresh</span>
               </button>
             </div>
@@ -295,7 +295,7 @@ export default function AdminGenerateOtpPage() {
                       type="button"
                       onClick={() => handleSaveBranchGeo(b)}
                       disabled={savingBranchId === b.id}
-                      className="px-3.5 py-1.5 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-extrabold flex items-center gap-1.5 cursor-pointer disabled:opacity-60"
+                      className="px-3.5 py-1.5 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-extrabold flex items-center gap-1.5 cursor-pointer disabled:opacity-60"
                     >
                       {savedBranchId === b.id ? (
                         <>
@@ -338,7 +338,7 @@ export default function AdminGenerateOtpPage() {
                   onClick={() => setRoleFilter(role)}
                   className={`px-3 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer ${
                     roleFilter === role
-                      ? "bg-[#0284c7] text-white shadow-xs"
+                      ? "bg-[#d50f0e] text-white shadow-xs"
                       : "bg-slate-100 text-slate-600 hover:bg-slate-200"
                   }`}
                 >
@@ -354,7 +354,7 @@ export default function AdminGenerateOtpPage() {
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="Search name, phone, branch..."
-                className="w-full pl-8 pr-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-xs font-bold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-sky-500/20"
+                className="w-full pl-8 pr-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-xs font-bold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20"
               />
             </div>
           </div>
@@ -387,7 +387,7 @@ export default function AdminGenerateOtpPage() {
                       const rem = emp.activeOtp ? formatRemaining(emp.activeOtp.expiresAt) : "";
                       const isActive = Boolean(emp.activeOtp && rem !== "Expired");
                       return (
-                        <tr key={emp.id} className="hover:bg-sky-50/30">
+                        <tr key={emp.id} className="hover:bg-red-50/30">
                           <td className="py-3 px-4">
                             <div className="font-extrabold text-slate-900">{emp.name}</div>
                             {emp.accessRevoked && (
@@ -409,17 +409,17 @@ export default function AdminGenerateOtpPage() {
                           </td>
                           <td className="py-3 px-4 font-mono font-bold text-slate-800">
                             <span className="inline-flex items-center gap-1">
-                              <Phone className="w-3.5 h-3.5 text-sky-600" />
+                              <Phone className="w-3.5 h-3.5 text-[#d50f0e]" />
                               {emp.phone || "—"}
                             </span>
                           </td>
                           <td className="py-3 px-4">
                             {isActive && emp.activeOtp ? (
-                              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-sky-50 border border-sky-200">
+                              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-red-50 border border-red-200">
                                 <span className="font-mono text-base font-black tracking-widest text-sky-900">
                                   {emp.activeOtp.otp}
                                 </span>
-                                <span className="inline-flex items-center gap-1 text-[10.5px] font-bold text-sky-700">
+                                <span className="inline-flex items-center gap-1 text-[10.5px] font-bold text-[#b00c0b]">
                                   <Clock className="w-3 h-3" />
                                   {rem}
                                 </span>
@@ -430,7 +430,7 @@ export default function AdminGenerateOtpPage() {
                                     setCopiedId(emp.id);
                                     setTimeout(() => setCopiedId(null), 1500);
                                   }}
-                                  className="p-1 rounded hover:bg-sky-100 text-sky-700 cursor-pointer"
+                                  className="p-1 rounded hover:bg-red-100 text-[#b00c0b] cursor-pointer"
                                   title="Copy OTP"
                                 >
                                   {copiedId === emp.id ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
@@ -451,7 +451,7 @@ export default function AdminGenerateOtpPage() {
                               type="button"
                               disabled={generatingId === emp.id || emp.accessRevoked || !emp.phone}
                               onClick={() => handleGenerateOtp(emp)}
-                              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white font-extrabold text-xs shadow-xs cursor-pointer disabled:opacity-50"
+                              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold text-xs shadow-xs cursor-pointer disabled:opacity-50"
                             >
                               <KeyRound className="w-3.5 h-3.5" />
                               <span>
@@ -512,7 +512,7 @@ export default function AdminGenerateOtpPage() {
                   setAckPopup(null);
                   handleGenerateOtp(target);
                 }}
-                className="flex-1 py-2.5 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white font-extrabold text-xs cursor-pointer"
+                className="flex-1 py-2.5 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold text-xs cursor-pointer"
               >
                 Generate Again
               </button>

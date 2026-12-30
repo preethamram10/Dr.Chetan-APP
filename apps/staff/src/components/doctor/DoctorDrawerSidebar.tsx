@@ -237,7 +237,7 @@ export const DoctorDrawerSidebar: React.FC<DoctorDrawerSidebarProps> = ({
               <Ionicons
                 name="grid-outline"
                 size={16}
-                color={activeRoute === "dashboard" ? "#0284c7" : "#64748b"}
+                color={activeRoute === "dashboard" ? "#d50f0e" : "#64748b"}
                 style={{ marginRight: 8 }}
               />
               <Text
@@ -261,7 +261,7 @@ export const DoctorDrawerSidebar: React.FC<DoctorDrawerSidebarProps> = ({
               <Ionicons
                 name="people-outline"
                 size={16}
-                color={activeRoute === "patient-list" ? "#0284c7" : "#64748b"}
+                color={activeRoute === "patient-list" ? "#d50f0e" : "#64748b"}
                 style={{ marginRight: 8 }}
               />
               <Text
@@ -285,7 +285,7 @@ export const DoctorDrawerSidebar: React.FC<DoctorDrawerSidebarProps> = ({
               <Ionicons
                 name="cube-outline"
                 size={16}
-                color={activeRoute === "packages" ? "#0284c7" : "#64748b"}
+                color={activeRoute === "packages" ? "#d50f0e" : "#64748b"}
                 style={{ marginRight: 8 }}
               />
               <Text
@@ -326,7 +326,7 @@ export const DoctorDrawerSidebar: React.FC<DoctorDrawerSidebarProps> = ({
                 <Ionicons
                   name="bar-chart-outline"
                   size={16}
-                  color={activeRoute === "total-revenue" ? "#0284c7" : "#64748b"}
+                  color={activeRoute === "total-revenue" ? "#d50f0e" : "#64748b"}
                   style={{ marginRight: 8 }}
                 />
                 <Text
@@ -337,8 +337,8 @@ export const DoctorDrawerSidebar: React.FC<DoctorDrawerSidebarProps> = ({
                 >
                   Total Revenue
                 </Text>
-                <View style={{ backgroundColor: "#e0f2fe", paddingHorizontal: 6, paddingVertical: 2, borderRadius: 4, marginLeft: "auto" }}>
-                  <Text style={{ fontSize: 9, fontWeight: "900", color: "#0284c7" }}>HEAD</Text>
+                <View style={{ backgroundColor: "#fef2f2", paddingHorizontal: 6, paddingVertical: 2, borderRadius: 4, marginLeft: "auto" }}>
+                  <Text style={{ fontSize: 9, fontWeight: "900", color: "#d50f0e" }}>HEAD</Text>
                 </View>
               </TouchableOpacity>
             )}
@@ -448,9 +448,9 @@ const styles = StyleSheet.create({
     marginBottom: 3,
   },
   menuItemActive: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderLeftWidth: 3,
-    borderLeftColor: "#0284c7",
+    borderLeftColor: "#d50f0e",
   },
   menuText: {
     fontSize: 12.5,
@@ -458,7 +458,7 @@ const styles = StyleSheet.create({
     color: "#334155",
   },
   menuTextActive: {
-    color: "#0284c7",
+    color: "#d50f0e",
     fontWeight: "700",
   },
   footerContainer: {

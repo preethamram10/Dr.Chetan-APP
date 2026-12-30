@@ -520,12 +520,12 @@ export default function AdminDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="grid" size={18} color="#0284c7" />
+                  <Ionicons name="grid" size={18} color="#d50f0e" />
                 </View>
-                <Text style={[styles.drawerMenuText, { color: "#0284c7", fontWeight: "700" }]}>
+                <Text style={[styles.drawerMenuText, { color: "#d50f0e", fontWeight: "700" }]}>
                   Dashboard Overview
                 </Text>
-                <Ionicons name="chevron-forward" size={16} color="#0284c7" />
+                <Ionicons name="chevron-forward" size={16} color="#d50f0e" />
               </TouchableOpacity>
 
               {/* Item 2: Branch Management */}
@@ -535,7 +535,7 @@ export default function AdminDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="business-outline" size={18} color="#0284c7" />
+                  <Ionicons name="business-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>Branch Management</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -574,7 +574,7 @@ export default function AdminDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="key-outline" size={18} color="#0284c7" />
+                  <Ionicons name="key-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>Generate OTP</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -615,7 +615,7 @@ export default function AdminDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="locate-outline" size={18} color="#0284c7" />
+                  <Ionicons name="locate-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>Target Management</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -641,7 +641,7 @@ export default function AdminDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="receipt-outline" size={18} color="#0284c7" />
+                  <Ionicons name="receipt-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>Fee Requests</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -669,7 +669,7 @@ export default function AdminDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="calendar-outline" size={18} color="#0284c7" />
+                  <Ionicons name="calendar-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>All Follow-Ups</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -682,7 +682,7 @@ export default function AdminDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="globe-outline" size={18} color="#0284c7" />
+                  <Ionicons name="globe-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>Website Bookings</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -708,7 +708,7 @@ export default function AdminDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="call-outline" size={18} color="#0284c7" />
+                  <Ionicons name="call-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>Telecaller Updates</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -777,7 +777,7 @@ export default function AdminDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="image-outline" size={18} color="#0284c7" />
+                  <Ionicons name="image-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>Manage Banners</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -1213,7 +1213,7 @@ const styles = StyleSheet.create({
   },
   drawerRoleBadge: {
     alignSelf: "flex-start",
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 7,
     paddingVertical: 2,
     borderRadius: 5,
@@ -1289,7 +1289,7 @@ const styles = StyleSheet.create({
     backgroundColor: "transparent",
   },
   drawerMenuItemActive: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
   },
   drawerIconBox: {
     width: 28,
@@ -1377,16 +1377,16 @@ const styles = StyleSheet.create({
   metricItemSky: {
     flex: 1,
     minWidth: "46%",
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#e0f2fe",
+    borderColor: "#fef2f2",
     borderRadius: 10,
     padding: 8,
   },
   metricLabelSky: {
     fontSize: 9,
     fontWeight: "800",
-    color: "#0369a1",
+    color: "#b00c0b",
     textTransform: "uppercase",
   },
   metricItemGreen: {

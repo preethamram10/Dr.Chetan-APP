@@ -81,7 +81,7 @@ function TabItem({
         <Ionicons
           name={isFocused ? iconMeta.filled : iconMeta.outline}
           size={21}
-          color={isFocused ? "#0284c7" : "#64748b"}
+          color={isFocused ? "#d50f0e" : "#64748b"}
         />
       </Animated.View>
       <Text
@@ -262,7 +262,7 @@ const styles = StyleSheet.create({
   },
   tabLabelActive: {
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   tabLabelInactive: {
     fontWeight: "600",

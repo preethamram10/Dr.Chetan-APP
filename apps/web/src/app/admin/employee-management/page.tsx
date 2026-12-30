@@ -410,7 +410,7 @@ export default function StaffManagementPage() {
                     onClick={() => setActiveCategory(tab.id as any)}
                     className={`px-5 py-2 rounded-xl text-xs font-bold transition-all ${
                       isActive
-                        ? "bg-white text-[#0284c7] shadow-sm"
+                        ? "bg-white text-[#d50f0e] shadow-sm"
                         : "text-slate-600 hover:text-slate-900"
                     }`}
                   >
@@ -423,7 +423,7 @@ export default function StaffManagementPage() {
             {/* Action Button: + Add Staff or + Add Doctor or + Add HR Member */}
             <button
               onClick={handleOpenAdd}
-              className="flex items-center gap-2 px-5 py-2.5 bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-bold rounded-xl shadow-md transition-all cursor-pointer"
+              className="flex items-center gap-2 px-5 py-2.5 bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-bold rounded-xl shadow-md transition-all cursor-pointer"
             >
               <Plus className="w-4 h-4" />
               <span>
@@ -500,7 +500,7 @@ export default function StaffManagementPage() {
                                     className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
                                       isHeadDoc
                                         ? "bg-slate-900 text-white shadow-xs"
-                                        : "bg-sky-50 text-[#0284c7] border border-sky-200"
+                                        : "bg-red-50 text-[#d50f0e] border border-red-200"
                                     }`}
                                   >
                                     {isHeadDoc ? "Head Doctor" : "Consulting Doctor"}
@@ -519,7 +519,7 @@ export default function StaffManagementPage() {
                           {/* 2. MOBILE NUMBER */}
                           <td className="px-6 py-4 whitespace-nowrap">
                             <div className="flex items-center gap-2 text-slate-800 font-semibold text-xs">
-                              <span className="text-[#0284c7]">📞</span>
+                              <span className="text-[#d50f0e]">📞</span>
                               <span>{emp.phone}</span>
                             </div>
                           </td>
@@ -528,7 +528,7 @@ export default function StaffManagementPage() {
                           {(activeCategory === "STAFF" || activeCategory === "DOCTOR") && (
                             <td className="px-6 py-4 whitespace-nowrap">
                               <div className="flex items-center gap-1.5 text-xs font-bold text-slate-800">
-                                <span className="text-[#0284c7]">📍</span>
+                                <span className="text-[#d50f0e]">📍</span>
                                 <span>{emp.branchName || "All Branches"}</span>
                               </div>
                             </td>
@@ -556,7 +556,7 @@ export default function StaffManagementPage() {
                                 ) : (
                                   <div className="space-y-1">
                                     <div className="flex items-center gap-2 text-[11px]">
-                                      <span className="px-1.5 py-0.5 rounded bg-blue-100 text-[#0284c7] font-bold text-[10px]">
+                                      <span className="px-1.5 py-0.5 rounded bg-blue-100 text-[#d50f0e] font-bold text-[10px]">
                                         Shift 1
                                       </span>
                                       <span className="font-medium text-slate-700">
@@ -566,7 +566,7 @@ export default function StaffManagementPage() {
                                       </span>
                                     </div>
                                     <div className="flex items-center gap-2 text-[11px]">
-                                      <span className="px-1.5 py-0.5 rounded bg-blue-100 text-[#0284c7] font-bold text-[10px]">
+                                      <span className="px-1.5 py-0.5 rounded bg-blue-100 text-[#d50f0e] font-bold text-[10px]">
                                         Shift 2
                                       </span>
                                       <span className="font-medium text-slate-700">
@@ -607,7 +607,7 @@ export default function StaffManagementPage() {
                               {/* Edit Button */}
                               <button
                                 onClick={() => handleOpenEdit(emp)}
-                                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-blue-200 bg-blue-50/70 hover:bg-blue-100 text-[#0284c7] font-bold text-xs transition-colors cursor-pointer"
+                                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-blue-200 bg-blue-50/70 hover:bg-blue-100 text-[#d50f0e] font-bold text-xs transition-colors cursor-pointer"
                               >
                                 <Edit2 className="w-3.5 h-3.5" />
                                 <span>Edit</span>
@@ -668,7 +668,7 @@ export default function StaffManagementPage() {
                 <label className="block text-xs font-bold text-slate-700 mb-1.5">
                   Assign Staff Role
                 </label>
-                <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-50 border border-blue-200 text-[#0284c7] font-bold text-xs">
+                <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-50 border border-blue-200 text-[#d50f0e] font-bold text-xs">
                   <span>
                     {activeCategory === "HR"
                       ? "HR Staff"
@@ -689,7 +689,7 @@ export default function StaffManagementPage() {
                     placeholder="e.g. John Doe"
                     value={formName}
                     onChange={(e) => setFormName(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                   />
                 </div>
 
@@ -703,7 +703,7 @@ export default function StaffManagementPage() {
                     placeholder="without +91 (e.g. 9876543210)"
                     value={formPhone}
                     onChange={(e) => setFormPhone(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                   />
                 </div>
               </div>
@@ -721,7 +721,7 @@ export default function StaffManagementPage() {
                       placeholder="e.g. hr.divya or divya@sph.com"
                       value={formEmail}
                       onChange={(e) => setFormEmail(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                     />
                   </div>
 
@@ -744,7 +744,7 @@ export default function StaffManagementPage() {
                       placeholder="Enter HR login password"
                       value={formPassword}
                       onChange={(e) => setFormPassword(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-mono focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-mono focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                     />
                   </div>
                 </div>
@@ -758,7 +758,7 @@ export default function StaffManagementPage() {
                     <select
                       value={formBranch}
                       onChange={(e) => setFormBranch(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                     >
                       {branches.length === 0 ? (
                         <>
@@ -799,7 +799,7 @@ export default function StaffManagementPage() {
                     placeholder="e.g. 25000"
                     value={formSalary}
                     onChange={(e) => setFormSalary(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                   />
                 </div>
 
@@ -814,7 +814,7 @@ export default function StaffManagementPage() {
                       onClick={() => setShiftType("SINGLE_STRICT")}
                       className={`flex-1 py-2 rounded-xl text-xs font-bold border transition-all ${
                         shiftType === "SINGLE_STRICT"
-                          ? "bg-[#0284c7] text-white border-[#0284c7]"
+                          ? "bg-[#d50f0e] text-white border-[#d50f0e]"
                           : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100"
                       }`}
                     >
@@ -825,7 +825,7 @@ export default function StaffManagementPage() {
                       onClick={() => setShiftType("MULTI_STRICT")}
                       className={`flex-1 py-2 rounded-xl text-xs font-bold border transition-all ${
                         shiftType === "MULTI_STRICT"
-                          ? "bg-[#0284c7] text-white border-[#0284c7]"
+                          ? "bg-[#d50f0e] text-white border-[#d50f0e]"
                           : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100"
                       }`}
                     >
@@ -911,7 +911,7 @@ export default function StaffManagementPage() {
                     <div className="space-y-2">
                       {/* Shift 1 */}
                       <div className="p-2.5 bg-slate-50 rounded-xl border border-slate-200 flex items-center justify-between">
-                        <span className="text-xs font-bold text-[#0284c7]">Shift 1</span>
+                        <span className="text-xs font-bold text-[#d50f0e]">Shift 1</span>
                         <div className="flex items-center gap-2 text-xs">
                           <div className="flex items-center gap-1">
                             <input
@@ -969,7 +969,7 @@ export default function StaffManagementPage() {
 
                       {/* Shift 2 */}
                       <div className="p-2.5 bg-slate-50 rounded-xl border border-slate-200 flex items-center justify-between">
-                        <span className="text-xs font-bold text-[#0284c7]">Shift 2</span>
+                        <span className="text-xs font-bold text-[#d50f0e]">Shift 2</span>
                         <div className="flex items-center gap-2 text-xs">
                           <div className="flex items-center gap-1">
                             <input
@@ -1043,7 +1043,7 @@ export default function StaffManagementPage() {
                 <button
                   type="button"
                   onClick={() => handleSaveEmployee(activeCategory)}
-                  className="px-5 py-2.5 rounded-xl text-xs font-bold bg-[#0284c7] hover:bg-[#0369a1] text-white shadow-md transition-all cursor-pointer"
+                  className="px-5 py-2.5 rounded-xl text-xs font-bold bg-[#d50f0e] hover:bg-[#b00c0b] text-white shadow-md transition-all cursor-pointer"
                 >
                   {editingEmployee
                     ? `Update ${activeCategory === "HR" ? "HR Member" : "Staff Member"}`
@@ -1085,7 +1085,7 @@ export default function StaffManagementPage() {
                 <label className="block text-xs font-bold text-slate-700 mb-1.5">
                   Assign Staff Role
                 </label>
-                <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-50 border border-blue-200 text-[#0284c7] font-bold text-xs">
+                <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-50 border border-blue-200 text-[#d50f0e] font-bold text-xs">
                   <span>Doctor</span>
                 </div>
               </div>
@@ -1133,7 +1133,7 @@ export default function StaffManagementPage() {
                     placeholder="e.g. Dr. John Doe"
                     value={formName}
                     onChange={(e) => setFormName(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                   />
                 </div>
 
@@ -1147,7 +1147,7 @@ export default function StaffManagementPage() {
                     placeholder="e.g. 9876543210"
                     value={formPhone}
                     onChange={(e) => setFormPhone(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                   />
                 </div>
               </div>
@@ -1161,7 +1161,7 @@ export default function StaffManagementPage() {
                   <select
                     value={formBranch}
                     onChange={(e) => setFormBranch(e.target.value)}
-                    className="w-full px-3 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7] bg-white"
+                    className="w-full px-3 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e] bg-white"
                   >
                     {branches.map((b) => (
                       <option key={b.id || b.name} value={b.name}>
@@ -1181,7 +1181,7 @@ export default function StaffManagementPage() {
                     placeholder="e.g. MD (Hom), BHMS"
                     value={formQualification}
                     onChange={(e) => setFormQualification(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                   />
                 </div>
 
@@ -1194,7 +1194,7 @@ export default function StaffManagementPage() {
                     placeholder="e.g. Classical Homeopathy"
                     value={formSpecialty}
                     onChange={(e) => setFormSpecialty(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                   />
                 </div>
               </div>
@@ -1221,7 +1221,7 @@ export default function StaffManagementPage() {
                       placeholder="e.g. 25000"
                       value={formSalary}
                       onChange={(e) => setFormSalary(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                     />
                   </div>
 
@@ -1236,7 +1236,7 @@ export default function StaffManagementPage() {
                         onClick={() => setShiftType("SINGLE_STRICT")}
                         className={`flex-1 py-2 rounded-xl text-xs font-bold border transition-all ${
                           shiftType === "SINGLE_STRICT"
-                            ? "bg-[#0284c7] text-white border-[#0284c7]"
+                            ? "bg-[#d50f0e] text-white border-[#d50f0e]"
                             : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100"
                         }`}
                       >
@@ -1247,7 +1247,7 @@ export default function StaffManagementPage() {
                         onClick={() => setShiftType("MULTI_STRICT")}
                         className={`flex-1 py-2 rounded-xl text-xs font-bold border transition-all ${
                           shiftType === "MULTI_STRICT"
-                            ? "bg-[#0284c7] text-white border-[#0284c7]"
+                            ? "bg-[#d50f0e] text-white border-[#d50f0e]"
                             : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100"
                         }`}
                       >
@@ -1343,7 +1343,7 @@ export default function StaffManagementPage() {
                 <button
                   type="button"
                   onClick={() => handleSaveEmployee("DOCTOR")}
-                  className="px-5 py-2.5 rounded-xl text-xs font-bold bg-[#0284c7] hover:bg-[#0369a1] text-white shadow-md transition-all cursor-pointer"
+                  className="px-5 py-2.5 rounded-xl text-xs font-bold bg-[#d50f0e] hover:bg-[#b00c0b] text-white shadow-md transition-all cursor-pointer"
                 >
                   {editingEmployee ? "Update Doctor Profile" : "Save Doctor"}
                 </button>

@@ -269,7 +269,7 @@ export default function DoctorPackagesScreen() {
         rightAction={{
           icon: "refresh",
           onPress: fetchMembers,
-          color: "#0284c7",
+          color: "#d50f0e",
         }}
       />
 
@@ -280,7 +280,7 @@ export default function DoctorPackagesScreen() {
           <RefreshControl
             refreshing={refreshing}
             onRefresh={onRefresh}
-            colors={["#0284c7"]}
+            colors={["#d50f0e"]}
           />
         }
       >
@@ -315,7 +315,7 @@ export default function DoctorPackagesScreen() {
             <View style={styles.heroSummaryDivider} />
             <View style={styles.heroSummaryItem}>
               <Text style={styles.heroSummaryLabel}>TOTAL VALUE</Text>
-              <Text style={[styles.heroSummaryValue, { color: "#0284c7" }]}>
+              <Text style={[styles.heroSummaryValue, { color: "#d50f0e" }]}>
                 ₹{(totalRevenue + totalPending).toLocaleString("en-IN")}
               </Text>
             </View>
@@ -371,7 +371,7 @@ export default function DoctorPackagesScreen() {
 
         {/* Members Cards List */}
         {loading && !refreshing ? (
-          <ActivityIndicator size="large" color="#0284c7" style={{ marginTop: 30 }} />
+          <ActivityIndicator size="large" color="#d50f0e" style={{ marginTop: 30 }} />
         ) : filtered.length === 0 ? (
           <View style={styles.emptyCard}>
             <Ionicons name="ribbon-outline" size={42} color="#cbd5e1" />
@@ -400,7 +400,7 @@ export default function DoctorPackagesScreen() {
                     style={styles.dialBtn}
                     onPress={() => handleDial(m.phone)}
                   >
-                    <Ionicons name="call" size={12} color="#0284c7" />
+                    <Ionicons name="call" size={12} color="#d50f0e" />
                     <Text style={styles.dialBtnText}>{m.phone}</Text>
                   </TouchableOpacity>
                 </View>
@@ -408,7 +408,7 @@ export default function DoctorPackagesScreen() {
                 {/* Plan Info Box */}
                 <View style={styles.planBox}>
                   <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
-                    <Ionicons name="shield-checkmark" size={15} color="#0284c7" />
+                    <Ionicons name="shield-checkmark" size={15} color="#d50f0e" />
                     <Text style={styles.planTitle}>
                       {m.packageName || "Annual Treatment Plan"}
                     </Text>
@@ -651,7 +651,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 12,
     paddingVertical: 7,
     borderRadius: 10,
@@ -722,8 +722,8 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   branchChipActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   branchChipText: {
     fontSize: 10.5,
@@ -766,15 +766,15 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 8,
     paddingVertical: 4,
     borderRadius: 8,
   },
   dialBtnText: {
-    color: "#0284c7",
+    color: "#d50f0e",
     fontSize: 11,
     fontWeight: "800",
   },
@@ -863,7 +863,7 @@ const styles = StyleSheet.create({
   },
   emptyAddBtn: {
     marginTop: 12,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 16,
     paddingVertical: 8,
     borderRadius: 8,
@@ -933,8 +933,8 @@ const styles = StyleSheet.create({
     backgroundColor: "#ffffff",
   },
   durationChipActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   durationChipText: {
     fontSize: 12,
@@ -946,7 +946,7 @@ const styles = StyleSheet.create({
     fontWeight: "800",
   },
   submitBtn: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     borderRadius: 10,
     paddingVertical: 12,
     alignItems: "center",

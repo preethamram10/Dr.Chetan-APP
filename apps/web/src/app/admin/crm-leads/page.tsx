@@ -266,7 +266,7 @@ export default function AdminCrmLeadsPage() {
       <main className="flex-1 flex flex-col min-w-0 h-full overflow-y-auto">
         <header className="sticky top-0 z-10 bg-white border-b border-slate-200 px-6 py-4 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center">
+            <div className="w-9 h-9 rounded-xl bg-red-50 text-[#d50f0e] flex items-center justify-center">
               <Share2 className="w-5 h-5" />
             </div>
             <div>
@@ -289,7 +289,7 @@ export default function AdminCrmLeadsPage() {
             <button
               type="button"
               onClick={() => setIsAddModalOpen(true)}
-              className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold cursor-pointer"
+              className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-bold cursor-pointer"
             >
               <Plus className="w-4 h-4" />
               <span>Add Lead</span>
@@ -312,8 +312,8 @@ export default function AdminCrmLeadsPage() {
               <p className="text-[11px] font-bold text-slate-500">Total Leads</p>
               <p className="text-xl font-black text-slate-900 mt-1">{stats.total}</p>
             </div>
-            <div className="bg-sky-50/70 rounded-2xl border border-sky-200 p-4">
-              <p className="text-[11px] font-bold text-sky-700">New</p>
+            <div className="bg-red-50/70 rounded-2xl border border-red-200 p-4">
+              <p className="text-[11px] font-bold text-[#b00c0b]">New</p>
               <p className="text-xl font-black text-sky-900 mt-1">{stats.newCount}</p>
             </div>
             <div className="bg-amber-50/70 rounded-2xl border border-amber-200 p-4">
@@ -345,7 +345,7 @@ export default function AdminCrmLeadsPage() {
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="Search name, phone, doctor page, campaign..."
-                className="w-full pl-9 pr-3 py-2 text-xs font-semibold border border-slate-200 rounded-xl focus:outline-none focus:border-sky-500"
+                className="w-full pl-9 pr-3 py-2 text-xs font-semibold border border-slate-200 rounded-xl focus:outline-none focus:border-[#d50f0e]"
               />
             </div>
 
@@ -529,7 +529,7 @@ export default function AdminCrmLeadsPage() {
               <div className="bg-slate-50 border border-slate-200 rounded-xl p-3 space-y-1.5">
                 <p className="text-[11px] font-extrabold text-slate-600 uppercase">Webhook Callback URL</p>
                 <div className="flex items-center gap-2">
-                  <code className="text-xs font-bold text-sky-700 break-all flex-1">{webhookUrl}</code>
+                  <code className="text-xs font-bold text-[#b00c0b] break-all flex-1">{webhookUrl}</code>
                   <button
                     type="button"
                     onClick={() => navigator.clipboard?.writeText(webhookUrl)}
@@ -633,7 +633,7 @@ export default function AdminCrmLeadsPage() {
                   type="button"
                   disabled={subscribingMeta}
                   onClick={handleSubscribePages}
-                  className="px-4 py-2 rounded-xl bg-sky-600 text-white text-xs font-bold hover:bg-sky-700 disabled:opacity-50 cursor-pointer"
+                  className="px-4 py-2 rounded-xl bg-[#d50f0e] text-white text-xs font-bold hover:bg-[#b00c0b] disabled:opacity-50 cursor-pointer"
                 >
                   {subscribingMeta ? "Subscribing..." : "Test & Subscribe All Pages"}
                 </button>
@@ -702,7 +702,7 @@ export default function AdminCrmLeadsPage() {
                 <button
                   type="submit"
                   disabled={savingLead}
-                  className="px-4 py-2 rounded-xl bg-sky-600 text-white text-xs font-bold"
+                  className="px-4 py-2 rounded-xl bg-[#d50f0e] text-white text-xs font-bold"
                 >
                   {savingLead ? "Saving..." : "Save Lead"}
                 </button>

@@ -356,7 +356,7 @@ export default function CleaningAdminHrView({ currentRole, currentUserName }: Pr
 
           <button
             onClick={() => setIsScheduleOpen(true)}
-            className="flex items-center gap-2 px-4 py-2 bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-bold rounded-xl shadow-xs transition-colors"
+            className="flex items-center gap-2 px-4 py-2 bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-bold rounded-xl shadow-xs transition-colors"
           >
             <Plus className="w-4 h-4" />
             <span>+ Schedule Cleaning Task</span>
@@ -441,7 +441,7 @@ export default function CleaningAdminHrView({ currentRole, currentUserName }: Pr
             </p>
             <button
               onClick={() => setIsScheduleOpen(true)}
-              className="inline-flex items-center gap-1.5 px-4 py-2 bg-[#0284c7] text-white text-xs font-bold rounded-xl"
+              className="inline-flex items-center gap-1.5 px-4 py-2 bg-[#d50f0e] text-white text-xs font-bold rounded-xl"
             >
               <Plus className="w-4 h-4" /> Schedule Now
             </button>
@@ -536,7 +536,7 @@ export default function CleaningAdminHrView({ currentRole, currentUserName }: Pr
                       {task.status !== "APPROVED" && (
                         <button
                           onClick={() => openReviewModal(task)}
-                          className="px-3 py-1.5 rounded-xl text-xs font-extrabold bg-[#0284c7] hover:bg-[#0369a1] text-white shadow-xs transition-colors flex items-center gap-1"
+                          className="px-3 py-1.5 rounded-xl text-xs font-extrabold bg-[#d50f0e] hover:bg-[#b00c0b] text-white shadow-xs transition-colors flex items-center gap-1"
                         >
                           <Eye className="w-3.5 h-3.5" /> Review
                         </button>
@@ -716,7 +716,7 @@ export default function CleaningAdminHrView({ currentRole, currentUserName }: Pr
                 <button
                   type="submit"
                   disabled={isScheduling}
-                  className="px-5 py-2.5 rounded-xl text-xs font-extrabold bg-[#0284c7] hover:bg-[#0369a1] text-white shadow-sm disabled:opacity-50"
+                  className="px-5 py-2.5 rounded-xl text-xs font-extrabold bg-[#d50f0e] hover:bg-[#b00c0b] text-white shadow-sm disabled:opacity-50"
                 >
                   {isScheduling ? "Assigning..." : "Assign Cleaning Audit"}
                 </button>

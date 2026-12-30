@@ -141,7 +141,7 @@ export const DoctorBottomNav: React.FC<DoctorBottomNavProps> = ({ activeTab }) =
                 <Ionicons
                   name={isActive ? tab.iconActive : tab.iconInactive}
                   size={19}
-                  color={isActive ? "#0284c7" : "#64748b"}
+                  color={isActive ? "#d50f0e" : "#64748b"}
                 />
               </View>
               <Text
@@ -194,7 +194,7 @@ const styles = StyleSheet.create({
     marginBottom: 2,
   },
   iconPillActive: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
   },
   tabLabel: {
     fontSize: 10.5,
@@ -202,7 +202,7 @@ const styles = StyleSheet.create({
     textAlign: "center",
   },
   tabLabelActive: {
-    color: "#0284c7",
+    color: "#d50f0e",
     fontWeight: "800",
   },
   tabLabelInactive: {

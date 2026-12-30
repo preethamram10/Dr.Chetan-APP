@@ -22,8 +22,8 @@ import { API_BASE_URL } from "../../../config/api";
 import { PhotoPreviewModal } from "../../../components/ui/PhotoPreviewModal";
 
 const COLORS = {
-  primary: "#0284c7",
-  primaryDark: "#0369a1",
+  primary: "#d50f0e",
+  primaryDark: "#b00c0b",
   teal: "#0d9488",
   tealLight: "#ccfbf1",
   success: "#16a34a",
@@ -830,7 +830,7 @@ const styles = StyleSheet.create({
     borderRadius: 12,
   },
   statusApproved: { backgroundColor: COLORS.successLight },
-  statusReview: { backgroundColor: "#e0f2fe" },
+  statusReview: { backgroundColor: "#fef2f2" },
   statusRejected: { backgroundColor: COLORS.dangerLight },
   statusPending: { backgroundColor: "#f1f5f9" },
   statusText: { fontSize: 11, fontWeight: "800" },
@@ -876,7 +876,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
   },
   bannerAmber: { backgroundColor: COLORS.warningLight, borderColor: "#fde68a" },
-  bannerSky: { backgroundColor: "#f0f9ff", borderColor: "#bae6fd" },
+  bannerSky: { backgroundColor: "#fef2f2", borderColor: "#fecaca" },
   bannerRose: { backgroundColor: COLORS.dangerLight, borderColor: "#fecdd3" },
   bannerGreen: { backgroundColor: COLORS.successLight, borderColor: "#bbf7d0" },
   bannerTitle: { fontSize: 13, fontWeight: "800", color: COLORS.textDark },

@@ -194,7 +194,7 @@ export default function AdminDashboardPage() {
 
           <div className="flex items-center gap-3">
             <label className="relative flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200 text-xs font-bold text-slate-700 cursor-pointer transition">
-              <Calendar className="w-3.5 h-3.5 text-[#0284c7]" />
+              <Calendar className="w-3.5 h-3.5 text-[#d50f0e]" />
               <span>{formatDDMMYYYY(selectedDate)}</span>
               <input
                 type="date"
@@ -211,7 +211,7 @@ export default function AdminDashboardPage() {
               <button
                 type="button"
                 onClick={() => setSelectedDate(getTodayYMD())}
-                className="px-2.5 py-1.5 rounded-xl bg-sky-50 hover:bg-sky-100 border border-sky-200 text-xs font-bold text-sky-700 cursor-pointer"
+                className="px-2.5 py-1.5 rounded-xl bg-red-50 hover:bg-red-100 border border-red-200 text-xs font-bold text-[#b00c0b] cursor-pointer"
               >
                 Today
               </button>
@@ -221,7 +221,7 @@ export default function AdminDashboardPage() {
               disabled={loading}
               className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:bg-slate-50 hover:text-slate-900 transition shadow-xs cursor-pointer"
             >
-              <RotateCcw className={`w-3.5 h-3.5 text-[#0284c7] ${loading ? "animate-spin" : ""}`} />
+              <RotateCcw className={`w-3.5 h-3.5 text-[#d50f0e] ${loading ? "animate-spin" : ""}`} />
               <span>Refresh</span>
             </button>
           </div>
@@ -244,7 +244,7 @@ export default function AdminDashboardPage() {
                   <span className="text-[11px] font-bold text-emerald-600">All Live</span>
                 </div>
               </div>
-              <div className="w-10 h-10 rounded-xl bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold">
+              <div className="w-10 h-10 rounded-xl bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                 <Building2 className="w-5 h-5" />
               </div>
             </div>
@@ -259,10 +259,10 @@ export default function AdminDashboardPage() {
                   <span className="text-2xl font-black text-slate-900">
                     {loading ? "..." : summary.totalTodayPatients}
                   </span>
-                  <span className="text-[11px] font-bold text-sky-600">Consultations</span>
+                  <span className="text-[11px] font-bold text-[#d50f0e]">Consultations</span>
                 </div>
               </div>
-              <div className="w-10 h-10 rounded-xl bg-blue-50 text-[#0284c7] flex items-center justify-center font-bold">
+              <div className="w-10 h-10 rounded-xl bg-blue-50 text-[#d50f0e] flex items-center justify-center font-bold">
                 <Users className="w-5 h-5" />
               </div>
             </div>
@@ -358,7 +358,7 @@ export default function AdminDashboardPage() {
                       key={b.id}
                       className={`bg-white rounded-2xl border transition-all shadow-xs hover:shadow-md flex flex-col justify-between overflow-hidden ${
                         isCurrentFilter
-                          ? "border-[#0284c7] ring-2 ring-[#0284c7]/20"
+                          ? "border-[#d50f0e] ring-2 ring-[#d50f0e]/20"
                           : "border-slate-200 hover:border-slate-300"
                       }`}
                     >
@@ -366,7 +366,7 @@ export default function AdminDashboardPage() {
                       <div className="p-4 border-b border-slate-100/90 bg-slate-50/50">
                         <div className="flex items-start justify-between gap-2">
                           <div>
-                            <span className="text-[10px] font-black uppercase text-[#0284c7] tracking-wider block">
+                            <span className="text-[10px] font-black uppercase text-[#d50f0e] tracking-wider block">
                               Clinic Branch
                             </span>
                             <h4 className="font-extrabold text-slate-900 text-sm leading-snug">
@@ -382,7 +382,7 @@ export default function AdminDashboardPage() {
                         <div className="mt-2.5 space-y-1 text-[11px] text-slate-600">
                           {b.phone && (
                             <div className="flex items-center gap-1.5 font-medium">
-                              <Phone className="w-3 h-3 text-[#0284c7] shrink-0" />
+                              <Phone className="w-3 h-3 text-[#d50f0e] shrink-0" />
                               <span>{b.phone}</span>
                             </div>
                           )}
@@ -399,12 +399,12 @@ export default function AdminDashboardPage() {
                       <div className="p-4 space-y-2.5">
                         <div className="grid grid-cols-2 gap-2">
                           {/* Box 1: Patients Today */}
-                          <div className="bg-sky-50/70 p-2.5 rounded-xl border border-sky-100 flex flex-col justify-between">
-                            <span className="text-[9.5px] font-extrabold text-sky-700 uppercase tracking-wide">
+                          <div className="bg-red-50/70 p-2.5 rounded-xl border border-red-100 flex flex-col justify-between">
+                            <span className="text-[9.5px] font-extrabold text-[#b00c0b] uppercase tracking-wide">
                               Today Patients
                             </span>
                             <div className="flex items-baseline gap-1 mt-1">
-                              <Users className="w-3.5 h-3.5 text-[#0284c7]" />
+                              <Users className="w-3.5 h-3.5 text-[#d50f0e]" />
                               <span className="text-lg font-black text-slate-900">
                                 {b.todayPatients}
                               </span>
@@ -510,7 +510,7 @@ export default function AdminDashboardPage() {
                               setSelectedBranch(b.shortName);
                             }
                           }}
-                          className="w-full inline-flex items-center justify-center gap-1.5 py-1.5 rounded-lg text-[11px] font-bold text-[#0284c7] hover:bg-sky-100/60 transition-colors cursor-pointer"
+                          className="w-full inline-flex items-center justify-center gap-1.5 py-1.5 rounded-lg text-[11px] font-bold text-[#d50f0e] hover:bg-red-100/60 transition-colors cursor-pointer"
                         >
                           <span>{isCurrentFilter ? "Showing in Table Below ✓" : "View Punch Timings"}</span>
                           <ArrowUpRight className="w-3.5 h-3.5" />
@@ -557,7 +557,7 @@ export default function AdminDashboardPage() {
                     placeholder="Search staff name or role..."
                     value={searchStaff}
                     onChange={(e) => setSearchStaff(e.target.value)}
-                    className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 text-xs bg-slate-50/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20"
+                    className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 text-xs bg-slate-50/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20"
                   />
                 </div>
 
@@ -567,7 +567,7 @@ export default function AdminDashboardPage() {
                     onClick={() => setSelectedBranch("all")}
                     className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all ${
                       selectedBranch === "all"
-                        ? "bg-white text-[#0284c7] shadow-xs"
+                        ? "bg-white text-[#d50f0e] shadow-xs"
                         : "text-slate-600 hover:text-slate-900"
                     }`}
                   >
@@ -579,7 +579,7 @@ export default function AdminDashboardPage() {
                       onClick={() => setSelectedBranch(b.shortName)}
                       className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all ${
                         selectedBranch.toLowerCase() === b.shortName.toLowerCase()
-                          ? "bg-white text-[#0284c7] shadow-xs"
+                          ? "bg-white text-[#d50f0e] shadow-xs"
                           : "text-slate-600 hover:text-slate-900"
                       }`}
                     >
@@ -592,7 +592,7 @@ export default function AdminDashboardPage() {
                 <select
                   value={selectedStatus}
                   onChange={(e) => setSelectedStatus(e.target.value)}
-                  className="px-3 py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white text-slate-700 focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20"
+                  className="px-3 py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white text-slate-700 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20"
                 >
                   <option value="all">All Status</option>
                   <option value="in_clinic">In Clinic (Active)</option>
@@ -666,7 +666,7 @@ export default function AdminDashboardPage() {
                                     ? "bg-slate-100 text-slate-800 border border-slate-300"
                                     : item.role === "HR Staff"
                                     ? "bg-purple-100 text-purple-800 border border-purple-200"
-                                    : "bg-sky-50 text-[#0284c7] border border-sky-200"
+                                    : "bg-red-50 text-[#d50f0e] border border-red-200"
                                 }`}
                               >
                                 {item.role}
@@ -820,7 +820,7 @@ export default function AdminDashboardPage() {
                     <div className="min-w-0">
                       <div className="flex items-center gap-2 flex-wrap">
                         {p.token && (
-                          <span className="px-1.5 py-0.5 rounded bg-sky-50 text-[#0284c7] font-mono text-[10px] font-black border border-sky-200">
+                          <span className="px-1.5 py-0.5 rounded bg-red-50 text-[#d50f0e] font-mono text-[10px] font-black border border-red-200">
                             #{p.token}
                           </span>
                         )}

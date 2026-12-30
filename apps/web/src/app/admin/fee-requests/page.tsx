@@ -159,13 +159,13 @@ export default function FeeRequestsPage() {
           <div className="flex items-center justify-between flex-wrap gap-4">
             <div>
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold">
+                <div className="w-8 h-8 rounded-lg bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                   <FileCheck2 className="w-4 h-4" />
                 </div>
                 <h1 className="text-base font-extrabold text-slate-900">
                   Medical Discount &amp; Fee Concession Requests
                 </h1>
-                <span className="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-sky-50 text-sky-700 border border-sky-200">
+                <span className="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-red-50 text-[#b00c0b] border border-red-200">
                   Last {monthsFilter} Months Data
                 </span>
               </div>
@@ -183,7 +183,7 @@ export default function FeeRequestsPage() {
                   placeholder="Search patient, phone, reg ID..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="pl-8 pr-3 py-1.5 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500 w-44 sm:w-56"
+                  className="pl-8 pr-3 py-1.5 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e] w-44 sm:w-56"
                 />
                 {searchQuery && (
                   <button
@@ -225,7 +225,7 @@ export default function FeeRequestsPage() {
                 className="p-2 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-slate-600 transition-colors shadow-2xs cursor-pointer"
                 title="Refresh Requests"
               >
-                <RefreshCw className={`w-4 h-4 ${isLoading ? "animate-spin text-sky-600" : ""}`} />
+                <RefreshCw className={`w-4 h-4 ${isLoading ? "animate-spin text-[#d50f0e]" : ""}`} />
               </button>
             </div>
           </div>
@@ -337,7 +337,7 @@ export default function FeeRequestsPage() {
                       <td colSpan={6} className="py-12 text-center text-slate-400 text-xs">
                         {isLoading ? (
                           <div className="flex items-center justify-center gap-2">
-                            <RefreshCw className="w-4 h-4 animate-spin text-sky-600" />
+                            <RefreshCw className="w-4 h-4 animate-spin text-[#d50f0e]" />
                             <span>Loading discount requests...</span>
                           </div>
                         ) : (

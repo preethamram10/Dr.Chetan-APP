@@ -256,11 +256,11 @@ const styles = StyleSheet.create({
   centerBox: { paddingVertical: 48, alignItems: "center", gap: 10 },
   loadingText: { fontSize: 13, color: "#64748b", fontWeight: "600" },
   walletCard: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     borderRadius: 22,
     padding: 18,
     gap: 14,
-    shadowColor: "#0284c7",
+    shadowColor: "#d50f0e",
     shadowOpacity: 0.22,
     shadowOffset: { width: 0, height: 6 },
     shadowRadius: 14,
@@ -271,7 +271,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "space-between",
   },
-  walletLabel: { fontSize: 10.5, fontWeight: "800", color: "#e0f2fe", letterSpacing: 0.7 },
+  walletLabel: { fontSize: 10.5, fontWeight: "800", color: "#fef2f2", letterSpacing: 0.7 },
   walletPoints: { fontSize: 30, fontWeight: "900", color: "#ffffff", marginTop: 2 },
   walletIconBadge: {
     width: 48,
@@ -291,7 +291,7 @@ const styles = StyleSheet.create({
     gap: 8,
   },
   codeLabel: { fontSize: 9.5, fontWeight: "700", color: "#64748b", letterSpacing: 0.6 },
-  codeValue: { fontSize: 17, fontWeight: "900", color: "#0369a1", letterSpacing: 1.5, marginTop: 2 },
+  codeValue: { fontSize: 17, fontWeight: "900", color: "#b00c0b", letterSpacing: 1.5, marginTop: 2 },
   exclusivePill: {
     backgroundColor: "#f7fee7",
     borderWidth: 1,
@@ -312,7 +312,7 @@ const styles = StyleSheet.create({
   expiryBannerText: {
     flex: 1,
     fontSize: 11.5,
-    color: "#f0f9ff",
+    color: "#fef2f2",
     lineHeight: 16,
     fontWeight: "600",
   },

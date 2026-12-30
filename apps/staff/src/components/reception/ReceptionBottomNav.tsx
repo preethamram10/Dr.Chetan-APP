@@ -64,7 +64,7 @@ export const ReceptionBottomNav: React.FC<ReceptionBottomNavProps> = ({ activeTa
         <Ionicons
           name={activeTab === "dashboard" ? "grid" : "grid-outline"}
           size={20}
-          color={activeTab === "dashboard" ? "#0284c7" : "#64748b"}
+          color={activeTab === "dashboard" ? "#d50f0e" : "#64748b"}
         />
         <Text
           style={[
@@ -85,7 +85,7 @@ export const ReceptionBottomNav: React.FC<ReceptionBottomNavProps> = ({ activeTa
         <Ionicons
           name={activeTab === "book-appt" ? "calendar" : "calendar-outline"}
           size={20}
-          color={activeTab === "book-appt" ? "#0284c7" : "#64748b"}
+          color={activeTab === "book-appt" ? "#d50f0e" : "#64748b"}
         />
         <Text
           style={[
@@ -106,7 +106,7 @@ export const ReceptionBottomNav: React.FC<ReceptionBottomNavProps> = ({ activeTa
         <Ionicons
           name={activeTab === "patient-list" ? "people" : "people-outline"}
           size={20}
-          color={activeTab === "patient-list" ? "#0284c7" : "#64748b"}
+          color={activeTab === "patient-list" ? "#d50f0e" : "#64748b"}
         />
         <Text
           style={[
@@ -127,7 +127,7 @@ export const ReceptionBottomNav: React.FC<ReceptionBottomNavProps> = ({ activeTa
         <Ionicons
           name={activeTab === "med-req" ? "medkit" : "medkit-outline"}
           size={20}
-          color={activeTab === "med-req" ? "#0284c7" : "#64748b"}
+          color={activeTab === "med-req" ? "#d50f0e" : "#64748b"}
         />
         <Text
           style={[
@@ -178,7 +178,7 @@ const styles = StyleSheet.create({
     marginTop: 2,
   },
   tabLabelActive: {
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   tabLabelInactive: {
     color: "#64748b",

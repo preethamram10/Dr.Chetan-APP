@@ -48,7 +48,7 @@ export const MedicineRequestPDFPreviewModal: React.FC<PreviewModalProps> = ({
           <div className="flex items-center gap-2">
             <button
               onClick={() => generateMedicineRequestPDF(request)}
-              className="inline-flex items-center gap-1.5 px-4 py-2 bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold rounded-xl text-xs transition shadow-md cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-4 py-2 bg-[#d50f0e] hover:bg-sky-400 text-slate-950 font-bold rounded-xl text-xs transition shadow-md cursor-pointer"
             >
               <Printer className="w-4 h-4" />
               Generate &amp; Print PDF
@@ -67,7 +67,7 @@ export const MedicineRequestPDFPreviewModal: React.FC<PreviewModalProps> = ({
           <div className="w-full max-w-[650px] bg-white shadow-lg border border-slate-200 rounded-lg overflow-hidden text-slate-900 font-sans flex flex-col justify-between min-h-[750px]">
             {/* Top Blue Header */}
             <div className="bg-[#1d8ecd] h-14 px-4 flex items-center justify-between text-white">
-              <div className="bg-white text-sky-700 px-3 py-1 rounded shadow-xs">
+              <div className="bg-white text-[#b00c0b] px-3 py-1 rounded shadow-xs">
                 <span className="font-extrabold text-xs tracking-tight">Dr.Chetan's Homeo</span>
               </div>
               <span className="text-[11px] font-bold tracking-wider uppercase">
@@ -147,7 +147,7 @@ export const MedicineRequestPDFPreviewModal: React.FC<PreviewModalProps> = ({
                         <td className="py-2 px-2 text-center text-slate-400 font-bold">{idx + 1}</td>
                         <td className="py-2 px-3 font-bold text-slate-800">{m.name}</td>
                         <td className="py-2 px-3 text-center">
-                          <span className="bg-sky-50 text-sky-700 px-2 py-0.5 rounded text-[10px] font-semibold border border-sky-200">
+                          <span className="bg-red-50 text-[#b00c0b] px-2 py-0.5 rounded text-[10px] font-semibold border border-red-200">
                             {m.type || "Pills"}
                           </span>
                         </td>

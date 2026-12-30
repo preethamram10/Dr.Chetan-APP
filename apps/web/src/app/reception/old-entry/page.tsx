@@ -461,13 +461,13 @@ function OldPrescriptionEntryContent() {
         <header className="sticky top-0 z-10 bg-white border-b border-slate-200 px-6 py-4 shadow-2xs">
           <div className="flex items-center justify-between gap-4">
             <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-xl bg-sky-50 border border-sky-200 flex items-center justify-center text-[#0284c7]">
+              <div className="w-9 h-9 rounded-xl bg-red-50 border border-red-200 flex items-center justify-center text-[#d50f0e]">
                 <FolderPlus className="w-5 h-5" />
               </div>
               <div>
                 <div className="flex items-center gap-2">
                   <h1 className="text-lg font-black text-slate-900">Old Prescription Data Entry</h1>
-                  <span className="bg-sky-50 text-[#0284c7] font-extrabold text-[10px] px-2.5 py-0.5 rounded-full border border-sky-200">
+                  <span className="bg-red-50 text-[#d50f0e] font-extrabold text-[10px] px-2.5 py-0.5 rounded-full border border-red-200">
                     Digitization
                   </span>
                 </div>
@@ -482,7 +482,7 @@ function OldPrescriptionEntryContent() {
                 href="/reception/all-patients"
                 className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-xs font-bold transition-colors shadow-2xs"
               >
-                <Users className="w-3.5 h-3.5 text-[#0284c7]" />
+                <Users className="w-3.5 h-3.5 text-[#d50f0e]" />
                 <span>All Patients List</span>
               </Link>
             </div>
@@ -522,7 +522,7 @@ function OldPrescriptionEntryContent() {
           <div className="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden">
             <div className="px-6 py-4 bg-slate-50/70 border-b border-slate-200 flex items-center justify-between">
               <div className="flex items-center gap-2">
-                <FileText className="w-4 h-4 text-[#0284c7]" />
+                <FileText className="w-4 h-4 text-[#d50f0e]" />
                 <h2 className="text-sm font-extrabold text-slate-900">Enter Historical Patient Record &amp; Prescription</h2>
               </div>
               <span className="text-xs text-slate-400 font-semibold">* Historical records bypass capacity limits</span>
@@ -557,7 +557,7 @@ function OldPrescriptionEntryContent() {
                       disabled={isCheckingId}
                       className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg font-bold text-xs shadow-2xs cursor-pointer transition-colors ${hasGeneratedId
                         ? "bg-emerald-50 border border-emerald-300 text-emerald-700 hover:bg-emerald-100"
-                        : "bg-sky-50 border border-sky-200 text-[#0284c7] hover:bg-sky-100"
+                        : "bg-red-50 border border-red-200 text-[#d50f0e] hover:bg-red-100"
                         }`}
                     >
                       <Sparkles className="w-3.5 h-3.5" />
@@ -591,7 +591,7 @@ function OldPrescriptionEntryContent() {
                     className={`w-full font-mono font-bold uppercase py-2.5 rounded-xl text-sm tracking-wider shadow-2xs transition-all ${
                       hasGeneratedId
                         ? "bg-slate-100 border border-emerald-300 text-emerald-950 cursor-not-allowed select-none pl-10 pr-28"
-                        : "bg-white border border-slate-200 px-3.5 text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                        : "bg-white border border-slate-200 px-3.5 text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                     }`}
                   />
                   {hasGeneratedId && (
@@ -677,13 +677,13 @@ function OldPrescriptionEntryContent() {
                       onChange={(e) => handlePhoneChange(e.target.value)}
                       placeholder="10-digit mobile number"
                       maxLength={10}
-                      className="w-full pl-10 pr-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7] font-semibold shadow-2xs"
+                      className="w-full pl-10 pr-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e] font-semibold shadow-2xs"
                     />
                   </div>
 
                   {/* Family Profiles sharing this phone - MATCHED BY MRN ID & PHONE */}
                   {familyProfiles.length > 0 && (
-                    <div className="mt-2 p-2.5 bg-sky-50/70 border border-sky-100 rounded-xl space-y-1.5">
+                    <div className="mt-2 p-2.5 bg-red-50/70 border border-red-100 rounded-xl space-y-1.5">
                       <span className="text-[10px] font-black uppercase text-sky-800 block">
                         Existing Family Profiles for this Phone:
                       </span>
@@ -693,9 +693,9 @@ function OldPrescriptionEntryContent() {
                             key={prof.regId}
                             type="button"
                             onClick={() => applyExistingPatient(prof)}
-                            className="px-2.5 py-1.5 bg-white border border-sky-200 hover:bg-sky-100 rounded-lg text-xs text-left shadow-2xs cursor-pointer flex flex-col"
+                            className="px-2.5 py-1.5 bg-white border border-red-200 hover:bg-red-100 rounded-lg text-xs text-left shadow-2xs cursor-pointer flex flex-col"
                           >
-                            <span className="font-mono font-black text-sky-700 text-[11px]">
+                            <span className="font-mono font-black text-[#b00c0b] text-[11px]">
                               [{prof.regId}]
                             </span>
                             <span className="font-bold text-slate-800 text-[11px]">{prof.name}</span>
@@ -717,7 +717,7 @@ function OldPrescriptionEntryContent() {
                     value={patientName}
                     onChange={(e) => setPatientName(e.target.value)}
                     placeholder="e.g. Ramesh Chandra"
-                    className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7] font-bold shadow-2xs"
+                    className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e] font-bold shadow-2xs"
                   />
                 </div>
 
@@ -736,7 +736,7 @@ function OldPrescriptionEntryContent() {
                         const matched = doctors.find((d) => d.id === docId);
                         if (matched) setSelectedDoctorName(matched.name);
                       }}
-                      className="w-full pl-10 pr-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7] font-bold shadow-2xs text-slate-800"
+                      className="w-full pl-10 pr-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e] font-bold shadow-2xs text-slate-800"
                     >
                       {doctors.map((doc) => (
                         <option key={doc.id} value={doc.id}>
@@ -759,7 +759,7 @@ function OldPrescriptionEntryContent() {
                       required
                       value={visitDate}
                       onChange={(e) => setVisitDate(e.target.value)}
-                      className="w-full pl-10 pr-4 py-2 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7] font-semibold shadow-2xs"
+                      className="w-full pl-10 pr-4 py-2 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e] font-semibold shadow-2xs"
                     />
                   </div>
 
@@ -821,7 +821,7 @@ function OldPrescriptionEntryContent() {
                   <select
                     value={consultationMode}
                     onChange={(e) => setConsultationMode(e.target.value as "In-Clinic" | "Online")}
-                    className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7] font-bold shadow-2xs text-slate-800"
+                    className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e] font-bold shadow-2xs text-slate-800"
                   >
                     <option value="In-Clinic">In-Clinic</option>
                     <option value="Online">Online</option>
@@ -836,7 +836,7 @@ function OldPrescriptionEntryContent() {
                   <select
                     value={source}
                     onChange={(e) => setSource(e.target.value)}
-                    className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7] font-bold shadow-2xs text-slate-800"
+                    className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e] font-bold shadow-2xs text-slate-800"
                   >
                     <option value="Old Patient">Old Patient</option>
                     <option value="Walk-in">Walk-in</option>
@@ -860,7 +860,7 @@ function OldPrescriptionEntryContent() {
                     value={subject}
                     onChange={(e) => setSubject(e.target.value)}
                     placeholder="e.g. Migraine, Hair Fall, Skin Allergy, Gastritis"
-                    className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7] font-semibold shadow-2xs"
+                    className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e] font-semibold shadow-2xs"
                   />
                 </div>
               </div>
@@ -890,7 +890,7 @@ function OldPrescriptionEntryContent() {
                         className="hidden"
                       />
                     </label>
-                    <label className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white font-bold text-xs cursor-pointer shadow-xs transition-colors">
+                    <label className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-bold text-xs cursor-pointer shadow-xs transition-colors">
                       <Upload className="w-3.5 h-3.5" />
                       <span>{isUploadingImages ? "Compressing & Uploading..." : "+ Select Prescription Scans"}</span>
                       <input
@@ -929,7 +929,7 @@ function OldPrescriptionEntryContent() {
                     {uploadedImages.map((url, idx) => (
                       <div
                         key={idx}
-                        className="group relative aspect-square rounded-xl border border-slate-200 bg-slate-100 overflow-hidden shadow-2xs cursor-pointer hover:ring-2 hover:ring-[#0284c7] transition-all"
+                        className="group relative aspect-square rounded-xl border border-slate-200 bg-slate-100 overflow-hidden shadow-2xs cursor-pointer hover:ring-2 hover:ring-[#d50f0e] transition-all"
                         onClick={() => {
                           setViewerIndex(idx);
                           setViewerRotation(0);
@@ -990,7 +990,7 @@ function OldPrescriptionEntryContent() {
                 <button
                   type="submit"
                   disabled={isSubmitting || isUploadingImages}
-                  className="flex items-center gap-2 px-6 py-2.5 bg-[#0284c7] hover:bg-[#0369a1] text-white rounded-xl text-xs font-black shadow-md transition-all cursor-pointer disabled:opacity-50"
+                  className="flex items-center gap-2 px-6 py-2.5 bg-[#d50f0e] hover:bg-[#b00c0b] text-white rounded-xl text-xs font-black shadow-md transition-all cursor-pointer disabled:opacity-50"
                 >
                   {isSubmitting ? (
                     <>
@@ -1048,7 +1048,7 @@ function OldPrescriptionEntryContent() {
             <div className="bg-white rounded-2xl border border-slate-200 shadow-2xs overflow-hidden">
               <div className="px-6 py-3.5 border-b border-slate-100 flex items-center justify-between">
                 <div className="flex items-center gap-2">
-                  <Clock className="w-4 h-4 text-[#0284c7]" />
+                  <Clock className="w-4 h-4 text-[#d50f0e]" />
                   <h3 className="text-xs font-black text-slate-800 uppercase tracking-wider">
                     Digitized in this Session ({recentEntries.length})
                   </h3>
@@ -1060,19 +1060,19 @@ function OldPrescriptionEntryContent() {
                 {recentEntries.map((rec, i) => (
                   <div key={i} className="px-6 py-3 flex items-center justify-between hover:bg-slate-50/60 transition-colors">
                     <div className="flex items-center gap-3">
-                      <span className="font-mono font-bold text-xs text-[#0284c7]">[{rec.regId}]</span>
+                      <span className="font-mono font-bold text-xs text-[#d50f0e]">[{rec.regId}]</span>
                       <span className="font-black text-xs text-slate-900">{rec.name}</span>
                       <span className="text-xs text-slate-500 font-medium">📞 {rec.phone}</span>
                       <span className="text-xs text-slate-400">• Dr: {rec.doctorName}</span>
                       <span className="text-xs text-slate-400">• Visit: {rec.visitDate}</span>
-                      <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-sky-50 text-sky-700 border border-sky-200">
+                      <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-red-50 text-[#b00c0b] border border-red-200">
                         {rec.imagesCount} Rx Scans
                       </span>
                     </div>
 
                     <Link
                       href={`/reception/patient-history?id=${encodeURIComponent(rec.regId)}&phone=${encodeURIComponent(rec.phone)}&name=${encodeURIComponent(rec.name)}`}
-                      className="text-xs font-bold text-[#0284c7] hover:underline flex items-center gap-1"
+                      className="text-xs font-bold text-[#d50f0e] hover:underline flex items-center gap-1"
                     >
                       <span>View History</span>
                       <ChevronRight className="w-3.5 h-3.5" />
@@ -1091,7 +1091,7 @@ function OldPrescriptionEntryContent() {
           {/* Top Bar */}
           <div className="w-full max-w-5xl flex items-center justify-between text-white py-2">
             <div className="flex items-center gap-3">
-              <span className="bg-sky-500/20 text-sky-300 font-mono font-bold text-xs px-3 py-1 rounded-full border border-sky-500/30">
+              <span className="bg-[#d50f0e]/20 text-sky-300 font-mono font-bold text-xs px-3 py-1 rounded-full border border-[#d50f0e]/30">
                 Page {viewerIndex + 1} of {uploadedImages.length}
               </span>
               <span className="text-xs text-slate-400 hidden sm:inline">

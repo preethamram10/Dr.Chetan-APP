@@ -110,7 +110,7 @@ export default function AnalogClockPicker({
 
   return (
     <div
-      className={`bg-gradient-to-br from-slate-50 via-white to-sky-50/40 border border-sky-100 rounded-2xl shadow-sm ${
+      className={`bg-gradient-to-br from-slate-50 via-white to-sky-50/40 border border-red-100 rounded-2xl shadow-sm ${
         compact ? "p-3 space-y-2.5" : "p-5 space-y-5"
       }`}
     >
@@ -124,9 +124,9 @@ export default function AnalogClockPicker({
           <div
             className={`${
               compact ? "w-6 h-6 rounded-lg" : "w-8 h-8 rounded-xl"
-            } bg-sky-100 text-[#0284c7] flex items-center justify-center font-bold shrink-0`}
+            } bg-red-100 text-[#d50f0e] flex items-center justify-center font-bold shrink-0`}
           >
-            <Clock className={`${compact ? "w-3.5 h-3.5" : "w-4 h-4"} text-[#0284c7]`} />
+            <Clock className={`${compact ? "w-3.5 h-3.5" : "w-4 h-4"} text-[#d50f0e]`} />
           </div>
           <div>
             <h4
@@ -144,7 +144,7 @@ export default function AnalogClockPicker({
 
         {/* Selected Time Badge */}
         <div
-          className={`flex items-center gap-1.5 bg-white rounded-xl border border-sky-200 shadow-sm ${
+          className={`flex items-center gap-1.5 bg-white rounded-xl border border-red-200 shadow-sm ${
             compact ? "px-2.5 py-1" : "px-3.5 py-1.5 gap-2"
           }`}
         >
@@ -154,7 +154,7 @@ export default function AnalogClockPicker({
           <span
             className={`${
               compact ? "text-xs" : "text-sm"
-            } font-black text-[#0284c7] tracking-wide`}
+            } font-black text-[#d50f0e] tracking-wide`}
           >
             {currentTimeFormatted}
           </span>
@@ -182,7 +182,7 @@ export default function AnalogClockPicker({
                 compact ? "px-2 py-0.5 text-base" : "px-3 py-1.5 text-2xl"
               } ${
                 pickerMode === "hour"
-                  ? "bg-[#0284c7] text-white shadow-md scale-105"
+                  ? "bg-[#d50f0e] text-white shadow-md scale-105"
                   : "text-slate-700 hover:bg-slate-100"
               }`}
               title="Click to select Hour on clock"
@@ -206,7 +206,7 @@ export default function AnalogClockPicker({
                 compact ? "px-2 py-0.5 text-base" : "px-3 py-1.5 text-2xl"
               } ${
                 pickerMode === "minute"
-                  ? "bg-[#0284c7] text-white shadow-md scale-105"
+                  ? "bg-[#d50f0e] text-white shadow-md scale-105"
                   : "text-slate-700 hover:bg-slate-100"
               }`}
               title="Click to select Minute on clock"
@@ -224,7 +224,7 @@ export default function AnalogClockPicker({
                 compact ? "px-2 py-1 text-[10.5px]" : "px-3 py-1.5 text-xs"
               } ${
                 period === "AM"
-                  ? "bg-[#0284c7] text-white shadow-sm"
+                  ? "bg-[#d50f0e] text-white shadow-sm"
                   : "text-slate-600 hover:text-slate-900"
               }`}
             >
@@ -237,7 +237,7 @@ export default function AnalogClockPicker({
                 compact ? "px-2 py-1 text-[10.5px]" : "px-3 py-1.5 text-xs"
               } ${
                 period === "PM"
-                  ? "bg-[#0284c7] text-white shadow-sm"
+                  ? "bg-[#d50f0e] text-white shadow-sm"
                   : "text-slate-600 hover:text-slate-900"
               }`}
             >
@@ -256,7 +256,7 @@ export default function AnalogClockPicker({
             onClick={() => setPickerMode(pickerMode === "hour" ? "minute" : "hour")}
             className={`${
               compact ? "text-[10px] px-2 py-0.5" : "text-xs px-2.5 py-1"
-            } font-black rounded-full bg-sky-100 text-[#0284c7] hover:bg-sky-200 transition-colors uppercase tracking-wider`}
+            } font-black rounded-full bg-red-100 text-[#d50f0e] hover:bg-sky-200 transition-colors uppercase tracking-wider`}
           >
             {pickerMode === "hour" ? "Hour (1 - 12) 👉 Switch to Minutes" : "Minutes (:00 - :55) 👉 Switch to Hour"}
           </button>
@@ -265,7 +265,7 @@ export default function AnalogClockPicker({
         {/* Analog Clock Face */}
         <div
           onClick={handleDialClick}
-          className="relative rounded-full bg-white border-4 border-slate-200/90 shadow-lg flex items-center justify-center select-none cursor-pointer hover:border-sky-300 transition-colors"
+          className="relative rounded-full bg-white border-4 border-slate-200/90 shadow-lg flex items-center justify-center select-none cursor-pointer hover:border-red-300 transition-colors"
           style={{ width: `${dialSize}px`, height: `${dialSize}px`, touchAction: "none" }}
         >
           {/* Subtle 5-minute tick ring / center guide */}
@@ -275,7 +275,7 @@ export default function AnalogClockPicker({
           />
 
           {/* Center Axis Pin */}
-          <div className="absolute w-3.5 h-3.5 bg-[#0284c7] rounded-full z-30 shadow-md border-2 border-white pointer-events-none" />
+          <div className="absolute w-3.5 h-3.5 bg-[#d50f0e] rounded-full z-30 shadow-md border-2 border-white pointer-events-none" />
 
           {/* Clock Hand Pointer */}
           <div
@@ -293,12 +293,12 @@ export default function AnalogClockPicker({
               bottom: `${center}px`,
               left: "calc(50% - 1.5px)",
               transform: `rotate(${currentAngle}deg)`,
-              backgroundColor: "#0284c7",
+              backgroundColor: "#d50f0e",
             }}
           >
             {/* Hand End Circle Knob */}
             <div
-              className={`absolute rounded-full bg-[#0284c7] opacity-25 ${
+              className={`absolute rounded-full bg-[#d50f0e] opacity-25 ${
                 compact ? "-top-3 -left-3 w-6 h-6" : "-top-3.5 -left-3.5 w-8 h-8"
               }`}
             />
@@ -330,8 +330,8 @@ export default function AnalogClockPicker({
                       compact ? "w-7 h-7 text-xs" : "w-9 h-9 text-sm"
                     } rounded-full flex items-center justify-center font-black transition-all z-20 cursor-pointer ${
                       isSelected
-                        ? "bg-[#0284c7] text-white shadow-md scale-110 ring-4 ring-sky-200"
-                        : "text-slate-700 hover:bg-sky-100 hover:text-[#0284c7]"
+                        ? "bg-[#d50f0e] text-white shadow-md scale-110 ring-4 ring-sky-200"
+                        : "text-slate-700 hover:bg-red-100 hover:text-[#d50f0e]"
                     }`}
                     title={`Select ${num} o'clock`}
                   >
@@ -363,8 +363,8 @@ export default function AnalogClockPicker({
                       compact ? "w-7 h-7 text-[10.5px]" : "w-9 h-9 text-xs"
                     } rounded-full flex items-center justify-center font-black transition-all z-20 cursor-pointer ${
                       isSelected
-                        ? "bg-[#0284c7] text-white shadow-md scale-110 ring-4 ring-sky-200"
-                        : "text-slate-700 hover:bg-sky-100 hover:text-[#0284c7]"
+                        ? "bg-[#d50f0e] text-white shadow-md scale-110 ring-4 ring-sky-200"
+                        : "text-slate-700 hover:bg-red-100 hover:text-[#d50f0e]"
                     }`}
                     title={`Select :${String(m).padStart(2, "0")} minutes`}
                   >

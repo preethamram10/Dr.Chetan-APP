@@ -365,7 +365,7 @@ export default function ManageBannersView() {
             <button
               type="button"
               onClick={() => setIsAddOpen(true)}
-              className="flex items-center gap-1.5 px-4 py-2 bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-bold rounded-xl shadow-xs transition-colors cursor-pointer"
+              className="flex items-center gap-1.5 px-4 py-2 bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-bold rounded-xl shadow-xs transition-colors cursor-pointer"
             >
               <Plus className="w-3.5 h-3.5" />
               <span>Upload Banner(s)</span>
@@ -380,7 +380,7 @@ export default function ManageBannersView() {
             onClick={() => setActiveTab("BANNERS")}
             className={`flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer ${
               activeTab === "BANNERS"
-                ? "bg-[#0284c7] text-white shadow-xs"
+                ? "bg-[#d50f0e] text-white shadow-xs"
                 : "bg-slate-100 text-slate-600 hover:bg-slate-200"
             }`}
           >
@@ -393,7 +393,7 @@ export default function ManageBannersView() {
             onClick={() => setActiveTab("BRANCHES")}
             className={`flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer ${
               activeTab === "BRANCHES"
-                ? "bg-[#0284c7] text-white shadow-xs"
+                ? "bg-[#d50f0e] text-white shadow-xs"
                 : "bg-slate-100 text-slate-600 hover:bg-slate-200"
             }`}
           >
@@ -406,7 +406,7 @@ export default function ManageBannersView() {
             onClick={() => setActiveTab("DOCTORS")}
             className={`flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer ${
               activeTab === "DOCTORS"
-                ? "bg-[#0284c7] text-white shadow-xs"
+                ? "bg-[#d50f0e] text-white shadow-xs"
                 : "bg-slate-100 text-slate-600 hover:bg-slate-200"
             }`}
           >
@@ -567,7 +567,7 @@ export default function ManageBannersView() {
                         {branch.address || branch.phone || "Clinic Branch"} ({branchPhotos.length} photo{branchPhotos.length === 1 ? "" : "s"})
                       </p>
                     </div>
-                    <label className="shrink-0 flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-bold cursor-pointer">
+                    <label className="shrink-0 flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-bold cursor-pointer">
                       <Upload className="w-3.5 h-3.5" />
                       <span>{isBusy ? "Uploading..." : "Add Image(s)"}</span>
                       <input
@@ -617,7 +617,7 @@ export default function ManageBannersView() {
                     <p className="text-[10.5px] font-semibold text-slate-400 truncate mt-0.5">
                       {doc.branch || "Clinic"}
                     </p>
-                    <label className="mt-2 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-[#0284c7] hover:bg-[#0369a1] text-white text-[11px] font-bold cursor-pointer">
+                    <label className="mt-2 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-[11px] font-bold cursor-pointer">
                       <Upload className="w-3 h-3" />
                       <span>{isBusy ? "Uploading..." : doc.photoUrl ? "Change Photo" : "Upload Photo"}</span>
                       <input
@@ -666,7 +666,7 @@ export default function ManageBannersView() {
                 </label>
                 <label className="flex flex-col items-center justify-center border-2 border-dashed border-slate-300 rounded-xl p-4 bg-slate-50 hover:bg-slate-100 cursor-pointer transition">
                   {optimizing ? (
-                    <span className="text-xs font-bold text-[#0284c7] py-4">
+                    <span className="text-xs font-bold text-[#d50f0e] py-4">
                       Optimizing image size &amp; resolution...
                     </span>
                   ) : previewUrls.length > 0 ? (
@@ -692,7 +692,7 @@ export default function ManageBannersView() {
                     </div>
                   ) : (
                     <>
-                      <Upload className="w-6 h-6 text-[#0284c7] mb-1.5" />
+                      <Upload className="w-6 h-6 text-[#d50f0e] mb-1.5" />
                       <span className="text-xs font-bold text-slate-600 text-center">
                         Click to select one or multiple banner images (PNG / JPG / WebP)
                       </span>
@@ -723,7 +723,7 @@ export default function ManageBannersView() {
               <button
                 type="submit"
                 disabled={uploading || optimizing}
-                className="px-4 py-2 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-bold cursor-pointer disabled:opacity-50"
+                className="px-4 py-2 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-bold cursor-pointer disabled:opacity-50"
               >
                 {uploading ? "Uploading to S3..." : `Upload ${selectedFiles.length || ""} Banner(s)`}
               </button>

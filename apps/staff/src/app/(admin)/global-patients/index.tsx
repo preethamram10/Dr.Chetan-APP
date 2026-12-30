@@ -158,7 +158,7 @@ export default function MobileGlobalPatientsScreen() {
       >
         {loading ? (
           <View style={styles.centerBox}>
-            <ActivityIndicator size="large" color="#0284c7" />
+            <ActivityIndicator size="large" color="#d50f0e" />
             <Text style={styles.loadingText}>Loading patients...</Text>
           </View>
         ) : patients.length === 0 ? (
@@ -212,7 +212,7 @@ export default function MobileGlobalPatientsScreen() {
                 onPress={() => loadPatients(page + 1, true, false)}
               >
                 {loadingMore ? (
-                  <ActivityIndicator size="small" color="#0284c7" />
+                  <ActivityIndicator size="small" color="#d50f0e" />
                 ) : (
                   <Text style={styles.loadMoreText}>
                     Load More ({patients.length} of {totalCount})
@@ -270,8 +270,8 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   branchChipActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   branchChipText: { fontSize: 11.5, fontWeight: "700", color: "#475569" },
   branchChipTextActive: { color: "#ffffff" },
@@ -287,10 +287,10 @@ const styles = StyleSheet.create({
     padding: 14,
   },
   cardTop: { flexDirection: "row", justifyContent: "space-between", alignItems: "flex-start", gap: 8 },
-  mrnTag: { fontSize: 10, fontWeight: "800", color: "#0284c7", backgroundColor: "#e0f2fe", paddingHorizontal: 6, paddingVertical: 2, borderRadius: 4 },
+  mrnTag: { fontSize: 10, fontWeight: "800", color: "#d50f0e", backgroundColor: "#fef2f2", paddingHorizontal: 6, paddingVertical: 2, borderRadius: 4 },
   name: { fontSize: 13.5, fontWeight: "800", color: "#0f172a" },
   phoneText: { fontSize: 11, color: "#64748b", fontWeight: "600", marginTop: 4 },
-  visitsBadge: { fontSize: 11, fontWeight: "800", color: "#0284c7" },
+  visitsBadge: { fontSize: 11, fontWeight: "800", color: "#d50f0e" },
   divider: { height: 1, backgroundColor: "#f1f5f9", marginVertical: 8 },
   infoRow: { flexDirection: "row", justifyContent: "space-between", gap: 8 },
   infoText: { fontSize: 11, color: "#64748b", fontWeight: "600" },
@@ -304,6 +304,6 @@ const styles = StyleSheet.create({
     alignItems: "center",
     marginTop: 4,
   },
-  loadMoreText: { fontSize: 12.5, fontWeight: "800", color: "#0284c7" },
+  loadMoreText: { fontSize: 12.5, fontWeight: "800", color: "#d50f0e" },
 });
 

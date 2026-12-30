@@ -11,7 +11,7 @@ export default function TelecallerDashboardRedirect() {
 
   return (
     <View style={{ flex: 1, justifyContent: "center", alignItems: "center", backgroundColor: "#f8fafc" }}>
-      <ActivityIndicator size="large" color="#0284c7" />
+      <ActivityIndicator size="large" color="#d50f0e" />
     </View>
   );
 }

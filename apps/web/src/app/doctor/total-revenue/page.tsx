@@ -839,7 +839,7 @@ export default function DoctorTotalRevenuePage() {
           </p>
           <a
             href="/doctor/dashboard"
-            className="mt-4 px-4 py-2 rounded-xl bg-sky-600 text-white font-bold text-xs hover:bg-sky-700 transition"
+            className="mt-4 px-4 py-2 rounded-xl bg-[#d50f0e] text-white font-bold text-xs hover:bg-[#b00c0b] transition"
           >
             Return to Doctor Dashboard
           </a>
@@ -896,7 +896,7 @@ export default function DoctorTotalRevenuePage() {
                     }}
                     className={`px-2.5 py-1 text-[11px] font-semibold rounded-md transition cursor-pointer ${
                       revenueConsultationMode === id
-                        ? "bg-sky-600 text-white shadow-2xs font-bold"
+                        ? "bg-[#d50f0e] text-white shadow-2xs font-bold"
                         : "text-slate-600 hover:text-slate-900"
                     }`}
                   >
@@ -955,11 +955,11 @@ export default function DoctorTotalRevenuePage() {
                 </div>
                 {/* Consultation Mode Breakdown (In-Clinic vs Online) */}
                 <div className="mt-2.5 pt-2 border-t border-slate-100 grid grid-cols-2 gap-1.5 text-[10.5px]">
-                  <div className="bg-sky-50/70 p-1.5 rounded-lg border border-sky-100">
+                  <div className="bg-red-50/70 p-1.5 rounded-lg border border-red-100">
                     <span className="text-slate-500 font-semibold block text-[9px] uppercase tracking-wide">
                       In-Clinic ({revenueSummary.inClinicCount})
                     </span>
-                    <span className="font-extrabold text-sky-700">
+                    <span className="font-extrabold text-[#b00c0b]">
                       ₹{revenueSummary.inClinicTotal.toLocaleString("en-IN")}
                     </span>
                   </div>
@@ -1038,7 +1038,7 @@ export default function DoctorTotalRevenuePage() {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-slate-500">Medicine:</span>
-                  <span className="font-bold text-sky-600">
+                  <span className="font-bold text-[#d50f0e]">
                     ₹{revenueSummary.splitMedicine.toLocaleString("en-IN")}
                   </span>
                 </div>
@@ -1494,7 +1494,7 @@ export default function DoctorTotalRevenuePage() {
                             className={`inline-flex items-center px-2 py-0.5 rounded-md text-[10px] font-bold border ${
                               (t.consultationMode || "").toLowerCase().includes("online")
                                 ? "bg-purple-50 text-purple-700 border-purple-200"
-                                : "bg-sky-50 text-sky-700 border-sky-200"
+                                : "bg-red-50 text-[#b00c0b] border-red-200"
                             }`}
                           >
                             {t.consultationMode || "In-Clinic"}
@@ -1509,7 +1509,7 @@ export default function DoctorTotalRevenuePage() {
                                 ? "bg-amber-50 text-amber-700 border-amber-200"
                                 : t.revenueSplit.toLowerCase().includes("medicine")
                                 ? "bg-emerald-50 text-emerald-700 border-emerald-200"
-                                : "bg-sky-50 text-sky-700 border-sky-200"
+                                : "bg-red-50 text-[#b00c0b] border-red-200"
                             }`}
                           >
                             {t.revenueSplit}
@@ -1523,7 +1523,7 @@ export default function DoctorTotalRevenuePage() {
                           <span
                             className={`inline-flex items-center px-2 py-0.5 rounded-md text-[10.5px] font-bold ${
                               (t.displayPaymentMethod || "").toLowerCase().includes("counter")
-                                ? "bg-sky-50 text-sky-800 border border-sky-200"
+                                ? "bg-red-50 text-sky-800 border border-red-200"
                                 : t.paymentMethod === "upi"
                                 ? "bg-emerald-50 text-emerald-800 border border-emerald-200"
                                 : t.paymentMethod === "cash"

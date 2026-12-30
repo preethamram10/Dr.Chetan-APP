@@ -265,7 +265,7 @@ const styles = StyleSheet.create({
   },
   retryBtn: {
     flex: 1,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingVertical: 11,
     borderRadius: 10,
     alignItems: "center",

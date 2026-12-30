@@ -184,7 +184,7 @@ export default function TelecallerAccountsPage() {
           <div className="flex items-center justify-between flex-wrap gap-4">
             <div>
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold">
+                <div className="w-8 h-8 rounded-lg bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                   <Headphones className="w-4 h-4" />
                 </div>
                 <h1 className="text-base font-extrabold text-slate-900">
@@ -204,7 +204,7 @@ export default function TelecallerAccountsPage() {
                   placeholder="Search caller name, ID, phone..."
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
-                  className="pl-8 pr-3 py-1.5 rounded-lg border border-slate-200 text-xs font-bold text-slate-700 bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/30"
+                  className="pl-8 pr-3 py-1.5 rounded-lg border border-slate-200 text-xs font-bold text-slate-700 bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30"
                 />
               </div>
 
@@ -230,7 +230,7 @@ export default function TelecallerAccountsPage() {
 
               <button
                 onClick={openAddModal}
-                className="flex items-center gap-1.5 px-4 py-2 bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-bold rounded-xl shadow-xs transition-colors"
+                className="flex items-center gap-1.5 px-4 py-2 bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-bold rounded-xl shadow-xs transition-colors"
               >
                 <Plus className="w-3.5 h-3.5" />
                 <span>+ Add Telecaller</span>
@@ -248,7 +248,7 @@ export default function TelecallerAccountsPage() {
                 <p className="text-[11px] font-bold text-slate-500 uppercase tracking-wider">Active Telecallers</p>
                 <p className="text-xl font-extrabold text-slate-900 mt-1">{telecallers.length}</p>
               </div>
-              <div className="w-10 h-10 rounded-xl bg-sky-50 text-[#0284c7] flex items-center justify-center">
+              <div className="w-10 h-10 rounded-xl bg-red-50 text-[#d50f0e] flex items-center justify-center">
                 <Headphones className="w-5 h-5" />
               </div>
             </div>
@@ -268,7 +268,7 @@ export default function TelecallerAccountsPage() {
             <div className="bg-white p-4 rounded-xl border border-slate-200/90 shadow-xs flex items-center justify-between">
               <div>
                 <p className="text-[11px] font-bold text-slate-500 uppercase tracking-wider">Next Auto ID</p>
-                <p className="text-xl font-extrabold text-[#0284c7] mt-1">{nextId}</p>
+                <p className="text-xl font-extrabold text-[#d50f0e] mt-1">{nextId}</p>
               </div>
               <div className="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
                 <KeyRound className="w-5 h-5" />
@@ -305,19 +305,19 @@ export default function TelecallerAccountsPage() {
                           <p className="font-extrabold text-slate-900">{t.name}</p>
                         </td>
                         <td className="py-3.5 px-4">
-                          <span className="px-2.5 py-1 rounded-md bg-sky-50 text-[#0284c7] font-extrabold border border-sky-100 font-mono text-[11px]">
+                          <span className="px-2.5 py-1 rounded-md bg-red-50 text-[#d50f0e] font-extrabold border border-red-100 font-mono text-[11px]">
                             {t.telecallerId || "TC01"}
                           </span>
                         </td>
                         <td className="py-3.5 px-4 font-bold text-slate-800 flex items-center gap-1.5">
-                          <Phone className="w-3.5 h-3.5 text-[#0284c7]" />
+                          <Phone className="w-3.5 h-3.5 text-[#d50f0e]" />
                           <span>{t.phone}</span>
                         </td>
                         <td className="py-3.5 px-4">
                           <span
                             className={`px-2.5 py-0.5 rounded-full text-[10.5px] font-extrabold border ${t.branchName === "All Branches"
                                 ? "bg-purple-50 text-purple-700 border-purple-200"
-                                : "bg-blue-50 text-[#0284c7] border-blue-200"
+                                : "bg-blue-50 text-[#d50f0e] border-blue-200"
                               }`}
                           >
                             {t.branchName}
@@ -359,7 +359,7 @@ export default function TelecallerAccountsPage() {
             <div className="bg-white rounded-2xl shadow-xl w-full max-w-md border border-slate-200 overflow-hidden">
               <div className="flex items-center justify-between px-6 py-4 border-b border-slate-100 bg-slate-50/50">
                 <div className="flex items-center gap-2">
-                  <div className="w-7 h-7 rounded-lg bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold">
+                  <div className="w-7 h-7 rounded-lg bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                     <Headphones className="w-4 h-4" />
                   </div>
                   <h3 className="text-sm font-extrabold text-slate-900">Add New Telecaller</h3>
@@ -390,7 +390,7 @@ export default function TelecallerAccountsPage() {
                     placeholder="e.g. Srikanth Reddy"
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    className="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#0284c7]/30"
+                    className="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30"
                   />
                 </div>
 
@@ -405,7 +405,7 @@ export default function TelecallerAccountsPage() {
                       placeholder="e.g. TC01"
                       value={formData.telecallerId}
                       onChange={(e) => setFormData({ ...formData, telecallerId: e.target.value })}
-                      className="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-800 uppercase focus:outline-none focus:ring-2 focus:ring-[#0284c7]/30"
+                      className="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-800 uppercase focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30"
                     />
                     <p className="text-[10px] text-slate-400 mt-0.5">Prefilled automatically (editable)</p>
                   </div>
@@ -421,7 +421,7 @@ export default function TelecallerAccountsPage() {
                       maxLength={10}
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value.replace(/\D/g, "") })}
-                      className="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#0284c7]/30"
+                      className="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30"
                     />
                   </div>
                 </div>
@@ -433,7 +433,7 @@ export default function TelecallerAccountsPage() {
                   <select
                     value={formData.branchName}
                     onChange={(e) => setFormData({ ...formData, branchName: e.target.value })}
-                    className="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#0284c7]/30"
+                    className="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30"
                   >
                     {branchOptions.map((b) => (
                       <option key={b} value={b}>
@@ -459,7 +459,7 @@ export default function TelecallerAccountsPage() {
                   <button
                     type="submit"
                     disabled={submitting}
-                    className="px-5 py-2 bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-bold rounded-xl shadow-xs transition-colors disabled:opacity-50"
+                    className="px-5 py-2 bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-bold rounded-xl shadow-xs transition-colors disabled:opacity-50"
                   >
                     {submitting ? "Saving..." : "Save Telecaller"}
                   </button>

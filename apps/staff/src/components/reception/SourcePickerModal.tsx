@@ -147,7 +147,7 @@ export const SourcePickerModal: React.FC<SourcePickerModalProps> = ({
 
           {saving ? (
             <View style={styles.loadingBox}>
-              <ActivityIndicator size="small" color="#0284c7" />
+              <ActivityIndicator size="small" color="#d50f0e" />
               <Text style={styles.loadingText}>Updating source...</Text>
             </View>
           ) : (
@@ -165,7 +165,7 @@ export const SourcePickerModal: React.FC<SourcePickerModalProps> = ({
                         {opt}
                       </Text>
                       {active ? (
-                        <Ionicons name="checkmark-circle" size={16} color="#0284c7" />
+                        <Ionicons name="checkmark-circle" size={16} color="#d50f0e" />
                       ) : null}
                     </TouchableOpacity>
                   );
@@ -227,9 +227,9 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   optionRowActive: {
-    backgroundColor: "#f0f9ff",
-    borderColor: "#0284c7",
+    backgroundColor: "#fef2f2",
+    borderColor: "#d50f0e",
   },
   optionText: { fontSize: 13, fontWeight: "700", color: "#334155" },
-  optionTextActive: { color: "#0284c7", fontWeight: "800" },
+  optionTextActive: { color: "#d50f0e", fontWeight: "800" },
 });

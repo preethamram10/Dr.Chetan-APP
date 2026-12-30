@@ -24,7 +24,7 @@ async function ensureAndroidChannelAndPermissions(): Promise<boolean> {
       name: "Dr.Chetan's Homeo Alerts",
       importance: Notifications.AndroidImportance.MAX,
       vibrationPattern: [0, 250, 250, 250],
-      lightColor: "#0284c7",
+      lightColor: "#d50f0e",
       enableVibrate: true,
       showBadge: true,
       lockscreenVisibility: Notifications.AndroidNotificationVisibility.PUBLIC,

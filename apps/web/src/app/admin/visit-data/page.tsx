@@ -147,7 +147,7 @@ export default function AdminVisitDataPage() {
       <div className="flex-1 flex flex-col min-w-0 h-full overflow-y-auto">
         <header className="sticky top-0 z-10 bg-white border-b border-slate-200 px-6 py-4 flex flex-wrap items-center justify-between gap-4 shadow-2xs">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-sky-50 border border-sky-200 flex items-center justify-center text-[#0284c7]">
+            <div className="w-10 h-10 rounded-xl bg-red-50 border border-red-200 flex items-center justify-center text-[#d50f0e]">
               <CalendarCheck className="w-5 h-5" />
             </div>
             <div>
@@ -175,7 +175,7 @@ export default function AdminVisitDataPage() {
             <div className="flex flex-wrap items-center gap-3">
               {/* Branch Filter */}
               <div className="flex items-center gap-2 bg-slate-50 border border-slate-200 rounded-xl px-3 py-2">
-                <Building2 className="w-4 h-4 text-[#0284c7]" />
+                <Building2 className="w-4 h-4 text-[#d50f0e]" />
                 <select
                   value={selectedBranch}
                   onChange={(e) => {
@@ -196,7 +196,7 @@ export default function AdminVisitDataPage() {
 
               {/* Calendar Month & Year Filter (Last Visit Month) */}
               <div className="flex items-center gap-2 bg-slate-50 border border-slate-200 rounded-xl px-3 py-1.5">
-                <Calendar className="w-4 h-4 text-[#0284c7]" />
+                <Calendar className="w-4 h-4 text-[#d50f0e]" />
                 <span className="text-[11px] font-bold text-slate-500">Last Visit Month:</span>
                 <input
                   type="month"
@@ -205,7 +205,7 @@ export default function AdminVisitDataPage() {
                     setSelectedMonth(e.target.value);
                     setPage(1);
                   }}
-                  className="bg-white border border-slate-200 rounded-lg px-2 py-1 text-xs font-bold text-slate-800 focus:outline-none focus:border-[#0284c7]"
+                  className="bg-white border border-slate-200 rounded-lg px-2 py-1 text-xs font-bold text-slate-800 focus:outline-none focus:border-[#d50f0e]"
                 />
                 {selectedMonth && (
                   <button
@@ -223,7 +223,7 @@ export default function AdminVisitDataPage() {
               </div>
 
               {selectedMonth && (
-                <span className="px-2.5 py-1 rounded-full bg-sky-50 text-[#0284c7] border border-sky-200 text-[11px] font-extrabold">
+                <span className="px-2.5 py-1 rounded-full bg-red-50 text-[#d50f0e] border border-red-200 text-[11px] font-extrabold">
                   Showing last visits in {formatMonthLabel(selectedMonth)}
                 </span>
               )}
@@ -257,7 +257,7 @@ export default function AdminVisitDataPage() {
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="Search Name, Patient ID, or Mobile..."
-                className="w-full pl-9 pr-8 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium focus:outline-none focus:bg-white focus:border-[#0284c7]"
+                className="w-full pl-9 pr-8 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium focus:outline-none focus:bg-white focus:border-[#d50f0e]"
               />
               {search && (
                 <button
@@ -290,7 +290,7 @@ export default function AdminVisitDataPage() {
                     <tr>
                       <td colSpan={6} className="px-6 py-16 text-center text-slate-400">
                         <div className="flex flex-col items-center gap-2">
-                          <Loader2 className="w-6 h-6 animate-spin text-[#0284c7]" />
+                          <Loader2 className="w-6 h-6 animate-spin text-[#d50f0e]" />
                           <span className="text-xs font-semibold">Loading visit data...</span>
                         </div>
                       </td>
@@ -311,13 +311,13 @@ export default function AdminVisitDataPage() {
                       const historyUrl = `/admin/patient-history?id=${encodeURIComponent(rec.regId)}&phone=${encodeURIComponent(cleanPhone)}&name=${encodeURIComponent(rec.name)}`;
                       return (
                         <tr key={rec.regId || rec.id} className="hover:bg-slate-50/80 transition-colors">
-                          <td className="px-5 py-3.5 font-mono font-bold text-[#0284c7]">
+                          <td className="px-5 py-3.5 font-mono font-bold text-[#d50f0e]">
                             <Link href={historyUrl} className="hover:underline">
                               {rec.regId}
                             </Link>
                           </td>
                           <td className="px-5 py-3.5 font-bold text-slate-900">
-                            <Link href={historyUrl} className="hover:text-[#0284c7] transition-colors">
+                            <Link href={historyUrl} className="hover:text-[#d50f0e] transition-colors">
                               {rec.name}
                             </Link>
                           </td>

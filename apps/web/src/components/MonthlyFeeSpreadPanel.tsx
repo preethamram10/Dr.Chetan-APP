@@ -404,10 +404,10 @@ export default function MonthlyFeeSpreadPanel({
         </div>
 
         {/* Active Months & Patient Months */}
-        <div className="bg-gradient-to-br from-sky-500/10 via-sky-500/5 to-white rounded-xl border border-sky-200/80 p-3 flex flex-col justify-between shadow-2xs">
+        <div className="bg-gradient-to-br from-[#d50f0e]/10 via-sky-500/5 to-white rounded-xl border border-red-200/80 p-3 flex flex-col justify-between shadow-2xs">
           <div className="flex items-center justify-between">
             <span className="text-[11px] font-bold text-slate-600">Total Patient-Months</span>
-            <div className="w-6 h-6 rounded-lg flex items-center justify-center bg-sky-100 text-sky-700 border border-sky-200">
+            <div className="w-6 h-6 rounded-lg flex items-center justify-center bg-red-100 text-[#b00c0b] border border-red-200">
               <Layers className="w-3.5 h-3.5" />
             </div>
           </div>

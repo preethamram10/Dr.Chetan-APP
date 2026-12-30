@@ -25,8 +25,8 @@ import { PrescriptionViewerModal } from "../../../components/patient-file/Prescr
 import { saveActiveRoute, clearActiveRoute, saveDraft, getDraft, clearDraft } from "../../../services/appSession";
 
 const COLORS = {
-  primary: "#0284c7",
-  primaryDark: "#0369a1",
+  primary: "#d50f0e",
+  primaryDark: "#b00c0b",
   success: "#16a34a",
   warning: "#d97706",
   danger: "#ef4444",
@@ -781,7 +781,7 @@ export default function MobileOldPrescriptionEntryScreen() {
                   borderRadius: 10,
                   borderWidth: 1.5,
                   borderColor: consultationMode === "In-Clinic" ? COLORS.primary : COLORS.border,
-                  backgroundColor: consultationMode === "In-Clinic" ? "#e0f2fe" : "#ffffff",
+                  backgroundColor: consultationMode === "In-Clinic" ? "#fef2f2" : "#ffffff",
                 }}
                 onPress={() => setConsultationMode("In-Clinic")}
                 activeOpacity={0.8}
@@ -813,7 +813,7 @@ export default function MobileOldPrescriptionEntryScreen() {
                   borderRadius: 10,
                   borderWidth: 1.5,
                   borderColor: consultationMode === "Online" ? COLORS.primary : COLORS.border,
-                  backgroundColor: consultationMode === "Online" ? "#e0f2fe" : "#ffffff",
+                  backgroundColor: consultationMode === "Online" ? "#fef2f2" : "#ffffff",
                 }}
                 onPress={() => setConsultationMode("Online")}
                 activeOpacity={0.8}
@@ -1148,7 +1148,7 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 8,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     justifyContent: "center",
     alignItems: "center",
   },
@@ -1203,7 +1203,7 @@ const styles = StyleSheet.create({
     fontWeight: "800",
     color: COLORS.primary,
     fontFamily: Platform.OS === "ios" ? "Courier" : "monospace",
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
   },
   input: {
     borderWidth: 1,
@@ -1287,8 +1287,8 @@ const styles = StyleSheet.create({
     paddingVertical: 5,
     borderRadius: 8,
     borderWidth: 1,
-    borderColor: "#bae6fd",
-    backgroundColor: "#f0f9ff",
+    borderColor: "#fecaca",
+    backgroundColor: "#fef2f2",
   },
   familyPillId: { fontSize: 11, fontWeight: "900", color: COLORS.primary, fontFamily: Platform.OS === "ios" ? "Courier" : "monospace" },
   familyPillPhone: { fontSize: 10, fontWeight: "700", color: COLORS.textDark },
@@ -1309,7 +1309,7 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     justifyContent: "center",
     alignItems: "center",
   },
@@ -1322,7 +1322,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 8,
     paddingVertical: 4,
     borderRadius: 6,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
   },
   openCalBtnText: { fontSize: 10.5, fontWeight: "700", color: COLORS.primary },
 
@@ -1470,7 +1470,7 @@ const styles = StyleSheet.create({
     borderBottomWidth: 1,
     borderBottomColor: "#f1f5f9",
   },
-  doctorOptionItemSelected: { backgroundColor: "#f0f9ff" },
+  doctorOptionItemSelected: { backgroundColor: "#fef2f2" },
   doctorOptionName: { fontSize: 13, fontWeight: "700", color: COLORS.textDark },
   doctorOptionSub: { fontSize: 10.5, color: COLORS.textMuted },
 

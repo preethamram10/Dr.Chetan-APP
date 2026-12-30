@@ -369,7 +369,7 @@ export default function EnterNewBillScreen() {
       {/* Header with + Create New Bill button */}
       <View style={styles.header}>
         <TouchableOpacity style={styles.backBtn} onPress={() => router.back()} activeOpacity={0.7}>
-          <Ionicons name="arrow-back" size={22} color="#0284c7" />
+          <Ionicons name="arrow-back" size={22} color="#d50f0e" />
         </TouchableOpacity>
         <View style={{ flex: 1 }}>
           <Text style={styles.headerTitle}>Enter New Bill</Text>
@@ -397,7 +397,7 @@ export default function EnterNewBillScreen() {
           <Text style={styles.sectionSub}>Auto-deletes after 3 months. Does not affect clinic revenue.</Text>
 
           {loadingHistory ? (
-            <ActivityIndicator size="small" color="#0284c7" style={{ marginVertical: 24 }} />
+            <ActivityIndicator size="small" color="#d50f0e" style={{ marginVertical: 24 }} />
           ) : historyRecords.length === 0 ? (
             <View style={{ alignItems: "center", paddingVertical: 32, gap: 6 }}>
               <Ionicons name="receipt-outline" size={38} color="#cbd5e1" />
@@ -470,7 +470,7 @@ export default function EnterNewBillScreen() {
                   disabled={lookingUp || phone.length < 10}
                 >
                   {lookingUp ? (
-                    <ActivityIndicator size="small" color="#0284c7" />
+                    <ActivityIndicator size="small" color="#d50f0e" />
                   ) : (
                     <Text style={styles.lookupBtnText}>Find</Text>
                   )}
@@ -499,7 +499,7 @@ export default function EnterNewBillScreen() {
                 <View style={{ flex: 1 }}>
                   <Text style={styles.label}>Appointment Date</Text>
                   <TouchableOpacity style={styles.pickerBtn} onPress={() => setCalendarVisible(true)}>
-                    <Ionicons name="calendar-outline" size={16} color="#0284c7" />
+                    <Ionicons name="calendar-outline" size={16} color="#d50f0e" />
                     <Text style={styles.pickerBtnText}>{apptDateStr}</Text>
                   </TouchableOpacity>
                 </View>
@@ -512,7 +512,7 @@ export default function EnterNewBillScreen() {
                       setClockVisible(true);
                     }}
                   >
-                    <Ionicons name="time-outline" size={16} color="#0284c7" />
+                    <Ionicons name="time-outline" size={16} color="#d50f0e" />
                     <Text style={styles.pickerBtnText}>{timeSlot}</Text>
                   </TouchableOpacity>
                 </View>
@@ -520,7 +520,7 @@ export default function EnterNewBillScreen() {
 
               <Text style={styles.label}>Select Doctor</Text>
               <TouchableOpacity style={styles.pickerBtn} onPress={() => setDoctorModalVisible(true)}>
-                <Ionicons name="medkit-outline" size={16} color="#0284c7" />
+                <Ionicons name="medkit-outline" size={16} color="#d50f0e" />
                 <Text style={[styles.pickerBtnText, { flex: 1 }]} numberOfLines={1}>
                   {doctorName || "Select Doctor"}
                 </Text>
@@ -748,7 +748,7 @@ export default function EnterNewBillScreen() {
                 onPress={() => setCalendarMonth(new Date(year, monthIdx - 1, 1))}
                 style={{ padding: 4 }}
               >
-                <Ionicons name="chevron-back" size={20} color="#0284c7" />
+                <Ionicons name="chevron-back" size={20} color="#d50f0e" />
               </TouchableOpacity>
               <Text style={styles.modalTitle}>
                 {calendarMonth.toLocaleDateString("en-IN", { month: "long", year: "numeric" })}
@@ -757,7 +757,7 @@ export default function EnterNewBillScreen() {
                 onPress={() => setCalendarMonth(new Date(year, monthIdx + 1, 1))}
                 style={{ padding: 4 }}
               >
-                <Ionicons name="chevron-forward" size={20} color="#0284c7" />
+                <Ionicons name="chevron-forward" size={20} color="#d50f0e" />
               </TouchableOpacity>
             </View>
 
@@ -1006,7 +1006,7 @@ export default function EnterNewBillScreen() {
                     {activeInvoice.patientName}
                   </Text>
                   {!!activeInvoice.registrationId && (
-                    <Text style={{ fontSize: 12, fontWeight: "700", color: "#0284c7" }}>
+                    <Text style={{ fontSize: 12, fontWeight: "700", color: "#d50f0e" }}>
                       Reg ID: {activeInvoice.registrationId}
                     </Text>
                   )}
@@ -1087,7 +1087,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 12,
     paddingVertical: 8,
     borderRadius: 10,
@@ -1096,12 +1096,12 @@ const styles = StyleSheet.create({
   collectHeader: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 16,
     paddingVertical: 14,
   },
   collectHeaderTitle: { fontSize: 15, fontWeight: "800", color: "#ffffff" },
-  collectHeaderSub: { fontSize: 11, color: "#e0f2fe", marginTop: 1 },
+  collectHeaderSub: { fontSize: 11, color: "#fef2f2", marginTop: 1 },
   scrollContent: { padding: 14, paddingBottom: 90, gap: 12 },
   card: {
     backgroundColor: "#ffffff",
@@ -1131,14 +1131,14 @@ const styles = StyleSheet.create({
   },
   rowGap: { flexDirection: "row", alignItems: "center", gap: 8 },
   lookupBtn: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     borderRadius: 10,
     paddingHorizontal: 12,
     paddingVertical: 10,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
-  lookupBtnText: { fontSize: 12, fontWeight: "800", color: "#0284c7" },
+  lookupBtnText: { fontSize: 12, fontWeight: "800", color: "#d50f0e" },
   pickerBtn: {
     flexDirection: "row",
     alignItems: "center",
@@ -1160,7 +1160,7 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
     backgroundColor: "#f8fafc",
   },
-  chipActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  chipActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   chipText: { fontSize: 11.5, fontWeight: "700", color: "#334155" },
   chipTextActive: { color: "#ffffff" },
   threeTabRow: { flexDirection: "row", gap: 8 },
@@ -1176,16 +1176,16 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   threeTabBtnActive: {
-    borderColor: "#0284c7",
-    backgroundColor: "#e0f2fe",
+    borderColor: "#d50f0e",
+    backgroundColor: "#fef2f2",
   },
   threeTabText: { fontSize: 11.5, fontWeight: "800", color: "#334155", textAlign: "center" },
-  threeTabTextActive: { color: "#0284c7" },
+  threeTabTextActive: { color: "#d50f0e" },
   feeCardBox: {
     backgroundColor: "#ffffff",
     borderRadius: 16,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     padding: 14,
     gap: 12,
   },
@@ -1194,7 +1194,7 @@ const styles = StyleSheet.create({
     width: 24,
     height: 24,
     borderRadius: 12,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -1211,23 +1211,23 @@ const styles = StyleSheet.create({
     width: 96,
     backgroundColor: "#ffffff",
   },
-  feeRupee: { fontSize: 13, fontWeight: "800", color: "#0284c7", marginRight: 4 },
+  feeRupee: { fontSize: 13, fontWeight: "800", color: "#d50f0e", marginRight: 4 },
   feeInputText: { flex: 1, textAlign: "right", fontSize: 14, fontWeight: "900", color: "#0f172a", padding: 0 },
   feeCardDivider: { borderTopWidth: 1, borderTopColor: "#f1f5f9", paddingTop: 10, gap: 10 },
   medHeaderRow: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" },
   medSectionTitle: { fontSize: 12.5, fontWeight: "800", color: "#0f172a" },
   addMedOutlineBtn: {
     borderWidth: 1,
-    borderColor: "#bae6fd",
-    backgroundColor: "#f0f9ff",
+    borderColor: "#fecaca",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 10,
     paddingVertical: 5,
     borderRadius: 8,
   },
-  addMedOutlineText: { fontSize: 11.5, fontWeight: "800", color: "#0284c7" },
+  addMedOutlineText: { fontSize: 11.5, fontWeight: "800", color: "#d50f0e" },
   medDetailsToggleRow: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" },
   medStandardText: { fontSize: 11.5, color: "#64748b", fontWeight: "600" },
-  viewDetailsText: { fontSize: 11.5, fontWeight: "800", color: "#0284c7" },
+  viewDetailsText: { fontSize: 11.5, fontWeight: "800", color: "#d50f0e" },
   addMedBtn: {
     flexDirection: "row",
     alignItems: "center",
@@ -1235,7 +1235,7 @@ const styles = StyleSheet.create({
     alignSelf: "flex-start",
     paddingVertical: 4,
   },
-  addMedBtnText: { fontSize: 12, fontWeight: "800", color: "#0284c7" },
+  addMedBtnText: { fontSize: 12, fontWeight: "800", color: "#d50f0e" },
   medCard: {
     backgroundColor: "#f8fafc",
     borderRadius: 10,
@@ -1257,7 +1257,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 6,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 18,
     paddingVertical: 11,
     borderRadius: 10,
@@ -1277,12 +1277,12 @@ const styles = StyleSheet.create({
   historyName: { fontSize: 13, fontWeight: "800", color: "#0f172a" },
   historyMeta: { fontSize: 11, color: "#64748b", marginTop: 1 },
   historyViewBtn: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 10,
     paddingVertical: 6,
     borderRadius: 8,
   },
-  historyViewText: { fontSize: 11, fontWeight: "800", color: "#0284c7" },
+  historyViewText: { fontSize: 11, fontWeight: "800", color: "#d50f0e" },
   modalOverlay: {
     flex: 1,
     backgroundColor: "rgba(15, 23, 42, 0.5)",
@@ -1316,7 +1316,7 @@ const styles = StyleSheet.create({
     marginBottom: 8,
   },
   profileOptionName: { fontSize: 13, fontWeight: "800", color: "#0f172a" },
-  profileOptionSub: { fontSize: 11, fontWeight: "700", color: "#0284c7", marginTop: 2 },
+  profileOptionSub: { fontSize: 11, fontWeight: "700", color: "#d50f0e", marginTop: 2 },
   weekHeaderRow: { flexDirection: "row", justifyContent: "space-between", marginBottom: 6 },
   weekHeaderText: { width: "14.2%", textAlign: "center", fontSize: 10.5, fontWeight: "800", color: "#64748b" },
   calGrid: { flexDirection: "row", flexWrap: "wrap" },
@@ -1327,20 +1327,20 @@ const styles = StyleSheet.create({
     alignItems: "center",
     borderRadius: 8,
   },
-  calCellActive: { backgroundColor: "#0284c7" },
+  calCellActive: { backgroundColor: "#d50f0e" },
   calCellText: { fontSize: 12, fontWeight: "700", color: "#0f172a" },
   calCellTextActive: { color: "#ffffff", fontWeight: "800" },
   clockReadout: {
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderRadius: 12,
     paddingVertical: 10,
     marginBottom: 12,
   },
   clockDigit: { fontSize: 26, fontWeight: "900", color: "#0f172a", paddingHorizontal: 6 },
-  clockDigitActive: { backgroundColor: "#0284c7", color: "#ffffff", borderRadius: 8 },
+  clockDigitActive: { backgroundColor: "#d50f0e", color: "#ffffff", borderRadius: 8 },
   ampmBtn: {
     paddingHorizontal: 8,
     paddingVertical: 3,
@@ -1349,7 +1349,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "#cbd5e1",
   },
-  ampmBtnActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  ampmBtnActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   ampmText: { fontSize: 10, fontWeight: "800", color: "#475569" },
   ampmTextActive: { color: "#ffffff" },
   clockDial: {
@@ -1362,7 +1362,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     alignItems: "center",
   },
-  clockCenterDot: { width: 8, height: 8, borderRadius: 4, backgroundColor: "#0284c7" },
+  clockCenterDot: { width: 8, height: 8, borderRadius: 4, backgroundColor: "#d50f0e" },
   clockNumBtn: {
     position: "absolute",
     width: 32,
@@ -1371,7 +1371,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     alignItems: "center",
   },
-  clockNumBtnActive: { backgroundColor: "#0284c7" },
+  clockNumBtnActive: { backgroundColor: "#d50f0e" },
   clockNumText: { fontSize: 12, fontWeight: "800", color: "#334155" },
   clockNumTextActive: { color: "#ffffff" },
 });

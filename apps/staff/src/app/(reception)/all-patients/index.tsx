@@ -35,8 +35,8 @@ const PAGE_SIZE = 25;
 type SessionTab = "TODAY" | "YESTERDAY" | "ALL";
 
 const COLORS = {
-  primary: "#0284c7",
-  primaryDark: "#0369a1",
+  primary: "#d50f0e",
+  primaryDark: "#b00c0b",
   success: "#16a34a",
   warning: "#d97706",
   white: "#ffffff",
@@ -609,7 +609,7 @@ const styles = StyleSheet.create({
     width: 28,
     height: 28,
     borderRadius: 8,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -727,9 +727,9 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 14,
     paddingVertical: 8,
     borderRadius: 10,

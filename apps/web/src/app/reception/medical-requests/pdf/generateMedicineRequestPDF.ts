@@ -108,7 +108,7 @@ export const generateMedicineRequestHTML = (req: MedicineRequest): string => {
         }
         </td>
         <td style="padding: 10px 14px; border-bottom: 1px solid #e2e8f0; text-align: center;">
-          <span style="background: #e0f2fe; color: #0284c7; padding: 4px 10px; border-radius: 6px; font-weight: 700; font-size: 11.5px; display: inline-block; border: 1px solid #bae6fd;">
+          <span style="background: #fef2f2; color: #d50f0e; padding: 4px 10px; border-radius: 6px; font-weight: 700; font-size: 11.5px; display: inline-block; border: 1px solid #fecaca;">
             ${m.type || "Pills"}
           </span>
         </td>

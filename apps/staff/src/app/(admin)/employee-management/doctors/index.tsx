@@ -20,9 +20,9 @@ import { Ionicons } from "@expo/vector-icons";
 import { apiFetch } from "../../../../services/auth";
 
 const COLORS = {
-  themeBlue: "#0284c7",
-  themeBlueDark: "#0369a1",
-  themeBlueLight: "#e0f2fe",
+  themeBlue: "#d50f0e",
+  themeBlueDark: "#b00c0b",
+  themeBlueLight: "#fef2f2",
   purple: "#8b5cf6",
   purpleLight: "#f3e8ff",
   green: "#16a34a",
@@ -1021,7 +1021,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     alignItems: "center",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   nameRow: {
     flexDirection: "row",
@@ -1050,7 +1050,7 @@ const styles = StyleSheet.create({
   roleBadgeEmp: {
     backgroundColor: COLORS.themeBlueLight,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   roleBadgeText: {
     fontSize: 9.5,

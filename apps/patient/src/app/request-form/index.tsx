@@ -190,7 +190,7 @@ export default function RequestFormScreen() {
                         )
                       }
                     >
-                      <Ionicons name="download-outline" size={16} color="#0369a1" />
+                      <Ionicons name="download-outline" size={16} color="#b00c0b" />
                       <Text style={styles.dlBtnText}>Download</Text>
                     </TouchableOpacity>
                   </View>
@@ -252,14 +252,14 @@ const styles = StyleSheet.create({
     color: "#0f172a",
   },
   submitBtn: {
-    backgroundColor: "#0369a1",
+    backgroundColor: "#b00c0b",
     borderRadius: 12,
     paddingVertical: 11,
     alignItems: "center",
   },
   submitBtnText: { color: "#ffffff", fontSize: 13, fontWeight: "800" },
   rowBetween: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" },
-  reqId: { fontSize: 12, fontWeight: "800", color: "#0369a1" },
+  reqId: { fontSize: 12, fontWeight: "800", color: "#b00c0b" },
   statusPill: { paddingHorizontal: 9, paddingVertical: 3, borderRadius: 8 },
   statusText: { fontSize: 10.5, fontWeight: "800" },
   patName: { fontSize: 15, fontWeight: "800", color: "#0f172a" },
@@ -281,12 +281,12 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     gap: 5,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     borderRadius: 10,
     paddingHorizontal: 12,
     paddingVertical: 9,
   },
-  dlBtnText: { color: "#0369a1", fontSize: 12, fontWeight: "800" },
+  dlBtnText: { color: "#b00c0b", fontSize: 12, fontWeight: "800" },
 });

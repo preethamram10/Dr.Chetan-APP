@@ -208,19 +208,19 @@ export default function AdminDoctorTimingsScreen() {
           <Text style={styles.headerSub}>Master Schedules &amp; OPD Consultation Hours</Text>
         </View>
         <TouchableOpacity style={styles.refreshBtn} onPress={fetchDoctorTimings}>
-          <Ionicons name="refresh" size={18} color="#0284c7" />
+          <Ionicons name="refresh" size={18} color="#d50f0e" />
         </TouchableOpacity>
       </View>
 
       <ScrollView
         style={styles.scroll}
         contentContainerStyle={styles.content}
-        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#0284c7"]} />}
+        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#d50f0e"]} />}
       >
         {/* Banner */}
         <View style={styles.banner}>
           <View style={styles.bannerIcon}>
-            <Ionicons name="time" size={22} color="#0284c7" />
+            <Ionicons name="time" size={22} color="#d50f0e" />
           </View>
           <View style={{ flex: 1 }}>
             <Text style={styles.bannerTitle}>Clinic Timings Live Sync</Text>
@@ -232,7 +232,7 @@ export default function AdminDoctorTimingsScreen() {
 
         {/* Doctor Schedules List */}
         {loading && !refreshing ? (
-          <ActivityIndicator size="large" color="#0284c7" style={{ marginTop: 30 }} />
+          <ActivityIndicator size="large" color="#d50f0e" style={{ marginTop: 30 }} />
         ) : schedules.length === 0 ? (
           <View style={styles.emptyCard}>
             <Ionicons name="calendar-outline" size={42} color="#cbd5e1" />
@@ -255,7 +255,7 @@ export default function AdminDoctorTimingsScreen() {
                   style={styles.editBtn}
                   onPress={() => openEditModal(doc)}
                 >
-                  <Ionicons name="create-outline" size={14} color="#0284c7" />
+                  <Ionicons name="create-outline" size={14} color="#d50f0e" />
                   <Text style={styles.editBtnText}>Edit Timings</Text>
                 </TouchableOpacity>
               </View>
@@ -272,7 +272,7 @@ export default function AdminDoctorTimingsScreen() {
                     <View key={bs.id || bs.branchName} style={styles.branchBox}>
                       <View style={styles.branchTop}>
                         <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
-                          <Ionicons name="business" size={14} color="#0284c7" />
+                          <Ionicons name="business" size={14} color="#d50f0e" />
                           <Text style={styles.branchName}>{bs.branchName || bs.targetBranch}</Text>
                         </View>
                         <View style={styles.daysBadge}>
@@ -304,7 +304,7 @@ export default function AdminDoctorTimingsScreen() {
             <View style={styles.modalHeader}>
               <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
                 <View style={styles.modalIconBox}>
-                  <Ionicons name="time" size={18} color="#0284c7" />
+                  <Ionicons name="time" size={18} color="#d50f0e" />
                 </View>
                 <View>
                   <Text style={styles.modalTitle}>Configure Doctor Timings</Text>
@@ -434,7 +434,7 @@ export default function AdminDoctorTimingsScreen() {
                           <Ionicons
                             name={selected ? "checkmark-circle" : "ellipse-outline"}
                             size={14}
-                            color={selected ? "#0284c7" : "#94a3b8"}
+                            color={selected ? "#d50f0e" : "#94a3b8"}
                           />
                           <Text
                             style={[
@@ -493,18 +493,18 @@ const styles = StyleSheet.create({
   backBtn: { padding: 6, marginRight: 8 },
   headerTitle: { fontSize: 16, fontWeight: "800", color: "#0f172a" },
   headerSub: { fontSize: 11, color: "#64748b", fontWeight: "600" },
-  refreshBtn: { padding: 8, backgroundColor: "#f0f9ff", borderRadius: 8 },
+  refreshBtn: { padding: 8, backgroundColor: "#fef2f2", borderRadius: 8 },
   scroll: { flex: 1 },
   content: { padding: 16, gap: 12, paddingBottom: 24 },
   banner: {
     flexDirection: "row",
     alignItems: "center",
     gap: 12,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderRadius: 16,
     padding: 14,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   bannerIcon: {
     width: 40,
@@ -514,7 +514,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     alignItems: "center",
   },
-  bannerTitle: { fontSize: 13.5, fontWeight: "800", color: "#0284c7" },
+  bannerTitle: { fontSize: 13.5, fontWeight: "800", color: "#d50f0e" },
   bannerDesc: { fontSize: 11, color: "#475569", marginTop: 2, lineHeight: 16 },
   docCard: {
     backgroundColor: "#ffffff",
@@ -535,14 +535,14 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 10,
     paddingVertical: 5,
     borderRadius: 8,
   },
-  editBtnText: { color: "#0284c7", fontSize: 11.5, fontWeight: "800" },
+  editBtnText: { color: "#d50f0e", fontSize: 11.5, fontWeight: "800" },
   divider: { height: 1, backgroundColor: "#f1f5f9", marginVertical: 12 },
   noBranchText: { fontSize: 12, color: "#94a3b8", fontStyle: "italic", textAlign: "center", paddingVertical: 8 },
   branchBox: {
@@ -563,7 +563,7 @@ const styles = StyleSheet.create({
     paddingVertical: 2,
     borderRadius: 6,
   },
-  daysBadgeText: { fontSize: 10.5, fontWeight: "800", color: "#0284c7" },
+  daysBadgeText: { fontSize: 10.5, fontWeight: "800", color: "#d50f0e" },
   slotsRow: { flexDirection: "row", flexWrap: "wrap", gap: 6, marginTop: 8 },
   slotPill: {
     flexDirection: "row",
@@ -614,12 +614,12 @@ const styles = StyleSheet.create({
     width: 34,
     height: 34,
     borderRadius: 8,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     justifyContent: "center",
     alignItems: "center",
   },
   modalTitle: { fontSize: 15, fontWeight: "800", color: "#0f172a" },
-  modalSub: { fontSize: 11.5, color: "#0284c7", fontWeight: "700" },
+  modalSub: { fontSize: 11.5, color: "#d50f0e", fontWeight: "700" },
   fieldLabel: { fontSize: 11.5, fontWeight: "800", color: "#334155", marginTop: 10, marginBottom: 4 },
   selectorWrap: { flexDirection: "row", flexWrap: "wrap", gap: 6 },
   chip: {
@@ -630,7 +630,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "#e2e8f0",
   },
-  chipActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  chipActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   chipText: { fontSize: 11, fontWeight: "700", color: "#475569" },
   chipTextActive: { color: "#ffffff" },
   daysRow: { flexDirection: "row", justifyContent: "space-between", marginTop: 4 },
@@ -644,7 +644,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     alignItems: "center",
   },
-  dayChipActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  dayChipActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   dayChipText: { fontSize: 11, fontWeight: "800", color: "#475569" },
   dayChipTextActive: { color: "#ffffff" },
   statusBtn: {
@@ -677,11 +677,11 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   slotSelectChipActive: {
-    backgroundColor: "#f0f9ff",
-    borderColor: "#bae6fd",
+    backgroundColor: "#fef2f2",
+    borderColor: "#fecaca",
   },
   slotSelectText: { fontSize: 12, fontWeight: "700", color: "#475569" },
-  slotSelectTextActive: { color: "#0284c7", fontWeight: "800" },
+  slotSelectTextActive: { color: "#d50f0e", fontWeight: "800" },
   modalActions: {
     flexDirection: "row",
     justifyContent: "flex-end",
@@ -694,7 +694,7 @@ const styles = StyleSheet.create({
   cancelBtn: { paddingHorizontal: 16, paddingVertical: 10, borderRadius: 10 },
   cancelBtnText: { fontSize: 12.5, fontWeight: "800", color: "#64748b" },
   saveBtn: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 18,
     paddingVertical: 10,
     borderRadius: 10,

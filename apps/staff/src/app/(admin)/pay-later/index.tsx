@@ -349,7 +349,7 @@ export default function MobilePayLaterScreen() {
           <Ionicons
             name="refresh"
             size={18}
-            color={isLoading ? "#94a3b8" : "#0284c7"}
+            color={isLoading ? "#94a3b8" : "#d50f0e"}
           />
         </TouchableOpacity>
       </View>
@@ -362,8 +362,8 @@ export default function MobilePayLaterScreen() {
           <RefreshControl
             refreshing={refreshing}
             onRefresh={onRefresh}
-            colors={["#0284c7", "#16a34a"]}
-            tintColor="#0284c7"
+            colors={["#d50f0e", "#16a34a"]}
+            tintColor="#d50f0e"
           />
         }
       >
@@ -543,7 +543,7 @@ export default function MobilePayLaterScreen() {
         {/* Patient Cards List */}
         {isLoading && !refreshing ? (
           <View style={styles.centerLoading}>
-            <ActivityIndicator size="large" color="#0284c7" />
+            <ActivityIndicator size="large" color="#d50f0e" />
             <Text style={{ marginTop: 8, fontSize: 12, color: "#64748b" }}>
               Loading dues...
             </Text>
@@ -668,7 +668,7 @@ export default function MobilePayLaterScreen() {
               <View style={styles.modalHeader}>
                 <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
                   <View style={styles.modalIconBox}>
-                    <Ionicons name="time" size={18} color="#0284c7" />
+                    <Ionicons name="time" size={18} color="#d50f0e" />
                   </View>
                   <Text style={styles.modalTitle}>Settle Pay Later Due</Text>
                 </View>
@@ -684,7 +684,7 @@ export default function MobilePayLaterScreen() {
                 <Text style={{ fontSize: 11, color: "#64748b", marginTop: 1 }}>
                   Branch: {settleModalRecord.branch} • Phone: +91 {settleModalRecord.patientPhone}
                 </Text>
-                <Text style={{ fontSize: 12, fontWeight: "900", color: "#0284c7", marginTop: 4 }}>
+                <Text style={{ fontSize: 12, fontWeight: "900", color: "#d50f0e", marginTop: 4 }}>
                   Outstanding Due: ₹{settleModalRecord.dueAmount}
                 </Text>
               </View>
@@ -781,7 +781,7 @@ const styles = StyleSheet.create({
   refreshBtn: {
     padding: 6,
     borderRadius: 8,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
   },
   container: {
     flex: 1,
@@ -808,7 +808,7 @@ const styles = StyleSheet.create({
   },
   dateChipActive: {
     backgroundColor: "#d50f0e",
-    borderColor: "#0284c7",
+    borderColor: "#d50f0e",
   },
   dateChipText: {
     fontSize: 10,
@@ -856,10 +856,10 @@ const styles = StyleSheet.create({
   customClearBtnText: {
     fontSize: 9.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   kpiCard: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderRadius: 14,
     padding: 11,
     borderWidth: 1,
@@ -873,31 +873,31 @@ const styles = StyleSheet.create({
   kpiLabel: {
     fontSize: 9,
     fontWeight: "800",
-    color: "#0369a1",
+    color: "#b00c0b",
     letterSpacing: 0.5,
   },
   kpiAmountBlue: {
     fontSize: 20,
     fontWeight: "900",
-    color: "#0284c7",
+    color: "#d50f0e",
     marginTop: 1,
   },
   kpiSub: {
     fontSize: 9.5,
-    color: "#0369a1",
+    color: "#b00c0b",
     marginTop: 0.5,
   },
   kpiBadgeIcon: {
     width: 36,
     height: 36,
     borderRadius: 10,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     alignItems: "center",
     justifyContent: "center",
   },
   kpiDivider: {
     height: 1,
-    backgroundColor: "#bae6fd",
+    backgroundColor: "#fecaca",
     marginVertical: 9,
   },
   kpiBottomRow: {
@@ -910,7 +910,7 @@ const styles = StyleSheet.create({
   kpiBottomLabel: {
     fontSize: 9,
     fontWeight: "700",
-    color: "#0369a1",
+    color: "#b00c0b",
   },
   kpiBottomValGreen: {
     fontSize: 12,
@@ -940,7 +940,7 @@ const styles = StyleSheet.create({
   },
   branchChipActive: {
     backgroundColor: "#d50f0e",
-    borderColor: "#0284c7",
+    borderColor: "#d50f0e",
   },
   branchChipText: {
     fontSize: 10,
@@ -1054,7 +1054,7 @@ const styles = StyleSheet.create({
     borderRadius: 5,
   },
   statusBadgeBlue: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
   },
   statusBadgeGreen: {
     backgroundColor: "#dcfce7",
@@ -1064,7 +1064,7 @@ const styles = StyleSheet.create({
     fontWeight: "900",
   },
   statusBadgeTextBlue: {
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   statusBadgeTextGreen: {
     color: "#15803d",
@@ -1106,7 +1106,7 @@ const styles = StyleSheet.create({
     borderRadius: 5,
   },
   amountDueActive: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
   },
   amountLabel: {
     fontSize: 8,
@@ -1197,7 +1197,7 @@ const styles = StyleSheet.create({
     width: 24,
     height: 24,
     borderRadius: 6,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -1207,7 +1207,7 @@ const styles = StyleSheet.create({
     color: "#0f172a",
   },
   modalPatientBanner: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderRadius: 8,
     padding: 8,
     borderWidth: 1,
@@ -1245,7 +1245,7 @@ const styles = StyleSheet.create({
   },
   modalMethodBtnActive: {
     backgroundColor: "#d50f0e",
-    borderColor: "#0284c7",
+    borderColor: "#d50f0e",
   },
   modalMethodBtnText: {
     fontSize: 10.5,

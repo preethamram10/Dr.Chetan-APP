@@ -143,7 +143,7 @@ export default function HRLoginActivityPage() {
   const getRoleBadge = (role: string) => {
     const r = (role || "").toUpperCase();
     if (r === "RECEPTION") {
-      return "bg-sky-50 text-sky-700 border-sky-200";
+      return "bg-red-50 text-[#b00c0b] border-red-200";
     }
     if (r === "STAFF") {
       return "bg-purple-50 text-purple-700 border-purple-200";
@@ -236,12 +236,12 @@ export default function HRLoginActivityPage() {
                 <span className="text-[11px] font-bold text-slate-500 uppercase tracking-wider">
                   Reception Desk
                 </span>
-                <div className="w-6 h-6 rounded-lg bg-sky-50 flex items-center justify-center text-sky-600">
+                <div className="w-6 h-6 rounded-lg bg-red-50 flex items-center justify-center text-[#d50f0e]">
                   <Globe className="w-3.5 h-3.5" />
                 </div>
               </div>
               <div className="mt-2 flex items-baseline gap-2">
-                <span className="text-2xl font-black text-sky-700">{receptionCount}</span>
+                <span className="text-2xl font-black text-[#b00c0b]">{receptionCount}</span>
                 <span className="text-xs text-slate-400 font-semibold">Web &amp; App Sessions</span>
               </div>
             </div>
@@ -285,7 +285,7 @@ export default function HRLoginActivityPage() {
                 onClick={() => setSelectedRole("TARGETED")}
                 className={`px-3 py-1.5 rounded-xl text-xs font-extrabold transition-all cursor-pointer ${
                   selectedRole === "TARGETED"
-                    ? "bg-[#0284c7] text-white shadow-xs"
+                    ? "bg-[#d50f0e] text-white shadow-xs"
                     : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 }`}
               >
@@ -297,7 +297,7 @@ export default function HRLoginActivityPage() {
                 onClick={() => setSelectedRole("RECEPTION")}
                 className={`px-3 py-1.5 rounded-xl text-xs font-extrabold transition-all cursor-pointer ${
                   selectedRole === "RECEPTION"
-                    ? "bg-[#0284c7] text-white shadow-xs"
+                    ? "bg-[#d50f0e] text-white shadow-xs"
                     : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 }`}
               >
@@ -309,7 +309,7 @@ export default function HRLoginActivityPage() {
                 onClick={() => setSelectedRole("STAFF")}
                 className={`px-3 py-1.5 rounded-xl text-xs font-extrabold transition-all cursor-pointer ${
                   selectedRole === "STAFF"
-                    ? "bg-[#0284c7] text-white shadow-xs"
+                    ? "bg-[#d50f0e] text-white shadow-xs"
                     : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 }`}
               >
@@ -321,7 +321,7 @@ export default function HRLoginActivityPage() {
                 onClick={() => setSelectedRole("HR")}
                 className={`px-3 py-1.5 rounded-xl text-xs font-extrabold transition-all cursor-pointer ${
                   selectedRole === "HR"
-                    ? "bg-[#0284c7] text-white shadow-xs"
+                    ? "bg-[#d50f0e] text-white shadow-xs"
                     : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 }`}
               >
@@ -346,7 +346,7 @@ export default function HRLoginActivityPage() {
               <select
                 value={selectedBranch}
                 onChange={(e) => setSelectedBranch(e.target.value)}
-                className="px-2.5 py-1.5 rounded-xl text-xs font-bold border border-slate-200 bg-slate-50 text-slate-700 hover:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]"
+                className="px-2.5 py-1.5 rounded-xl text-xs font-bold border border-slate-200 bg-slate-50 text-slate-700 hover:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]"
               >
                 <option value="ALL">All Branches</option>
                 {availableBranches.map((b) => (
@@ -359,7 +359,7 @@ export default function HRLoginActivityPage() {
               <select
                 value={selectedPlatform}
                 onChange={(e) => setSelectedPlatform(e.target.value)}
-                className="px-2.5 py-1.5 rounded-xl text-xs font-bold border border-slate-200 bg-slate-50 text-slate-700 hover:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]"
+                className="px-2.5 py-1.5 rounded-xl text-xs font-bold border border-slate-200 bg-slate-50 text-slate-700 hover:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]"
               >
                 <option value="ALL">All Platforms</option>
                 <option value="WEB">Web Browser</option>
@@ -369,7 +369,7 @@ export default function HRLoginActivityPage() {
               <select
                 value={selectedStatus}
                 onChange={(e) => setSelectedStatus(e.target.value)}
-                className="px-2.5 py-1.5 rounded-xl text-xs font-bold border border-slate-200 bg-slate-50 text-slate-700 hover:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]"
+                className="px-2.5 py-1.5 rounded-xl text-xs font-bold border border-slate-200 bg-slate-50 text-slate-700 hover:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]"
               >
                 <option value="ALL">All Statuses</option>
                 <option value="ACTIVE">Active Now</option>
@@ -387,7 +387,7 @@ export default function HRLoginActivityPage() {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search staff name, phone, branch, or time..."
-                className="w-full pl-9 pr-8 py-2 rounded-xl border border-slate-200 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#0284c7] bg-white shadow-xs"
+                className="w-full pl-9 pr-8 py-2 rounded-xl border border-slate-200 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#d50f0e] bg-white shadow-xs"
               />
               {searchQuery && (
                 <button
@@ -655,7 +655,7 @@ export default function HRLoginActivityPage() {
                   )}
                 </div>
 
-                <div className="flex items-center justify-between p-3 bg-sky-50/50 rounded-xl border border-sky-100">
+                <div className="flex items-center justify-between p-3 bg-red-50/50 rounded-xl border border-red-100">
                   <span className="text-[11px] font-bold text-sky-800">Total Duration:</span>
                   <span className="text-xs font-black text-sky-900">{selectedItem.duration || "—"}</span>
                 </div>

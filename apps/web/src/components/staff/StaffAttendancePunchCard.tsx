@@ -445,14 +445,14 @@ export const StaffAttendancePunchCard: React.FC<StaffPunchProps> = ({
             </div>
 
             {/* Shift 1 Section */}
-            <div className="bg-sky-50/40 rounded-2xl border border-sky-100 p-4">
+            <div className="bg-red-50/40 rounded-2xl border border-red-100 p-4">
               {isOnApprovedLeaveToday && (
                 <div className="mb-4 p-4 rounded-xl bg-rose-50 border border-rose-200 text-rose-900 text-xs font-semibold">
                   You are on Approved Leave today. Punch In &amp; Punch Out are disabled. Please contact Administration (Admin / HR) to revoke your leave for punch access.
                 </div>
               )}
               <div className="flex items-center gap-2 mb-3">
-                <span className="px-2 py-0.5 rounded text-xs font-black bg-sky-600 text-white">SHIFT 1</span>
+                <span className="px-2 py-0.5 rounded text-xs font-black bg-[#d50f0e] text-white">SHIFT 1</span>
                 <span className="text-xs font-semibold text-sky-900">Morning Session ({staff.shift1Start || "09:00 AM"} - {staff.shift1End || "01:00 PM"})</span>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -754,7 +754,7 @@ export const StaffAttendancePunchCard: React.FC<StaffPunchProps> = ({
                         href={getMapLink(todayRecord.punchInLocation, todayRecord.punchInCoords)}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-[10px] font-bold text-sky-600 hover:underline pl-5"
+                        className="text-[10px] font-bold text-[#d50f0e] hover:underline pl-5"
                       >
                         View on Map ↗
                       </a>
@@ -836,7 +836,7 @@ export const StaffAttendancePunchCard: React.FC<StaffPunchProps> = ({
                         href={getMapLink(todayRecord.punchOutLocation, todayRecord.punchOutCoords)}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-[10px] font-bold text-sky-600 hover:underline pl-5"
+                        className="text-[10px] font-bold text-[#d50f0e] hover:underline pl-5"
                       >
                         View on Map ↗
                       </a>
@@ -991,7 +991,7 @@ export const StaffAttendancePunchCard: React.FC<StaffPunchProps> = ({
                     href={getMapLink(locationText, locationCoords)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[10.5px] font-bold text-sky-600 hover:underline inline-flex items-center gap-1 mt-1"
+                    className="text-[10.5px] font-bold text-[#d50f0e] hover:underline inline-flex items-center gap-1 mt-1"
                   >
                     View Exact Coordinates on Google Maps ↗
                   </a>

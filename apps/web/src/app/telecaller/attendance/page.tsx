@@ -275,7 +275,7 @@ export default function TelecallerAttendancePage() {
       <main className="flex-1 flex flex-col min-w-0 h-full overflow-y-auto">
         <header className="sticky top-0 z-10 bg-white border-b border-slate-200 px-6 py-4 shadow-2xs flex items-center justify-between flex-wrap gap-3">
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-xl bg-sky-50 text-[#0284c7] border border-sky-200 flex items-center justify-center">
+            <div className="w-9 h-9 rounded-xl bg-red-50 text-[#d50f0e] border border-red-200 flex items-center justify-center">
               <Fingerprint className="w-4 h-4" />
             </div>
             <div>
@@ -292,7 +292,7 @@ export default function TelecallerAttendancePage() {
             disabled={loading}
             className="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-xs font-bold text-slate-700 flex items-center gap-1.5 cursor-pointer"
           >
-            <RefreshCw className={`w-3.5 h-3.5 ${loading ? "animate-spin text-sky-600" : ""}`} />
+            <RefreshCw className={`w-3.5 h-3.5 ${loading ? "animate-spin text-[#d50f0e]" : ""}`} />
             <span>Refresh</span>
           </button>
         </header>
@@ -326,8 +326,8 @@ export default function TelecallerAttendancePage() {
               {currentTime}
             </div>
 
-            <div className="flex items-center gap-2 bg-sky-50 border border-sky-200 rounded-xl px-3.5 py-2 text-xs font-bold text-sky-800">
-              <Clock className="w-4 h-4 text-sky-600 shrink-0" />
+            <div className="flex items-center gap-2 bg-red-50 border border-red-200 rounded-xl px-3.5 py-2 text-xs font-bold text-sky-800">
+              <Clock className="w-4 h-4 text-[#d50f0e] shrink-0" />
               <span>
                 {todayRecord?.shiftHours
                   ? `Shift: ${todayRecord.shiftHours}`
@@ -475,7 +475,7 @@ export default function TelecallerAttendancePage() {
 
             <div className="bg-slate-50 border border-slate-200 rounded-xl p-3 space-y-1.5 text-xs">
               <div className="flex items-center gap-2">
-                <Clock className="w-3.5 h-3.5 text-sky-600 shrink-0" />
+                <Clock className="w-3.5 h-3.5 text-[#d50f0e] shrink-0" />
                 <span className="font-bold text-slate-600">Time:</span>
                 <span className="font-bold text-slate-900">
                   {currentTime} • {currentDate}
@@ -494,7 +494,7 @@ export default function TelecallerAttendancePage() {
                 <button
                   type="button"
                   onClick={detectLocation}
-                  className="text-[11px] font-bold text-sky-600 hover:underline cursor-pointer shrink-0"
+                  className="text-[11px] font-bold text-[#d50f0e] hover:underline cursor-pointer shrink-0"
                 >
                   Retry
                 </button>
@@ -515,7 +515,7 @@ export default function TelecallerAttendancePage() {
                       setSelfiePhoto(null);
                       startCamera();
                     }}
-                    className="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-bold text-sky-700 hover:bg-sky-50 cursor-pointer"
+                    className="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-bold text-[#b00c0b] hover:bg-red-50 cursor-pointer"
                   >
                     Retake Selfie
                   </button>
@@ -532,7 +532,7 @@ export default function TelecallerAttendancePage() {
                   <button
                     type="button"
                     onClick={captureSelfie}
-                    className="px-4 py-2 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-extrabold flex items-center gap-2 cursor-pointer"
+                    className="px-4 py-2 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-extrabold flex items-center gap-2 cursor-pointer"
                   >
                     <Camera className="w-4 h-4" />
                     <span>Capture Front Selfie</span>
@@ -540,7 +540,7 @@ export default function TelecallerAttendancePage() {
                 </>
               ) : (
                 <div className="text-center space-y-2 py-2">
-                  <Camera className="w-8 h-8 text-sky-600 mx-auto" />
+                  <Camera className="w-8 h-8 text-[#d50f0e] mx-auto" />
                   <p className="text-xs font-semibold text-slate-600">
                     {cameraError || "Capture or upload a selfie to verify attendance."}
                   </p>
@@ -548,7 +548,7 @@ export default function TelecallerAttendancePage() {
                     <button
                       type="button"
                       onClick={startCamera}
-                      className="px-3.5 py-2 rounded-xl bg-[#0284c7] text-white text-xs font-bold cursor-pointer"
+                      className="px-3.5 py-2 rounded-xl bg-[#d50f0e] text-white text-xs font-bold cursor-pointer"
                     >
                       Open Camera
                     </button>

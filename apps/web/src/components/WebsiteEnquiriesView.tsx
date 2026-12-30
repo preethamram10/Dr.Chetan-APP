@@ -314,7 +314,7 @@ export default function WebsiteEnquiriesView({ role }: WebsiteEnquiriesViewProps
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white p-4 rounded-2xl border border-slate-200 shadow-xs">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-sky-50 border border-sky-200 flex items-center justify-center text-sky-600 shrink-0">
+          <div className="w-10 h-10 rounded-xl bg-red-50 border border-red-200 flex items-center justify-center text-[#d50f0e] shrink-0">
             <Globe className="w-5 h-5" />
           </div>
           <div>
@@ -325,7 +325,7 @@ export default function WebsiteEnquiriesView({ role }: WebsiteEnquiriesViewProps
         <button
           type="button"
           onClick={fetchEnquiries}
-          className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-50 hover:bg-sky-100 text-sky-700 border border-sky-200 text-xs font-extrabold cursor-pointer self-start sm:self-auto"
+          className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-red-50 hover:bg-red-100 text-[#b00c0b] border border-red-200 text-xs font-extrabold cursor-pointer self-start sm:self-auto"
         >
           <RefreshCw className={`w-3.5 h-3.5 ${loading ? "animate-spin" : ""}`} />
           <span>Refresh</span>
@@ -359,7 +359,7 @@ export default function WebsiteEnquiriesView({ role }: WebsiteEnquiriesViewProps
               type="button"
               onClick={() => setStatusTab("ALL")}
               className={`px-3 py-1.5 rounded-lg text-xs font-extrabold cursor-pointer transition ${
-                statusTab === "ALL" ? "bg-sky-600 text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
+                statusTab === "ALL" ? "bg-[#d50f0e] text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
               }`}
             >
               All ({counts.all})
@@ -398,7 +398,7 @@ export default function WebsiteEnquiriesView({ role }: WebsiteEnquiriesViewProps
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search patient name, mobile, doctor, concern, SPH ID..."
-              className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-xs font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500/30"
+              className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-xs font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30"
             />
           </div>
           {role !== "RECEPTION" && (
@@ -450,7 +450,7 @@ export default function WebsiteEnquiriesView({ role }: WebsiteEnquiriesViewProps
                     </td>
                     <td className="py-3 px-4">
                       <div className="font-extrabold text-slate-900">{e.patientName}</div>
-                      <div className="text-[11px] font-bold text-sky-700 flex items-center gap-1 mt-0.5">
+                      <div className="text-[11px] font-bold text-[#b00c0b] flex items-center gap-1 mt-0.5">
                         <Phone className="w-3 h-3" />
                         <span>{e.phone}</span>
                       </div>
@@ -475,7 +475,7 @@ export default function WebsiteEnquiriesView({ role }: WebsiteEnquiriesViewProps
                       </div>
                     </td>
                     <td className="py-3 px-4">
-                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-sky-50 text-sky-700 border border-sky-200 text-[10px] font-extrabold">
+                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-[#b00c0b] border border-red-200 text-[10px] font-extrabold">
                         <Globe className="w-2.5 h-2.5" />
                         {e.source || "Website"}
                       </span>
@@ -508,7 +508,7 @@ export default function WebsiteEnquiriesView({ role }: WebsiteEnquiriesViewProps
                         <button
                           type="button"
                           onClick={() => openBookModal(e)}
-                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-[11px] font-extrabold cursor-pointer shadow-xs"
+                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-[11px] font-extrabold cursor-pointer shadow-xs"
                         >
                           <CalendarCheck className="w-3.5 h-3.5" />
                           <span>Fetch &amp; Book</span>
@@ -531,7 +531,7 @@ export default function WebsiteEnquiriesView({ role }: WebsiteEnquiriesViewProps
           <div className="bg-white rounded-2xl border border-slate-200 shadow-2xl w-full max-w-lg max-h-[90vh] overflow-y-auto p-5 space-y-4">
             <div className="flex items-start justify-between gap-2 border-b border-slate-100 pb-3">
               <div>
-                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-sky-50 text-sky-700 text-[10px] font-extrabold border border-sky-200 mb-1">
+                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-[#b00c0b] text-[10px] font-extrabold border border-red-200 mb-1">
                   <Globe className="w-3 h-3" /> Website Enquiry → Book Appointment
                 </span>
                 <h3 className="text-base font-black text-slate-900">Fetch Patient ID &amp; Book</h3>
@@ -555,7 +555,7 @@ export default function WebsiteEnquiriesView({ role }: WebsiteEnquiriesViewProps
                   type="button"
                   onClick={() => handleFetchPatientByPhone(formPhone)}
                   disabled={fetchingPatient}
-                  className="px-2.5 py-1 rounded-lg bg-sky-600 text-white text-[10.5px] font-extrabold cursor-pointer disabled:opacity-60"
+                  className="px-2.5 py-1 rounded-lg bg-[#d50f0e] text-white text-[10.5px] font-extrabold cursor-pointer disabled:opacity-60"
                 >
                   {fetchingPatient ? "Fetching..." : "Fetch ID"}
                 </button>
@@ -581,7 +581,7 @@ export default function WebsiteEnquiriesView({ role }: WebsiteEnquiriesViewProps
                         }`}
                       >
                         <span>
-                          {p.name} • <span className="text-sky-700">{reg}</span>
+                          {p.name} • <span className="text-[#b00c0b]">{reg}</span>
                         </span>
                         <span className="text-[10px] font-extrabold">
                           {active ? "Selected ✓" : "Use ID"}
@@ -594,7 +594,7 @@ export default function WebsiteEnquiriesView({ role }: WebsiteEnquiriesViewProps
                     onClick={() => setSelectedRegId("")}
                     className={`w-full text-left px-3 py-1.5 rounded-lg border text-[11px] font-bold flex items-center gap-1.5 cursor-pointer ${
                       !selectedRegId
-                        ? "bg-sky-50 border-sky-400 text-sky-900"
+                        ? "bg-red-50 border-sky-400 text-sky-900"
                         : "bg-white border-slate-200 text-slate-600"
                     }`}
                   >
@@ -664,7 +664,7 @@ export default function WebsiteEnquiriesView({ role }: WebsiteEnquiriesViewProps
                 <select
                   value={formSource}
                   onChange={(e) => setFormSource(e.target.value)}
-                  className="w-full px-3 py-2 rounded-lg border border-sky-300 bg-sky-50/50 text-xs font-extrabold text-sky-900"
+                  className="w-full px-3 py-2 rounded-lg border border-red-300 bg-red-50/50 text-xs font-extrabold text-sky-900"
                 >
                   {SOURCE_OPTIONS.map((s) => (
                     <option key={s} value={s}>
@@ -755,9 +755,9 @@ export default function WebsiteEnquiriesView({ role }: WebsiteEnquiriesViewProps
                         onClick={() => setFormSlot(s.time)}
                         className={`py-1.5 px-1 rounded text-[10.5px] font-extrabold cursor-pointer ${
                           formSlot === s.time
-                            ? "bg-sky-600 text-white"
+                            ? "bg-[#d50f0e] text-white"
                             : s.available
-                              ? "bg-slate-100 text-slate-800 hover:bg-sky-50"
+                              ? "bg-slate-100 text-slate-800 hover:bg-red-50"
                               : "bg-slate-50 text-slate-300 line-through cursor-not-allowed"
                         }`}
                       >

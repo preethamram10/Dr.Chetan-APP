@@ -66,7 +66,7 @@ export interface SlotSession {
   suggestedBeforeTime: string;
   suggestedAfterTime: string;
 }
-const DOCTOR_COLORS = ["#0284c7", "#059669", "#7c3aed", "#d97706", "#dc2626", "#0891b2"];
+const DOCTOR_COLORS = ["#d50f0e", "#059669", "#7c3aed", "#d97706", "#dc2626", "#0891b2"];
 const DEFAULT_CLINIC_DOCTORS: DoctorOption[] = [];
 const MARKETING_SOURCES = [
   "Old Patient",
@@ -1090,7 +1090,7 @@ export default function HRAppointmentsPage() {
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 max-w-5xl mx-auto w-full">
             <div>
               <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-lg bg-sky-50 border border-sky-200 flex items-center justify-center text-[#0284c7]">
+                <div className="w-8 h-8 rounded-lg bg-red-50 border border-red-200 flex items-center justify-center text-[#d50f0e]">
                   <CalendarCheck className="w-4 h-4" />
                 </div>
                 <div>
@@ -1117,7 +1117,7 @@ export default function HRAppointmentsPage() {
             <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
               <div className="flex items-center justify-between border-b border-slate-100 pb-3">
                 <div className="flex items-center gap-3">
-                  <div className="w-7 h-7 rounded-lg bg-[#0284c7] text-white flex items-center justify-center text-xs font-extrabold shadow-sm">
+                  <div className="w-7 h-7 rounded-lg bg-[#d50f0e] text-white flex items-center justify-center text-xs font-extrabold shadow-sm">
                     1
                   </div>
                   <h2 className="text-base font-extrabold text-slate-900">Patient Details</h2>
@@ -1146,7 +1146,7 @@ export default function HRAppointmentsPage() {
                     placeholder="Type patient full name (auto-searches existing roster)"
                     value={patientName}
                     onChange={(e) => handlePatientNameChange(e.target.value)}
-                    className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                    className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                   />
                 </div>
 
@@ -1217,7 +1217,7 @@ export default function HRAppointmentsPage() {
                     <button
                       type="button"
                       onClick={handleCheckProfiles}
-                      className="flex items-center gap-1 text-[11px] font-bold text-[#0284c7] hover:text-[#0369a1] bg-sky-50 hover:bg-sky-100 border border-sky-200 px-2 py-0.5 rounded-lg transition-colors cursor-pointer"
+                      className="flex items-center gap-1 text-[11px] font-bold text-[#d50f0e] hover:text-[#b00c0b] bg-red-50 hover:bg-red-100 border border-red-200 px-2 py-0.5 rounded-lg transition-colors cursor-pointer"
                     >
                       <Users className="w-3 h-3" />
                       <span>Check Profiles</span>
@@ -1232,7 +1232,7 @@ export default function HRAppointmentsPage() {
                       placeholder="Enter 10-digit mobile number"
                       value={phoneNumber}
                       onChange={(e) => handlePhoneChange(e.target.value)}
-                      className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                      className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                     />
                   </div>
                 </div>
@@ -1249,7 +1249,7 @@ export default function HRAppointmentsPage() {
                       placeholder="Enter diseases / symptoms / chief complaints (e.g. Migraine, Allergy)"
                       value={diseases}
                       onChange={(e) => setDiseases(e.target.value)}
-                      className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                      className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                     />
                   </div>
                 </div>
@@ -1305,17 +1305,17 @@ export default function HRAppointmentsPage() {
                             }}
                             className={`flex items-center justify-between px-3 py-2.5 rounded-xl cursor-pointer transition-all ${
                               isSelected
-                                ? "bg-sky-50 text-[#0284c7] font-bold"
+                                ? "bg-red-50 text-[#d50f0e] font-bold"
                                 : "hover:bg-slate-50 text-slate-700 font-medium"
                             }`}
                           >
                             <span className="text-xs font-semibold">{mode.label}</span>
                             <div
                               className={`w-4 h-4 rounded-full border-2 flex items-center justify-center transition-colors shrink-0 ${
-                                isSelected ? "border-[#0284c7] bg-white" : "border-slate-300 bg-white"
+                                isSelected ? "border-[#d50f0e] bg-white" : "border-slate-300 bg-white"
                               }`}
                             >
-                              {isSelected && <div className="w-2 h-2 rounded-full bg-[#0284c7]" />}
+                              {isSelected && <div className="w-2 h-2 rounded-full bg-[#d50f0e]" />}
                             </div>
                           </div>
                         );
@@ -1371,17 +1371,17 @@ export default function HRAppointmentsPage() {
                             }}
                             className={`flex items-center justify-between p-2.5 rounded-xl cursor-pointer transition-all ${
                               isSelected
-                                ? "bg-sky-50 text-[#0284c7] font-bold"
+                                ? "bg-red-50 text-[#d50f0e] font-bold"
                                 : "hover:bg-slate-50 text-slate-700 font-medium"
                             }`}
                           >
                             <span className="text-xs truncate">{source}</span>
                             <div
                               className={`w-4 h-4 rounded-full border-2 flex items-center justify-center transition-colors shrink-0 ${
-                                isSelected ? "border-[#0284c7] bg-white" : "border-slate-300 bg-white"
+                                isSelected ? "border-[#d50f0e] bg-white" : "border-slate-300 bg-white"
                               }`}
                             >
-                              {isSelected && <div className="w-2 h-2 rounded-full bg-[#0284c7]" />}
+                              {isSelected && <div className="w-2 h-2 rounded-full bg-[#d50f0e]" />}
                             </div>
                           </div>
                         );
@@ -1395,7 +1395,7 @@ export default function HRAppointmentsPage() {
             {/* CARD 2: APPOINTMENT DETAILS */}
             <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
               <div className="flex items-center gap-3 border-b border-slate-100 pb-3">
-                <div className="w-7 h-7 rounded-lg bg-[#0284c7] text-white flex items-center justify-center text-xs font-extrabold shadow-sm">
+                <div className="w-7 h-7 rounded-lg bg-[#d50f0e] text-white flex items-center justify-center text-xs font-extrabold shadow-sm">
                   2
                 </div>
                 <h2 className="text-base font-extrabold text-slate-900">Appointment Details</h2>
@@ -1409,7 +1409,7 @@ export default function HRAppointmentsPage() {
                     <label className="block text-xs font-bold text-slate-700">
                       Clinic Branch *
                     </label>
-                    <span className="text-[10px] text-[#0284c7] font-semibold">Select Branch</span>
+                    <span className="text-[10px] text-[#d50f0e] font-semibold">Select Branch</span>
                   </div>
                   <button
                     type="button"
@@ -1420,11 +1420,11 @@ export default function HRAppointmentsPage() {
                       setIsSourceOpen(false);
                     }}
                     className={`w-full px-3.5 py-2.5 bg-white border ${
-                      isBranchDropdownOpen ? "border-[#0284c7] ring-2 ring-[#0284c7]/20" : "border-slate-200 hover:border-slate-300"
+                      isBranchDropdownOpen ? "border-[#d50f0e] ring-2 ring-[#d50f0e]/20" : "border-slate-200 hover:border-slate-300"
                     } rounded-xl text-sm font-extrabold text-slate-900 flex items-center justify-between cursor-pointer transition-all shadow-sm text-left`}
                   >
                     <div className="flex items-center gap-2 truncate">
-                      <Building2 className="w-4 h-4 text-[#0284c7] shrink-0" />
+                      <Building2 className="w-4 h-4 text-[#d50f0e] shrink-0" />
                       <span className="truncate">{branchName || "Select Branch"}</span>
                     </div>
                     <ChevronDown className={`w-4 h-4 text-slate-400 shrink-0 transition-transform ${isBranchDropdownOpen ? "rotate-180" : ""}`} />
@@ -1438,14 +1438,14 @@ export default function HRAppointmentsPage() {
                           type="button"
                           onClick={() => handleSelectBranch(b)}
                           className={`w-full px-3.5 py-2.5 text-left text-xs font-bold flex items-center justify-between transition-colors ${
-                            branchName === b ? "bg-sky-50 text-[#0284c7]" : "text-slate-700 hover:bg-slate-50"
+                            branchName === b ? "bg-red-50 text-[#d50f0e]" : "text-slate-700 hover:bg-slate-50"
                           }`}
                         >
                           <span className="flex items-center gap-2">
                             <Building2 className="w-3.5 h-3.5 text-slate-400" />
                             {b}
                           </span>
-                          {branchName === b && <Check className="w-4 h-4 text-[#0284c7]" />}
+                          {branchName === b && <Check className="w-4 h-4 text-[#d50f0e]" />}
                         </button>
                       ))}
                     </div>
@@ -1468,7 +1468,7 @@ export default function HRAppointmentsPage() {
                     className="w-full px-3.5 py-2.5 bg-slate-50 hover:bg-white border border-slate-200 hover:border-slate-300 rounded-xl text-sm font-extrabold text-slate-900 flex items-center justify-between cursor-pointer transition-all shadow-sm group text-left"
                   >
                     <span>{toDDMMYYYY(appointmentDate)}</span>
-                    <Calendar className="w-4 h-4 text-[#0284c7] shrink-0 group-hover:scale-110 transition-transform" />
+                    <Calendar className="w-4 h-4 text-[#d50f0e] shrink-0 group-hover:scale-110 transition-transform" />
                   </button>
                 </div>
 
@@ -1488,7 +1488,7 @@ export default function HRAppointmentsPage() {
 
                   {loadingDoctors ? (
                     <div className="w-full py-2.5 px-4 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-500 flex items-center gap-2">
-                      <div className="w-3.5 h-3.5 border-2 border-[#0284c7] border-t-transparent rounded-full animate-spin" />
+                      <div className="w-3.5 h-3.5 border-2 border-[#d50f0e] border-t-transparent rounded-full animate-spin" />
                       <span>Checking doctor availability...</span>
                     </div>
                   ) : (
@@ -1549,7 +1549,7 @@ export default function HRAppointmentsPage() {
                                   }}
                                   className={`p-2.5 rounded-xl flex items-center justify-between cursor-pointer transition-all ${
                                     isSelected
-                                      ? "bg-sky-50 text-[#0284c7]"
+                                      ? "bg-red-50 text-[#d50f0e]"
                                       : "hover:bg-slate-50 text-slate-900"
                                   }`}
                                 >
@@ -1558,10 +1558,10 @@ export default function HRAppointmentsPage() {
                                   </div>
                                   <div
                                     className={`w-4 h-4 rounded-full border-2 flex items-center justify-center transition-colors shrink-0 ml-2 ${
-                                      isSelected ? "border-[#0284c7] bg-white" : "border-slate-300 bg-white"
+                                      isSelected ? "border-[#d50f0e] bg-white" : "border-slate-300 bg-white"
                                     }`}
                                   >
-                                    {isSelected && <div className="w-2 h-2 rounded-full bg-[#0284c7]" />}
+                                    {isSelected && <div className="w-2 h-2 rounded-full bg-[#d50f0e]" />}
                                   </div>
                                 </div>
                               );
@@ -1597,7 +1597,7 @@ export default function HRAppointmentsPage() {
                           No doctors scheduled at {branchName} on {getDayOfWeekAbbr(appointmentDate)} ({appointmentDate}).
                         </p>
                         <p className="text-[11px] text-slate-400">
-                          Please select another date/branch, or configure weekly schedules in <span className="font-semibold text-[#0284c7]">Admin &gt; Doctor Timings</span>.
+                          Please select another date/branch, or configure weekly schedules in <span className="font-semibold text-[#d50f0e]">Admin &gt; Doctor Timings</span>.
                         </p>
                       </div>
                     ) : !selectedDoctor ? (
@@ -1617,7 +1617,7 @@ export default function HRAppointmentsPage() {
                           {/* Session Header */}
                           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200/70 pb-2.5">
                             <div className="flex items-center gap-2">
-                              <span className="w-2.5 h-2.5 rounded-full bg-[#0284c7]" />
+                              <span className="w-2.5 h-2.5 rounded-full bg-[#d50f0e]" />
                               <h4 className="text-xs font-extrabold text-slate-800 tracking-tight">
                                 {session.title}
                               </h4>
@@ -1656,7 +1656,7 @@ export default function HRAppointmentsPage() {
                                         : disabled
                                         ? "bg-red-50 border-red-200 text-red-600 opacity-60 cursor-not-allowed"
                                         : isSelected
-                                        ? "bg-[#0284c7] border-[#0284c7] text-white shadow-md shadow-sky-500/20"
+                                        ? "bg-[#d50f0e] border-[#d50f0e] text-white shadow-md shadow-sky-500/20"
                                         : slot.isTemporary
                                         ? "bg-amber-50/70 border-amber-300 text-slate-800 hover:bg-amber-100/70"
                                         : "bg-white border-slate-200 text-slate-700 hover:bg-slate-100 hover:border-slate-300 cursor-pointer"
@@ -1726,7 +1726,7 @@ export default function HRAppointmentsPage() {
                                 <button
                                   type="button"
                                   onClick={() => handleAddSessionSlot(sIdx, session.suggestedBeforeTime)}
-                                  className="flex items-center gap-1.5 px-2.5 py-1.5 bg-sky-50 hover:bg-sky-100 text-[#0284c7] border border-sky-200 rounded-xl text-xs font-bold transition-all cursor-pointer shadow-sm active:scale-95"
+                                  className="flex items-center gap-1.5 px-2.5 py-1.5 bg-red-50 hover:bg-red-100 text-[#d50f0e] border border-red-200 rounded-xl text-xs font-bold transition-all cursor-pointer shadow-sm active:scale-95"
                                 >
                                   <Plus className="w-3.5 h-3.5" />
                                   <span>Add Slot Before ({session.suggestedBeforeTime})</span>
@@ -1800,7 +1800,7 @@ export default function HRAppointmentsPage() {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full flex items-center justify-center gap-2 py-3.5 px-6 bg-[#0284c7] hover:bg-[#0369a1] text-white text-base font-extrabold rounded-2xl shadow-lg shadow-sky-500/25 transition-all disabled:opacity-50 cursor-pointer"
+                className="w-full flex items-center justify-center gap-2 py-3.5 px-6 bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-base font-extrabold rounded-2xl shadow-lg shadow-sky-500/25 transition-all disabled:opacity-50 cursor-pointer"
               >
                 {isSubmitting ? (
                   <>
@@ -1838,7 +1838,7 @@ export default function HRAppointmentsPage() {
             <div className="p-4 bg-slate-50 border border-slate-200 rounded-2xl text-left space-y-2.5 font-sans">
               <div className="flex items-center justify-between border-b border-slate-200 pb-2">
                 <span className="text-xs font-bold text-slate-500">Live Token</span>
-                <span className="text-base font-extrabold text-[#0284c7] font-mono">
+                <span className="text-base font-extrabold text-[#d50f0e] font-mono">
                   {bookedDetails.token}
                 </span>
               </div>
@@ -1865,7 +1865,7 @@ export default function HRAppointmentsPage() {
             <button
               type="button"
               onClick={() => setShowSuccessModal(false)}
-              className="w-full py-2.5 bg-[#0284c7] hover:bg-[#0369a1] text-white text-sm font-bold rounded-xl transition-colors cursor-pointer"
+              className="w-full py-2.5 bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-sm font-bold rounded-xl transition-colors cursor-pointer"
             >
               Done / Book Another
             </button>
@@ -1883,7 +1883,7 @@ export default function HRAppointmentsPage() {
             {/* Header: Month Year & Nav */}
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
               <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-xl bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold">
+                <div className="w-8 h-8 rounded-xl bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                   <Calendar className="w-4 h-4" />
                 </div>
                 <div>
@@ -1992,9 +1992,9 @@ export default function HRAppointmentsPage() {
                       isPastDate
                         ? "text-slate-300 bg-slate-50/50 cursor-not-allowed line-through opacity-50"
                         : isSelected
-                        ? "bg-[#0284c7] text-white shadow-md shadow-sky-500/30 font-extrabold scale-105 cursor-pointer"
+                        ? "bg-[#d50f0e] text-white shadow-md shadow-sky-500/30 font-extrabold scale-105 cursor-pointer"
                         : isToday
-                        ? "border-2 border-[#0284c7] text-[#0284c7] font-extrabold hover:bg-sky-50 cursor-pointer"
+                        ? "border-2 border-[#d50f0e] text-[#d50f0e] font-extrabold hover:bg-red-50 cursor-pointer"
                         : "text-slate-700 hover:bg-slate-100 hover:text-slate-900 cursor-pointer"
                     }`}
                   >
@@ -2018,7 +2018,7 @@ export default function HRAppointmentsPage() {
                   setCalYear(y);
                   setIsCalendarOpen(false);
                 }}
-                className="text-xs font-extrabold text-[#0284c7] hover:underline cursor-pointer"
+                className="text-xs font-extrabold text-[#d50f0e] hover:underline cursor-pointer"
               >
                 Today
               </button>
@@ -2041,7 +2041,7 @@ export default function HRAppointmentsPage() {
             {/* Modal Header */}
             <div className="flex items-start justify-between border-b border-slate-100 pb-4">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-2xl bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold">
+                <div className="w-10 h-10 rounded-2xl bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                   <Users className="w-5 h-5" />
                 </div>
                 <div>
@@ -2068,7 +2068,7 @@ export default function HRAppointmentsPage() {
             </div>
 
             {/* INPUT BOX INSIDE PROFILE CHECK POPUP (Enter 10-digit mobile or Patient ID) */}
-            <div className="bg-sky-50/70 border border-sky-200/80 rounded-2xl p-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+            <div className="bg-red-50/70 border border-red-200/80 rounded-2xl p-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
               <div className="relative flex-1">
                 <Phone className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
                 <input
@@ -2089,14 +2089,14 @@ export default function HRAppointmentsPage() {
                       fetchAndOpenProfiles(modalSearchInput, true);
                     }
                   }}
-                  className="w-full pl-10 pr-4 py-2 bg-white border border-slate-200 rounded-xl text-xs font-bold text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                  className="w-full pl-10 pr-4 py-2 bg-white border border-slate-200 rounded-xl text-xs font-bold text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                 />
               </div>
               <button
                 type="button"
                 onClick={() => fetchAndOpenProfiles(modalSearchInput, true)}
                 disabled={!modalSearchInput.trim() || isLoadingProfiles}
-                className="px-4 py-2 bg-[#0284c7] hover:bg-[#0369a1] disabled:opacity-50 text-white rounded-xl text-xs font-extrabold shadow-sm transition-all cursor-pointer flex items-center justify-center gap-1.5 shrink-0"
+                className="px-4 py-2 bg-[#d50f0e] hover:bg-[#b00c0b] disabled:opacity-50 text-white rounded-xl text-xs font-extrabold shadow-sm transition-all cursor-pointer flex items-center justify-center gap-1.5 shrink-0"
               >
                 <Search className="w-3.5 h-3.5" />
                 <span>Search</span>
@@ -2211,19 +2211,19 @@ export default function HRAppointmentsPage() {
                       key={p.regId}
                       className={`p-4 rounded-2xl border transition-all ${
                         isCurrent
-                          ? "bg-sky-50/70 border-[#0284c7] shadow-xs"
+                          ? "bg-red-50/70 border-[#d50f0e] shadow-xs"
                           : "bg-slate-50/70 hover:bg-slate-50 border-slate-200"
                       }`}
                     >
                       <div className="flex flex-wrap items-start justify-between gap-3">
                         <div className="min-w-0 flex-1">
                           {isEditing ? (
-                            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 max-w-md bg-white p-2 rounded-xl border border-[#0284c7] shadow-xs mb-2">
+                            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 max-w-md bg-white p-2 rounded-xl border border-[#d50f0e] shadow-xs mb-2">
                               <input
                                 type="text"
                                 value={editingNameVal}
                                 onChange={(e) => setEditingNameVal(e.target.value)}
-                                className="flex-1 px-3 py-1.5 text-xs font-extrabold text-slate-900 border border-slate-200 rounded-lg bg-slate-50 focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#0284c7]"
+                                className="flex-1 px-3 py-1.5 text-xs font-extrabold text-slate-900 border border-slate-200 rounded-lg bg-slate-50 focus:bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                                 placeholder="Enter updated full name"
                                 autoFocus
                               />
@@ -2231,7 +2231,7 @@ export default function HRAppointmentsPage() {
                                 <button
                                   type="button"
                                   onClick={() => handleSaveEditedName(p.regId)}
-                                  className="px-3 py-1.5 bg-[#0284c7] hover:bg-[#0369a1] text-white rounded-lg text-xs font-extrabold cursor-pointer shadow-xs"
+                                  className="px-3 py-1.5 bg-[#d50f0e] hover:bg-[#b00c0b] text-white rounded-lg text-xs font-extrabold cursor-pointer shadow-xs"
                                 >
                                   Save & Rename
                                 </button>
@@ -2251,7 +2251,7 @@ export default function HRAppointmentsPage() {
                           )}
 
                           <div className="flex flex-wrap items-center gap-2 mt-1.5 text-xs">
-                            <span className="font-mono font-bold text-[#0284c7] bg-white px-2 py-0.5 rounded-md border border-sky-200">
+                            <span className="font-mono font-bold text-[#d50f0e] bg-white px-2 py-0.5 rounded-md border border-red-200">
                               {p.regId}
                             </span>
                             <span className="px-2 py-0.5 rounded-md bg-slate-200/80 text-slate-700 font-bold text-[11px]">
@@ -2280,14 +2280,14 @@ export default function HRAppointmentsPage() {
                             className="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300 rounded-xl text-xs font-bold transition-all shadow-2xs cursor-pointer active:scale-95 flex items-center gap-1.5"
                             title="Edit patient name across all records"
                           >
-                            <Edit2 className="w-3.5 h-3.5 text-[#0284c7]" />
+                            <Edit2 className="w-3.5 h-3.5 text-[#d50f0e]" />
                             <span>Edit</span>
                           </button>
 
                           <button
                             type="button"
                             onClick={() => handleSelectProfile(p)}
-                            className="px-3.5 py-1.5 bg-[#0284c7] hover:bg-[#0369a1] text-white rounded-xl text-xs font-extrabold transition-all shadow-xs cursor-pointer active:scale-95 flex items-center gap-1.5"
+                            className="px-3.5 py-1.5 bg-[#d50f0e] hover:bg-[#b00c0b] text-white rounded-xl text-xs font-extrabold transition-all shadow-xs cursor-pointer active:scale-95 flex items-center gap-1.5"
                           >
                             <Check className="w-3.5 h-3.5" />
                             <span>Select Profile</span>

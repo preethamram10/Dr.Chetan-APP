@@ -410,7 +410,7 @@ export default function ReceptionPackageMembersPage() {
                           </div>
                         </td>
                         <td className="py-3.5 px-4">
-                          <span className="px-2 py-0.5 rounded bg-sky-50 text-sky-700 font-bold text-[11px] border border-sky-200">
+                          <span className="px-2 py-0.5 rounded bg-red-50 text-[#b00c0b] font-bold text-[11px] border border-red-200">
                             {m.registrationId || "SPH-PAT"}
                           </span>
                         </td>

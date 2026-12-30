@@ -78,8 +78,8 @@ html, body {
 }
 
 .suggestions-count-badge {
-  background-color: #e0f2fe;
-  color: #0369a1;
+  background-color: #fef2f2;
+  color: #b00c0b;
   padding: 2px 8px;
   border-radius: 10px;
   font-size: 11px;
@@ -118,7 +118,7 @@ html, body {
 }
 
 .suggestion-item-row:hover {
-  background-color: #f0f9ff;
+  background-color: #fef2f2;
 }
 
 /* Patient Avatar Icon */
@@ -126,21 +126,21 @@ html, body {
   width: 38px;
   height: 38px;
   border-radius: 50%;
-  background-color: #eff6ff;
-  border: 1px solid #dbeafe;
+  background-color: #fef2f2;
+  border: 1px solid #fef2f2;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #0284c7;
+  color: #d50f0e;
   font-weight: 800;
   flex-shrink: 0;
 }
 
 /* Badges inside dropdown */
 .suggestion-badge-regid {
-  background-color: #e0f2fe;
-  border: 1px solid #bae6fd;
-  color: #0284c7;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #d50f0e;
   padding: 2px 7px;
   border-radius: 6px;
   font-size: 11px;

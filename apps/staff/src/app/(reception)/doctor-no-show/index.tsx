@@ -23,8 +23,8 @@ import { API_BASE_URL } from "../../../config/api";
 const { width: SCREEN_WIDTH } = Dimensions.get("window");
 
 const COLORS = {
-  themeBlue: "#0284c7",
-  themeBlueLight: "#e0f2fe",
+  themeBlue: "#d50f0e",
+  themeBlueLight: "#fef2f2",
   rose: "#e11d48",
   roseLight: "#ffe4e6",
   amber: "#d97706",
@@ -1073,7 +1073,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 3,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 7,
     paddingVertical: 2,
     borderRadius: 6,
@@ -1151,7 +1151,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 18,
     paddingVertical: 12,
     borderRadius: 30,
-    shadowColor: "#0284c7",
+    shadowColor: "#d50f0e",
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.35,
     shadowRadius: 8,
@@ -1193,7 +1193,7 @@ const styles = StyleSheet.create({
     marginTop: 12,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   noticeText: {
     flex: 1,

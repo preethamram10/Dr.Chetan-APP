@@ -908,7 +908,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
           <div className="flex items-center gap-3">
             <button
               onClick={handleBack}
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-sky-200 bg-sky-50 text-sky-700 hover:bg-sky-100 transition-colors font-bold text-xs"
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-red-200 bg-red-50 text-[#b00c0b] hover:bg-red-100 transition-colors font-bold text-xs"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
               <span>Back</span>
@@ -951,7 +951,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                   type="button"
                   onClick={handleSendToReception}
                   disabled={isSubmitting}
-                  className="px-3.5 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-xs flex items-center gap-1.5 shadow-xs transition-all cursor-pointer disabled:opacity-60"
+                  className="px-3.5 py-1.5 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold text-xs flex items-center gap-1.5 shadow-xs transition-all cursor-pointer disabled:opacity-60"
                   title="Save prescription and send to Reception"
                 >
                   <Send className="w-3.5 h-3.5" />
@@ -960,7 +960,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
               )
             )}
 
-            <div className="w-8 h-8 rounded-full bg-sky-100 text-sky-700 font-black flex items-center justify-center text-sm border border-sky-200">
+            <div className="w-8 h-8 rounded-full bg-red-100 text-[#b00c0b] font-black flex items-center justify-center text-sm border border-red-200">
               {(patientData.patientName || "P").slice(0, 1).toUpperCase()}
             </div>
           </div>
@@ -977,8 +977,8 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                   <h2 className="text-base font-extrabold text-slate-900">{patientData.patientName}</h2>
                   <div className="flex items-center gap-1.5">
                     {patientData.visitBadge === "In-Dur" ? (
-                      <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-sky-700 font-extrabold text-[10px] shadow-xs">
-                        <Clock className="w-3 h-3 text-sky-600" />
+                      <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md bg-red-50 border border-red-200 text-[#b00c0b] font-extrabold text-[10px] shadow-xs">
+                        <Clock className="w-3 h-3 text-[#d50f0e]" />
                         IN-DUR
                       </span>
                     ) : patientData.visitBadge === "Revisit" ? (
@@ -1020,7 +1020,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                   )}
                   <div className="flex items-center gap-2">
                     <span>📋</span>
-                    <span className="text-sky-700 font-bold">Reg ID: {patientData.registrationId}</span>
+                    <span className="text-[#b00c0b] font-bold">Reg ID: {patientData.registrationId}</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <span>📞</span>
@@ -1105,7 +1105,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                     <button
                       type="button"
                       onClick={() => setIsPackageModalOpen(true)}
-                      className="px-2.5 py-1 rounded-md border border-sky-600 text-sky-700 font-bold text-[11px] bg-white hover:bg-sky-50 transition-colors"
+                      className="px-2.5 py-1 rounded-md border border-[#d50f0e] text-[#b00c0b] font-bold text-[11px] bg-white hover:bg-red-50 transition-colors"
                     >
                       + Register Patient in Package
                     </button>
@@ -1118,7 +1118,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                 <button
                   onClick={() => setActiveTab("clinical")}
                   className={`px-3.5 py-1.5 rounded-lg border text-xs font-bold transition-colors whitespace-nowrap ${activeTab === "clinical"
-                    ? "bg-sky-100 border-sky-300 text-sky-700"
+                    ? "bg-red-100 border-red-300 text-[#b00c0b]"
                     : "bg-white border-slate-200 text-slate-600 hover:bg-slate-50"
                     }`}
                 >
@@ -1127,7 +1127,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                 <button
                   onClick={() => setActiveTab("diet")}
                   className={`px-3.5 py-1.5 rounded-lg border text-xs font-bold transition-colors whitespace-nowrap ${activeTab === "diet"
-                    ? "bg-sky-100 border-sky-300 text-sky-700"
+                    ? "bg-red-100 border-red-300 text-[#b00c0b]"
                     : "bg-white border-slate-200 text-slate-600 hover:bg-slate-50"
                     }`}
                 >
@@ -1136,7 +1136,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                 <button
                   onClick={() => setActiveTab("media")}
                   className={`px-3.5 py-1.5 rounded-lg border text-xs font-bold transition-colors whitespace-nowrap ${activeTab === "media"
-                    ? "bg-sky-100 border-sky-300 text-sky-700"
+                    ? "bg-red-100 border-red-300 text-[#b00c0b]"
                     : "bg-white border-slate-200 text-slate-600 hover:bg-slate-50"
                     }`}
                 >
@@ -1177,7 +1177,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                 <div className="bg-white rounded-xl border border-slate-200 p-5 shadow-2xs space-y-4">
                   <div className="flex items-center justify-between">
                     <h3 className="font-extrabold text-slate-900 text-sm flex items-center gap-2">
-                      <ImageIcon className="w-4 h-4 text-sky-600" />
+                      <ImageIcon className="w-4 h-4 text-[#d50f0e]" />
                       <span>Shared Medical Documents & Reports</span>
                     </h3>
                     <span className="text-xs text-slate-500 font-semibold">
@@ -1191,7 +1191,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                     <button
                       type="button"
                       onClick={() => fileInputRef.current?.click()}
-                      className="px-3.5 py-2 rounded-lg bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs flex items-center gap-1.5 shadow-xs cursor-pointer"
+                      className="px-3.5 py-2 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-bold text-xs flex items-center gap-1.5 shadow-xs cursor-pointer"
                     >
                       <Upload className="w-3.5 h-3.5" />
                       <span>Upload Document / Report</span>
@@ -1207,9 +1207,9 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                     <button
                       type="button"
                       onClick={openSharedMediaPicker}
-                      className="px-3.5 py-2 rounded-lg border border-sky-300 bg-sky-50 hover:bg-sky-100 text-sky-800 font-bold text-xs flex items-center gap-1.5 shadow-2xs cursor-pointer"
+                      className="px-3.5 py-2 rounded-lg border border-red-300 bg-red-50 hover:bg-red-100 text-sky-800 font-bold text-xs flex items-center gap-1.5 shadow-2xs cursor-pointer"
                     >
-                      <FolderOpen className="w-3.5 h-3.5 text-sky-600" />
+                      <FolderOpen className="w-3.5 h-3.5 text-[#d50f0e]" />
                       <span>Select from Shared Media</span>
                     </button>
                   </div>
@@ -1268,13 +1268,13 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                     <div className="pt-4 border-t border-slate-100 space-y-2.5">
                       <div className="flex items-center justify-between">
                         <h4 className="text-xs font-black text-slate-800 flex items-center gap-1.5">
-                          <Link2 className="w-3.5 h-3.5 text-sky-600" />
+                          <Link2 className="w-3.5 h-3.5 text-[#d50f0e]" />
                           <span>Attached Shared Media Links ({attachedSharedLinks.length})</span>
                         </h4>
                         <button
                           type="button"
                           onClick={openSharedMediaPicker}
-                          className="text-[11px] font-bold text-sky-600 hover:text-sky-800 cursor-pointer"
+                          className="text-[11px] font-bold text-[#d50f0e] hover:text-sky-800 cursor-pointer"
                         >
                           + Add More
                         </button>
@@ -1287,7 +1287,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                             className="p-2.5 rounded-xl border border-slate-200 bg-slate-50/80 hover:bg-white flex items-center justify-between gap-3 shadow-2xs transition-all"
                           >
                             <div className="min-w-0 flex items-center gap-2">
-                              <div className="w-7 h-7 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center shrink-0">
+                              <div className="w-7 h-7 rounded-lg bg-red-100 text-[#b00c0b] flex items-center justify-center shrink-0">
                                 <Link2 className="w-3.5 h-3.5" />
                               </div>
                               <div className="min-w-0">
@@ -1296,7 +1296,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                                   href={item.url}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="text-[11px] text-sky-600 hover:underline truncate block"
+                                  className="text-[11px] text-[#d50f0e] hover:underline truncate block"
                                 >
                                   {item.url}
                                 </a>
@@ -1321,7 +1321,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                                 href={item.url}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="p-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-sky-600"
+                                className="p-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-[#d50f0e]"
                                 title="Open URL"
                               >
                                 <ExternalLink className="w-3.5 h-3.5" />
@@ -1393,7 +1393,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                       </button>
                     </div>
                   ) : (
-                    <div className="bg-sky-50/60 border border-sky-200 border-dashed rounded-xl p-3 flex items-center justify-between">
+                    <div className="bg-red-50/60 border border-red-200 border-dashed rounded-xl p-3 flex items-center justify-between">
                       <div className="flex items-center gap-2 text-xs text-sky-900">
                         <span>🥗</span>
                         <span>Need a clinical 30-day diet plan for this patient?</span>
@@ -1401,7 +1401,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                       <button
                         type="button"
                         onClick={() => setActiveTab("diet")}
-                        className="px-2.5 py-1 rounded-lg border border-sky-300 bg-white text-sky-700 hover:bg-sky-50 font-bold text-xs transition-colors"
+                        className="px-2.5 py-1 rounded-lg border border-red-300 bg-white text-[#b00c0b] hover:bg-red-50 font-bold text-xs transition-colors"
                       >
                         + Create Diet Plan
                       </button>
@@ -1413,7 +1413,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                 <div className="flex items-center justify-between">
                   <h3 className="font-extrabold text-slate-900 text-sm">Digital Prescription</h3>
                   {uploadedImages.length > 0 && (
-                    <span className="px-2 py-0.5 rounded-full bg-sky-50 text-sky-700 text-[11px] font-bold border border-sky-200">
+                    <span className="px-2 py-0.5 rounded-full bg-red-50 text-[#b00c0b] text-[11px] font-bold border border-red-200">
                       {uploadedImages.length} attached
                     </span>
                   )}
@@ -1450,10 +1450,10 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                         name="rxMode"
                         checked={isCanvasModalOpen || uploadedImages.length > 0}
                         onChange={() => setIsCanvasModalOpen(true)}
-                        className="w-4 h-4 text-sky-600 focus:ring-sky-500 cursor-pointer accent-sky-600"
+                        className="w-4 h-4 text-[#d50f0e] focus:ring-[#d50f0e] cursor-pointer accent-sky-600"
                       />
-                      <span className="text-xs font-bold text-slate-800 group-hover:text-sky-600 flex items-center gap-1.5 transition-colors">
-                        <PenTool className="w-3.5 h-3.5 text-sky-600" />
+                      <span className="text-xs font-bold text-slate-800 group-hover:text-[#d50f0e] flex items-center gap-1.5 transition-colors">
+                        <PenTool className="w-3.5 h-3.5 text-[#d50f0e]" />
                         Digital Prescription Pad
                       </span>
                     </div>
@@ -1468,10 +1468,10 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                         name="rxMode"
                         checked={false}
                         onChange={() => fileInputRef.current?.click()}
-                        className="w-4 h-4 text-slate-400 focus:ring-sky-500 cursor-pointer accent-sky-600"
+                        className="w-4 h-4 text-slate-400 focus:ring-[#d50f0e] cursor-pointer accent-sky-600"
                       />
-                      <span className="text-xs font-semibold text-slate-600 group-hover:text-sky-600 flex items-center gap-1.5 transition-colors">
-                        <Upload className="w-3.5 h-3.5 text-slate-500 group-hover:text-sky-600" />
+                      <span className="text-xs font-semibold text-slate-600 group-hover:text-[#d50f0e] flex items-center gap-1.5 transition-colors">
+                        <Upload className="w-3.5 h-3.5 text-slate-500 group-hover:text-[#d50f0e]" />
                         Upload File
                       </span>
                     </div>
@@ -1486,10 +1486,10 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                         name="rxMode"
                         checked={false}
                         onChange={() => cameraInputRef.current?.click()}
-                        className="w-4 h-4 text-slate-400 focus:ring-sky-500 cursor-pointer accent-sky-600"
+                        className="w-4 h-4 text-slate-400 focus:ring-[#d50f0e] cursor-pointer accent-sky-600"
                       />
-                      <span className="text-xs font-semibold text-slate-600 group-hover:text-sky-600 flex items-center gap-1.5 transition-colors">
-                        <Camera className="w-3.5 h-3.5 text-slate-500 group-hover:text-sky-600" />
+                      <span className="text-xs font-semibold text-slate-600 group-hover:text-[#d50f0e] flex items-center gap-1.5 transition-colors">
+                        <Camera className="w-3.5 h-3.5 text-slate-500 group-hover:text-[#d50f0e]" />
                         Camera
                       </span>
                     </div>
@@ -1499,7 +1499,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                   <button
                     type="button"
                     onClick={() => setIsCanvasModalOpen(true)}
-                    className="px-3.5 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs flex items-center gap-1.5 shadow-xs cursor-pointer transition-colors"
+                    className="px-3.5 py-1.5 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-bold text-xs flex items-center gap-1.5 shadow-xs cursor-pointer transition-colors"
                   >
                     <PenTool className="w-3.5 h-3.5" />
                     <span>Open Pad</span>
@@ -1558,7 +1558,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                     placeholder="Type prescription remedies, dosage, and instructions here..."
                     value={prescriptionText}
                     onChange={(e) => setPrescriptionText(e.target.value)}
-                    className="w-full min-h-[140px] p-3 rounded-xl border border-slate-300 text-slate-800 focus:outline-none focus:ring-1 focus:ring-sky-500 text-xs font-medium bg-slate-50/50 leading-relaxed"
+                    className="w-full min-h-[140px] p-3 rounded-xl border border-slate-300 text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e] text-xs font-medium bg-slate-50/50 leading-relaxed"
                   />
                 </div>
               </div>
@@ -1576,7 +1576,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                         type="button"
                         onClick={() => handleSelectInterval(interval)}
                         className={`py-1.5 px-3 rounded-lg border font-bold text-xs transition-colors shrink-0 text-center cursor-pointer ${followUpInterval === interval
-                          ? "bg-sky-600 border-sky-600 text-white shadow-2xs"
+                          ? "bg-[#d50f0e] border-[#d50f0e] text-white shadow-2xs"
                           : "bg-white border-slate-300 text-slate-700 hover:bg-slate-50"
                           }`}
                       >
@@ -1592,7 +1592,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                     <button
                       type="button"
                       onClick={openDatePicker}
-                      className="absolute left-2.5 top-2.5 text-sky-600 hover:text-sky-700 cursor-pointer p-0.5 rounded"
+                      className="absolute left-2.5 top-2.5 text-[#d50f0e] hover:text-[#b00c0b] cursor-pointer p-0.5 rounded"
                       title="Open Calendar Picker"
                     >
                       <Calendar className="w-4 h-4" />
@@ -1606,12 +1606,12 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                         setFollowUpDate(e.target.value);
                         setFollowUpInterval(e.target.value);
                       }}
-                      className="w-full pl-9 pr-9 py-2 rounded-lg border border-slate-300 text-slate-800 focus:outline-none focus:ring-1 focus:ring-sky-500 text-xs font-semibold cursor-pointer"
+                      className="w-full pl-9 pr-9 py-2 rounded-lg border border-slate-300 text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e] text-xs font-semibold cursor-pointer"
                     />
                     <button
                       type="button"
                       onClick={openDatePicker}
-                      className="absolute right-2.5 top-2.5 text-sky-600 hover:text-sky-700 cursor-pointer p-0.5 rounded"
+                      className="absolute right-2.5 top-2.5 text-[#d50f0e] hover:text-[#b00c0b] cursor-pointer p-0.5 rounded"
                       title="Open Calendar Picker"
                     >
                       <Calendar className="w-4 h-4" />
@@ -1665,7 +1665,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                         value={consultationFee}
                         onChange={(e) => setConsultationFee(e.target.value)}
                         disabled={isCompleted || isFeeAlreadyCollected || Boolean(patientData?.telecallerConsultationPaid)}
-                        className="w-full p-2.5 rounded-lg border border-slate-300 text-slate-800 focus:outline-none focus:ring-1 focus:ring-sky-500 text-xs font-bold disabled:bg-slate-100 disabled:text-slate-500"
+                        className="w-full p-2.5 rounded-lg border border-slate-300 text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e] text-xs font-bold disabled:bg-slate-100 disabled:text-slate-500"
                       />
                     </div>
 
@@ -1678,7 +1678,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                         value={dietPlanFee > 0 ? String(dietPlanFee) : ""}
                         onChange={(e) => setDietPlanFee(Math.max(0, parseInt(e.target.value, 10) || 0))}
                         disabled={isCompleted || isFeeAlreadyCollected}
-                        className="w-full p-2.5 rounded-lg border border-slate-300 text-slate-800 focus:outline-none focus:ring-1 focus:ring-sky-500 text-xs font-bold disabled:bg-slate-100 disabled:text-slate-500"
+                        className="w-full p-2.5 rounded-lg border border-slate-300 text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e] text-xs font-bold disabled:bg-slate-100 disabled:text-slate-500"
                       />
                     </div>
 
@@ -1717,7 +1717,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                     className={`w-full py-3 rounded-lg text-white font-extrabold text-xs transition-colors shadow-sm disabled:opacity-60 cursor-pointer ${
                       isFeeAlreadyCollected || patientData?.telecallerConsultationPaid
                         ? "bg-emerald-600 hover:bg-emerald-700"
-                        : "bg-sky-600 hover:bg-sky-700"
+                        : "bg-[#d50f0e] hover:bg-[#b00c0b]"
                     }`}
                   >
                     {isSubmitting
@@ -1736,7 +1736,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
           {/* 7. Patient History & Records Section */}
               <div className="bg-white rounded-xl border border-slate-200 p-4 shadow-2xs space-y-3">
                 <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-1.5 font-extrabold text-sky-700 text-sm">
+                  <div className="flex items-center gap-1.5 font-extrabold text-[#b00c0b] text-sm">
                     <span>📋</span>
                     <span>Patient History & Records</span>
                   </div>
@@ -1805,7 +1805,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                                   {h.doctorName || "Doctor"} • {h.branch}
                                 </div>
                               </div>
-                              <span className="text-[10px] font-bold bg-sky-50 text-sky-700 border border-sky-200 px-2 py-0.5 rounded-full">
+                              <span className="text-[10px] font-bold bg-red-50 text-[#b00c0b] border border-red-200 px-2 py-0.5 rounded-full">
                                 {h.prescriptionImages?.length > 0 ? `${h.prescriptionImages.length} Images` : "Text Rx"}
                               </span>
                             </div>
@@ -1817,7 +1817,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                             )}
 
                             {h.prescriptionText && (
-                              <div className="text-[11px] text-slate-700 bg-white p-2 rounded-lg border border-sky-200/80 whitespace-pre-wrap">
+                              <div className="text-[11px] text-slate-700 bg-white p-2 rounded-lg border border-red-200/80 whitespace-pre-wrap">
                                 <span className="font-bold text-sky-800 block mb-0.5">Prescription Remedies &amp; Notes:</span>
                                 {h.prescriptionText}
                               </div>
@@ -1835,7 +1835,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                                       setZoomScale(1);
                                       setIsViewerOpen(true);
                                     }}
-                                    className="group relative cursor-pointer border border-slate-200 hover:border-sky-500 rounded-lg overflow-hidden bg-white shadow-2xs transition-all"
+                                    className="group relative cursor-pointer border border-slate-200 hover:border-[#d50f0e] rounded-lg overflow-hidden bg-white shadow-2xs transition-all"
                                     title="Click to preview prescription"
                                   >
                                     <img
@@ -1873,7 +1873,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                                     </span>
                                   )}
                                   {h.isCurrent && (
-                                    <span className="text-[9px] font-extrabold bg-sky-100 text-sky-700 px-1.5 py-0.5 rounded border border-sky-200">
+                                    <span className="text-[9px] font-extrabold bg-red-100 text-[#b00c0b] px-1.5 py-0.5 rounded border border-red-200">
                                       Current Visit
                                     </span>
                                   )}
@@ -1889,7 +1889,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                             <div className="bg-white rounded-lg border border-slate-200/80 p-2.5 space-y-1.5">
                               <div className="flex items-center justify-between text-xs">
                                 <span className="text-slate-500 font-medium">Payment Mode</span>
-                                <span className="px-2 py-0.5 rounded text-[10px] font-extrabold bg-sky-50 text-sky-700 border border-sky-200">
+                                <span className="px-2 py-0.5 rounded text-[10px] font-extrabold bg-red-50 text-[#b00c0b] border border-red-200">
                                   {h.paymentMethod || "CASH"}
                                 </span>
                               </div>
@@ -1944,7 +1944,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                                 <span>{formatDateDDMMYYYYSlash(h.date)}</span>
                                 {h.timeSlot && <span className="text-[10px] text-slate-400 font-semibold">• {h.timeSlot}</span>}
                                 {h.isCurrent && (
-                                  <span className="text-[9px] font-extrabold bg-sky-100 text-sky-700 px-1 py-0.2 rounded border border-sky-200">
+                                  <span className="text-[9px] font-extrabold bg-red-100 text-[#b00c0b] px-1 py-0.2 rounded border border-red-200">
                                     Current
                                   </span>
                                 )}
@@ -1989,7 +1989,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                                   <img
                                     src={resolvePrescriptionImageUrl(rxUrl)}
                                     alt="Rx"
-                                    className="w-10 h-10 rounded-md border border-slate-300 object-cover shadow-2xs group-hover:border-sky-500 transition-all"
+                                    className="w-10 h-10 rounded-md border border-slate-300 object-cover shadow-2xs group-hover:border-[#d50f0e] transition-all"
                                   />
                                   <span className="absolute bottom-0 right-0 bg-slate-900/80 text-white text-[8px] font-bold px-1 rounded-tl">
                                     Rx {rIdx + 1}
@@ -2000,11 +2000,11 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                           )}
 
                           {(h.medicineDuration || (Array.isArray(h.medicinesList) && h.medicinesList.length > 0) || h.prescriptionText) && (
-                            <div className="text-[11px] text-slate-700 bg-sky-50/60 p-1.5 rounded border border-sky-200/80 space-y-1">
+                            <div className="text-[11px] text-slate-700 bg-red-50/60 p-1.5 rounded border border-red-200/80 space-y-1">
                               <div className="flex items-center justify-between gap-2">
                                 <span className="font-bold text-sky-900">Rx &amp; Medicines</span>
                                 {h.medicineDuration && (
-                                  <span className="px-1.5 py-0.5 rounded bg-sky-100 text-sky-800 text-[10px] font-extrabold">
+                                  <span className="px-1.5 py-0.5 rounded bg-red-100 text-sky-800 text-[10px] font-extrabold">
                                     Duration: {h.medicineDuration}
                                   </span>
                                 )}
@@ -2033,7 +2033,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                           )}
 
                           {h.followUpDate && String(h.followUpDate).trim() !== "" && (
-                            <div className="text-[11px] font-bold text-sky-700 bg-sky-50/70 px-2 py-1 rounded border border-sky-100">
+                            <div className="text-[11px] font-bold text-[#b00c0b] bg-red-50/70 px-2 py-1 rounded border border-red-100">
                               Recommended Follow-up: {h.followUpDate}
                             </div>
                           )}
@@ -2348,7 +2348,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                   setRotation(0);
                   setZoomScale(1);
                 }}
-                className={`w-14 h-14 rounded-lg overflow-hidden border-2 transition-all shrink-0 ${idx === viewerIndex ? "border-sky-500 scale-105" : "border-transparent opacity-60 hover:opacity-100"
+                className={`w-14 h-14 rounded-lg overflow-hidden border-2 transition-all shrink-0 ${idx === viewerIndex ? "border-[#d50f0e] scale-105" : "border-transparent opacity-60 hover:opacity-100"
                   }`}
               >
                 <img src={resolvePrescriptionImageUrl(src)} alt="Thumb" className="w-full h-full object-cover" />
@@ -2542,7 +2542,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
           <div className="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-2xl w-full p-6 space-y-4 max-h-[85vh] flex flex-col animate-scaleIn">
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
               <div className="flex items-center gap-2.5">
-                <div className="w-9 h-9 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center font-bold">
+                <div className="w-9 h-9 rounded-xl bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                   <FolderOpen className="w-5 h-5" />
                 </div>
                 <div>
@@ -2570,7 +2570,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
             <div className="flex-1 overflow-y-auto space-y-4 pr-1">
               {loadingSharedFolders ? (
                 <div className="p-8 text-center text-slate-500 font-bold text-xs flex flex-col items-center gap-2">
-                  <RotateCw className="w-5 h-5 animate-spin text-sky-600" />
+                  <RotateCw className="w-5 h-5 animate-spin text-[#d50f0e]" />
                   <span>Loading Shared Folders...</span>
                 </div>
               ) : sharedFolders.length === 0 ? (
@@ -2587,7 +2587,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                     >
                       <div className="flex items-center justify-between">
                         <div className="flex items-center gap-2">
-                          <FolderOpen className="w-4 h-4 text-sky-600" />
+                          <FolderOpen className="w-4 h-4 text-[#d50f0e]" />
                           <span className="text-xs font-black text-slate-900">{folder.name}</span>
                           <span className="px-1.5 py-0.2 rounded-full text-[10px] font-bold bg-slate-200 text-slate-700">
                             {links.length} {links.length === 1 ? "Link" : "Links"}
@@ -2612,7 +2612,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                                 onClick={() => toggleSelectSharedLink(link)}
                                 className={`p-2 rounded-xl border text-xs flex items-center justify-between gap-3 cursor-pointer transition-all ${
                                   isSelected
-                                    ? "bg-sky-50 border-sky-400 text-sky-900 shadow-2xs"
+                                    ? "bg-red-50 border-sky-400 text-sky-900 shadow-2xs"
                                     : "bg-white border-slate-200 hover:border-slate-300 text-slate-700"
                                 }`}
                               >
@@ -2620,7 +2620,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                                   <div
                                     className={`w-4 h-4 rounded border flex items-center justify-center shrink-0 ${
                                       isSelected
-                                        ? "bg-sky-600 border-sky-600 text-white"
+                                        ? "bg-[#d50f0e] border-[#d50f0e] text-white"
                                         : "border-slate-300 bg-white"
                                     }`}
                                   >
@@ -2637,7 +2637,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                                   target="_blank"
                                   rel="noopener noreferrer"
                                   onClick={(e) => e.stopPropagation()}
-                                  className="text-sky-600 hover:text-sky-800 p-1 shrink-0"
+                                  className="text-[#d50f0e] hover:text-sky-800 p-1 shrink-0"
                                   title="Open Link"
                                 >
                                   <ExternalLink className="w-3.5 h-3.5" />
@@ -2674,7 +2674,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                   type="button"
                   onClick={handleAttachSelectedSharedMedia}
                   disabled={Object.keys(selectedSharedLinksMap).length === 0}
-                  className="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold shadow-xs disabled:opacity-50"
+                  className="px-4 py-2 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-bold shadow-xs disabled:opacity-50"
                 >
                   Attach Selected ({Object.keys(selectedSharedLinksMap).length})
                 </button>
@@ -2690,7 +2690,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
           <div className="bg-white rounded-2xl border border-slate-200 shadow-xl max-w-md w-full p-6 space-y-4 animate-scaleIn">
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-sky-50 text-sky-600 flex items-center justify-center font-bold">
+                <div className="w-8 h-8 rounded-lg bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                   <Share2 className="w-4 h-4" />
                 </div>
                 <div>
@@ -2723,7 +2723,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                   value={saveToFolderId}
                   onChange={(e) => setSaveToFolderId(e.target.value)}
                   required
-                  className="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-sky-500 bg-white"
+                  className="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#d50f0e] bg-white"
                 >
                   {sharedFolders.map((f: any) => (
                     <option key={f.id} value={f.id}>
@@ -2743,7 +2743,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                   value={saveLinkName}
                   onChange={(e) => setSaveLinkName(e.target.value)}
                   required
-                  className="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-sky-500"
+                  className="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#d50f0e]"
                 />
               </div>
 
@@ -2761,7 +2761,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
                 <button
                   type="submit"
                   disabled={isSavingToShared || !saveLinkName.trim()}
-                  className="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold shadow-xs disabled:opacity-50"
+                  className="px-4 py-2 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-bold shadow-xs disabled:opacity-50"
                 >
                   {isSavingToShared ? "Saving..." : "Save to Shared Media"}
                 </button>

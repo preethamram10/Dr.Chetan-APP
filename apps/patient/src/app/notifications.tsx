@@ -168,12 +168,12 @@ export default function PatientNotificationsScreen() {
         contentContainerStyle={styles.scrollContent}
         showsVerticalScrollIndicator={false}
         refreshControl={
-          <RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#0284c7"]} />
+          <RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#d50f0e"]} />
         }
       >
         {loading ? (
           <View style={styles.centerBox}>
-            <ActivityIndicator size="large" color="#0284c7" />
+            <ActivityIndicator size="large" color="#d50f0e" />
             <Text style={styles.loadingText}>Loading notifications...</Text>
           </View>
         ) : items.length === 0 ? (

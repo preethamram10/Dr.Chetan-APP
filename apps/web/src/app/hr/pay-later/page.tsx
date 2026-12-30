@@ -320,7 +320,7 @@ export default function AdminPayLaterPage() {
               <div>
                 <div className="flex items-center gap-2">
                   <h1 className="text-base font-bold text-slate-900 tracking-tight">Pay Later &amp; Pending Dues</h1>
-                  <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-sky-100 text-[#0284c7] border border-sky-200">
+                  <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-red-100 text-[#d50f0e] border border-red-200">
                     Finance
                   </span>
                 </div>
@@ -334,7 +334,7 @@ export default function AdminPayLaterPage() {
                 disabled={isLoading}
                 className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold text-slate-700 bg-white border border-slate-200 rounded-lg hover:bg-slate-50 transition-all shadow-2xs"
               >
-                <RefreshCw className={`w-3.5 h-3.5 text-[#0284c7] ${isLoading ? "animate-spin" : ""}`} />
+                <RefreshCw className={`w-3.5 h-3.5 text-[#d50f0e] ${isLoading ? "animate-spin" : ""}`} />
                 <span>Refresh</span>
               </button>
             </div>
@@ -346,7 +346,7 @@ export default function AdminPayLaterPage() {
           <div className="bg-white rounded-xl border border-slate-200 p-2.5 shadow-2xs">
             <div className="flex items-center justify-between flex-wrap gap-2.5">
               <div className="flex items-center gap-2 flex-wrap">
-                <Calendar className="w-3.5 h-3.5 text-[#0284c7]" />
+                <Calendar className="w-3.5 h-3.5 text-[#d50f0e]" />
                 <span className="text-[11px] font-bold text-slate-600 uppercase tracking-wider">Date Filter:</span>
                 <div className="flex items-center bg-slate-100 p-0.5 rounded-lg gap-0.5">
                   {(
@@ -399,7 +399,7 @@ export default function AdminPayLaterPage() {
                         setCustomFromDate("");
                         setCustomToDate("");
                       }}
-                      className="text-[10px] text-[#0284c7] font-bold hover:underline"
+                      className="text-[10px] text-[#d50f0e] font-bold hover:underline"
                     >
                       Clear
                     </button>
@@ -412,7 +412,7 @@ export default function AdminPayLaterPage() {
           {/* Compact Summary KPI Cards */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
             {/* Total Pending */}
-            <div className="bg-gradient-to-br from-[#0284c7] to-[#0369a1] rounded-xl p-3.5 text-white shadow-xs">
+            <div className="bg-gradient-to-br from-[#d50f0e] to-[#b00c0b] rounded-xl p-3.5 text-white shadow-xs">
               <div className="flex items-center justify-between">
                 <span className="text-[10px] font-bold text-sky-100 uppercase tracking-wider">Total Pending Due</span>
                 <span className="p-1 bg-white/20 rounded-md">
@@ -445,14 +445,14 @@ export default function AdminPayLaterPage() {
             <div className="bg-white rounded-xl p-3.5 border border-slate-200 shadow-2xs">
               <div className="flex items-center justify-between">
                 <span className="text-[10px] font-bold text-slate-500 uppercase tracking-wider">Pending Profiles</span>
-                <span className="p-1 bg-sky-50 rounded-md text-[#0284c7]">
+                <span className="p-1 bg-red-50 rounded-md text-[#d50f0e]">
                   <User className="w-3.5 h-3.5" />
                 </span>
               </div>
               <p className="text-xl font-black text-slate-900 mt-1 tracking-tight">
                 {metrics.pendingCount}
               </p>
-              <p className="text-[10px] text-[#0284c7] font-semibold mt-0.5">Patients with balance</p>
+              <p className="text-[10px] text-[#d50f0e] font-semibold mt-0.5">Patients with balance</p>
             </div>
 
             {/* Total Entries */}
@@ -476,7 +476,7 @@ export default function AdminPayLaterPage() {
               <h3 className="text-[11px] font-extrabold text-slate-600 uppercase tracking-wider">
                 Branch-Wise Pending ({datePreset === "THIS_MONTH" ? "This Month" : "Selected Period"})
               </h3>
-              <span className="text-[10px] font-bold text-[#0284c7]">Click branch to filter</span>
+              <span className="text-[10px] font-bold text-[#d50f0e]">Click branch to filter</span>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-2.5">
               {dynamicBranches.map((branch) => {
@@ -502,15 +502,15 @@ export default function AdminPayLaterPage() {
                     onClick={() => setSelectedBranch(isSelected ? "All Branches" : branch)}
                     className={`p-2.5 rounded-lg border transition-all cursor-pointer ${
                       isSelected
-                        ? "border-[#d50f0e] bg-sky-50 shadow-2xs"
+                        ? "border-[#d50f0e] bg-red-50 shadow-2xs"
                         : "border-slate-100 bg-slate-50 hover:bg-slate-100/70"
                     }`}
                   >
                     <div className="flex items-center justify-between">
                       <span className="text-[11px] font-bold text-slate-800">{branch}</span>
-                      <Building2 className={`w-3.5 h-3.5 ${isSelected ? "text-[#0284c7]" : "text-slate-400"}`} />
+                      <Building2 className={`w-3.5 h-3.5 ${isSelected ? "text-[#d50f0e]" : "text-slate-400"}`} />
                     </div>
-                    <p className="text-sm font-black text-[#0284c7] mt-1">
+                    <p className="text-sm font-black text-[#d50f0e] mt-1">
                       ₹{branchPending.toLocaleString()}
                     </p>
                     <p className="text-[10px] text-slate-500 mt-0.5">{count} pending</p>
@@ -631,7 +631,7 @@ export default function AdminPayLaterPage() {
                           {/* Pending Due Badge */}
                           <td className="py-2 px-3 text-right">
                             {isPending ? (
-                              <span className="inline-block px-2 py-0.5 rounded-md bg-sky-100 text-[#0284c7] font-extrabold text-[11px] border border-sky-200">
+                              <span className="inline-block px-2 py-0.5 rounded-md bg-red-100 text-[#d50f0e] font-extrabold text-[11px] border border-red-200">
                                 ₹{r.dueAmount?.toLocaleString() || "0"}
                               </span>
                             ) : (
@@ -653,7 +653,7 @@ export default function AdminPayLaterPage() {
                           {/* Status */}
                           <td className="py-2 px-3">
                             {isPending ? (
-                              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[9px] font-black bg-sky-100 text-[#0284c7] uppercase">
+                              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[9px] font-black bg-red-100 text-[#d50f0e] uppercase">
                                 <Clock className="w-2.5 h-2.5" />
                                 <span>Pending</span>
                               </span>
@@ -671,7 +671,7 @@ export default function AdminPayLaterPage() {
                               {isPending && (
                                 <button
                                   onClick={() => handleOpenSettleModal(r)}
-                                  className="px-2 py-1 rounded-md text-[11px] font-bold bg-[#d50f0e] text-white hover:bg-[#0284c7] transition-all shadow-2xs"
+                                  className="px-2 py-1 rounded-md text-[11px] font-bold bg-[#d50f0e] text-white hover:bg-[#d50f0e] transition-all shadow-2xs"
                                 >
                                   Settle
                                 </button>
@@ -711,7 +711,7 @@ export default function AdminPayLaterPage() {
           <div className="bg-white rounded-2xl p-5 max-w-sm w-full shadow-2xl border border-slate-200 animate-in fade-in zoom-in duration-150">
             <div className="flex items-center justify-between pb-3 border-b border-slate-100">
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-sky-100 text-[#0284c7] flex items-center justify-center font-bold">
+                <div className="w-8 h-8 rounded-lg bg-red-100 text-[#d50f0e] flex items-center justify-center font-bold">
                   <Clock className="w-4 h-4" />
                 </div>
                 <div>
@@ -728,7 +728,7 @@ export default function AdminPayLaterPage() {
             </div>
 
             <div className="py-3 space-y-3">
-              <div className="bg-sky-50 p-2.5 rounded-lg border border-sky-200 text-xs">
+              <div className="bg-red-50 p-2.5 rounded-lg border border-red-200 text-xs">
                 <div className="flex justify-between font-bold text-slate-800">
                   <span>Patient:</span>
                   <span>{settlingRecord.patientName}</span>
@@ -739,7 +739,7 @@ export default function AdminPayLaterPage() {
                 </div>
                 <div className="flex justify-between text-slate-600 mt-0.5 text-[11px]">
                   <span>Pending Due:</span>
-                  <span className="font-black text-[#0284c7]">₹{settlingRecord.dueAmount}</span>
+                  <span className="font-black text-[#d50f0e]">₹{settlingRecord.dueAmount}</span>
                 </div>
               </div>
 
@@ -803,7 +803,7 @@ export default function AdminPayLaterPage() {
                 type="button"
                 disabled={isSubmittingSettle}
                 onClick={handleConfirmSettle}
-                className="px-4 py-1.5 text-xs font-bold bg-[#d50f0e] text-white hover:bg-[#0284c7] rounded-lg transition-all shadow-xs"
+                className="px-4 py-1.5 text-xs font-bold bg-[#d50f0e] text-white hover:bg-[#d50f0e] rounded-lg transition-all shadow-xs"
               >
                 {isSubmittingSettle ? "Settling..." : "Confirm Settlement ✓"}
               </button>

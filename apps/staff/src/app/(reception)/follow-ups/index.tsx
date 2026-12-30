@@ -805,7 +805,7 @@ export default function ReceptionFollowUpsScreen() {
           </Text>
         </View>
         <TouchableOpacity style={styles.refreshBtn} onPress={loadFollowUps} activeOpacity={0.7}>
-          <Ionicons name="refresh" size={15} color="#0284c7" />
+          <Ionicons name="refresh" size={15} color="#d50f0e" />
         </TouchableOpacity>
       </View>
 
@@ -914,7 +914,7 @@ export default function ReceptionFollowUpsScreen() {
             <Ionicons
               name="calendar"
               size={12}
-              color={periodFilter === "this_month" ? "#ffffff" : "#0284c7"}
+              color={periodFilter === "this_month" ? "#ffffff" : "#d50f0e"}
             />
             <Text
               style={[
@@ -1022,7 +1022,7 @@ export default function ReceptionFollowUpsScreen() {
             <Ionicons
               name="calendar-outline"
               size={12}
-              color={periodFilter === "month" ? "#ffffff" : "#0284c7"}
+              color={periodFilter === "month" ? "#ffffff" : "#d50f0e"}
             />
             <Text
               style={[
@@ -1048,7 +1048,7 @@ export default function ReceptionFollowUpsScreen() {
             <Ionicons
               name="git-compare-outline"
               size={12}
-              color={periodFilter === "range" ? "#ffffff" : "#0284c7"}
+              color={periodFilter === "range" ? "#ffffff" : "#d50f0e"}
             />
             <Text
               style={[
@@ -1114,7 +1114,7 @@ export default function ReceptionFollowUpsScreen() {
       >
         {isLoading ? (
           <View style={styles.emptyStateContainer}>
-            <ActivityIndicator size="small" color="#0284c7" />
+            <ActivityIndicator size="small" color="#d50f0e" />
             <Text style={styles.emptySubText}>Loading follow-ups...</Text>
           </View>
         ) : followUps.length === 0 ? (
@@ -1186,7 +1186,7 @@ export default function ReceptionFollowUpsScreen() {
                             ? "#b45309"
                             : isTomorrow
                             ? "#047857"
-                            : "#0369a1"
+                            : "#b00c0b"
                         }
                       />
                       <Text
@@ -1255,7 +1255,7 @@ export default function ReceptionFollowUpsScreen() {
                       onPress={() => handleCall(item.phone)}
                       activeOpacity={0.7}
                     >
-                      <Ionicons name="call" size={12} color="#0284c7" />
+                      <Ionicons name="call" size={12} color="#d50f0e" />
                     </TouchableOpacity>
 
                     <TouchableOpacity
@@ -1320,7 +1320,7 @@ export default function ReceptionFollowUpsScreen() {
                     setShowCalendarModal(true);
                   }}
                 >
-                  <Ionicons name="calendar-outline" size={14} color="#2563eb" />
+                  <Ionicons name="calendar-outline" size={14} color="#d50f0e" />
                   <Text style={styles.datePickerTriggerText}>{newDueDate || "Select Date"}</Text>
                   <Ionicons name="chevron-forward" size={13} color="#94a3b8" />
                 </TouchableOpacity>
@@ -1417,8 +1417,8 @@ export default function ReceptionFollowUpsScreen() {
                   <View style={{ alignItems: "flex-end", gap: 3 }}>
                     <Text style={styles.patientInfoMrnSky}>{bookingItem.mrn}</Text>
                     {bookBranch && bookMode === "In-Clinic" && (
-                      <View style={{ backgroundColor: "#ffffff", paddingHorizontal: 6, paddingVertical: 1.5, borderRadius: 4, borderWidth: 1, borderColor: "#bae6fd" }}>
-                        <Text style={{ fontSize: 9, fontWeight: "700", color: "#0284c7" }}>
+                      <View style={{ backgroundColor: "#ffffff", paddingHorizontal: 6, paddingVertical: 1.5, borderRadius: 4, borderWidth: 1, borderColor: "#fecaca" }}>
+                        <Text style={{ fontSize: 9, fontWeight: "700", color: "#d50f0e" }}>
                           {bookBranch.replace(" Branch", "")}
                         </Text>
                       </View>
@@ -1446,7 +1446,7 @@ export default function ReceptionFollowUpsScreen() {
                         <Ionicons
                           name={m.id === "In-Clinic" ? "business" : "videocam"}
                           size={13}
-                          color={isSelected ? "#0284c7" : "#64748b"}
+                          color={isSelected ? "#d50f0e" : "#64748b"}
                         />
                         <Text
                           style={[
@@ -1467,7 +1467,7 @@ export default function ReceptionFollowUpsScreen() {
                 </Text>
                 {loadingBookingDoctors ? (
                   <View style={{ flexDirection: "row", alignItems: "center", gap: 6, paddingVertical: 8 }}>
-                    <ActivityIndicator size="small" color="#0284c7" />
+                    <ActivityIndicator size="small" color="#d50f0e" />
                     <Text style={{ fontSize: 11, color: "#64748b" }}>Loading doctors...</Text>
                   </View>
                 ) : bookingAvailableDoctors.length === 0 ? (
@@ -1516,7 +1516,7 @@ export default function ReceptionFollowUpsScreen() {
                     setShowCalendarModal(true);
                   }}
                 >
-                  <Ionicons name="calendar-outline" size={14} color="#0284c7" />
+                  <Ionicons name="calendar-outline" size={14} color="#d50f0e" />
                   <Text style={styles.datePickerTriggerText}>{bookDate || "Select Date"}</Text>
                   <Ionicons name="chevron-forward" size={13} color="#94a3b8" />
                 </TouchableOpacity>
@@ -1535,7 +1535,7 @@ export default function ReceptionFollowUpsScreen() {
                     <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center", marginBottom: 6 }}>
                       <Text style={styles.inputFieldLabel}>SELECT TIME SLOT (15-MIN INTERVALS) *</Text>
                       {bookTimeSlot ? (
-                        <Text style={{ fontSize: 10, color: "#0284c7", fontWeight: "800" }}>
+                        <Text style={{ fontSize: 10, color: "#d50f0e", fontWeight: "800" }}>
                           Selected: {bookTimeSlot}
                         </Text>
                       ) : null}
@@ -1557,7 +1557,7 @@ export default function ReceptionFollowUpsScreen() {
                           <View key={session.id} style={{ gap: 6 }}>
                             <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", borderBottomWidth: 1, borderBottomColor: "#f1f5f9", paddingBottom: 4 }}>
                               <View style={{ flexDirection: "row", alignItems: "center", gap: 5 }}>
-                                <View style={{ width: 6, height: 6, borderRadius: 3, backgroundColor: "#0284c7" }} />
+                                <View style={{ width: 6, height: 6, borderRadius: 3, backgroundColor: "#d50f0e" }} />
                                 <Text style={{ fontSize: 10.5, fontWeight: "800", color: "#1e293b" }}>{session.title}</Text>
                               </View>
                               <Text style={{ fontSize: 9, fontWeight: "700", color: "#64748b" }}>{session.slots.length} slots</Text>
@@ -1611,7 +1611,7 @@ export default function ReceptionFollowUpsScreen() {
                                           <Text style={{ fontSize: 6.5, fontWeight: "800", color: "#ffffff" }}>FULL</Text>
                                         </View>
                                       ) : (
-                                        <Text style={{ fontSize: 7.5, color: isSelected ? "#e0f2fe" : "#94a3b8", marginTop: 1 }}>
+                                        <Text style={{ fontSize: 7.5, color: isSelected ? "#fef2f2" : "#94a3b8", marginTop: 1 }}>
                                           ({slot.bookedCount}/3)
                                         </Text>
                                       )}
@@ -1788,7 +1788,7 @@ export default function ReceptionFollowUpsScreen() {
                     setShowCalendarModal(true);
                   }}
                 >
-                  <Ionicons name="calendar-outline" size={14} color="#0284c7" />
+                  <Ionicons name="calendar-outline" size={14} color="#d50f0e" />
                   <Text style={styles.rangeDateBtnText}>{startDate || "Choose From Date"}</Text>
                 </TouchableOpacity>
               </View>
@@ -1802,7 +1802,7 @@ export default function ReceptionFollowUpsScreen() {
                     setShowCalendarModal(true);
                   }}
                 >
-                  <Ionicons name="calendar-outline" size={14} color="#0284c7" />
+                  <Ionicons name="calendar-outline" size={14} color="#d50f0e" />
                   <Text style={styles.rangeDateBtnText}>{endDate || "Choose To Date"}</Text>
                 </TouchableOpacity>
               </View>
@@ -1848,7 +1848,7 @@ export default function ReceptionFollowUpsScreen() {
                 }}
                 style={styles.calNavBtn}
               >
-                <Ionicons name="chevron-back" size={16} color="#0284c7" />
+                <Ionicons name="chevron-back" size={16} color="#d50f0e" />
               </TouchableOpacity>
 
               <Text style={styles.calMonthTitle}>
@@ -1866,7 +1866,7 @@ export default function ReceptionFollowUpsScreen() {
                 }}
                 style={styles.calNavBtn}
               >
-                <Ionicons name="chevron-forward" size={16} color="#0284c7" />
+                <Ionicons name="chevron-forward" size={16} color="#d50f0e" />
               </TouchableOpacity>
             </View>
 
@@ -1986,9 +1986,9 @@ const styles = StyleSheet.create({
     width: 28,
     height: 28,
     borderRadius: 14,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -2034,8 +2034,8 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   periodChipActiveSky: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   periodChipActiveIndigo: {
     backgroundColor: "#4f46e5",
@@ -2077,7 +2077,7 @@ const styles = StyleSheet.create({
     backgroundColor: "rgba(255, 255, 255, 0.25)",
   },
   countBadgeSky: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
   },
   countBadgeIndigo: {
     backgroundColor: "#e0e7ff",
@@ -2102,7 +2102,7 @@ const styles = StyleSheet.create({
     color: "#ffffff",
   },
   countBadgeTextSkyDark: {
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   countBadgeTextIndigo: {
     color: "#ffffff",
@@ -2163,7 +2163,7 @@ const styles = StyleSheet.create({
   },
   showAllBtn: {
     marginTop: 12,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 14,
     paddingVertical: 7,
     borderRadius: 8,
@@ -2237,9 +2237,9 @@ const styles = StyleSheet.create({
     borderColor: "#fecdd3",
   },
   statusUpcoming: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   statusText: {
     fontSize: 9.5,
@@ -2255,7 +2255,7 @@ const styles = StyleSheet.create({
     color: "#e11d48",
   },
   statusTextUpcoming: {
-    color: "#0369a1",
+    color: "#b00c0b",
   },
   cardMetaRow: {
     flexDirection: "row",
@@ -2273,7 +2273,7 @@ const styles = StyleSheet.create({
     color: "#1e293b",
   },
   intervalChipSmall: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 5,
     paddingVertical: 1,
     borderRadius: 4,
@@ -2282,7 +2282,7 @@ const styles = StyleSheet.create({
   intervalChipSmallText: {
     fontSize: 9.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   metaBranchText: {
     fontSize: 10,
@@ -2302,7 +2302,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#2563eb",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 9,
     paddingVertical: 4.5,
     borderRadius: 6,
@@ -2316,7 +2316,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 9,
     paddingVertical: 4.5,
     borderRadius: 6,
@@ -2330,9 +2330,9 @@ const styles = StyleSheet.create({
     width: 26,
     height: 26,
     borderRadius: 13,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     alignItems: "center",
     justifyContent: "center",
     marginLeft: "auto",
@@ -2380,7 +2380,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 14,
   },
   rescheduleModalHeader: {
-    backgroundColor: "#2563eb",
+    backgroundColor: "#d50f0e",
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
@@ -2390,7 +2390,7 @@ const styles = StyleSheet.create({
     marginBottom: 10,
   },
   bookingModalHeader: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
@@ -2408,7 +2408,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
-    backgroundColor: "#eff6ff",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 10,
     paddingVertical: 6,
     borderRadius: 7,
@@ -2420,12 +2420,12 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 10,
     paddingVertical: 6,
     borderRadius: 7,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     marginBottom: 8,
   },
   patientInfoName: {
@@ -2436,13 +2436,13 @@ const styles = StyleSheet.create({
   patientInfoMrn: {
     fontSize: 10,
     fontWeight: "800",
-    color: "#1d4ed8",
+    color: "#b00c0b",
     fontFamily: "monospace",
   },
   patientInfoMrnSky: {
     fontSize: 10,
     fontWeight: "800",
-    color: "#0369a1",
+    color: "#b00c0b",
     fontFamily: "monospace",
   },
   patientInfoPhone: {
@@ -2520,12 +2520,12 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   chipItemActiveAmber: {
-    backgroundColor: "#2563eb",
-    borderColor: "#2563eb",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   chipItemActiveSky: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   slotsGrid: {
     flexDirection: "row",
@@ -2545,8 +2545,8 @@ const styles = StyleSheet.create({
     minHeight: 33,
   },
   slotItemSelected: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   slotItemText: {
     fontSize: 9.5,
@@ -2575,8 +2575,8 @@ const styles = StyleSheet.create({
     backgroundColor: "#ffffff",
   },
   modeBtnActive: {
-    backgroundColor: "#f0f9ff",
-    borderColor: "#0284c7",
+    backgroundColor: "#fef2f2",
+    borderColor: "#d50f0e",
   },
   modeBtnText: {
     fontSize: 10.5,
@@ -2584,7 +2584,7 @@ const styles = StyleSheet.create({
     color: "#64748b",
   },
   modeBtnTextActive: {
-    color: "#0284c7",
+    color: "#d50f0e",
     fontWeight: "800",
   },
   modalTextInput: {
@@ -2620,13 +2620,13 @@ const styles = StyleSheet.create({
     color: "#64748b",
   },
   modalConfirmAmberBtn: {
-    backgroundColor: "#2563eb",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 14,
     paddingVertical: 6,
     borderRadius: 7,
   },
   modalConfirmSkyBtn: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 14,
     paddingVertical: 6,
     borderRadius: 7,
@@ -2668,8 +2668,8 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   monthCellActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   monthCellText: {
     fontSize: 11,
@@ -2703,7 +2703,7 @@ const styles = StyleSheet.create({
     color: "#0f172a",
   },
   applyRangeBtn: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingVertical: 9,
     borderRadius: 8,
     alignItems: "center",
@@ -2739,7 +2739,7 @@ const styles = StyleSheet.create({
     width: 28,
     height: 28,
     borderRadius: 7,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -2772,7 +2772,7 @@ const styles = StyleSheet.create({
     borderRadius: 16,
   },
   calDayCellSelected: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
   },
   calDayText: {
     fontSize: 11,

@@ -68,7 +68,7 @@ export default function MobileTelecallerUpdatesScreen() {
       return { bg: "#f0fdf4", border: "#bbf7d0", text: "#16a34a" };
     }
     if (o.includes("callback")) {
-      return { bg: "#f0f9ff", border: "#bae6fd", text: "#0284c7" };
+      return { bg: "#fef2f2", border: "#fecaca", text: "#d50f0e" };
     }
     if (o.includes("not")) {
       return { bg: "#fef2f2", border: "#fecaca", text: "#ef4444" };
@@ -122,7 +122,7 @@ export default function MobileTelecallerUpdatesScreen() {
           <Text style={styles.headerSub}>Live Outbound Call Stream (25 / page)</Text>
         </View>
         <TouchableOpacity style={styles.refreshBtn} onPress={fetchLogs}>
-          <Ionicons name="refresh" size={18} color="#0284c7" />
+          <Ionicons name="refresh" size={18} color="#d50f0e" />
         </TouchableOpacity>
       </View>
 
@@ -172,10 +172,10 @@ export default function MobileTelecallerUpdatesScreen() {
       <ScrollView
         style={styles.scroll}
         contentContainerStyle={styles.content}
-        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#0284c7"]} />}
+        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#d50f0e"]} />}
       >
         {loading && !refreshing ? (
-          <ActivityIndicator size="large" color="#0284c7" style={{ marginTop: 40 }} />
+          <ActivityIndicator size="large" color="#d50f0e" style={{ marginTop: 40 }} />
         ) : paginatedLogs.length === 0 ? (
           <View style={styles.emptyCard}>
             <Ionicons name="call-outline" size={40} color="#cbd5e1" />
@@ -194,7 +194,7 @@ export default function MobileTelecallerUpdatesScreen() {
                       style={styles.phoneRow}
                       onPress={() => handleDial(u.phone)}
                     >
-                      <Ionicons name="call" size={12} color="#0284c7" />
+                      <Ionicons name="call" size={12} color="#d50f0e" />
                       <Text style={styles.phoneText}>{u.phone}</Text>
                       <Text style={styles.tapToDial}>• Tap to call</Text>
                     </TouchableOpacity>
@@ -247,7 +247,7 @@ export default function MobileTelecallerUpdatesScreen() {
             style={[styles.pageBtn, currentPage <= 1 && styles.pageBtnDisabled]}
             onPress={() => setCurrentPage((p) => Math.max(1, p - 1))}
           >
-            <Ionicons name="chevron-back" size={16} color={currentPage <= 1 ? "#cbd5e1" : "#0284c7"} />
+            <Ionicons name="chevron-back" size={16} color={currentPage <= 1 ? "#cbd5e1" : "#d50f0e"} />
             <Text style={[styles.pageBtnText, currentPage <= 1 && styles.pageBtnTextDisabled]}>Prev</Text>
           </TouchableOpacity>
 
@@ -261,7 +261,7 @@ export default function MobileTelecallerUpdatesScreen() {
             onPress={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
           >
             <Text style={[styles.pageBtnText, currentPage >= totalPages && styles.pageBtnTextDisabled]}>Next</Text>
-            <Ionicons name="chevron-forward" size={16} color={currentPage >= totalPages ? "#cbd5e1" : "#0284c7"} />
+            <Ionicons name="chevron-forward" size={16} color={currentPage >= totalPages ? "#cbd5e1" : "#d50f0e"} />
           </TouchableOpacity>
         </View>
       )}
@@ -283,7 +283,7 @@ const styles = StyleSheet.create({
   backBtn: { padding: 6, marginRight: 8 },
   headerTitle: { fontSize: 16, fontWeight: "800", color: "#0f172a" },
   headerSub: { fontSize: 11, color: "#64748b", fontWeight: "600" },
-  refreshBtn: { padding: 8, backgroundColor: "#f0f9ff", borderRadius: 8 },
+  refreshBtn: { padding: 8, backgroundColor: "#fef2f2", borderRadius: 8 },
   searchContainer: {
     flexDirection: "row",
     alignItems: "center",
@@ -306,7 +306,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "#e2e8f0",
   },
-  filterChipActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  filterChipActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   filterChipText: { fontSize: 11, fontWeight: "700", color: "#64748b" },
   filterChipTextActive: { color: "#ffffff" },
   scroll: { flex: 1 },
@@ -321,7 +321,7 @@ const styles = StyleSheet.create({
   cardTop: { flexDirection: "row", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 8 },
   patient: { fontSize: 14, fontWeight: "800", color: "#0f172a" },
   phoneRow: { flexDirection: "row", alignItems: "center", gap: 4, marginTop: 3 },
-  phoneText: { fontSize: 12, color: "#0284c7", fontWeight: "700" },
+  phoneText: { fontSize: 12, color: "#d50f0e", fontWeight: "700" },
   tapToDial: { fontSize: 10, color: "#94a3b8", fontWeight: "600" },
   badge: {
     paddingHorizontal: 8,
@@ -382,7 +382,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     paddingVertical: 6,
     borderRadius: 8,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
   },
   pageBtnDisabled: {
     backgroundColor: "#f8fafc",
@@ -390,7 +390,7 @@ const styles = StyleSheet.create({
   pageBtnText: {
     fontSize: 12,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   pageBtnTextDisabled: {
     color: "#cbd5e1",

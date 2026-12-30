@@ -297,8 +297,8 @@ export default function PatientDashboardScreen() {
     {
       label: "My Wallet",
       icon: "wallet-outline" as const,
-      color: "#0284c7",
-      bg: "#f0f9ff",
+      color: "#d50f0e",
+      bg: "#fef2f2",
       route: "/rewards",
     },
     {
@@ -371,7 +371,7 @@ export default function PatientDashboardScreen() {
             activeOpacity={0.8}
             onPress={() => router.push("/rewards" as any)}
           >
-            <Ionicons name="wallet-outline" size={13} color="#0369a1" />
+            <Ionicons name="wallet-outline" size={13} color="#b00c0b" />
             <Text style={styles.pointsText}>{rewardPoints} pts</Text>
           </TouchableOpacity>
         </View>
@@ -519,13 +519,13 @@ export default function PatientDashboardScreen() {
             <View
               style={[
                 styles.payIconCircle,
-                pendingBills.length > 0 && { backgroundColor: "#0369a1" },
+                pendingBills.length > 0 && { backgroundColor: "#b00c0b" },
               ]}
             >
               <Ionicons
                 name="card-outline"
                 size={21}
-                color={pendingBills.length > 0 ? "#ffffff" : "#0369a1"}
+                color={pendingBills.length > 0 ? "#ffffff" : "#b00c0b"}
               />
             </View>
             <View style={{ flex: 1 }}>
@@ -544,7 +544,7 @@ export default function PatientDashboardScreen() {
           <View
             style={[
               styles.payActionPill,
-              pendingBills.length > 0 && { backgroundColor: "#0369a1" },
+              pendingBills.length > 0 && { backgroundColor: "#b00c0b" },
             ]}
           >
             <Text
@@ -577,12 +577,12 @@ export default function PatientDashboardScreen() {
                   ? "#059669"
                   : isWaiting
                     ? "#d97706"
-                    : "#0284c7";
+                    : "#d50f0e";
                 const statusBg = isInConsult
                   ? "#ecfdf5"
                   : isWaiting
                     ? "#fffbeb"
-                    : "#e0f2fe";
+                    : "#fef2f2";
                 const statusLabel = isInConsult
                   ? "IN CONSULTATION"
                   : statusUpper;
@@ -600,7 +600,7 @@ export default function PatientDashboardScreen() {
                           {apt.patientName || "Patient"}
                         </Text>
                         <View style={styles.aptDoctorRow}>
-                          <Ionicons name="medkit-outline" size={13} color="#0284c7" />
+                          <Ionicons name="medkit-outline" size={13} color="#d50f0e" />
                           <Text style={styles.aptDoctorLine} numberOfLines={1}>
                             {apt.doctorName || "Clinic Specialist"}
                             {apt.diseases ? ` • ${apt.diseases}` : ""}
@@ -625,7 +625,7 @@ export default function PatientDashboardScreen() {
 
                     <View style={styles.aptMetaBox}>
                       <View style={styles.aptMetaItem}>
-                        <Ionicons name="calendar-outline" size={13.5} color="#0284c7" />
+                        <Ionicons name="calendar-outline" size={13.5} color="#d50f0e" />
                         <Text style={styles.aptMetaText}>
                           {formatDateDDMMYYYY(apt.appointmentDate)}
                         </Text>
@@ -640,7 +640,7 @@ export default function PatientDashboardScreen() {
                         <Ionicons
                           name={apt.consultationMode === "Online" ? "videocam-outline" : "location-outline"}
                           size={13.5}
-                          color="#0284c7"
+                          color="#d50f0e"
                         />
                         <Text style={styles.aptMetaText} numberOfLines={1}>
                           {apt.consultationMode === "Online" ? "Online" : apt.branch || "Clinic"}
@@ -1033,7 +1033,7 @@ export default function PatientDashboardScreen() {
             {/* Total Branch Info */}
             <View style={styles.branchInfoList}>
               <View style={styles.branchInfoRow}>
-                <Ionicons name="location-outline" size={16} color="#0284c7" />
+                <Ionicons name="location-outline" size={16} color="#d50f0e" />
                 <Text style={styles.branchInfoText}>
                   {selectedBranch?.address || "Clinic Address"}
                 </Text>
@@ -1045,7 +1045,7 @@ export default function PatientDashboardScreen() {
                 </Text>
               </View>
               <View style={styles.branchInfoRow}>
-                <Ionicons name="call-outline" size={16} color="#0284c7" />
+                <Ionicons name="call-outline" size={16} color="#d50f0e" />
                 <Text style={styles.branchInfoText}>
                   Phone: {selectedBranch?.phone || "—"}
                 </Text>
@@ -1068,7 +1068,7 @@ export default function PatientDashboardScreen() {
                   if (selectedBranch?.phone) Linking.openURL(`tel:${selectedBranch.phone}`);
                 }}
               >
-                <Ionicons name="call" size={15} color="#0284c7" />
+                <Ionicons name="call" size={15} color="#d50f0e" />
                 <Text style={styles.branchModalCallText}>Call Branch</Text>
               </TouchableOpacity>
 
@@ -1384,7 +1384,7 @@ const styles = StyleSheet.create({
     elevation: 2,
   },
   payBannerCardActive: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderColor: "#7dd3fc",
   },
   payBannerLeft: {
@@ -1397,7 +1397,7 @@ const styles = StyleSheet.create({
     width: 42,
     height: 42,
     borderRadius: 14,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -1413,7 +1413,7 @@ const styles = StyleSheet.create({
     fontWeight: "500",
   },
   payActionPill: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 12,
     paddingVertical: 7,
     borderRadius: 10,
@@ -1421,7 +1421,7 @@ const styles = StyleSheet.create({
   payActionText: {
     fontSize: 12,
     fontWeight: "800",
-    color: "#0369a1",
+    color: "#b00c0b",
   },
   aptCard: {
     backgroundColor: "#ffffff",
@@ -1446,9 +1446,9 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 5,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 9,
     paddingVertical: 4,
     borderRadius: 999,
@@ -1458,7 +1458,7 @@ const styles = StyleSheet.create({
     height: 6,
     borderRadius: 3,
   },
-  aptStatusText: { fontSize: 10, fontWeight: "800", color: "#0369a1", letterSpacing: 0.3 },
+  aptStatusText: { fontSize: 10, fontWeight: "800", color: "#b00c0b", letterSpacing: 0.3 },
   aptPatientName: { fontSize: 15.5, fontWeight: "800", color: "#0f172a" },
   aptDoctorRow: {
     flexDirection: "row",
@@ -1752,7 +1752,7 @@ const styles = StyleSheet.create({
   branchModalSub: {
     fontSize: 12,
     fontWeight: "600",
-    color: "#0284c7",
+    color: "#d50f0e",
     marginTop: 2,
   },
   branchModalCloseBtn: {
@@ -1809,7 +1809,7 @@ const styles = StyleSheet.create({
     flex: 1,
     height: 44,
     borderRadius: 12,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "center",
@@ -1818,7 +1818,7 @@ const styles = StyleSheet.create({
   branchModalCallText: {
     fontSize: 13.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   branchModalBookBtn: {
     flex: 1.4,
@@ -1890,7 +1890,7 @@ const styles = StyleSheet.create({
   dietTimeLabel: {
     fontSize: 11.5,
     fontWeight: "800",
-    color: "#0369a1",
+    color: "#b00c0b",
   },
   dietMealName: {
     fontSize: 11,

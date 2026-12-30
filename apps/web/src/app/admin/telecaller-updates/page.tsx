@@ -358,7 +358,7 @@ export default function TelecallerUpdatesPage() {
       return "bg-emerald-50 text-emerald-700 border-emerald-200";
     }
     if (o.includes("callback")) {
-      return "bg-sky-50 text-[#0284c7] border-sky-200";
+      return "bg-red-50 text-[#d50f0e] border-red-200";
     }
     if (o.includes("not")) {
       return "bg-rose-50 text-rose-700 border-rose-200";
@@ -376,7 +376,7 @@ export default function TelecallerUpdatesPage() {
           <div className="flex items-center justify-between flex-wrap gap-4">
             <div>
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold">
+                <div className="w-8 h-8 rounded-lg bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                   <PhoneCall className="w-4 h-4" />
                 </div>
                 <h1 className="text-base font-extrabold text-slate-900">
@@ -397,7 +397,7 @@ export default function TelecallerUpdatesPage() {
                   placeholder="Search caller, patient, phone or note..."
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
-                  className="pl-8 pr-3 py-1.5 rounded-lg border border-slate-200 text-xs font-bold text-slate-700 bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/30 min-w-[220px]"
+                  className="pl-8 pr-3 py-1.5 rounded-lg border border-slate-200 text-xs font-bold text-slate-700 bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 min-w-[220px]"
                 />
               </div>
 
@@ -471,7 +471,7 @@ export default function TelecallerUpdatesPage() {
                 className="flex items-center gap-1.5 px-3 py-1.5 border border-slate-200 rounded-lg text-slate-700 text-xs font-bold hover:bg-slate-50 transition-colors"
                 title="Refresh Stream"
               >
-                <RefreshCw className={`w-3.5 h-3.5 ${loading ? "animate-spin text-[#0284c7]" : ""}`} />
+                <RefreshCw className={`w-3.5 h-3.5 ${loading ? "animate-spin text-[#d50f0e]" : ""}`} />
                 <span>Refresh</span>
               </button>
             </div>
@@ -506,7 +506,7 @@ export default function TelecallerUpdatesPage() {
                     datePeriod === p.id
                       ? p.id === "overdue"
                         ? "bg-rose-600 text-white border-rose-600 shadow-xs"
-                        : "bg-[#0284c7] text-white border-[#0284c7] shadow-xs"
+                        : "bg-[#d50f0e] text-white border-[#d50f0e] shadow-xs"
                       : "bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100"
                   }`}
                 >
@@ -622,9 +622,9 @@ export default function TelecallerUpdatesPage() {
                 {filteredStats.interested}
               </p>
             </div>
-            <div className="bg-white p-3.5 rounded-xl border border-sky-100 bg-sky-50/20 shadow-xs">
-              <p className="text-[10px] font-bold text-[#0284c7] uppercase tracking-wider">Callback Requested</p>
-              <p className="text-xl font-extrabold text-[#0284c7] mt-1">
+            <div className="bg-white p-3.5 rounded-xl border border-red-100 bg-red-50/20 shadow-xs">
+              <p className="text-[10px] font-bold text-[#d50f0e] uppercase tracking-wider">Callback Requested</p>
+              <p className="text-xl font-extrabold text-[#d50f0e] mt-1">
                 {filteredStats.callback}
               </p>
             </div>
@@ -670,7 +670,7 @@ export default function TelecallerUpdatesPage() {
                         <td className="py-3.5 px-4">
                           <p className="font-extrabold text-slate-900">{item.patientName}</p>
                           <p className="text-[11px] text-slate-500 flex items-center gap-1 mt-0.5 font-mono">
-                            <PhoneCall className="w-3 h-3 text-[#0284c7]" />
+                            <PhoneCall className="w-3 h-3 text-[#d50f0e]" />
                             <span>{item.phone}</span>
                           </p>
                         </td>
@@ -678,7 +678,7 @@ export default function TelecallerUpdatesPage() {
                           <div className="flex items-center gap-1.5">
                             <span className="font-bold text-slate-800">{item.agentName}</span>
                             {item.telecallerId && (
-                              <span className="px-1.5 py-0.5 rounded bg-sky-50 text-[#0284c7] font-mono text-[10px] font-black border border-sky-100">
+                              <span className="px-1.5 py-0.5 rounded bg-red-50 text-[#d50f0e] font-mono text-[10px] font-black border border-red-100">
                                 {item.telecallerId}
                               </span>
                             )}
@@ -709,7 +709,7 @@ export default function TelecallerUpdatesPage() {
                             <button
                               type="button"
                               onClick={() => setHistoryLog(item)}
-                              className="w-7 h-7 rounded-lg bg-slate-100 hover:bg-sky-100 text-slate-700 hover:text-[#0284c7] border border-slate-200 inline-flex items-center justify-center transition cursor-pointer"
+                              className="w-7 h-7 rounded-lg bg-slate-100 hover:bg-red-100 text-slate-700 hover:text-[#d50f0e] border border-slate-200 inline-flex items-center justify-center transition cursor-pointer"
                               title="View Update History"
                             >
                               <Info className="w-3.5 h-3.5" />
@@ -733,7 +733,7 @@ export default function TelecallerUpdatesPage() {
                                 });
                                 router.push(`/hr/appointments?${qp.toString()}`);
                               }}
-                              className="px-2.5 py-1 rounded-lg bg-[#0284c7] hover:bg-[#0369a1] text-white text-[11px] font-bold inline-flex items-center gap-1 transition cursor-pointer"
+                              className="px-2.5 py-1 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-[11px] font-bold inline-flex items-center gap-1 transition cursor-pointer"
                               title="Book Appointment"
                             >
                               <CalendarPlus className="w-3 h-3" />
@@ -804,7 +804,7 @@ export default function TelecallerUpdatesPage() {
                           <button
                             onClick={() => setCurrentPage(p)}
                             className={`w-7 h-7 rounded-lg text-xs font-extrabold transition-colors ${currentPage === p
-                                ? "bg-[#0284c7] text-white shadow-xs"
+                                ? "bg-[#d50f0e] text-white shadow-xs"
                                 : "text-slate-600 hover:bg-slate-200/60"
                               }`}
                           >

@@ -284,7 +284,7 @@ export function MobileWebsiteEnquiriesView({ role }: { role: "RECEPTION" | "ADMI
           </Text>
         </View>
         <TouchableOpacity onPress={() => fetchEnquiries(true)} style={styles.refreshBtn}>
-          <Ionicons name="refresh" size={18} color="#0284c7" />
+          <Ionicons name="refresh" size={18} color="#d50f0e" />
         </TouchableOpacity>
       </View>
 
@@ -309,7 +309,7 @@ export function MobileWebsiteEnquiriesView({ role }: { role: "RECEPTION" | "ADMI
           </TouchableOpacity>
           <TouchableOpacity
             onPress={() => setStatusTab("ALL")}
-            style={[styles.tabBtn, statusTab === "ALL" && { backgroundColor: "#0284c7" }]}
+            style={[styles.tabBtn, statusTab === "ALL" && { backgroundColor: "#d50f0e" }]}
           >
             <Text style={[styles.tabText, statusTab === "ALL" && styles.tabTextActive]}>
               All ({counts.all})
@@ -374,7 +374,7 @@ export function MobileWebsiteEnquiriesView({ role }: { role: "RECEPTION" | "ADMI
 
       {loading ? (
         <View style={styles.centerBox}>
-          <ActivityIndicator size="large" color="#0284c7" />
+          <ActivityIndicator size="large" color="#d50f0e" />
         </View>
       ) : (
         <ScrollView
@@ -632,7 +632,7 @@ const styles = StyleSheet.create({
     width: 34,
     height: 34,
     borderRadius: 10,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -684,7 +684,7 @@ const styles = StyleSheet.create({
   },
   cardTop: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" },
   patName: { fontSize: 14.5, fontWeight: "900", color: "#0f172a" },
-  patPhone: { fontSize: 12, fontWeight: "800", color: "#0284c7", marginTop: 2 },
+  patPhone: { fontSize: 12, fontWeight: "800", color: "#d50f0e", marginTop: 2 },
   badge: { paddingHorizontal: 9, paddingVertical: 4, borderRadius: 99 },
   badgeEnq: { backgroundColor: "#fef3c7" },
   badgeBooked: { backgroundColor: "#dcfce7" },
@@ -694,8 +694,8 @@ const styles = StyleSheet.create({
   sourceTag: {
     fontSize: 10,
     fontWeight: "800",
-    color: "#0284c7",
-    backgroundColor: "#f0f9ff",
+    color: "#d50f0e",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 8,
     paddingVertical: 2,
     borderRadius: 99,
@@ -708,7 +708,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     gap: 6,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingVertical: 9,
     borderRadius: 10,
   },
@@ -749,7 +749,7 @@ const styles = StyleSheet.create({
     borderRadius: 10,
     padding: 10,
   },
-  fetchBtn: { backgroundColor: "#0284c7", paddingHorizontal: 10, paddingVertical: 5, borderRadius: 7 },
+  fetchBtn: { backgroundColor: "#d50f0e", paddingHorizontal: 10, paddingVertical: 5, borderRadius: 7 },
   fetchBtnText: { color: "#ffffff", fontSize: 11, fontWeight: "800" },
   profileOption: {
     flexDirection: "row",
@@ -783,7 +783,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "#e2e8f0",
   },
-  chipActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  chipActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   chipText: { fontSize: 11.5, fontWeight: "800", color: "#475569" },
   chipTextActive: { color: "#ffffff" },
   cancelBtn: {

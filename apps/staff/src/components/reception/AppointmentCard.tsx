@@ -179,7 +179,7 @@ export const AppointmentCard = memo(function AppointmentCard({
             {renderVisitBadge()}
             {appt.consultationMode?.toLowerCase() === "online" && (
               <View style={styles.onlineBadge}>
-                <Ionicons name="videocam" size={10} color="#0284c7" />
+                <Ionicons name="videocam" size={10} color="#d50f0e" />
                 <Text style={styles.onlineBadgeText}>Online</Text>
               </View>
             )}
@@ -372,7 +372,7 @@ export const AppointmentCard = memo(function AppointmentCard({
                     ? "#94a3b8"
                     : appt.telecallerPaymentLinkUrl
                       ? "#d97706"
-                      : "#0284c7",
+                      : "#d50f0e",
                 opacity: isCompletedAtReception ? 0.75 : 1,
               }}
             >
@@ -401,7 +401,7 @@ export const AppointmentCard = memo(function AppointmentCard({
               activeOpacity={0.7}
               accessibilityLabel="Patient File"
             >
-              <Ionicons name="document-text-outline" size={14} color="#0284c7" />
+              <Ionicons name="document-text-outline" size={14} color="#d50f0e" />
             </TouchableOpacity>
           )}
 
@@ -432,7 +432,7 @@ export const AppointmentCard = memo(function AppointmentCard({
                 activeOpacity={0.7}
                 accessibilityLabel="Open Invoice"
               >
-                <Ionicons name="receipt-outline" size={14} color="#0284c7" />
+                <Ionicons name="receipt-outline" size={14} color="#d50f0e" />
               </TouchableOpacity>
 
               <TouchableOpacity
@@ -500,9 +500,9 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 8,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -517,13 +517,13 @@ const styles = StyleSheet.create({
   queueBoxLabel: {
     fontSize: 8.5,
     fontWeight: "800",
-    color: "#0369a1",
+    color: "#b00c0b",
     lineHeight: 10,
   },
   queueBoxNum: {
     fontSize: 12,
     fontWeight: "900",
-    color: "#0284c7",
+    color: "#d50f0e",
     lineHeight: 14,
   },
   patientInfoCol: {
@@ -568,19 +568,19 @@ const styles = StyleSheet.create({
     color: "#7e22ce",
   },
   badgeRevisit: {
-    backgroundColor: "#eff6ff",
+    backgroundColor: "#fef2f2",
     borderColor: "#bfdbfe",
   },
   badgeRevisitText: {
     fontSize: 9.5,
     fontWeight: "800",
-    color: "#1d4ed8",
+    color: "#b00c0b",
   },
   onlineBadge: {
     flexDirection: "row",
     alignItems: "center",
     gap: 3,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 5,
     paddingVertical: 1.5,
     borderRadius: 5,
@@ -588,7 +588,7 @@ const styles = StyleSheet.create({
   onlineBadgeText: {
     fontSize: 9.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   phoneIdRow: {
     flexDirection: "row",
@@ -616,7 +616,7 @@ const styles = StyleSheet.create({
   startConsultBtn: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 8,
     paddingVertical: 5.5,
     borderRadius: 7,
@@ -716,7 +716,7 @@ const styles = StyleSheet.create({
     gap: 4,
   },
   arrowBtn: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     width: 24,
     height: 24,
     borderRadius: 6,
@@ -747,8 +747,8 @@ const styles = StyleSheet.create({
     backgroundColor: "#fff5f5",
   },
   invoiceBtn: {
-    borderColor: "#bae6fd",
-    backgroundColor: "#f0f9ff",
+    borderColor: "#fecaca",
+    backgroundColor: "#fef2f2",
   },
   shareBtn: {
     borderColor: "#bbf7d0",

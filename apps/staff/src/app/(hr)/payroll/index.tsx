@@ -198,9 +198,9 @@ export default function HRPayrollScreen() {
             ₹{totalNet.toLocaleString("en-IN")}
           </Text>
         </View>
-        <View style={[styles.summaryBox, { backgroundColor: "#f0f9ff", borderColor: "#bae6fd" }]}>
+        <View style={[styles.summaryBox, { backgroundColor: "#fef2f2", borderColor: "#fecaca" }]}>
           <Text style={styles.summaryLabel}>Gross Salaries</Text>
-          <Text style={[styles.summaryVal, { color: "#0369a1" }]}>
+          <Text style={[styles.summaryVal, { color: "#b00c0b" }]}>
             ₹{totalGross.toLocaleString("en-IN")}
           </Text>
         </View>

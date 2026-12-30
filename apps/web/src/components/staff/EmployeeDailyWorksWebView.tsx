@@ -155,7 +155,7 @@ export function EmployeeDailyWorksWebView({ sidebar }: EmployeeDailyWorksWebView
           <div className="flex items-center justify-between flex-wrap gap-4">
             <div>
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold">
+                <div className="w-8 h-8 rounded-lg bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                   <Briefcase className="w-4 h-4" />
                 </div>
                 <h1 className="text-base font-extrabold text-slate-900">Employee Daily Work Submissions</h1>
@@ -171,7 +171,7 @@ export function EmployeeDailyWorksWebView({ sidebar }: EmployeeDailyWorksWebView
               disabled={loading}
               className="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-xs font-bold text-slate-700 flex items-center gap-1.5 cursor-pointer"
             >
-              <RefreshCw className={`w-3.5 h-3.5 ${loading ? "animate-spin text-[#0284c7]" : ""}`} />
+              <RefreshCw className={`w-3.5 h-3.5 ${loading ? "animate-spin text-[#d50f0e]" : ""}`} />
               <span>Refresh</span>
             </button>
           </div>
@@ -189,7 +189,7 @@ export function EmployeeDailyWorksWebView({ sidebar }: EmployeeDailyWorksWebView
                 onClick={() => setPeriodFilter("today")}
                 className={`px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
                   periodFilter === "today"
-                    ? "bg-[#0284c7] text-white shadow-2xs"
+                    ? "bg-[#d50f0e] text-white shadow-2xs"
                     : "bg-slate-100 hover:bg-slate-200 text-slate-700"
                 }`}
               >
@@ -202,7 +202,7 @@ export function EmployeeDailyWorksWebView({ sidebar }: EmployeeDailyWorksWebView
                   onClick={() => setPeriodFilter(m.key)}
                   className={`px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
                     periodFilter === m.key
-                      ? "bg-[#0284c7] text-white shadow-2xs"
+                      ? "bg-[#d50f0e] text-white shadow-2xs"
                       : "bg-slate-100 hover:bg-slate-200 text-slate-700"
                   }`}
                 >

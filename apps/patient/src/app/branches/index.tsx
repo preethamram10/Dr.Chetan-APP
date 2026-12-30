@@ -141,7 +141,7 @@ export default function BranchesScreen() {
                 </View>
 
                 <View style={styles.infoRow}>
-                  <Ionicons name="call-outline" size={15} color="#0369a1" />
+                  <Ionicons name="call-outline" size={15} color="#b00c0b" />
                   <Text style={[styles.infoText, { fontWeight: "700", color: "#0f172a" }]}>
                     {b.phone}
                   </Text>
@@ -245,7 +245,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     gap: 6,
-    backgroundColor: "#0369a1",
+    backgroundColor: "#b00c0b",
     paddingVertical: 10,
     borderRadius: 12,
   },

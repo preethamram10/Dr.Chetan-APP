@@ -175,7 +175,7 @@ export function MobileLatePunchApprovalSection({ roleLabel }: { roleLabel: "HR" 
 
       {loading ? (
         <View style={styles.centerBox}>
-          <ActivityIndicator size="large" color="#0284c7" />
+          <ActivityIndicator size="large" color="#d50f0e" />
         </View>
       ) : (
         <ScrollView
@@ -263,7 +263,7 @@ const styles = StyleSheet.create({
   },
   row: { flexDirection: "row", gap: 6 },
   chip: { flex: 1, paddingVertical: 7, borderRadius: 8, backgroundColor: "#f1f5f9", alignItems: "center" },
-  chipBlue: { backgroundColor: "#0284c7" },
+  chipBlue: { backgroundColor: "#d50f0e" },
   chipDark: { backgroundColor: "#0f172a" },
   chipAmber: { backgroundColor: "#d97706" },
   chipGreen: { backgroundColor: "#059669" },

@@ -548,7 +548,7 @@ export default function DoctorTimingsPage() {
             {/* Header: Title + Subtitle + Action Button */}
             <div className="flex items-start justify-between flex-wrap gap-4">
               <div className="flex items-start gap-3">
-                <div className="w-10 h-10 rounded-xl bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold border border-sky-100 shadow-sm mt-0.5">
+                <div className="w-10 h-10 rounded-xl bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold border border-red-100 shadow-sm mt-0.5">
                   <Clock className="w-5 h-5" />
                 </div>
                 <div>
@@ -571,7 +571,7 @@ export default function DoctorTimingsPage() {
                   setSelectedDocForNewProfile(availableDoctors[0].id);
                   setIsAddProfileOpen(true);
                 }}
-                className="flex items-center gap-1.5 px-4 py-2 bg-[#0284c7] hover:bg-[#0369a1] text-white text-[11.5px] font-bold rounded-xl shadow-md transition-all cursor-pointer"
+                className="flex items-center gap-1.5 px-4 py-2 bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-[11.5px] font-bold rounded-xl shadow-md transition-all cursor-pointer"
               >
                 <Plus className="w-3.5 h-3.5" />
                 <span>+ Add Doctor Profile</span>
@@ -599,7 +599,7 @@ export default function DoctorTimingsPage() {
                     setSelectedDocForNewProfile(availableDoctors[0].id);
                     setIsAddProfileOpen(true);
                   }}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 bg-[#0284c7] hover:bg-[#0369a1] text-white text-[11.5px] font-bold rounded-xl shadow-sm transition-all"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-[11.5px] font-bold rounded-xl shadow-sm transition-all"
                 >
                   <Plus className="w-3.5 h-3.5" />
                   <span>+ Add Doctor Profile</span>
@@ -619,7 +619,7 @@ export default function DoctorTimingsPage() {
                       style={{
                         background: "#ffffff",
                         borderRadius: "18px",
-                        border: isHighlighted ? "1.5px solid #38bdf8" : "1px solid #cbd5e1",
+                        border: isHighlighted ? "1.5px solid #eab308" : "1px solid #cbd5e1",
                         boxShadow: isHighlighted
                           ? "0 4px 18px rgba(56, 189, 248, 0.12)"
                           : "0 2px 8px rgba(0, 0, 0, 0.02)",
@@ -646,8 +646,8 @@ export default function DoctorTimingsPage() {
                           </h3>
                           <span
                             style={{
-                              background: "#e0f2fe",
-                              color: "#0284c7",
+                              background: "#fef2f2",
+                              color: "#d50f0e",
                               borderRadius: "6px",
                               padding: "2px 8px",
                               fontSize: "10.5px",
@@ -667,13 +667,13 @@ export default function DoctorTimingsPage() {
                             display: "flex",
                             alignItems: "center",
                             gap: "5px",
-                            color: "#0284c7",
+                            color: "#d50f0e",
                             fontSize: "11.5px",
                             fontWeight: 700,
                             marginTop: "4px",
                           }}
                         >
-                          <Phone size={12} color="#0284c7" strokeWidth={2.5} />
+                          <Phone size={12} color="#d50f0e" strokeWidth={2.5} />
                           <span>Phone: {doc.phone || "+91 Not Provided"}</span>
                         </div>
 
@@ -746,10 +746,10 @@ export default function DoctorTimingsPage() {
                                         gap: "5px",
                                         fontSize: "11.5px",
                                         fontWeight: 800,
-                                        color: "#0284c7",
+                                        color: "#d50f0e",
                                       }}
                                     >
-                                      <MapPin size={13} color="#0284c7" strokeWidth={2.2} />
+                                      <MapPin size={13} color="#d50f0e" strokeWidth={2.2} />
                                       <span>{bs.targetBranch}</span>
                                     </div>
                                     <span
@@ -836,7 +836,7 @@ export default function DoctorTimingsPage() {
                           type="button"
                           onClick={() => setSelectedDoctorId(doc.id)}
                           style={{
-                            background: "#0284c7",
+                            background: "#d50f0e",
                             color: "#ffffff",
                             border: "none",
                             borderRadius: "7px",
@@ -1508,7 +1508,7 @@ export default function DoctorTimingsPage() {
               <select
                 value={selectedDocForNewProfile}
                 onChange={(e) => setSelectedDocForNewProfile(e.target.value)}
-                className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-bold text-slate-800 bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-bold text-slate-800 bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
               >
                 {availableDoctors.map((d) => (
                   <option key={d.id} value={d.id}>
@@ -1529,7 +1529,7 @@ export default function DoctorTimingsPage() {
               <button
                 type="button"
                 onClick={handleCreateProfileFromDoctor}
-                className="px-5 py-2 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-bold shadow-sm"
+                className="px-5 py-2 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-bold shadow-sm"
               >
                 Continue to Schedule
               </button>

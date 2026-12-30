@@ -39,7 +39,7 @@ export default function Home() {
 
   return (
     <div className="flex h-screen w-screen items-center justify-center bg-[#f8fafc]">
-      <div className="w-8 h-8 border-3 border-[#0284c7] border-t-transparent rounded-full animate-spin" />
+      <div className="w-8 h-8 border-3 border-[#d50f0e] border-t-transparent rounded-full animate-spin" />
     </div>
   );
 }

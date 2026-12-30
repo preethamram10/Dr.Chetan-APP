@@ -283,14 +283,14 @@ export default function HRShiftsScreen() {
           }}
           activeOpacity={0.7}
         >
-          <Ionicons name="refresh" size={18} color="#0284c7" />
+          <Ionicons name="refresh" size={18} color="#d50f0e" />
         </TouchableOpacity>
       </View>
 
       <ScrollView
         style={styles.scroll}
         contentContainerStyle={styles.content}
-        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#0284c7"]} />}
+        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#d50f0e"]} />}
         keyboardShouldPersistTaps="handled"
       >
         {/* BRANCH FILTER PILLS */}
@@ -318,8 +318,8 @@ export default function HRShiftsScreen() {
             <Text style={styles.metricNumber}>{counts.total}</Text>
             <Text style={styles.metricLabel}>Total Staff</Text>
           </View>
-          <View style={[styles.metricCard, { borderLeftColor: "#0284c7", borderLeftWidth: 3 }]}>
-            <Text style={[styles.metricNumber, { color: "#0284c7" }]}>{counts.single}</Text>
+          <View style={[styles.metricCard, { borderLeftColor: "#d50f0e", borderLeftWidth: 3 }]}>
+            <Text style={[styles.metricNumber, { color: "#d50f0e" }]}>{counts.single}</Text>
             <Text style={styles.metricLabel}>Single Shift</Text>
           </View>
           <View style={[styles.metricCard, { borderLeftColor: "#7c3aed", borderLeftWidth: 3 }]}>
@@ -381,7 +381,7 @@ export default function HRShiftsScreen() {
 
         {loading && !refreshing ? (
           <View style={styles.loadingBox}>
-            <ActivityIndicator size="small" color="#0284c7" />
+            <ActivityIndicator size="small" color="#d50f0e" />
             <Text style={styles.loadingText}>Loading shift schedules...</Text>
           </View>
         ) : filteredEmployees.length === 0 ? (
@@ -418,7 +418,7 @@ export default function HRShiftsScreen() {
 
                   {/* Shift Badge */}
                   <View style={[styles.shiftTypeBadge, isSplit ? styles.badgeSplit : styles.badgeSingle]}>
-                    <Text style={[styles.shiftTypeBadgeText, isSplit ? { color: "#7c3aed" } : { color: "#0284c7" }]}>
+                    <Text style={[styles.shiftTypeBadgeText, isSplit ? { color: "#7c3aed" } : { color: "#d50f0e" }]}>
                       {shiftTitle}
                     </Text>
                   </View>
@@ -427,7 +427,7 @@ export default function HRShiftsScreen() {
                 {/* Timing Details Box */}
                 <View style={styles.timingDetailsBox}>
                   <View style={styles.timingRowItem}>
-                    <Ionicons name="time-outline" size={14} color="#0284c7" />
+                    <Ionicons name="time-outline" size={14} color="#d50f0e" />
                     <Text style={styles.timingText}>{shiftHours}</Text>
                   </View>
                   <View style={styles.subTimingRow}>
@@ -450,7 +450,7 @@ export default function HRShiftsScreen() {
                     onPress={() => handleOpenEdit(emp)}
                     activeOpacity={0.8}
                   >
-                    <Ionicons name="pencil" size={13} color="#0284c7" />
+                    <Ionicons name="pencil" size={13} color="#d50f0e" />
                     <Text style={styles.editShiftBtnText}>Edit Shift Timings</Text>
                   </TouchableOpacity>
                 </View>
@@ -671,7 +671,7 @@ const styles = StyleSheet.create({
   refreshBtn: {
     padding: 7,
     borderRadius: 8,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
   },
   scroll: { flex: 1 },
   content: { padding: 14, gap: 12 },
@@ -694,8 +694,8 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   branchPillActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   branchPillText: {
     fontSize: 11.5,
@@ -838,7 +838,7 @@ const styles = StyleSheet.create({
     borderRadius: 8,
   },
   badgeSingle: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
   },
   badgeSplit: {
     backgroundColor: "#f3e8ff",
@@ -896,17 +896,17 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 10,
     paddingVertical: 5,
     borderRadius: 8,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   editShiftBtnText: {
     fontSize: 11,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
 
   // Loading & Empty
@@ -990,7 +990,7 @@ const styles = StyleSheet.create({
     borderRadius: 8,
   },
   toggleBtnActive: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
   },
   toggleBtnText: {
     fontSize: 11.5,
@@ -1034,8 +1034,8 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   gracePillActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   gracePillText: {
     fontSize: 11,
@@ -1067,7 +1067,7 @@ const styles = StyleSheet.create({
   saveBtn: {
     flex: 2,
     flexDirection: "row",
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     borderRadius: 10,
     paddingVertical: 12,
     alignItems: "center",

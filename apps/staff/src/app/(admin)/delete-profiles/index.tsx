@@ -168,7 +168,7 @@ const styles = StyleSheet.create({
     color: "#0f172a",
   },
   searchBtn: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 16,
     borderRadius: 10,
     alignItems: "center",
@@ -185,7 +185,7 @@ const styles = StyleSheet.create({
   },
   foundTag: { fontSize: 9.5, fontWeight: "900", color: "#dc2626", letterSpacing: 0.8 },
   foundName: { fontSize: 16, fontWeight: "800", color: "#0f172a" },
-  foundPhone: { fontSize: 12, color: "#0284c7", fontWeight: "700" },
+  foundPhone: { fontSize: 12, color: "#d50f0e", fontWeight: "700" },
   foundBranch: { fontSize: 11.5, color: "#64748b", fontWeight: "600" },
   foundVisits: { fontSize: 11.5, color: "#0f172a", fontWeight: "700" },
   deleteBtn: {

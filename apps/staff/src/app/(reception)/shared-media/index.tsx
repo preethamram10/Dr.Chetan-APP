@@ -338,7 +338,7 @@ export default function ReceptionSharedMediaScreen() {
       <ScrollView contentContainerStyle={styles.scrollContent}>
         {loading ? (
           <View style={styles.loadingContainer}>
-            <ActivityIndicator size="large" color="#0284c7" />
+            <ActivityIndicator size="large" color="#d50f0e" />
             <Text style={styles.loadingText}>Loading Shared Media Library...</Text>
           </View>
         ) : filteredFolders.length === 0 ? (
@@ -364,7 +364,7 @@ export default function ReceptionSharedMediaScreen() {
                 >
                   <View style={styles.folderHeaderLeft}>
                     <View style={styles.folderIconWrap}>
-                      <Ionicons name="folder" size={20} color="#0284c7" />
+                      <Ionicons name="folder" size={20} color="#d50f0e" />
                     </View>
                     <View style={styles.folderTitleWrap}>
                       <View style={styles.folderNameRow}>
@@ -389,7 +389,7 @@ export default function ReceptionSharedMediaScreen() {
                         handleOpenAddLink(folder);
                       }}
                     >
-                      <Ionicons name="add-circle" size={22} color="#0284c7" />
+                      <Ionicons name="add-circle" size={22} color="#d50f0e" />
                     </TouchableOpacity>
 
                     <TouchableOpacity
@@ -429,7 +429,7 @@ export default function ReceptionSharedMediaScreen() {
                             onPress={() => handleOpenLink(link.url)}
                           >
                             <View style={styles.linkIconCircle}>
-                              <Ionicons name="link" size={14} color="#0284c7" />
+                              <Ionicons name="link" size={14} color="#d50f0e" />
                             </View>
                             <View style={styles.linkTextContainer}>
                               <Text style={styles.linkNameText} numberOfLines={1}>
@@ -453,7 +453,7 @@ export default function ReceptionSharedMediaScreen() {
                               style={styles.actionBtn}
                               onPress={() => handleOpenLink(link.url)}
                             >
-                              <Ionicons name="open-outline" size={16} color="#0284c7" />
+                              <Ionicons name="open-outline" size={16} color="#d50f0e" />
                             </TouchableOpacity>
 
                             <TouchableOpacity
@@ -639,10 +639,10 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 10,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     alignItems: "center",
     justifyContent: "center",
-    shadowColor: "#0284c7",
+    shadowColor: "#d50f0e",
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.2,
     shadowRadius: 4,
@@ -728,9 +728,9 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "space-between",
     padding: 14,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderBottomWidth: 1,
-    borderBottomColor: "#e0f2fe",
+    borderBottomColor: "#fef2f2",
   },
   folderHeaderLeft: {
     flexDirection: "row",
@@ -741,7 +741,7 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 10,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
     marginRight: 10,
@@ -763,12 +763,12 @@ const styles = StyleSheet.create({
     paddingHorizontal: 6,
     paddingVertical: 1,
     borderRadius: 10,
-    backgroundColor: "#bae6fd",
+    backgroundColor: "#fecaca",
   },
   countBadgeText: {
     fontSize: 10,
     fontWeight: "800",
-    color: "#0369a1",
+    color: "#b00c0b",
   },
   folderDescText: {
     fontSize: 11,
@@ -803,7 +803,7 @@ const styles = StyleSheet.create({
   addLinkInlineText: {
     fontSize: 12,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   linkRow: {
     flexDirection: "row",
@@ -826,7 +826,7 @@ const styles = StyleSheet.create({
     width: 28,
     height: 28,
     borderRadius: 8,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
     marginRight: 8,
@@ -841,7 +841,7 @@ const styles = StyleSheet.create({
   },
   linkUrlText: {
     fontSize: 11,
-    color: "#0284c7",
+    color: "#d50f0e",
     marginTop: 1,
   },
   linkActionsWrap: {
@@ -892,7 +892,7 @@ const styles = StyleSheet.create({
   modalSub: {
     fontSize: 11,
     fontWeight: "600",
-    color: "#0284c7",
+    color: "#d50f0e",
     marginTop: 2,
   },
   modalBody: {
@@ -935,7 +935,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 16,
     paddingVertical: 10,
     borderRadius: 10,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
   },
   submitBtnText: {
     fontSize: 12,

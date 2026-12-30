@@ -344,7 +344,7 @@ export default function IncompleteAppointmentsView({ role }: Props) {
                 type="button"
                 onClick={handleExportCSV}
                 disabled={exporting || totalCount === 0}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-extrabold shadow-xs cursor-pointer disabled:opacity-50"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-extrabold shadow-xs cursor-pointer disabled:opacity-50"
               >
                 <Download className="w-3.5 h-3.5" />
                 <span>{exporting ? "Exporting..." : "Export CSV"}</span>
@@ -369,13 +369,13 @@ export default function IncompleteAppointmentsView({ role }: Props) {
                   setSearch(e.target.value);
                   setPage(1);
                 }}
-                className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-sky-500"
+                className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#d50f0e]"
               />
             </div>
 
             {/* Branch Filter (Admin & HR) or Locked Badge (Reception) */}
             {isReception ? (
-              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-sky-50 border border-sky-200 text-xs font-extrabold text-sky-800">
+              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-red-50 border border-red-200 text-xs font-extrabold text-sky-800">
                 <Building2 className="w-3.5 h-3.5" />
                 <span>{lockedBranch || "Branch"}</span>
               </div>
@@ -388,7 +388,7 @@ export default function IncompleteAppointmentsView({ role }: Props) {
                     setSelectedBranch(e.target.value);
                     setPage(1);
                   }}
-                  className="px-3 py-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-700 bg-white focus:outline-none focus:ring-2 focus:ring-sky-500"
+                  className="px-3 py-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-700 bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]"
                 >
                   <option value="ALL">All Branches</option>
                   {branches.map((b) => (
@@ -420,7 +420,7 @@ export default function IncompleteAppointmentsView({ role }: Props) {
                   onClick={() => handlePeriodChange(opt.id)}
                   className={`px-3 py-1.5 rounded-lg text-[11.5px] font-bold transition cursor-pointer ${
                     period === opt.id
-                      ? "bg-[#0284c7] text-white shadow-xs"
+                      ? "bg-[#d50f0e] text-white shadow-xs"
                       : "bg-slate-100 text-slate-600 hover:bg-slate-200"
                   }`}
                 >
@@ -547,7 +547,7 @@ export default function IncompleteAppointmentsView({ role }: Props) {
                             type="button"
                             onClick={() => openActionModal("book", appt)}
                             title="Book New Appointment"
-                            className="w-8 h-8 rounded-lg bg-sky-50 hover:bg-sky-100 border border-sky-200 text-[#0284c7] flex items-center justify-center transition cursor-pointer"
+                            className="w-8 h-8 rounded-lg bg-red-50 hover:bg-red-100 border border-red-200 text-[#d50f0e] flex items-center justify-center transition cursor-pointer"
                           >
                             <CalendarPlus className="w-3.5 h-3.5" />
                           </button>
@@ -691,7 +691,7 @@ export default function IncompleteAppointmentsView({ role }: Props) {
               <button
                 type="submit"
                 disabled={modalSaving}
-                className="px-4 py-2 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-extrabold cursor-pointer disabled:opacity-50"
+                className="px-4 py-2 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-extrabold cursor-pointer disabled:opacity-50"
               >
                 {modalSaving
                   ? "Saving..."

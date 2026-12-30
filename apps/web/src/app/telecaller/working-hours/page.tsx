@@ -55,7 +55,7 @@ export default function TelecallerWorkingHoursPage() {
       <main className="flex-1 flex flex-col min-w-0 h-full overflow-y-auto">
         <header className="sticky top-0 z-10 bg-white border-b border-slate-200 px-6 py-4 shadow-2xs flex items-center justify-between flex-wrap gap-3">
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-xl bg-sky-50 text-[#0284c7] border border-sky-200 flex items-center justify-center">
+            <div className="w-9 h-9 rounded-xl bg-red-50 text-[#d50f0e] border border-red-200 flex items-center justify-center">
               <Clock className="w-4 h-4" />
             </div>
             <div>
@@ -79,7 +79,7 @@ export default function TelecallerWorkingHoursPage() {
               disabled={loading}
               className="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-xs font-bold text-slate-700 flex items-center gap-1.5 cursor-pointer"
             >
-              <RefreshCw className={`w-3.5 h-3.5 ${loading ? "animate-spin text-sky-600" : ""}`} />
+              <RefreshCw className={`w-3.5 h-3.5 ${loading ? "animate-spin text-[#d50f0e]" : ""}`} />
               <span>Refresh</span>
             </button>
           </div>
@@ -109,7 +109,7 @@ export default function TelecallerWorkingHoursPage() {
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-xs">
                     {records.map((r, idx) => (
-                      <tr key={r.id || idx} className="hover:bg-sky-50/30">
+                      <tr key={r.id || idx} className="hover:bg-red-50/30">
                         <td className="py-2.5 px-4 font-bold text-slate-900">
                           {r.date || r.attendanceDate || "—"}
                         </td>
@@ -123,7 +123,7 @@ export default function TelecallerWorkingHoursPage() {
                           {r.workingHours || r.totalHours || "—"}
                         </td>
                         <td className="py-2.5 px-3">
-                          <span className="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-sky-50 text-sky-700 border border-sky-200">
+                          <span className="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-red-50 text-[#b00c0b] border border-red-200">
                             {r.status || "PRESENT"}
                           </span>
                         </td>

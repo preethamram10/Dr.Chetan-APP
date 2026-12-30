@@ -120,7 +120,7 @@ export default function TelecallerDailyActivitiesPage() {
       <main className="flex-1 flex flex-col min-w-0 h-full overflow-y-auto">
         <header className="sticky top-0 z-10 bg-white border-b border-slate-200 px-6 py-4 shadow-2xs flex items-center justify-between flex-wrap gap-3">
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-xl bg-sky-50 text-[#0284c7] border border-sky-200 flex items-center justify-center">
+            <div className="w-9 h-9 rounded-xl bg-red-50 text-[#d50f0e] border border-red-200 flex items-center justify-center">
               <Activity className="w-4 h-4" />
             </div>
             <div>
@@ -144,7 +144,7 @@ export default function TelecallerDailyActivitiesPage() {
               disabled={loading}
               className="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-xs font-bold text-slate-700 flex items-center gap-1.5 cursor-pointer"
             >
-              <RefreshCw className={`w-3.5 h-3.5 ${loading ? "animate-spin text-sky-600" : ""}`} />
+              <RefreshCw className={`w-3.5 h-3.5 ${loading ? "animate-spin text-[#d50f0e]" : ""}`} />
               <span>Refresh</span>
             </button>
           </div>
@@ -177,7 +177,7 @@ export default function TelecallerDailyActivitiesPage() {
                   min={0}
                   value={totalCalls}
                   onChange={(e) => setTotalCalls(e.target.value)}
-                  className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm font-bold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-sky-500/20"
+                  className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm font-bold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20"
                 />
               </div>
 
@@ -190,7 +190,7 @@ export default function TelecallerDailyActivitiesPage() {
                   min={0}
                   value={followUps}
                   onChange={(e) => setFollowUps(e.target.value)}
-                  className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm font-bold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-sky-500/20"
+                  className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm font-bold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20"
                 />
               </div>
 
@@ -203,7 +203,7 @@ export default function TelecallerDailyActivitiesPage() {
                   min={0}
                   value={contacts}
                   onChange={(e) => setContacts(e.target.value)}
-                  className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm font-bold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-sky-500/20"
+                  className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm font-bold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20"
                 />
               </div>
 
@@ -216,7 +216,7 @@ export default function TelecallerDailyActivitiesPage() {
                   min={0}
                   value={gReviews}
                   onChange={(e) => setGReviews(e.target.value)}
-                  className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm font-bold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-sky-500/20"
+                  className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm font-bold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20"
                 />
               </div>
 
@@ -229,7 +229,7 @@ export default function TelecallerDailyActivitiesPage() {
                   min={0}
                   value={videoReviews}
                   onChange={(e) => setVideoReviews(e.target.value)}
-                  className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm font-bold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-sky-500/20"
+                  className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm font-bold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20"
                 />
               </div>
             </div>
@@ -243,7 +243,7 @@ export default function TelecallerDailyActivitiesPage() {
                 value={workNotes}
                 onChange={(e) => setWorkNotes(e.target.value)}
                 placeholder="Write summary of today's calls, bookings, and pending follow-ups..."
-                className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-xs font-medium text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-sky-500/20"
+                className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-xs font-medium text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20"
               />
             </div>
 
@@ -251,7 +251,7 @@ export default function TelecallerDailyActivitiesPage() {
               <button
                 type="submit"
                 disabled={saving}
-                className="px-5 py-2.5 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-extrabold flex items-center gap-2 shadow-xs cursor-pointer disabled:opacity-60"
+                className="px-5 py-2.5 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-extrabold flex items-center gap-2 shadow-xs cursor-pointer disabled:opacity-60"
               >
                 <Send className="w-3.5 h-3.5" />
                 <span>{saving ? "Submitting..." : "Submit Daily Activity"}</span>

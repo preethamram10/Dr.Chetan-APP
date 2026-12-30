@@ -98,7 +98,7 @@ export default function ChangeMobileModal({
       >
         <div className="px-5 py-4 border-b border-slate-100 flex items-center justify-between bg-slate-50/70">
           <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-lg bg-sky-100 text-[#0284c7] flex items-center justify-center">
+            <div className="w-8 h-8 rounded-lg bg-red-100 text-[#d50f0e] flex items-center justify-center">
               <Phone className="w-4 h-4" />
             </div>
             <div>
@@ -127,7 +127,7 @@ export default function ChangeMobileModal({
             <label className="block text-xs font-bold text-slate-700 mb-1.5">
               New 10-Digit Mobile Number *
             </label>
-            <div className="flex items-center rounded-xl border border-slate-300 bg-white focus-within:border-[#0284c7] focus-within:ring-2 focus-within:ring-sky-500/20 overflow-hidden">
+            <div className="flex items-center rounded-xl border border-slate-300 bg-white focus-within:border-[#d50f0e] focus-within:ring-2 focus-within:ring-[#d50f0e]/20 overflow-hidden">
               <span className="px-3 py-2.5 bg-slate-50 border-r border-slate-200 text-xs font-bold text-slate-500">
                 +91
               </span>
@@ -161,7 +161,7 @@ export default function ChangeMobileModal({
             <button
               type="submit"
               disabled={saving}
-              className="px-4 py-2 rounded-xl text-xs font-extrabold text-white bg-[#0284c7] hover:bg-[#0369a1] disabled:opacity-50 flex items-center gap-1.5 cursor-pointer"
+              className="px-4 py-2 rounded-xl text-xs font-extrabold text-white bg-[#d50f0e] hover:bg-[#b00c0b] disabled:opacity-50 flex items-center gap-1.5 cursor-pointer"
             >
               <CheckCircle2 className="w-3.5 h-3.5" />
               <span>{saving ? "Updating..." : "Update Mobile Number"}</span>

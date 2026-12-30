@@ -160,7 +160,7 @@ export default function PackagesScreen() {
                     {pt.name}
                   </Text>
                   {pt.regId ? (
-                    <Text style={[styles.profileChipId, active && { color: "#e0f2fe" }]}>
+                    <Text style={[styles.profileChipId, active && { color: "#fef2f2" }]}>
                       {pt.regId}
                     </Text>
                   ) : null}
@@ -193,7 +193,7 @@ export default function PackagesScreen() {
         ) : visiblePackages.length === 0 ? (
           <View style={styles.emptyCard}>
             <View style={styles.emptyIconBox}>
-              <Ionicons name="cube-outline" size={32} color="#0284c7" />
+              <Ionicons name="cube-outline" size={32} color="#d50f0e" />
             </View>
             <Text style={styles.emptyTitle}>No Packages Found</Text>
             <Text style={styles.emptySub}>
@@ -242,7 +242,7 @@ export default function PackagesScreen() {
                   </View>
                   <View style={styles.metricBox}>
                     <Text style={styles.metricLabel}>Days Left</Text>
-                    <Text style={[styles.metricVal, { color: "#0369a1" }]}>
+                    <Text style={[styles.metricVal, { color: "#b00c0b" }]}>
                       {pkg.daysLeft} days
                     </Text>
                   </View>
@@ -374,8 +374,8 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   profileChipActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   profileChipText: { fontSize: 12, fontWeight: "800", color: "#1e293b" },
   profileChipId: { fontSize: 10, fontWeight: "700", color: "#64748b", marginTop: 1 },
@@ -395,7 +395,7 @@ const styles = StyleSheet.create({
     width: 58,
     height: 58,
     borderRadius: 20,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
     marginBottom: 4,

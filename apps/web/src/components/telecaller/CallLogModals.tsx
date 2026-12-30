@@ -81,7 +81,7 @@ export function CallLogHistoryModal({
       <div className="bg-white rounded-2xl border border-slate-200 shadow-2xl w-full max-w-lg overflow-hidden animate-in fade-in zoom-in-95 duration-150">
         <div className="px-5 py-4 border-b border-slate-100 flex items-center justify-between bg-slate-50/70">
           <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-lg bg-sky-100 text-[#0284c7] flex items-center justify-center">
+            <div className="w-8 h-8 rounded-lg bg-red-100 text-[#d50f0e] flex items-center justify-center">
               <Info className="w-4 h-4" />
             </div>
             <div>
@@ -101,26 +101,26 @@ export function CallLogHistoryModal({
         </div>
 
         <div className="p-5 max-h-[65vh] overflow-y-auto space-y-3">
-          <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/70 flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div className="p-3 rounded-xl bg-red-50/70 border border-red-200/70 flex flex-wrap items-center justify-between gap-2 text-xs">
             <div>
-              <span className="text-[10px] font-bold uppercase text-sky-700 block">Current Outcome</span>
+              <span className="text-[10px] font-bold uppercase text-[#b00c0b] block">Current Outcome</span>
               <span className="font-extrabold text-slate-900">{log.callOutcome || "—"}</span>
             </div>
             <div>
-              <span className="text-[10px] font-bold uppercase text-sky-700 block">Follow-up Date</span>
+              <span className="text-[10px] font-bold uppercase text-[#b00c0b] block">Follow-up Date</span>
               <span className="font-bold text-slate-900">
                 {log.followUpDate ? formatDateDMY(log.followUpDate) : "Not set"}
                 {log.followUpTime ? ` (${log.followUpTime})` : ""}
               </span>
             </div>
             <div>
-              <span className="text-[10px] font-bold uppercase text-sky-700 block">Agent</span>
+              <span className="text-[10px] font-bold uppercase text-[#b00c0b] block">Agent</span>
               <span className="font-bold text-slate-900">{log.agentName || "Telecaller"}</span>
             </div>
           </div>
 
           <div className="flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-500 pt-1">
-            <History className="w-3.5 h-3.5 text-[#0284c7]" />
+            <History className="w-3.5 h-3.5 text-[#d50f0e]" />
             <span>Timeline ({historyList.length})</span>
           </div>
 
@@ -139,7 +139,7 @@ export function CallLogHistoryModal({
                   </span>
                 </div>
                 {entry.followUpDate && (
-                  <div className="text-[11px] font-semibold text-sky-700 flex items-center gap-1">
+                  <div className="text-[11px] font-semibold text-[#b00c0b] flex items-center gap-1">
                     <Calendar className="w-3 h-3" />
                     <span>
                       Follow-up: {formatDateDMY(entry.followUpDate)}
@@ -273,7 +273,7 @@ export function CallLogUpdateModal({
               required
               value={outcome}
               onChange={(e) => setOutcome(e.target.value)}
-              className="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50 font-bold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+              className="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50 font-bold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
             >
               {STANDARD_CALL_OUTCOMES.map((oc) => (
                 <option key={oc} value={oc}>
@@ -294,7 +294,7 @@ export function CallLogUpdateModal({
                 value={customOutcome}
                 onChange={(e) => setCustomOutcome(e.target.value)}
                 placeholder="Enter custom call outcome..."
-                className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 font-semibold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 font-semibold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
               />
             </div>
           )}
@@ -303,26 +303,26 @@ export function CallLogUpdateModal({
             <div className="grid grid-cols-2 gap-3">
               <div>
                 <label className="block font-bold text-slate-700 mb-1.5 flex items-center gap-1">
-                  <Calendar className="w-3.5 h-3.5 text-[#0284c7]" />
+                  <Calendar className="w-3.5 h-3.5 text-[#d50f0e]" />
                   <span>Follow-up Date (Calendar)</span>
                 </label>
                 <input
                   type="date"
                   value={followUpDate}
                   onChange={(e) => setFollowUpDate(e.target.value)}
-                  className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 font-bold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                  className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 font-bold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                 />
               </div>
               <div>
                 <label className="block font-bold text-slate-700 mb-1.5 flex items-center gap-1">
-                  <Clock className="w-3.5 h-3.5 text-[#0284c7]" />
+                  <Clock className="w-3.5 h-3.5 text-[#d50f0e]" />
                   <span>Follow-up Time</span>
                 </label>
                 <input
                   type="time"
                   value={followUpTime}
                   onChange={(e) => setFollowUpTime(e.target.value)}
-                  className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 font-bold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                  className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 font-bold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                 />
               </div>
             </div>
@@ -337,7 +337,7 @@ export function CallLogUpdateModal({
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
               placeholder="Enter updated discussion & outcome notes..."
-              className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 font-medium text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+              className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 font-medium text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
             />
           </div>
 
@@ -352,7 +352,7 @@ export function CallLogUpdateModal({
             <button
               type="submit"
               disabled={saving}
-              className="px-4 py-2 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white font-bold flex items-center gap-1.5 shadow-sm disabled:opacity-50 cursor-pointer"
+              className="px-4 py-2 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-bold flex items-center gap-1.5 shadow-sm disabled:opacity-50 cursor-pointer"
             >
               <CheckCircle2 className="w-3.5 h-3.5" />
               <span>{saving ? "Saving..." : "Save Update"}</span>

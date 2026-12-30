@@ -256,8 +256,8 @@ export default function BranchRevenueQualityPanel({
       value: loading ? "–" : metrics?.arpu !== null && metrics?.arpu !== undefined ? formatINR(metrics.arpu) : "–",
       unit: "per patient",
       icon: TrendingUp,
-      color: "text-sky-600 bg-sky-50 border-sky-200",
-      accent: "from-sky-500/10 to-blue-500/5",
+      color: "text-[#d50f0e] bg-red-50 border-red-200",
+      accent: "from-[#d50f0e]/10 to-blue-500/5",
     },
     {
       id: "monthly_rate",
@@ -281,8 +281,8 @@ export default function BranchRevenueQualityPanel({
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3.5 pb-4 border-b border-slate-100">
         <div>
           <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-sky-100 text-[#0284c7] flex items-center justify-center font-bold shadow-2xs">
-              <TrendingUp className="w-4 h-4 text-[#0284c7]" />
+            <div className="w-8 h-8 rounded-lg bg-red-100 text-[#d50f0e] flex items-center justify-center font-bold shadow-2xs">
+              <TrendingUp className="w-4 h-4 text-[#d50f0e]" />
             </div>
             <div>
               <h2 className="text-base font-bold text-slate-900 tracking-tight flex items-center gap-2">
@@ -307,7 +307,7 @@ export default function BranchRevenueQualityPanel({
                 aria-label="Select Branch"
                 value={selectedBranch}
                 onChange={(e) => setSelectedBranch(e.target.value)}
-                className="appearance-none pl-8 pr-8 py-1.5 text-xs font-semibold text-slate-700 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-lg shadow-2xs focus:outline-hidden focus:ring-2 focus:ring-sky-500 transition-all cursor-pointer"
+                className="appearance-none pl-8 pr-8 py-1.5 text-xs font-semibold text-slate-700 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-lg shadow-2xs focus:outline-hidden focus:ring-2 focus:ring-[#d50f0e] transition-all cursor-pointer"
               >
                 {BRANCHES.map((b) => (
                   <option key={b.id} value={b.id}>
@@ -398,7 +398,7 @@ export default function BranchRevenueQualityPanel({
             title="Refresh metrics"
             className="p-1.5 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-lg border border-slate-200 transition-all disabled:opacity-50 cursor-pointer shadow-2xs"
           >
-            <RefreshCw className={`w-3.5 h-3.5 ${loading ? "animate-spin text-sky-600" : ""}`} />
+            <RefreshCw className={`w-3.5 h-3.5 ${loading ? "animate-spin text-[#d50f0e]" : ""}`} />
           </button>
         </div>
       </div>
@@ -500,7 +500,7 @@ export default function BranchRevenueQualityPanel({
                     <td className="py-2 px-3 text-right font-mono text-slate-700">
                       {b.avgDuration !== null ? `${b.avgDuration.toFixed(1)} mos` : "–"}
                     </td>
-                    <td className="py-2 px-3 text-right font-mono text-sky-700 font-semibold">
+                    <td className="py-2 px-3 text-right font-mono text-[#b00c0b] font-semibold">
                       {b.arpu !== null ? formatINR(b.arpu) : "–"}
                     </td>
                     <td className="py-2 px-3 text-right font-mono text-rose-700 font-semibold">
@@ -524,7 +524,7 @@ export default function BranchRevenueQualityPanel({
                   <td className="py-2.5 px-3 text-right font-mono text-amber-700">
                     {metrics?.avgDuration !== null ? `${metrics?.avgDuration.toFixed(1)} mos` : "–"}
                   </td>
-                  <td className="py-2.5 px-3 text-right font-mono text-sky-700">
+                  <td className="py-2.5 px-3 text-right font-mono text-[#b00c0b]">
                     {metrics?.arpu !== null ? formatINR(metrics?.arpu) : "–"}
                   </td>
                   <td className="py-2.5 px-3 text-right font-mono text-rose-700">

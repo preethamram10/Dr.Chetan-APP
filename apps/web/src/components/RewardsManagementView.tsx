@@ -122,7 +122,7 @@ export default function RewardsManagementView() {
               onClick={() => setActiveTab("notifications")}
               className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-extrabold transition cursor-pointer ${
                 activeTab === "notifications"
-                  ? "bg-white text-[#0284c7] shadow-xs"
+                  ? "bg-white text-[#d50f0e] shadow-xs"
                   : "text-slate-600 hover:text-slate-900"
               }`}
             >
@@ -164,7 +164,7 @@ export default function RewardsManagementView() {
             <div className="flex items-start justify-between gap-4 flex-wrap pb-4 border-b border-slate-100">
               <div className="space-y-1 flex-1 min-w-[260px]">
                 <div className="flex items-center gap-2">
-                  <Clock className="w-4 h-4 text-[#0284c7]" />
+                  <Clock className="w-4 h-4 text-[#d50f0e]" />
                   <h2 className="text-sm font-extrabold text-slate-900">
                     Medicine Pill Notification Timings (Patient App)
                   </h2>
@@ -222,7 +222,7 @@ export default function RewardsManagementView() {
                     disabled={!notificationsEnabled}
                     value={morningTime}
                     onChange={(e) => setMorningTime(e.target.value)}
-                    className="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500 disabled:opacity-50"
+                    className="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e] disabled:opacity-50"
                   />
                 </div>
                 <div>
@@ -235,7 +235,7 @@ export default function RewardsManagementView() {
                     disabled={!notificationsEnabled}
                     value={eveningTime}
                     onChange={(e) => setEveningTime(e.target.value)}
-                    className="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500 disabled:opacity-50"
+                    className="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e] disabled:opacity-50"
                   />
                 </div>
               </div>
@@ -243,7 +243,7 @@ export default function RewardsManagementView() {
               <button
                 type="submit"
                 disabled={savingTimings}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-extrabold shadow-xs cursor-pointer disabled:opacity-50"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-extrabold shadow-xs cursor-pointer disabled:opacity-50"
               >
                 <Save className="w-4 h-4" />
                 <span>{savingTimings ? "Saving..." : "Save Timings"}</span>
@@ -276,7 +276,7 @@ export default function RewardsManagementView() {
           <button
             type="submit"
             disabled={saving}
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-extrabold shadow-xs cursor-pointer disabled:opacity-50"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-extrabold shadow-xs cursor-pointer disabled:opacity-50"
           >
             <Save className="w-4 h-4" />
             <span>{saving ? "Saving..." : "Save Points"}</span>
@@ -287,7 +287,7 @@ export default function RewardsManagementView() {
         <div className="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden">
           <div className="px-5 py-4 border-b border-slate-100 flex items-center justify-between flex-wrap gap-3">
             <div className="flex items-center gap-2">
-              <Users className="w-4 h-4 text-[#0284c7]" />
+              <Users className="w-4 h-4 text-[#d50f0e]" />
               <h2 className="text-sm font-extrabold text-slate-900">
                 Patient Reward Balances ({filtered.length})
               </h2>
@@ -300,7 +300,7 @@ export default function RewardsManagementView() {
                 placeholder="Search name, phone, wallet code..."
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
-                className="w-full pl-8 pr-3 py-1.5 rounded-xl border border-slate-200 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-sky-500"
+                className="w-full pl-8 pr-3 py-1.5 rounded-xl border border-slate-200 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#d50f0e]"
               />
             </div>
           </div>

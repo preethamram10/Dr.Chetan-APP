@@ -301,7 +301,7 @@ export default function TelecallerPunchScreen() {
 
           {/* Shift Policy Pill */}
           <View style={styles.shiftPolicyPill}>
-            <Ionicons name="time-outline" size={14} color="#0284c7" />
+            <Ionicons name="time-outline" size={14} color="#d50f0e" />
             <Text style={styles.shiftPolicyText}>
               {todayRecord?.shiftHours ? `Shift: ${todayRecord.shiftHours}` : "Telecaller Shift • Facial + GPS Verified"}
             </Text>
@@ -429,7 +429,7 @@ export default function TelecallerPunchScreen() {
 
             <View style={styles.verifyDetailsBox}>
               <View style={styles.verifyRow}>
-                <Ionicons name="time-outline" size={16} color="#0284c7" />
+                <Ionicons name="time-outline" size={16} color="#d50f0e" />
                 <Text style={styles.verifyLabel}>Time Stamp:</Text>
                 <Text style={styles.verifyVal}>{currentTime} • {currentDate}</Text>
               </View>
@@ -446,8 +446,8 @@ export default function TelecallerPunchScreen() {
                   disabled={detectingLocation}
                   style={{ flexDirection: "row", alignItems: "center", gap: 4, paddingVertical: 4, paddingHorizontal: 8, backgroundColor: "#f1f5f9", borderRadius: 6 }}
                 >
-                  <Ionicons name="refresh" size={12} color="#0284c7" />
-                  <Text style={{ fontSize: 10.5, fontWeight: "700", color: "#0284c7" }}>
+                  <Ionicons name="refresh" size={12} color="#d50f0e" />
+                  <Text style={{ fontSize: 10.5, fontWeight: "700", color: "#d50f0e" }}>
                     {detectingLocation ? "Locating..." : "Retry GPS"}
                   </Text>
                 </TouchableOpacity>
@@ -462,13 +462,13 @@ export default function TelecallerPunchScreen() {
                     onPress={handleTakeSelfie}
                     style={{ marginTop: 8, paddingHorizontal: 12, paddingVertical: 5, backgroundColor: "#f1f5f9", borderRadius: 8 }}
                   >
-                    <Text style={{ fontSize: 11, fontWeight: "700", color: "#0284c7" }}>Retake Selfie</Text>
+                    <Text style={{ fontSize: 11, fontWeight: "700", color: "#d50f0e" }}>Retake Selfie</Text>
                   </TouchableOpacity>
                 </View>
               ) : (
                 <View style={styles.selfiePlaceholder}>
                   <View style={styles.cameraIconCircle}>
-                    <Ionicons name="camera" size={30} color="#0284c7" />
+                    <Ionicons name="camera" size={30} color="#d50f0e" />
                   </View>
                   <Text style={styles.selfiePromptTitle}>Facial Verification Required</Text>
                   <Text style={styles.selfiePromptSub}>
@@ -541,9 +541,9 @@ const styles = StyleSheet.create({
     width: 34,
     height: 34,
     borderRadius: 10,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -571,14 +571,14 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 6,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 10,
     paddingVertical: 6,
     borderRadius: 10,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
-  shiftPolicyText: { fontSize: 11, fontWeight: "700", color: "#0369a1", flex: 1 },
+  shiftPolicyText: { fontSize: 11, fontWeight: "700", color: "#b00c0b", flex: 1 },
   punchDetailsRow: {
     flexDirection: "row",
     backgroundColor: "#f8fafc",
@@ -672,7 +672,7 @@ const styles = StyleSheet.create({
     width: 56,
     height: 56,
     borderRadius: 28,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -682,7 +682,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 6,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 16,
     paddingVertical: 10,
     borderRadius: 10,

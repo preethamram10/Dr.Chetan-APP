@@ -510,7 +510,7 @@ export function printPayCutSlip(cut: PayCutSlipData, emp?: PayCutEmployeeData | 
         <img src="${cut.image}" alt="Proof" style="max-height: 140px; border-radius: 6px; border: 1px solid #cbd5e1;" />
       </div>
     ` : `
-      <div style="color: #0284c7;">Document Attachment: ${cut.image}</div>
+      <div style="color: #d50f0e;">Document Attachment: ${cut.image}</div>
     `}
   </div>
   ` : ""}

@@ -128,7 +128,7 @@ export default function TelecallerWorkingHoursScreen() {
         }
       >
         {loading && records.length === 0 ? (
-          <ActivityIndicator size="large" color="#0284c7" style={{ marginTop: 30 }} />
+          <ActivityIndicator size="large" color="#d50f0e" style={{ marginTop: 30 }} />
         ) : records.length === 0 ? (
           <View style={styles.emptyBox}>
             <Ionicons name="time-outline" size={38} color="#cbd5e1" />
@@ -187,9 +187,9 @@ const styles = StyleSheet.create({
     width: 34,
     height: 34,
     borderRadius: 10,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -204,7 +204,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "#e2e8f0",
   },
-  chipActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  chipActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   chipText: { fontSize: 12, fontWeight: "700", color: "#475569" },
   chipTextActive: { color: "#ffffff" },
   content: { padding: 16, gap: 10, paddingBottom: 32 },
@@ -221,14 +221,14 @@ const styles = StyleSheet.create({
   cardTop: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" },
   dateText: { fontSize: 13, fontWeight: "800", color: "#0f172a" },
   badge: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 8,
     paddingVertical: 2,
     borderRadius: 6,
   },
-  badgeText: { fontSize: 10, fontWeight: "800", color: "#0284c7" },
+  badgeText: { fontSize: 10, fontWeight: "800", color: "#d50f0e" },
   timesRow: { flexDirection: "row", justifyContent: "space-between" },
   inText: { fontSize: 11.5, fontWeight: "700", color: "#059669" },
   outText: { fontSize: 11.5, fontWeight: "700", color: "#e11d48" },

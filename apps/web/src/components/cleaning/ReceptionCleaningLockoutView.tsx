@@ -341,13 +341,13 @@ export default function ReceptionCleaningLockoutView({
         )}
 
         {task.status === "UNDER_REVIEW" && (
-          <div className="p-5 rounded-2xl bg-sky-50 border border-sky-200 text-sky-900 space-y-3">
+          <div className="p-5 rounded-2xl bg-red-50 border border-red-200 text-sky-900 space-y-3">
             <div className="flex items-start justify-between gap-3 flex-wrap">
               <div className="flex items-start gap-3">
-                <Clock className="w-5 h-5 text-sky-600 shrink-0 mt-0.5 animate-spin" />
+                <Clock className="w-5 h-5 text-[#d50f0e] shrink-0 mt-0.5 animate-spin" />
                 <div className="text-xs">
                   <p className="font-extrabold text-sm">Photos Saved &amp; Submitted for Verification</p>
-                  <p className="mt-0.5 text-sky-700">
+                  <p className="mt-0.5 text-[#b00c0b]">
                     All photos are securely uploaded to AWS S3. Waiting for Admin or HR approval.
                   </p>
                 </div>
@@ -358,7 +358,7 @@ export default function ReceptionCleaningLockoutView({
                 type="button"
                 disabled={isCheckingStatus}
                 onClick={handleCheckStatus}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-black shadow-xs transition-all disabled:opacity-50"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-black shadow-xs transition-all disabled:opacity-50"
               >
                 <RefreshCw className={`w-3.5 h-3.5 ${isCheckingStatus ? "animate-spin" : ""}`} />
                 <span>{isCheckingStatus ? "Checking Status..." : "Check Status"}</span>
@@ -366,7 +366,7 @@ export default function ReceptionCleaningLockoutView({
             </div>
 
             {checkStatusFeedback && (
-              <div className="px-3 py-1.5 rounded-xl bg-white/90 border border-sky-200 text-xs font-bold text-sky-800">
+              <div className="px-3 py-1.5 rounded-xl bg-white/90 border border-red-200 text-xs font-bold text-sky-800">
                 {checkStatusFeedback}
               </div>
             )}
@@ -488,7 +488,7 @@ export default function ReceptionCleaningLockoutView({
                         className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-bold rounded-xl shadow-xs transition-all hover:scale-[1.02] active:scale-[0.98] ${
                           hasPhotos
                             ? "bg-slate-800 hover:bg-slate-900 text-white"
-                            : "bg-[#0284c7] hover:bg-[#0369a1] text-white"
+                            : "bg-[#d50f0e] hover:bg-[#b00c0b] text-white"
                         }`}
                       >
                         <Camera className="w-3.5 h-3.5" />
@@ -512,7 +512,7 @@ export default function ReceptionCleaningLockoutView({
                 {localPhotos.length === 0 && task.status !== "UNDER_REVIEW" && (
                   <div
                     onClick={() => triggerUploadForField(field.id)}
-                    className="p-4 rounded-xl border border-dashed border-slate-300 hover:border-sky-400 bg-slate-50/70 hover:bg-sky-50/40 text-center cursor-pointer transition-colors flex items-center justify-center gap-2 text-xs font-bold text-slate-500 hover:text-sky-700"
+                    className="p-4 rounded-xl border border-dashed border-slate-300 hover:border-sky-400 bg-slate-50/70 hover:bg-red-50/40 text-center cursor-pointer transition-colors flex items-center justify-center gap-2 text-xs font-bold text-slate-500 hover:text-[#b00c0b]"
                   >
                     <Camera className="w-4 h-4 text-slate-400" />
                     <span>Click here to snap photo or upload image of {field.name}</span>
@@ -597,7 +597,7 @@ export default function ReceptionCleaningLockoutView({
               type="button"
               disabled={isCheckingStatus}
               onClick={handleCheckStatus}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl text-xs font-black bg-sky-600 hover:bg-sky-700 text-white shadow-md transition-all hover:scale-[1.01] active:scale-[0.99] disabled:opacity-50"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl text-xs font-black bg-[#d50f0e] hover:bg-[#b00c0b] text-white shadow-md transition-all hover:scale-[1.01] active:scale-[0.99] disabled:opacity-50"
             >
               <RefreshCw className={`w-4 h-4 ${isCheckingStatus ? "animate-spin" : ""}`} />
               <span>{isCheckingStatus ? "Checking Status..." : "Check Status & Unlock"}</span>

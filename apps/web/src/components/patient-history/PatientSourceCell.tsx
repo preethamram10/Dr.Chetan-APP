@@ -90,7 +90,7 @@ export default function PatientSourceCell({
               : "Change patient source"
           }
           onChange={(e) => handleChange(e.target.value)}
-          className={`px-2 py-1 rounded-lg text-[11px] font-bold border focus:outline-none focus:ring-2 focus:ring-sky-500 ${
+          className={`px-2 py-1 rounded-lg text-[11px] font-bold border focus:outline-none focus:ring-2 focus:ring-[#d50f0e] ${
             locked
               ? "bg-slate-100 text-slate-500 border-slate-200 cursor-not-allowed opacity-80"
               : "bg-slate-100 text-slate-800 border-slate-200 cursor-pointer"
@@ -124,7 +124,7 @@ export default function PatientSourceCell({
               <span className="font-bold text-slate-700">
                 {log.previousSource} → {log.newSource}
               </span>{" "}
-              <span className="font-semibold text-[#0284c7]">
+              <span className="font-semibold text-[#d50f0e]">
                 by {formatSourceRoleLabel(log.changedByRole)}
               </span>
               <div className="text-[9.5px] text-slate-400">

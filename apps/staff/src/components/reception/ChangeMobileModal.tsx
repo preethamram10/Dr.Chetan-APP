@@ -132,7 +132,7 @@ export const PatientMenuAndMobileModal: React.FC<PatientMenuAndMobileModalProps>
                 onOpenMobileModal();
               }}
             >
-              <Ionicons name="call-outline" size={18} color="#0284c7" />
+              <Ionicons name="call-outline" size={18} color="#d50f0e" />
               <Text style={styles.menuItemText}>Change Mobile Number</Text>
             </TouchableOpacity>
             <TouchableOpacity style={styles.menuCancel} onPress={onCloseMenu}>
@@ -157,7 +157,7 @@ export const PatientMenuAndMobileModal: React.FC<PatientMenuAndMobileModalProps>
           <View style={styles.modalCard} onStartShouldSetResponder={() => true}>
             <View style={styles.header}>
               <View style={styles.iconCircle}>
-                <Ionicons name="call" size={18} color="#0284c7" />
+                <Ionicons name="call" size={18} color="#d50f0e" />
               </View>
               <View style={{ flex: 1 }}>
                 <Text style={styles.title}>Change Mobile Number</Text>
@@ -248,9 +248,9 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     paddingHorizontal: 12,
     borderRadius: 12,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   menuItemText: {
     fontSize: 14,
@@ -285,7 +285,7 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 10,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -346,7 +346,7 @@ const styles = StyleSheet.create({
   cancelText: { fontSize: 13, fontWeight: "700", color: "#334155" },
   saveBtn: {
     flex: 1.5,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     borderRadius: 12,
     paddingVertical: 11,
     alignItems: "center",

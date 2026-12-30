@@ -24,8 +24,8 @@ const { width: SCREEN_WIDTH } = Dimensions.get("window");
 const DRAWER_WIDTH = Math.min(SCREEN_WIDTH * 0.78, 320);
 
 const COLORS = {
-  blue: "#0284c7",
-  blueLight: "#e0f2fe",
+  blue: "#d50f0e",
+  blueLight: "#fef2f2",
   purple: "#7c3aed",
   purpleLight: "#f3e8ff",
   green: "#16a34a",
@@ -236,7 +236,7 @@ export default function HRDashboard() {
             onPress={() => router.push("/(hr)/branch-management" as any)}
             activeOpacity={0.8}
           >
-            <View style={[styles.cardIconBoxGreen, { backgroundColor: "#0284c7" }]}>
+            <View style={[styles.cardIconBoxGreen, { backgroundColor: "#d50f0e" }]}>
               <Ionicons name="business-outline" size={20} color={COLORS.white} />
             </View>
             <Text style={styles.cardNumber}>
@@ -419,7 +419,7 @@ export default function HRDashboard() {
             onPress={() => router.push("/(hr)/appointments" as any)}
             activeOpacity={0.7}
           >
-            <View style={[styles.menuIconCircle, { backgroundColor: "#e0f2fe" }]}>
+            <View style={[styles.menuIconCircle, { backgroundColor: "#fef2f2" }]}>
               <Ionicons name="calendar-outline" size={22} color={COLORS.blue} />
             </View>
             <View style={styles.menuTextContainer}>
@@ -516,7 +516,7 @@ export default function HRDashboard() {
             activeOpacity={0.7}
           >
             <View style={styles.menuIconCircle}>
-              <Ionicons name="locate-outline" size={22} color="#0284c7" />
+              <Ionicons name="locate-outline" size={22} color="#d50f0e" />
             </View>
             <View style={styles.menuTextContainer}>
               <Text style={styles.menuTitle}>Branch &amp; Staff Target Management</Text>
@@ -642,12 +642,12 @@ export default function HRDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="grid" size={18} color="#0284c7" />
+                  <Ionicons name="grid" size={18} color="#d50f0e" />
                 </View>
-                <Text style={[styles.drawerMenuText, { color: "#0284c7", fontWeight: "700" }]}>
+                <Text style={[styles.drawerMenuText, { color: "#d50f0e", fontWeight: "700" }]}>
                   Dashboard Overview
                 </Text>
-                <Ionicons name="chevron-forward" size={16} color="#0284c7" />
+                <Ionicons name="chevron-forward" size={16} color="#d50f0e" />
               </TouchableOpacity>
 
               <TouchableOpacity
@@ -655,8 +655,8 @@ export default function HRDashboard() {
                 onPress={() => handleNavigate("/(hr)/appointments")}
                 activeOpacity={0.75}
               >
-                <View style={[styles.drawerIconBox, { backgroundColor: "#e0f2fe" }]}>
-                  <Ionicons name="calendar-outline" size={18} color="#0284c7" />
+                <View style={[styles.drawerIconBox, { backgroundColor: "#fef2f2" }]}>
+                  <Ionicons name="calendar-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>Book Appointment</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -704,7 +704,7 @@ export default function HRDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="globe-outline" size={18} color="#0284c7" />
+                  <Ionicons name="globe-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>Website Bookings</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -716,7 +716,7 @@ export default function HRDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="business-outline" size={18} color="#0284c7" />
+                  <Ionicons name="business-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>Branch Management</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -742,7 +742,7 @@ export default function HRDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="locate-outline" size={18} color="#0284c7" />
+                  <Ionicons name="locate-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>Target Management</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -754,7 +754,7 @@ export default function HRDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="receipt-outline" size={18} color="#0284c7" />
+                  <Ionicons name="receipt-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>Fee Requests</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -778,7 +778,7 @@ export default function HRDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="people-outline" size={18} color="#0284c7" />
+                  <Ionicons name="people-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>All Patient List</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -792,7 +792,7 @@ export default function HRDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="people-circle-outline" size={18} color="#0284c7" />
+                  <Ionicons name="people-circle-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>Staff Management</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -804,7 +804,7 @@ export default function HRDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="document-text-outline" size={18} color="#0284c7" />
+                  <Ionicons name="document-text-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>Employee Daily Works</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -926,7 +926,7 @@ export default function HRDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="calendar-outline" size={18} color="#0284c7" />
+                  <Ionicons name="calendar-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>All Follow-Ups</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -950,7 +950,7 @@ export default function HRDashboard() {
                 activeOpacity={0.75}
               >
                 <View style={styles.drawerIconBox}>
-                  <Ionicons name="call-outline" size={18} color="#0284c7" />
+                  <Ionicons name="call-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.drawerMenuText}>Telecaller Updates</Text>
                 <Ionicons name="chevron-forward" size={16} color="#94a3b8" />
@@ -1296,14 +1296,14 @@ const styles = StyleSheet.create({
   metricItemSky: {
     flex: 1,
     minWidth: "45%",
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     padding: 10,
     borderRadius: 8,
   },
   metricLabelSky: {
     fontSize: 10,
     fontWeight: "700",
-    color: "#0369a1",
+    color: "#b00c0b",
   },
   metricItemGreen: {
     flex: 1,
@@ -1420,7 +1420,7 @@ const styles = StyleSheet.create({
     width: 40,
     height: 40,
     borderRadius: 10,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
     marginRight: 12,
@@ -1557,7 +1557,7 @@ const styles = StyleSheet.create({
     backgroundColor: "transparent",
   },
   drawerMenuItemActive: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
   },
   drawerIconBox: {
     width: 28,

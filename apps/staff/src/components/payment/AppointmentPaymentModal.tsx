@@ -2359,11 +2359,11 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
   };
 
   const renderRazorpayUpiQrCard = (qrAmount: number, subtitleLabel?: string) => (
-    <View style={{ marginTop: 14, backgroundColor: "#f0f9ff", borderWidth: 2, borderColor: "#38bdf8", borderRadius: 20, padding: 14, alignItems: "center" }}>
+    <View style={{ marginTop: 14, backgroundColor: "#fef2f2", borderWidth: 2, borderColor: "#eab308", borderRadius: 20, padding: 14, alignItems: "center" }}>
       {/* Header */}
       <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", width: "100%", marginBottom: 10 }}>
         <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
-          <View style={{ width: 34, height: 34, borderRadius: 10, backgroundColor: "#0284c7", alignItems: "center", justifyContent: "center" }}>
+          <View style={{ width: 34, height: 34, borderRadius: 10, backgroundColor: "#d50f0e", alignItems: "center", justifyContent: "center" }}>
             <Ionicons name="qr-code" size={18} color="#ffffff" />
           </View>
           <View>
@@ -2371,8 +2371,8 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
             <Text style={{ fontSize: 10, fontWeight: "600", color: "#64748b" }}>Dr.Chetan's Homeo • Auto-Detect</Text>
           </View>
         </View>
-        <View style={{ backgroundColor: "#e0f2fe", paddingHorizontal: 8, paddingVertical: 3, borderRadius: 8 }}>
-          <Text style={{ fontSize: 10, fontWeight: "800", color: "#0369a1" }}>LIVE QR</Text>
+        <View style={{ backgroundColor: "#fef2f2", paddingHorizontal: 8, paddingVertical: 3, borderRadius: 8 }}>
+          <Text style={{ fontSize: 10, fontWeight: "800", color: "#b00c0b" }}>LIVE QR</Text>
         </View>
       </View>
 
@@ -2397,7 +2397,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
       >
         {isGeneratingQr ? (
           <View style={{ alignItems: "center", gap: 8 }}>
-            <ActivityIndicator size="large" color="#0284c7" />
+            <ActivityIndicator size="large" color="#d50f0e" />
             <Text style={{ fontSize: 11, fontWeight: "700", color: "#64748b" }}>Generating Razorpay QR...</Text>
           </View>
         ) : (
@@ -2427,7 +2427,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
           alignItems: "center",
           justifyContent: "center",
           gap: 6,
-          backgroundColor: "#0284c7",
+          backgroundColor: "#d50f0e",
           paddingVertical: 7,
           paddingHorizontal: 14,
           borderRadius: 10,
@@ -2450,9 +2450,9 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
           </Text>
         </View>
       ) : (
-        <View style={{ flexDirection: "row", alignItems: "center", gap: 6, marginBottom: 12, backgroundColor: "#e0f2fe", paddingVertical: 6, paddingHorizontal: 12, borderRadius: 20 }}>
-          <ActivityIndicator size="small" color="#0284c7" />
-          <Text style={{ fontSize: 11, fontWeight: "700", color: "#0369a1" }}>
+        <View style={{ flexDirection: "row", alignItems: "center", gap: 6, marginBottom: 12, backgroundColor: "#fef2f2", paddingVertical: 6, paddingHorizontal: 12, borderRadius: 20 }}>
+          <ActivityIndicator size="small" color="#d50f0e" />
+          <Text style={{ fontSize: 11, fontWeight: "700", color: "#b00c0b" }}>
             Waiting for patient scan • Auto-detecting...
           </Text>
         </View>
@@ -2731,7 +2731,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                               <Text style={styles.receiptFieldLabel}>PATIENT NAME</Text>
                               <Text style={styles.receiptFieldValueBold}>{completedInvoice?.patientName || appointment.patientName}</Text>
                               {!!(completedInvoice?.registrationId || appointment.registrationId) && (
-                                <Text style={{ fontSize: 11, fontWeight: "700", color: "#0284c7", marginTop: 2 }}>
+                                <Text style={{ fontSize: 11, fontWeight: "700", color: "#d50f0e", marginTop: 2 }}>
                                   Reg ID: {completedInvoice?.registrationId || appointment.registrationId}
                                 </Text>
                               )}
@@ -2892,7 +2892,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                   <Text style={styles.breakdownRowDesc}>Package Treatment Installment</Text>
                                   <Text style={{ fontSize: 9.5, color: "#64748b" }}>{pkgName || "Care Package"}</Text>
                                 </View>
-                                <Text style={[styles.breakdownRowAmount, { color: "#0284c7" }]}>
+                                <Text style={[styles.breakdownRowAmount, { color: "#d50f0e" }]}>
                                   ₹{Number(displayTotal).toFixed(2)}
                                 </Text>
                               </View>
@@ -3180,7 +3180,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                           <Ionicons
                             name={isMultiPayEnabled ? "checkmark-circle" : "sparkles"}
                             size={14}
-                            color={isMultiPayEnabled ? "#ffffff" : "#0284c7"}
+                            color={isMultiPayEnabled ? "#ffffff" : "#d50f0e"}
                           />
                           <Text
                             style={[
@@ -3218,7 +3218,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                 <Ionicons
                                   name={isSelected ? "checkbox" : "square-outline"}
                                   size={20}
-                                  color={isSelected ? "#0284c7" : "#94a3b8"}
+                                  color={isSelected ? "#d50f0e" : "#94a3b8"}
                                 />
                                 <View style={{ flex: 1 }}>
                                   <View style={{ flexDirection: "row", alignItems: "center", gap: 6, flexWrap: "wrap" }}>
@@ -3260,7 +3260,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                     <Text style={styles.multiPayMemberTargetSub}>Split consultation &amp; medicine within target</Text>
                                   </View>
                                   <View style={styles.multiPayMemberTargetInputWrap}>
-                                    <Text style={{ fontSize: 13, fontWeight: "900", color: "#0284c7" }}>₹</Text>
+                                    <Text style={{ fontSize: 13, fontWeight: "900", color: "#d50f0e" }}>₹</Text>
                                     <TextInput
                                       style={styles.multiPayMemberTargetInput}
                                       keyboardType="numeric"
@@ -3308,7 +3308,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                       <Ionicons
                                         name={member.includeConsultFee ? "checkbox" : "square-outline"}
                                         size={18}
-                                        color={member.includeConsultFee ? "#0284c7" : "#94a3b8"}
+                                        color={member.includeConsultFee ? "#d50f0e" : "#94a3b8"}
                                       />
                                       <View style={{ flex: 1 }}>
                                         <Text style={styles.multiPaySectionTitle}>
@@ -3384,7 +3384,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                           }}
                                           activeOpacity={0.7}
                                         >
-                                          <Ionicons name="add-circle-outline" size={14} color="#0284c7" />
+                                          <Ionicons name="add-circle-outline" size={14} color="#d50f0e" />
                                           <Text style={styles.multiPayAddMedBtnText}>+ Add Medicine Items</Text>
                                         </TouchableOpacity>
                                       ) : (
@@ -3438,7 +3438,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                               onPress={() => handleAddMedicineToMember(member.appointmentId)}
                                               activeOpacity={0.7}
                                             >
-                                              <Ionicons name="add-circle-outline" size={14} color="#0284c7" />
+                                              <Ionicons name="add-circle-outline" size={14} color="#d50f0e" />
                                               <Text style={styles.multiPayAddMedBtnText}>+ Add Item</Text>
                                             </TouchableOpacity>
                                           </View>
@@ -3462,7 +3462,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                         <Ionicons
                                           name={member.includeMedicineFee ? "checkbox" : "square-outline"}
                                           size={18}
-                                          color={member.includeMedicineFee ? "#0284c7" : "#94a3b8"}
+                                          color={member.includeMedicineFee ? "#d50f0e" : "#94a3b8"}
                                         />
                                         <Text style={styles.multiPaySectionTitle}>Medical Request (Medicines)</Text>
                                       </TouchableOpacity>
@@ -3539,7 +3539,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                           onPress={() => handleAddMedicineToMember(member.appointmentId)}
                                           activeOpacity={0.7}
                                         >
-                                          <Ionicons name="add-circle-outline" size={14} color="#0284c7" />
+                                          <Ionicons name="add-circle-outline" size={14} color="#d50f0e" />
                                           <Text style={styles.multiPayAddMedBtnText}>+ Add Remedy to Medical Request</Text>
                                         </TouchableOpacity>
                                       </View>
@@ -3579,7 +3579,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                     />
                                     <TouchableOpacity
                                       style={{
-                                        backgroundColor: "#0284c7",
+                                        backgroundColor: "#d50f0e",
                                         paddingHorizontal: 10,
                                         paddingVertical: 7,
                                         borderRadius: 7,
@@ -3774,8 +3774,8 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                           <View style={{ flexDirection: "row", alignItems: "center", gap: 6, flexWrap: "wrap" }}>
                             <Text style={styles.targetCardTitle}>Target Amount (Consultation + Medicine):</Text>
                             {isPackageMode && (
-                              <View style={{ backgroundColor: "#e0f2fe", paddingHorizontal: 6, paddingVertical: 1.5, borderRadius: 4 }}>
-                                <Text style={{ fontSize: 9, fontWeight: "800", color: "#0284c7" }}>Covered Under Package</Text>
+                              <View style={{ backgroundColor: "#fef2f2", paddingHorizontal: 6, paddingVertical: 1.5, borderRadius: 4 }}>
+                                <Text style={{ fontSize: 9, fontWeight: "800", color: "#d50f0e" }}>Covered Under Package</Text>
                               </View>
                             )}
                           </View>
@@ -3886,9 +3886,9 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                   <Text style={[styles.packageStatLabel, { color: "#16a34a" }]}>PAID SO FAR</Text>
                                   <Text style={[styles.packageStatValue, { color: "#15803d" }]}>₹{pkgPaid.toLocaleString()}</Text>
                                 </View>
-                                <View style={[styles.packageStatBox, { borderColor: "#bae6fd", backgroundColor: "#f0f9ff" }]}>
-                                  <Text style={[styles.packageStatLabel, { color: "#0284c7" }]}>REMAINING</Text>
-                                  <Text style={[styles.packageStatValue, { color: "#0369a1" }]}>₹{pkgPending.toLocaleString()}</Text>
+                                <View style={[styles.packageStatBox, { borderColor: "#fecaca", backgroundColor: "#fef2f2" }]}>
+                                  <Text style={[styles.packageStatLabel, { color: "#d50f0e" }]}>REMAINING</Text>
+                                  <Text style={[styles.packageStatValue, { color: "#b00c0b" }]}>₹{pkgPending.toLocaleString()}</Text>
                                 </View>
                               </View>
 
@@ -3916,7 +3916,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                           ) : (
                             <View style={styles.packagePausedInfoBox}>
                               <View style={{ flexDirection: "row", alignItems: "center", gap: 5 }}>
-                                <Ionicons name="information-circle" size={16} color="#0369a1" />
+                                <Ionicons name="information-circle" size={16} color="#b00c0b" />
                                 <Text style={styles.packagePausedTitle}>Package Installment Paused for this Visit</Text>
                               </View>
                               <Text style={styles.packagePausedSub}>
@@ -3941,7 +3941,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                   <Ionicons
                                     name={(isTelecallerPrePaid || includeConsult) ? "checkmark-circle" : "ellipse-outline"}
                                     size={22}
-                                    color={isTelecallerPrePaid ? "#16a34a" : (includeConsult ? "#0284c7" : "#cbd5e1")}
+                                    color={isTelecallerPrePaid ? "#16a34a" : (includeConsult ? "#d50f0e" : "#cbd5e1")}
                                   />
                                   <View style={styles.feeCardTextCol}>
                                     <Text style={styles.feeCardTitle}>
@@ -4118,7 +4118,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                         onPress={() => setShowDetailedMedicines(true)}
                                         style={{ paddingVertical: 2, paddingHorizontal: 6 }}
                                       >
-                                        <Text style={{ fontSize: 11, fontWeight: "700", color: "#0284c7" }}>
+                                        <Text style={{ fontSize: 11, fontWeight: "700", color: "#d50f0e" }}>
                                           View Details ▾
                                         </Text>
                                       </TouchableOpacity>
@@ -4149,7 +4149,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                   <Ionicons
                                     name={includeMedicine && paymentType !== "consultation" ? "checkmark-circle" : "ellipse-outline"}
                                     size={22}
-                                    color={includeMedicine && paymentType !== "consultation" ? "#0284c7" : "#cbd5e1"}
+                                    color={includeMedicine && paymentType !== "consultation" ? "#d50f0e" : "#cbd5e1"}
                                   />
                                   <View style={styles.feeCardTextCol}>
                                     <Text style={[styles.feeCardTitle, paymentType === "consultation" && { color: "#94a3b8" }]}>Prescribed Medicines</Text>
@@ -4346,7 +4346,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                 <Ionicons
                                   name={includeDiet && canChargeDiet && !isPackageMode ? "checkmark-circle" : "ellipse-outline"}
                                   size={22}
-                                  color={includeDiet && canChargeDiet && !isPackageMode ? "#0284c7" : "#cbd5e1"}
+                                  color={includeDiet && canChargeDiet && !isPackageMode ? "#d50f0e" : "#cbd5e1"}
                                 />
                                 <View style={styles.feeCardTextCol}>
                                   <Text style={styles.feeCardTitle}>Diet Plan Fee</Text>
@@ -4642,7 +4642,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                         {selectedMethod === "Send Pay to app" && (
                           <View style={{ marginTop: 14, backgroundColor: "#f8fafc", borderWidth: 1.5, borderColor: "#cbd5e1", borderRadius: 18, padding: 14, gap: 10 }}>
                             <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
-                              <View style={{ width: 36, height: 36, borderRadius: 10, backgroundColor: appPayStatus === "paid" ? "#059669" : "#0284c7", alignItems: "center", justifyContent: "center" }}>
+                              <View style={{ width: 36, height: 36, borderRadius: 10, backgroundColor: appPayStatus === "paid" ? "#059669" : "#d50f0e", alignItems: "center", justifyContent: "center" }}>
                                 <Ionicons name="phone-portrait-outline" size={20} color="#ffffff" />
                               </View>
                               <View style={{ flex: 1 }}>
@@ -4655,7 +4655,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
 
                             {appPayStatus === "idle" && (
                               <TouchableOpacity
-                                style={{ backgroundColor: "#0284c7", paddingVertical: 11, borderRadius: 12, alignItems: "center", opacity: isSubmitting ? 0.6 : 1 }}
+                                style={{ backgroundColor: "#d50f0e", paddingVertical: 11, borderRadius: 12, alignItems: "center", opacity: isSubmitting ? 0.6 : 1 }}
                                 disabled={isSubmitting}
                                 onPress={handleSendToPatientApp}
                               >
@@ -4672,7 +4672,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                 </Text>
                                 <View style={{ flexDirection: "row", gap: 8 }}>
                                   <TouchableOpacity
-                                    style={{ flex: 1, backgroundColor: "#e0f2fe", paddingVertical: 9, borderRadius: 10, alignItems: "center" }}
+                                    style={{ flex: 1, backgroundColor: "#fef2f2", paddingVertical: 9, borderRadius: 10, alignItems: "center" }}
                                     onPress={async () => {
                                       if (!appointment?.id) return;
                                       const res = await apiFetch<any>(`/reception/payment?appointmentId=${encodeURIComponent(appointment.id)}`);
@@ -4684,7 +4684,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                       }
                                     }}
                                   >
-                                    <Text style={{ color: "#0369a1", fontSize: 11.5, fontWeight: "800" }}>Check Status</Text>
+                                    <Text style={{ color: "#b00c0b", fontSize: 11.5, fontWeight: "800" }}>Check Status</Text>
                                   </TouchableOpacity>
                                   <TouchableOpacity
                                     style={{ flex: 1, backgroundColor: "#fef2f2", borderWidth: 1, borderColor: "#fecaca", paddingVertical: 9, borderRadius: 10, alignItems: "center" }}
@@ -4727,23 +4727,23 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
 
                         {/* COUNTER UPI (CLINIC DESK QR - SAME AS CASH) */}
                         {selectedMethod === "Counter UPI" && (
-                          <View style={{ marginTop: 14, backgroundColor: "#f0f9ff", borderWidth: 1, borderColor: "#bae6fd", borderRadius: 18, padding: 14 }}>
+                          <View style={{ marginTop: 14, backgroundColor: "#fef2f2", borderWidth: 1, borderColor: "#fecaca", borderRadius: 18, padding: 14 }}>
                             <View style={{ flexDirection: "row", alignItems: "center", gap: 10, marginBottom: 8 }}>
-                              <View style={{ width: 36, height: 36, borderRadius: 10, backgroundColor: "#0284c7", alignItems: "center", justifyContent: "center" }}>
+                              <View style={{ width: 36, height: 36, borderRadius: 10, backgroundColor: "#d50f0e", alignItems: "center", justifyContent: "center" }}>
                                 <Ionicons name="storefront-outline" size={20} color="#ffffff" />
                               </View>
                               <View style={{ flex: 1 }}>
                                 <Text style={{ fontSize: 13, fontWeight: "800", color: "#0f172a" }}>Counter UPI (Clinic Desk QR)</Text>
                                 <Text style={{ fontSize: 11, color: "#64748b" }}>Handled same as Cash • Direct counter collection</Text>
                               </View>
-                              <View style={{ backgroundColor: "#e0f2fe", paddingHorizontal: 8, paddingVertical: 3, borderRadius: 8 }}>
-                                <Text style={{ fontSize: 10, fontWeight: "800", color: "#0284c7" }}>MANUAL DESK</Text>
+                              <View style={{ backgroundColor: "#fef2f2", paddingHorizontal: 8, paddingVertical: 3, borderRadius: 8 }}>
+                                <Text style={{ fontSize: 10, fontWeight: "800", color: "#d50f0e" }}>MANUAL DESK</Text>
                               </View>
                             </View>
-                            <View style={{ backgroundColor: "#ffffff", borderRadius: 10, padding: 10, borderWidth: 1, borderColor: "#e0f2fe" }}>
+                            <View style={{ backgroundColor: "#ffffff", borderRadius: 10, padding: 10, borderWidth: 1, borderColor: "#fef2f2" }}>
                               <Text style={{ fontSize: 11.5, color: "#334155", fontWeight: "600", lineHeight: 18 }}>
                                 • Patient scans the clinic counter printed QR code directly.
-                                {"\n"}• Amount to Collect: <Text style={{ fontWeight: "900", color: "#0284c7" }}>₹{(isPayLater ? effectivePaidToday : totalAmountDue).toLocaleString()}</Text>
+                                {"\n"}• Amount to Collect: <Text style={{ fontWeight: "900", color: "#d50f0e" }}>₹{(isPayLater ? effectivePaidToday : totalAmountDue).toLocaleString()}</Text>
                                 {"\n"}• Tap "Complete Consultation & Collect Payment" below to record this payment.
                               </Text>
                             </View>
@@ -4864,7 +4864,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                     </Text>
                                     <ActivityIndicator size="small" color="#9333ea" />
                                   </View>
-                                  <Text selectable style={{ fontSize: 10.5, color: "#0284c7", fontWeight: "700" }}>
+                                  <Text selectable style={{ fontSize: 10.5, color: "#d50f0e", fontWeight: "700" }}>
                                     {cardPaymentLinkData.paymentLinkUrl}
                                   </Text>
                                   <View style={{ flexDirection: "row", gap: 8 }}>
@@ -4945,12 +4945,12 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
 
                         {/* SPLIT PAYMENT BREAKDOWN (MOBILE APP) */}
                         {selectedMethod === "Split" && (
-                          <View style={{ marginTop: 12, backgroundColor: "#f0f9ff", borderWidth: 1.5, borderColor: "#38bdf8", borderRadius: 16, padding: 12 }}>
+                          <View style={{ marginTop: 12, backgroundColor: "#fef2f2", borderWidth: 1.5, borderColor: "#eab308", borderRadius: 16, padding: 12 }}>
                             {/* Header & Presets */}
                             <View style={{ marginBottom: 10 }}>
                               <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center", marginBottom: 6 }}>
                                 <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
-                                  <View style={{ width: 22, height: 22, borderRadius: 6, backgroundColor: "#0284c7", alignItems: "center", justifyContent: "center" }}>
+                                  <View style={{ width: 22, height: 22, borderRadius: 6, backgroundColor: "#d50f0e", alignItems: "center", justifyContent: "center" }}>
                                     <Text style={{ color: "#ffffff", fontWeight: "900", fontSize: 11 }}>⚡</Text>
                                   </View>
                                   <View>
@@ -4975,9 +4975,9 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                     setIsSplitUpiPaid(false);
                                     setIsSplitCardPaid(false);
                                   }}
-                                  style={{ backgroundColor: "#ffffff", borderWidth: 1, borderColor: "#bae6fd", borderRadius: 6, paddingHorizontal: 7, paddingVertical: 4 }}
+                                  style={{ backgroundColor: "#ffffff", borderWidth: 1, borderColor: "#fecaca", borderRadius: 6, paddingHorizontal: 7, paddingVertical: 4 }}
                                 >
-                                  <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#0369a1" }}>Cash + UPI</Text>
+                                  <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#b00c0b" }}>Cash + UPI</Text>
                                 </TouchableOpacity>
                                 <TouchableOpacity
                                   onPress={() => {
@@ -4991,9 +4991,9 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                     setIsSplitUpiPaid(false);
                                     setIsSplitCardPaid(false);
                                   }}
-                                  style={{ backgroundColor: "#ffffff", borderWidth: 1, borderColor: "#bae6fd", borderRadius: 6, paddingHorizontal: 7, paddingVertical: 4 }}
+                                  style={{ backgroundColor: "#ffffff", borderWidth: 1, borderColor: "#fecaca", borderRadius: 6, paddingHorizontal: 7, paddingVertical: 4 }}
                                 >
-                                  <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#0369a1" }}>Cash + Card</Text>
+                                  <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#b00c0b" }}>Cash + Card</Text>
                                 </TouchableOpacity>
                                 <TouchableOpacity
                                   onPress={() => {
@@ -5007,9 +5007,9 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                     setIsSplitUpiPaid(false);
                                     setIsSplitCardPaid(false);
                                   }}
-                                  style={{ backgroundColor: "#ffffff", borderWidth: 1, borderColor: "#bae6fd", borderRadius: 6, paddingHorizontal: 7, paddingVertical: 4 }}
+                                  style={{ backgroundColor: "#ffffff", borderWidth: 1, borderColor: "#fecaca", borderRadius: 6, paddingHorizontal: 7, paddingVertical: 4 }}
                                 >
-                                  <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#0369a1" }}>Cash + Counter UPI</Text>
+                                  <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#b00c0b" }}>Cash + Counter UPI</Text>
                                 </TouchableOpacity>
                                 <TouchableOpacity
                                   onPress={() => {
@@ -5021,16 +5021,16 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                     setSplitUpi(quarter);
                                     setSplitCard(targetToPay - (quarter * 3));
                                   }}
-                                  style={{ backgroundColor: "#ffffff", borderWidth: 1, borderColor: "#bae6fd", borderRadius: 6, paddingHorizontal: 7, paddingVertical: 4 }}
+                                  style={{ backgroundColor: "#ffffff", borderWidth: 1, borderColor: "#fecaca", borderRadius: 6, paddingHorizontal: 7, paddingVertical: 4 }}
                                 >
-                                  <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#0369a1" }}>All 4 Options</Text>
+                                  <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#b00c0b" }}>All 4 Options</Text>
                                 </TouchableOpacity>
                               </View>
                             </View>
 
                             {/* Step 1: Opt-in Toggles */}
-                            <View style={{ backgroundColor: "#ffffff", borderRadius: 12, padding: 8, borderWidth: 1, borderColor: "#bae6fd", marginBottom: 8 }}>
-                              <Text style={{ fontSize: 10, fontWeight: "800", color: "#0369a1", marginBottom: 6 }}>
+                            <View style={{ backgroundColor: "#ffffff", borderRadius: 12, padding: 8, borderWidth: 1, borderColor: "#fecaca", marginBottom: 8 }}>
+                              <Text style={{ fontSize: 10, fontWeight: "800", color: "#b00c0b", marginBottom: 6 }}>
                                 Step 1: Tap to Choose Split Modes
                               </Text>
                               <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 6 }}>
@@ -5080,16 +5080,16 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                         paddingHorizontal: 8,
                                         paddingVertical: 5,
                                         borderRadius: 8,
-                                        backgroundColor: isOpted ? "#e0f2fe" : "#f8fafc",
+                                        backgroundColor: isOpted ? "#fef2f2" : "#f8fafc",
                                         borderWidth: 1,
-                                        borderColor: isOpted ? "#0284c7" : "#e2e8f0",
+                                        borderColor: isOpted ? "#d50f0e" : "#e2e8f0",
                                       }}
                                     >
-                                      <Ionicons name={opt.icon as any} size={12} color={isOpted ? "#0284c7" : "#64748b"} />
-                                      <Text style={{ fontSize: 10, fontWeight: "800", color: isOpted ? "#0369a1" : "#64748b" }}>
+                                      <Ionicons name={opt.icon as any} size={12} color={isOpted ? "#d50f0e" : "#64748b"} />
+                                      <Text style={{ fontSize: 10, fontWeight: "800", color: isOpted ? "#b00c0b" : "#64748b" }}>
                                         {opt.label}
                                       </Text>
-                                      {isOpted && <Text style={{ fontSize: 10, fontWeight: "900", color: "#0284c7" }}>✓</Text>}
+                                      {isOpted && <Text style={{ fontSize: 10, fontWeight: "900", color: "#d50f0e" }}>✓</Text>}
                                     </TouchableOpacity>
                                   );
                                 })}
@@ -5116,7 +5116,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                             setSplitCash(Math.max(0, rem));
                                           }}
                                         >
-                                          <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#0284c7" }}>Fill Remaining</Text>
+                                          <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#d50f0e" }}>Fill Remaining</Text>
                                         </TouchableOpacity>
                                       );
                                     })()}
@@ -5148,7 +5148,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                 <View style={{ backgroundColor: "#ffffff", borderRadius: 10, borderWidth: 1, borderColor: "#e2e8f0", padding: 8 }}>
                                   <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center", marginBottom: 4 }}>
                                     <View style={{ flexDirection: "row", alignItems: "center", gap: 5 }}>
-                                      <Ionicons name="storefront-outline" size={14} color="#0284c7" />
+                                      <Ionicons name="storefront-outline" size={14} color="#d50f0e" />
                                       <Text style={{ fontSize: 11, fontWeight: "800", color: "#334155" }}>Counter UPI (Desk QR) (₹)</Text>
                                     </View>
                                     {(() => {
@@ -5161,7 +5161,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                             setSplitCounterUpi(Math.max(0, rem));
                                           }}
                                         >
-                                          <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#0284c7" }}>Fill Remaining</Text>
+                                          <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#d50f0e" }}>Fill Remaining</Text>
                                         </TouchableOpacity>
                                       );
                                     })()}
@@ -5190,11 +5190,11 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
 
                               {/* 3. Online UPI / QR Code (if opted) */}
                               {optedSplitModes.includes("upi") && (
-                                <View style={{ backgroundColor: isSplitUpiPaid ? "#f0fdf4" : "#ffffff", borderRadius: 10, borderWidth: 1, borderColor: isSplitUpiPaid ? "#86efac" : "#bae6fd", padding: 8 }}>
+                                <View style={{ backgroundColor: isSplitUpiPaid ? "#f0fdf4" : "#ffffff", borderRadius: 10, borderWidth: 1, borderColor: isSplitUpiPaid ? "#86efac" : "#fecaca", padding: 8 }}>
                                   <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center", marginBottom: 4 }}>
                                     <View style={{ flexDirection: "row", alignItems: "center", gap: 5 }}>
-                                      <Ionicons name="qr-code" size={14} color="#0284c7" />
-                                      <Text style={{ fontSize: 11, fontWeight: "800", color: "#0369a1" }}>Online UPI (Razorpay QR) (₹)</Text>
+                                      <Ionicons name="qr-code" size={14} color="#d50f0e" />
+                                      <Text style={{ fontSize: 11, fontWeight: "800", color: "#b00c0b" }}>Online UPI (Razorpay QR) (₹)</Text>
                                     </View>
                                     {!isSplitUpiPaid && (() => {
                                       const targetToPay = isPayLater ? effectivePaidToday : totalAmountDue;
@@ -5206,16 +5206,16 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                             setSplitUpi(Math.max(0, rem));
                                           }}
                                         >
-                                          <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#0284c7" }}>Fill Remaining</Text>
+                                          <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#d50f0e" }}>Fill Remaining</Text>
                                         </TouchableOpacity>
                                       );
                                     })()}
                                   </View>
 
-                                  <View style={{ flexDirection: "row", alignItems: "center", backgroundColor: "#f0f9ff", borderRadius: 8, paddingHorizontal: 8, borderWidth: 1, borderColor: "#bae6fd" }}>
-                                    <Text style={{ fontWeight: "700", color: "#0284c7", marginRight: 4 }}>₹</Text>
+                                  <View style={{ flexDirection: "row", alignItems: "center", backgroundColor: "#fef2f2", borderRadius: 8, paddingHorizontal: 8, borderWidth: 1, borderColor: "#fecaca" }}>
+                                    <Text style={{ fontWeight: "700", color: "#d50f0e", marginRight: 4 }}>₹</Text>
                                     <TextInput
-                                      style={{ flex: 1, height: 36, fontSize: 13, fontWeight: "800", color: "#0369a1" }}
+                                      style={{ flex: 1, height: 36, fontSize: 13, fontWeight: "800", color: "#b00c0b" }}
                                       keyboardType="numeric"
                                       placeholder="0"
                                       editable={!isSplitUpiPaid}
@@ -5251,7 +5251,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                     <View style={{ gap: 6, marginTop: 6 }}>
                                       <TouchableOpacity
                                         onPress={() => setShowSplitRazorpayQr(!showSplitRazorpayQr)}
-                                        style={{ backgroundColor: "#0284c7", borderRadius: 8, paddingVertical: 7, paddingHorizontal: 10, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 6 }}
+                                        style={{ backgroundColor: "#d50f0e", borderRadius: 8, paddingVertical: 7, paddingHorizontal: 10, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 6 }}
                                       >
                                         <Ionicons name="qr-code" size={14} color="#ffffff" />
                                         <Text style={{ color: "#ffffff", fontWeight: "800", fontSize: 11 }}>
@@ -5291,7 +5291,7 @@ ${upiUri}`);
                                         <View style={{ backgroundColor: "#f8fafc", borderWidth: 1, borderColor: "#cbd5e1", borderRadius: 12, padding: 10, alignItems: "center", marginTop: 4 }}>
                                           {isGeneratingQr ? (
                                             <View style={{ width: 170, height: 170, alignItems: "center", justifyContent: "center", marginBottom: 8 }}>
-                                              <ActivityIndicator size="small" color="#0284c7" />
+                                              <ActivityIndicator size="small" color="#d50f0e" />
                                             </View>
                                           ) : (
                                             <TouchableOpacity
@@ -5315,14 +5315,14 @@ ${upiUri}`);
                                               />
                                             </TouchableOpacity>
                                           )}
-                                          <Text style={{ fontSize: 10, fontWeight: "700", color: isSplitUpiPaid ? "#15803d" : "#0369a1", marginBottom: 6 }}>
+                                          <Text style={{ fontSize: 10, fontWeight: "700", color: isSplitUpiPaid ? "#15803d" : "#b00c0b", marginBottom: 6 }}>
                                             {isSplitUpiPaid ? `Split UPI ₹${splitUpi.toLocaleString()} Paid ✓` : `Auto-Detecting ₹${splitUpi.toLocaleString()} via Razorpay...`}
                                           </Text>
                                           {!isSplitUpiPaid && (
                                             <TouchableOpacity
                                               onPress={() => handleCheckUpiStatus(true)}
                                               disabled={isVerifyingUpi}
-                                              style={{ backgroundColor: "#0284c7", borderRadius: 8, paddingVertical: 6, paddingHorizontal: 12, flexDirection: "row", alignItems: "center", gap: 6, opacity: isVerifyingUpi ? 0.7 : 1 }}
+                                              style={{ backgroundColor: "#d50f0e", borderRadius: 8, paddingVertical: 6, paddingHorizontal: 12, flexDirection: "row", alignItems: "center", gap: 6, opacity: isVerifyingUpi ? 0.7 : 1 }}
                                             >
                                               {isVerifyingUpi && <ActivityIndicator size="small" color="#ffffff" />}
                                               <Text style={{ color: "#ffffff", fontWeight: "800", fontSize: 10.5 }}>
@@ -6046,7 +6046,7 @@ ${upiUri}`);
                 />
               </View>
 
-              <Text style={{ color: isUpiPaid ? "#4ade80" : "#38bdf8", fontSize: 13, fontWeight: "800" }}>
+              <Text style={{ color: isUpiPaid ? "#4ade80" : "#eab308", fontSize: 13, fontWeight: "800" }}>
                 {isUpiPaid ? "Payment Received ✓" : "Waiting for patient scan • Auto-detecting..."}
               </Text>
             </View>
@@ -6056,7 +6056,7 @@ ${upiUri}`);
                 <TouchableOpacity
                   onPress={() => handleCheckUpiStatus(true)}
                   disabled={isVerifyingUpi}
-                  style={{ backgroundColor: "#0284c7", borderRadius: 14, paddingVertical: 14, alignItems: "center", flexDirection: "row", justifyContent: "center", gap: 8 }}
+                  style={{ backgroundColor: "#d50f0e", borderRadius: 14, paddingVertical: 14, alignItems: "center", flexDirection: "row", justifyContent: "center", gap: 8 }}
                 >
                   {isVerifyingUpi && <ActivityIndicator size="small" color="#ffffff" />}
                   <Text style={{ color: "#ffffff", fontWeight: "900", fontSize: 14 }}>
@@ -6133,9 +6133,9 @@ const styles = StyleSheet.create({
     paddingBottom: 20,
   },
   targetCard: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1.5,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     borderRadius: 10,
     padding: 10,
     flexDirection: "row",
@@ -6146,11 +6146,11 @@ const styles = StyleSheet.create({
   targetCardTitle: {
     fontSize: 13,
     fontWeight: "800",
-    color: "#0369a1",
+    color: "#b00c0b",
   },
   targetCardSub: {
     fontSize: 10,
-    color: "#0284c7",
+    color: "#d50f0e",
     marginTop: 1,
   },
   targetInputWrapper: {
@@ -6159,7 +6159,7 @@ const styles = StyleSheet.create({
     justifyContent: "flex-end",
     backgroundColor: "#ffffff",
     borderWidth: 2,
-    borderColor: "#0284c7",
+    borderColor: "#d50f0e",
     borderRadius: 8,
     paddingHorizontal: 10,
     height: 44,
@@ -6168,7 +6168,7 @@ const styles = StyleSheet.create({
   rupeeSymbol: {
     fontSize: 17,
     fontWeight: "900",
-    color: "#0284c7",
+    color: "#d50f0e",
     marginRight: 4,
   },
   targetTextInput: {
@@ -6197,8 +6197,8 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   typeTabActive: {
-    backgroundColor: "#e0f2fe",
-    borderColor: "#0284c7",
+    backgroundColor: "#fef2f2",
+    borderColor: "#d50f0e",
   },
   typeTabText: {
     fontSize: 11.5,
@@ -6208,7 +6208,7 @@ const styles = StyleSheet.create({
     lineHeight: 15,
   },
   typeTabTextActive: {
-    color: "#0284c7",
+    color: "#d50f0e",
     fontWeight: "900",
   },
   feeCard: {
@@ -6220,7 +6220,7 @@ const styles = StyleSheet.create({
     marginBottom: 6,
   },
   feeCardActive: {
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   feeCardHeaderRow: {
     flexDirection: "row",
@@ -6266,7 +6266,7 @@ const styles = StyleSheet.create({
   inputRupee: {
     fontSize: 13,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
     marginRight: 4,
   },
   amountInputText: {
@@ -6304,8 +6304,8 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   durationChipActive: {
-    backgroundColor: "#e0f2fe",
-    borderColor: "#0284c7",
+    backgroundColor: "#fef2f2",
+    borderColor: "#d50f0e",
   },
   durationChipText: {
     fontSize: 9.5,
@@ -6313,7 +6313,7 @@ const styles = StyleSheet.create({
     color: "#475569",
   },
   durationChipTextActive: {
-    color: "#0284c7",
+    color: "#d50f0e",
     fontWeight: "800",
   },
   itemizedHeaderRow: {
@@ -6329,8 +6329,8 @@ const styles = StyleSheet.create({
   },
   addMedicineBtn: {
     borderWidth: 1,
-    borderColor: "#bae6fd",
-    backgroundColor: "#f0f9ff",
+    borderColor: "#fecaca",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 7,
     paddingVertical: 2.5,
     borderRadius: 5,
@@ -6338,7 +6338,7 @@ const styles = StyleSheet.create({
   addMedicineBtnText: {
     fontSize: 10,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   matchBanner: {
     flexDirection: "row",
@@ -6687,8 +6687,8 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   methodBtnSelected: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   methodBtnText: {
     fontSize: 10,
@@ -6830,7 +6830,7 @@ const styles = StyleSheet.create({
     color: "#64748b",
   },
   subModalSubmitBtn: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 14,
     paddingVertical: 6,
     borderRadius: 6,
@@ -6949,9 +6949,9 @@ const styles = StyleSheet.create({
     letterSpacing: 0.2,
   },
   receiptBadgePill: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 8,
     paddingVertical: 2,
     borderRadius: 10,
@@ -6959,7 +6959,7 @@ const styles = StyleSheet.create({
   receiptBadgeText: {
     fontSize: 10,
     fontWeight: "900",
-    color: "#0284c7",
+    color: "#d50f0e",
     letterSpacing: 0.5,
   },
   receiptSectionBox: {
@@ -7146,10 +7146,10 @@ const styles = StyleSheet.create({
     color: "#334155",
   },
   packageBannerCard: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderRadius: 12,
     borderWidth: 1.5,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     padding: 12,
     marginBottom: 12,
   },
@@ -7168,7 +7168,7 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   packageBadgePill: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 7,
     paddingVertical: 2,
     borderRadius: 4,
@@ -7199,7 +7199,7 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: "rgba(255,255,255,0.85)",
     borderWidth: 1,
-    borderColor: "#e0f2fe",
+    borderColor: "#fef2f2",
     borderRadius: 8,
     padding: 8,
     alignItems: "center",
@@ -7220,7 +7220,7 @@ const styles = StyleSheet.create({
     backgroundColor: "#ffffff",
     borderRadius: 10,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     padding: 10,
   },
   packageInstallmentLabel: {
@@ -7233,7 +7233,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     borderWidth: 1.5,
-    borderColor: "#0284c7",
+    borderColor: "#d50f0e",
     borderRadius: 8,
     backgroundColor: "#ffffff",
     paddingHorizontal: 10,
@@ -7267,19 +7267,19 @@ const styles = StyleSheet.create({
     paddingHorizontal: 6,
     borderRadius: 8,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     backgroundColor: "#ffffff",
     alignItems: "center",
     justifyContent: "center",
   },
   packageModeBtnActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   packageModeBtnText: {
     fontSize: 10,
     fontWeight: "700",
-    color: "#0369a1",
+    color: "#b00c0b",
   },
   packageModeBtnTextActive: {
     color: "#ffffff",
@@ -7289,13 +7289,13 @@ const styles = StyleSheet.create({
     backgroundColor: "#ffffff",
     borderRadius: 10,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     padding: 10,
   },
   packagePausedTitle: {
     fontSize: 11,
     fontWeight: "800",
-    color: "#0369a1",
+    color: "#b00c0b",
   },
   packagePausedSub: {
     fontSize: 10,
@@ -7779,9 +7779,9 @@ const styles = StyleSheet.create({
     color: "#ffffff",
   },
   multiPayBanner: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     borderRadius: 14,
     padding: 12,
     marginBottom: 12,
@@ -7790,27 +7790,27 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 8,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     alignItems: "center",
     justifyContent: "center",
   },
   multiPayTitle: {
     fontSize: 12,
     fontWeight: "900",
-    color: "#0369a1",
+    color: "#b00c0b",
   },
   multiPayBadge: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 6,
     paddingVertical: 1,
     borderRadius: 6,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   multiPayBadgeText: {
     fontSize: 9.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   multiPaySubtitle: {
     fontSize: 10,
@@ -7826,16 +7826,16 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     backgroundColor: "#ffffff",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   multiPayToggleBtnActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   multiPayToggleBtnText: {
     fontSize: 11,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   multiPayToggleBtnTextActive: {
     color: "#ffffff",
@@ -7878,8 +7878,8 @@ const styles = StyleSheet.create({
   multiPayMemberToken: {
     fontSize: 10,
     fontWeight: "700",
-    color: "#0284c7",
-    backgroundColor: "#e0f2fe",
+    color: "#d50f0e",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 5,
     paddingVertical: 1,
     borderRadius: 4,
@@ -7903,10 +7903,10 @@ const styles = StyleSheet.create({
     backgroundColor: "#ffffff",
   },
   multiPayMemberTargetBox: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderRadius: 10,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     padding: 10,
     flexDirection: "row",
     alignItems: "center",
@@ -7915,7 +7915,7 @@ const styles = StyleSheet.create({
   multiPayMemberTargetTitle: {
     fontSize: 11,
     fontWeight: "800",
-    color: "#0369a1",
+    color: "#b00c0b",
   },
   multiPayMemberTargetSub: {
     fontSize: 9.5,
@@ -7926,7 +7926,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     backgroundColor: "#ffffff",
     borderWidth: 1,
-    borderColor: "#38bdf8",
+    borderColor: "#eab308",
     borderRadius: 8,
     paddingHorizontal: 8,
     paddingVertical: 4,
@@ -7954,8 +7954,8 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   multiPayTypeTabActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   multiPayTypeTabText: {
     fontSize: 10,
@@ -8054,16 +8054,16 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     gap: 4,
     paddingVertical: 6,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderRadius: 6,
     borderWidth: 1,
     borderStyle: "dashed",
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   multiPayAddMedBtnText: {
     fontSize: 11,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   multiPaySmallBox: {
     flex: 1,
@@ -8112,8 +8112,8 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   multiPayMethodChipActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   multiPayMethodChipText: {
     fontSize: 11,

@@ -256,7 +256,7 @@ export const RazorpayQRModal: React.FC<RazorpayQRModalProps> = ({
         {/* Header */}
         <div className="px-5 py-4 border-b border-slate-100 flex items-center justify-between bg-linear-to-r from-sky-50 to-white">
           <div className="flex items-center gap-2.5">
-            <div className="w-9 h-9 rounded-xl bg-[#0284c7] text-white flex items-center justify-center shadow-xs">
+            <div className="w-9 h-9 rounded-xl bg-[#d50f0e] text-white flex items-center justify-center shadow-xs">
               <QrCode className="w-5 h-5" />
             </div>
             <div>
@@ -345,7 +345,7 @@ export const RazorpayQRModal: React.FC<RazorpayQRModalProps> = ({
           <div className="w-64 h-64 rounded-2xl border-2 border-slate-200 bg-white p-3 shadow-inner flex items-center justify-center relative">
             {loading ? (
               <div className="flex flex-col items-center justify-center space-y-2 text-slate-400">
-                <RefreshCw className="w-8 h-8 animate-spin text-[#0284c7]" />
+                <RefreshCw className="w-8 h-8 animate-spin text-[#d50f0e]" />
                 <span className="text-xs font-bold text-slate-600">Generating Razorpay QR...</span>
               </div>
             ) : error ? (
@@ -377,7 +377,7 @@ export const RazorpayQRModal: React.FC<RazorpayQRModalProps> = ({
                 {/* Center UPI logo badge */}
                 <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
                   <div className="w-10 h-10 rounded-full bg-white shadow-md border border-slate-200 flex items-center justify-center">
-                    <Smartphone className="w-5 h-5 text-sky-600" />
+                    <Smartphone className="w-5 h-5 text-[#d50f0e]" />
                   </div>
                 </div>
               </div>
@@ -387,8 +387,8 @@ export const RazorpayQRModal: React.FC<RazorpayQRModalProps> = ({
           {/* Status Radar & Expiry */}
           {!isPaid && !loading && !error && (
             <div className="space-y-1.5 w-full">
-              <div className="flex items-center justify-center gap-2 text-xs font-bold text-sky-800 bg-sky-50 py-1.5 px-3 rounded-full border border-sky-200">
-                <span className="w-2.5 h-2.5 rounded-full bg-sky-500 animate-ping" />
+              <div className="flex items-center justify-center gap-2 text-xs font-bold text-sky-800 bg-red-50 py-1.5 px-3 rounded-full border border-red-200">
+                <span className="w-2.5 h-2.5 rounded-full bg-[#d50f0e] animate-ping" />
                 <span>Waiting for patient to scan &amp; pay...</span>
                 <span className="text-slate-400">|</span>
                 <span className="font-mono text-slate-600">{timerStr}</span>
@@ -444,7 +444,7 @@ export const RazorpayQRModal: React.FC<RazorpayQRModalProps> = ({
               <button
                 type="button"
                 onClick={handleCopyLink}
-                className="text-[10.5px] font-black text-sky-700 hover:text-sky-900 flex items-center gap-1 cursor-pointer"
+                className="text-[10.5px] font-black text-[#b00c0b] hover:text-sky-900 flex items-center gap-1 cursor-pointer"
               >
                 {copied ? <Check className="w-3 h-3 text-emerald-600" /> : <Copy className="w-3 h-3" />}
                 <span>{copied ? "Copied" : "Copy Link"}</span>

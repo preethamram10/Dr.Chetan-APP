@@ -156,7 +156,7 @@ export default function HRPayCutsScreen() {
         }
       >
         {loading && !refreshing ? (
-          <ActivityIndicator size="large" color="#0284c7" style={{ marginTop: 30 }} />
+          <ActivityIndicator size="large" color="#d50f0e" style={{ marginTop: 30 }} />
         ) : filtered.length === 0 ? (
           <View style={styles.emptyBox}>
             <Ionicons name="receipt-outline" size={36} color="#cbd5e1" />
@@ -263,7 +263,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 12,
     paddingVertical: 7,
     borderRadius: 10,
@@ -305,7 +305,7 @@ const styles = StyleSheet.create({
   modalTitle: { fontSize: 15, fontWeight: "800", color: "#0f172a" },
   label: { fontSize: 11.5, fontWeight: "700", color: "#334155", marginBottom: 5 },
   empChip: { paddingHorizontal: 10, paddingVertical: 6, borderRadius: 8, backgroundColor: "#f1f5f9", borderWidth: 1, borderColor: "#e2e8f0" },
-  empChipActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  empChipActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   empChipText: { fontSize: 11.5, fontWeight: "700", color: "#334155" },
   input: {
     backgroundColor: "#f8fafc",
@@ -318,6 +318,6 @@ const styles = StyleSheet.create({
     color: "#0f172a",
     marginBottom: 10,
   },
-  submitBtn: { backgroundColor: "#0284c7", paddingVertical: 12, borderRadius: 10, alignItems: "center", marginTop: 4 },
+  submitBtn: { backgroundColor: "#d50f0e", paddingVertical: 12, borderRadius: 10, alignItems: "center", marginTop: 4 },
   submitBtnText: { color: "#ffffff", fontSize: 13.5, fontWeight: "800" },
 });

@@ -395,7 +395,7 @@ ${selectedSlip.image ? `Proof: ${selectedSlip.image}` : ""}`;
                             <button
                               type="button"
                               onClick={() => setPreviewImageModal(cut.image!)}
-                              className="text-[10px] text-sky-600 hover:text-sky-800 underline font-semibold mt-1 flex items-center gap-1 cursor-pointer"
+                              className="text-[10px] text-[#d50f0e] hover:text-sky-800 underline font-semibold mt-1 flex items-center gap-1 cursor-pointer"
                             >
                               <Eye className="w-3 h-3" /> View Proof / Memo
                             </button>
@@ -558,7 +558,7 @@ ${selectedSlip.image ? `Proof: ${selectedSlip.image}` : ""}`;
                         <button
                           type="button"
                           onClick={() => setPreviewImageModal(cutImage)}
-                          className="text-[11px] text-sky-600 hover:underline flex items-center gap-1 font-semibold cursor-pointer"
+                          className="text-[11px] text-[#d50f0e] hover:underline flex items-center gap-1 font-semibold cursor-pointer"
                         >
                           <Eye className="w-3 h-3" /> Preview Attachment
                         </button>
@@ -649,7 +649,7 @@ ${selectedSlip.image ? `Proof: ${selectedSlip.image}` : ""}`;
                 <button
                   type="button"
                   onClick={handleDownloadPdf}
-                  className="px-3 py-1.5 bg-sky-600 hover:bg-sky-700 text-white rounded-lg text-xs font-bold transition flex items-center gap-1.5 cursor-pointer shadow-xs"
+                  className="px-3 py-1.5 bg-[#d50f0e] hover:bg-[#b00c0b] text-white rounded-lg text-xs font-bold transition flex items-center gap-1.5 cursor-pointer shadow-xs"
                   title="Download Salary Deduction Memo PDF"
                 >
                   <Download className="w-3.5 h-3.5" />
@@ -808,7 +808,7 @@ ${selectedSlip.image ? `Proof: ${selectedSlip.image}` : ""}`;
                       href={selectedSlip.image}
                       target="_blank"
                       rel="noreferrer"
-                      className="text-[10px] text-sky-600 font-semibold underline flex items-center gap-1"
+                      className="text-[10px] text-[#d50f0e] font-semibold underline flex items-center gap-1"
                     >
                       Open Original <ExternalLink className="w-2.5 h-2.5" />
                     </a>

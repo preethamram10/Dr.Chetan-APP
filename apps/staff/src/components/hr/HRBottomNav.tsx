@@ -41,7 +41,7 @@ export const HRBottomNav: React.FC<HRBottomNavProps> = ({ activeTab = "dashboard
         <Ionicons
           name={activeTab === "dashboard" ? "grid" : "grid-outline"}
           size={21}
-          color={activeTab === "dashboard" ? "#0284c7" : "#64748b"}
+          color={activeTab === "dashboard" ? "#d50f0e" : "#64748b"}
         />
         <Text
           style={[
@@ -62,7 +62,7 @@ export const HRBottomNav: React.FC<HRBottomNavProps> = ({ activeTab = "dashboard
         <Ionicons
           name={activeTab === "appointments" ? "calendar" : "calendar-outline"}
           size={21}
-          color={activeTab === "appointments" ? "#0284c7" : "#64748b"}
+          color={activeTab === "appointments" ? "#d50f0e" : "#64748b"}
         />
         <Text
           style={[
@@ -83,7 +83,7 @@ export const HRBottomNav: React.FC<HRBottomNavProps> = ({ activeTab = "dashboard
         <Ionicons
           name={activeTab === "leave-approvals" ? "document-text" : "document-text-outline"}
           size={21}
-          color={activeTab === "leave-approvals" ? "#0284c7" : "#64748b"}
+          color={activeTab === "leave-approvals" ? "#d50f0e" : "#64748b"}
         />
         <Text
           style={[
@@ -104,7 +104,7 @@ export const HRBottomNav: React.FC<HRBottomNavProps> = ({ activeTab = "dashboard
         <Ionicons
           name={activeTab === "total-revenue" ? "wallet" : "wallet-outline"}
           size={21}
-          color={activeTab === "total-revenue" ? "#0284c7" : "#64748b"}
+          color={activeTab === "total-revenue" ? "#d50f0e" : "#64748b"}
         />
         <Text
           style={[
@@ -143,7 +143,7 @@ const styles = StyleSheet.create({
     fontWeight: "700",
   },
   tabLabelActive: {
-    color: "#0284c7",
+    color: "#d50f0e",
     fontWeight: "800",
   },
   tabLabelInactive: {

@@ -47,7 +47,7 @@ export default function PrivacyPolicyPage() {
           <p>
             You may request access, correction, or deletion of your account and personal enquiry data
             at any time via the Dr.Chetan's Homeo Patient App or by contacting us at{" "}
-            <a href="mailto:support@spiritualhomeo.com" className="text-sky-600 font-semibold underline">
+            <a href="mailto:support@spiritualhomeo.com" className="text-[#d50f0e] font-semibold underline">
               support@spiritualhomeo.com
             </a>
             .

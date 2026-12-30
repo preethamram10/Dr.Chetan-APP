@@ -43,7 +43,7 @@ const DRAWER_WIDTH = Math.min(SCREEN_WIDTH * 0.78, 320);
 // Brand Colors
 const COLORS = {
   blue: "#d50f0e",
-  themeBlue: "#0284c7",
+  themeBlue: "#d50f0e",
   green: "#16a34a",
   brandGreen: "#eab308",
   white: "#ffffff",
@@ -53,8 +53,8 @@ const COLORS = {
   border: "#e2e8f0",
   bg: "#f8fafc",
   cardBg: "#ffffff",
-  lightBlueBg: "#f0f9ff",
-  pillBorder: "#bae6fd",
+  lightBlueBg: "#fef2f2",
+  pillBorder: "#fecaca",
   amber: "#d97706",
   errorRed: "#ef4444",
 };
@@ -1787,8 +1787,8 @@ export default function ReceptionDashboard() {
                 {/* Header */}
                 <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", borderBottomWidth: 1, borderBottomColor: "#f1f5f9", paddingBottom: 10, marginBottom: 10 }}>
                   <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
-                    <View style={{ width: 34, height: 34, borderRadius: 10, backgroundColor: "#f0f9ff", alignItems: "center", justifyContent: "center" }}>
-                      <Ionicons name="calendar" size={18} color="#0284c7" />
+                    <View style={{ width: 34, height: 34, borderRadius: 10, backgroundColor: "#fef2f2", alignItems: "center", justifyContent: "center" }}>
+                      <Ionicons name="calendar" size={18} color="#d50f0e" />
                     </View>
                     <View>
                       <Text style={{ fontSize: 14, fontWeight: "800", color: "#0f172a" }}>Reschedule Appointment</Text>
@@ -1835,16 +1835,16 @@ export default function ReceptionDashboard() {
                               paddingVertical: 8,
                               borderRadius: 10,
                               borderWidth: 1.5,
-                              borderColor: isSel ? "#0284c7" : "#e2e8f0",
-                              backgroundColor: isSel ? "#e0f2fe" : "#f8fafc",
+                              borderColor: isSel ? "#d50f0e" : "#e2e8f0",
+                              backgroundColor: isSel ? "#fef2f2" : "#f8fafc",
                             }}
                           >
                             <Ionicons
                               name={modeOpt === "Online" ? "videocam" : "business"}
                               size={14}
-                              color={isSel ? "#0284c7" : "#64748b"}
+                              color={isSel ? "#d50f0e" : "#64748b"}
                             />
-                            <Text style={{ fontSize: 12, fontWeight: "800", color: isSel ? "#0284c7" : "#475569" }}>
+                            <Text style={{ fontSize: 12, fontWeight: "800", color: isSel ? "#d50f0e" : "#475569" }}>
                               {modeOpt}
                             </Text>
                           </TouchableOpacity>
@@ -1856,14 +1856,14 @@ export default function ReceptionDashboard() {
                   {/* 1. Date Selection Row */}
                   <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", marginBottom: 6 }}>
                     <Text style={{ fontSize: 11, fontWeight: "700", color: "#334155" }}>
-                      Select New Date: <Text style={{ color: "#0284c7", fontWeight: "800" }}>{rescheduleDate}</Text>
+                      Select New Date: <Text style={{ color: "#d50f0e", fontWeight: "800" }}>{rescheduleDate}</Text>
                     </Text>
                     <TouchableOpacity
                       onPress={() => setRescheduleShowCalendar(!rescheduleShowCalendar)}
-                      style={{ flexDirection: "row", alignItems: "center", gap: 4, paddingHorizontal: 8, paddingVertical: 3, borderRadius: 6, backgroundColor: rescheduleShowCalendar ? "#0284c7" : "#e0f2fe" }}
+                      style={{ flexDirection: "row", alignItems: "center", gap: 4, paddingHorizontal: 8, paddingVertical: 3, borderRadius: 6, backgroundColor: rescheduleShowCalendar ? "#d50f0e" : "#fef2f2" }}
                     >
-                      <Ionicons name="calendar-outline" size={12} color={rescheduleShowCalendar ? "#ffffff" : "#0284c7"} />
-                      <Text style={{ fontSize: 10.5, fontWeight: "700", color: rescheduleShowCalendar ? "#ffffff" : "#0284c7" }}>
+                      <Ionicons name="calendar-outline" size={12} color={rescheduleShowCalendar ? "#ffffff" : "#d50f0e"} />
+                      <Text style={{ fontSize: 10.5, fontWeight: "700", color: rescheduleShowCalendar ? "#ffffff" : "#d50f0e" }}>
                         {rescheduleShowCalendar ? "Hide Calendar" : "Pick Date"}
                       </Text>
                     </TouchableOpacity>
@@ -1952,7 +1952,7 @@ export default function ReceptionDashboard() {
                                   onPress={() => handleSelectRescheduleDate(dtStr)}
                                   style={{ width: "14.28%", height: 32, alignItems: "center", justifyContent: "center" }}
                                 >
-                                  <View style={{ width: 28, height: 28, borderRadius: 14, backgroundColor: isSel ? "#0284c7" : "transparent", alignItems: "center", justifyContent: "center" }}>
+                                  <View style={{ width: 28, height: 28, borderRadius: 14, backgroundColor: isSel ? "#d50f0e" : "transparent", alignItems: "center", justifyContent: "center" }}>
                                     <Text style={{ fontSize: 11, fontWeight: isSel ? "800" : "600", color: isSel ? "#ffffff" : "#0f172a" }}>
                                       {dayNum}
                                     </Text>
@@ -1984,7 +1984,7 @@ export default function ReceptionDashboard() {
 
                     {loadingRescheduleDoctors ? (
                       <View style={{ flexDirection: "row", alignItems: "center", gap: 6, paddingVertical: 8 }}>
-                        <ActivityIndicator size="small" color="#0284c7" />
+                        <ActivityIndicator size="small" color="#d50f0e" />
                         <Text style={{ fontSize: 11, color: "#64748b" }}>Checking doctor schedule...</Text>
                       </View>
                     ) : rescheduleDoctors.length === 0 ? (
@@ -2011,14 +2011,14 @@ export default function ReceptionDashboard() {
                                   paddingVertical: 7,
                                   borderRadius: 10,
                                   borderWidth: 1.5,
-                                  borderColor: isSel ? "#0284c7" : "#e2e8f0",
-                                  backgroundColor: isSel ? "#f0f9ff" : "#ffffff",
+                                  borderColor: isSel ? "#d50f0e" : "#e2e8f0",
+                                  backgroundColor: isSel ? "#fef2f2" : "#ffffff",
                                   minWidth: 110,
                                 }}
                               >
                                 <View style={{ flexDirection: "row", alignItems: "center", gap: 5 }}>
-                                  <Ionicons name="medkit" size={13} color={isSel ? "#0284c7" : "#64748b"} />
-                                  <Text style={{ fontSize: 11.5, fontWeight: "800", color: isSel ? "#0284c7" : "#0f172a" }}>
+                                  <Ionicons name="medkit" size={13} color={isSel ? "#d50f0e" : "#64748b"} />
+                                  <Text style={{ fontSize: 11.5, fontWeight: "800", color: isSel ? "#d50f0e" : "#0f172a" }}>
                                     {dName}
                                   </Text>
                                 </View>
@@ -2036,7 +2036,7 @@ export default function ReceptionDashboard() {
                   {/* 3. Time Slot Picker */}
                   <View style={{ marginBottom: 8 }}>
                     <Text style={{ fontSize: 11, fontWeight: "700", color: "#334155", marginBottom: 6 }}>
-                      Select Time Slot: <Text style={{ color: "#0284c7", fontWeight: "800" }}>{rescheduleSlot}</Text>
+                      Select Time Slot: <Text style={{ color: "#d50f0e", fontWeight: "800" }}>{rescheduleSlot}</Text>
                     </Text>
 
                     <View style={{ gap: 10 }}>
@@ -2054,7 +2054,7 @@ export default function ReceptionDashboard() {
                                   onPress={() => setRescheduleSlot(slot)}
                                   style={[
                                     { paddingHorizontal: 9, paddingVertical: 5, borderRadius: 7, borderWidth: 1, borderColor: "#e2e8f0", backgroundColor: "#ffffff" },
-                                    isSel && { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+                                    isSel && { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
                                   ]}
                                 >
                                   <Text style={[{ fontSize: 10.5, fontWeight: "700", color: "#334155" }, isSel && { color: "#ffffff" }]}>
@@ -2081,7 +2081,7 @@ export default function ReceptionDashboard() {
                   <TouchableOpacity
                     disabled={isRescheduling}
                     onPress={handleConfirmReschedule}
-                    style={{ paddingHorizontal: 16, paddingVertical: 8, borderRadius: 8, backgroundColor: "#0284c7" }}
+                    style={{ paddingHorizontal: 16, paddingVertical: 8, borderRadius: 8, backgroundColor: "#d50f0e" }}
                   >
                     <Text style={{ fontSize: 12, fontWeight: "800", color: "#ffffff" }}>
                       {isRescheduling ? "Saving..." : "Confirm Reschedule"}
@@ -2165,7 +2165,7 @@ export default function ReceptionDashboard() {
                             width: 32,
                             height: 32,
                             borderRadius: 16,
-                            backgroundColor: isSelected ? "#0284c7" : "transparent",
+                            backgroundColor: isSelected ? "#d50f0e" : "transparent",
                             alignItems: "center",
                             justifyContent: "center",
                           }}
@@ -2233,7 +2233,7 @@ export default function ReceptionDashboard() {
                         width: 32,
                         height: 32,
                         borderRadius: 8,
-                        backgroundColor: "#f0f9ff",
+                        backgroundColor: "#fef2f2",
                         alignItems: "center",
                         justifyContent: "center",
                       }}
@@ -2298,10 +2298,10 @@ export default function ReceptionDashboard() {
                                 style={{
                                   paddingHorizontal: 6,
                                   paddingVertical: 2,
-                                  backgroundColor: "#f0f9ff",
+                                  backgroundColor: "#fef2f2",
                                   borderRadius: 6,
                                   borderWidth: 1,
-                                  borderColor: "#bae6fd",
+                                  borderColor: "#fecaca",
                                 }}
                               >
                                 <Text
@@ -2498,7 +2498,7 @@ export default function ReceptionDashboard() {
                     setPaymentModalVisible(true);
                   }}
                   style={{
-                    backgroundColor: "#0284c7",
+                    backgroundColor: "#d50f0e",
                     paddingVertical: 13,
                     paddingHorizontal: 14,
                     borderRadius: 11,
@@ -2510,7 +2510,7 @@ export default function ReceptionDashboard() {
                   <Text style={{ color: "#ffffff", fontSize: 13, fontWeight: "800" }}>
                     Add Medicine Fee
                   </Text>
-                  <Text style={{ color: "#e0f2fe", fontSize: 11, fontWeight: "700" }}>Single / Split →</Text>
+                  <Text style={{ color: "#fef2f2", fontSize: 11, fontWeight: "700" }}>Single / Split →</Text>
                 </TouchableOpacity>
               </View>
             </TouchableWithoutFeedback>
@@ -2649,7 +2649,7 @@ export default function ReceptionDashboard() {
                       paddingVertical: 7,
                       borderRadius: 8,
                       alignItems: "center",
-                      backgroundColor: followUpModalType === "OPTED" ? "#0284c7" : "#f1f5f9",
+                      backgroundColor: followUpModalType === "OPTED" ? "#d50f0e" : "#f1f5f9",
                     }}
                     activeOpacity={0.8}
                   >
@@ -2734,10 +2734,10 @@ export default function ReceptionDashboard() {
                                   style={{
                                     paddingHorizontal: 6,
                                     paddingVertical: 2,
-                                    backgroundColor: "#f0f9ff",
+                                    backgroundColor: "#fef2f2",
                                     borderRadius: 6,
                                     borderWidth: 1,
-                                    borderColor: "#bae6fd",
+                                    borderColor: "#fecaca",
                                   }}
                                 >
                                   <Text style={{ fontSize: 10, fontWeight: "800", color: COLORS.themeBlue }}>
@@ -2767,7 +2767,7 @@ export default function ReceptionDashboard() {
                             {/* Mobile Phone & Doctor / Timing */}
                             <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 6 }}>
                               <View style={{ flexDirection: "row", alignItems: "center", gap: 5 }}>
-                                <Ionicons name="call-outline" size={12} color="#0284c7" />
+                                <Ionicons name="call-outline" size={12} color="#d50f0e" />
                                 <Text style={{ fontSize: 11, fontWeight: "700", color: "#0f172a" }}>
                                   {displayPhone}
                                 </Text>
@@ -2838,9 +2838,9 @@ export default function ReceptionDashboard() {
                                     paddingHorizontal: 10,
                                     paddingVertical: 5,
                                     borderRadius: 6,
-                                    backgroundColor: "#f0f9ff",
+                                    backgroundColor: "#fef2f2",
                                     borderWidth: 1,
-                                    borderColor: "#bae6fd",
+                                    borderColor: "#fecaca",
                                     flexDirection: "row",
                                     alignItems: "center",
                                     gap: 4,
@@ -2950,7 +2950,7 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     justifyContent: "center",
     alignItems: "center",
     marginRight: 10,
@@ -2976,7 +2976,7 @@ const styles = StyleSheet.create({
     marginTop: 3,
   },
   receptionBadge: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 6,
     paddingVertical: 1.5,
     borderRadius: 4,
@@ -2984,7 +2984,7 @@ const styles = StyleSheet.create({
   receptionBadgeText: {
     fontSize: 9,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
     letterSpacing: 0.5,
   },
   branchLocationPill: {
@@ -3076,9 +3076,9 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 8,
     paddingVertical: 4,
     borderRadius: 8,
@@ -3086,7 +3086,7 @@ const styles = StyleSheet.create({
   achievedPillText: {
     fontSize: 11,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   targetMetricsBox: {
     flexDirection: "row",
@@ -3129,7 +3129,7 @@ const styles = StyleSheet.create({
   metricRemainingValue: {
     fontSize: 13.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   progressBarTrack: {
     height: 8,
@@ -3140,7 +3140,7 @@ const styles = StyleSheet.create({
   },
   progressBarFill: {
     height: "100%",
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     borderRadius: 4,
   },
   progressFooter: {
@@ -3224,9 +3224,9 @@ const styles = StyleSheet.create({
     elevation: 1,
   },
   overviewStatCardActiveBlue: {
-    borderColor: "#0284c7",
+    borderColor: "#d50f0e",
     borderWidth: 1.5,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
   },
   overviewStatCardActiveOrange: {
     borderColor: "#f97316",
@@ -3236,12 +3236,12 @@ const styles = StyleSheet.create({
   overviewStatCardActiveGreen: {
     borderColor: "#16a34a",
     borderWidth: 1.5,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
   },
   statBigBlue: {
     fontSize: 16,
     fontWeight: "900",
-    color: "#0284c7",
+    color: "#d50f0e",
     marginBottom: 1,
   },
   statBigOrange: {
@@ -3297,12 +3297,12 @@ const styles = StyleSheet.create({
   subStatBlue: {
     fontSize: 15,
     fontWeight: "900",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   subStatTextBlue: {
     fontSize: 9.5,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
     marginTop: 1,
   },
   subStatSlate: {
@@ -3334,12 +3334,12 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   filterPillActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   filterPillActiveUpcoming: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   filterPillActiveOrange: {
     backgroundColor: "#f97316",
@@ -3380,7 +3380,7 @@ const styles = StyleSheet.create({
     color: "#0f172a",
   },
   upcomingCountBadge: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     minWidth: 22,
     height: 20,
     paddingHorizontal: 5,
@@ -3391,15 +3391,15 @@ const styles = StyleSheet.create({
   upcomingCountText: {
     fontSize: 11,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   restoreBtn: {
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 10,
     paddingVertical: 5,
     borderRadius: 10,
@@ -3407,7 +3407,7 @@ const styles = StyleSheet.create({
   restoreBtnText: {
     fontSize: 11,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
 
   // Date Filter below Restore (24h)
@@ -3439,8 +3439,8 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   datePillActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   datePillText: {
     fontSize: 12,
@@ -3503,11 +3503,11 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 8,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 22,
     paddingVertical: 12,
     borderRadius: 26,
-    shadowColor: "#0284c7",
+    shadowColor: "#d50f0e",
     shadowOpacity: 0.25,
     shadowRadius: 6,
     elevation: 3,

@@ -217,7 +217,7 @@ export default function DoctorsScreen() {
                           resizeMode="cover"
                         />
                       ) : (
-                        <Ionicons name="person" size={24} color="#0284c7" />
+                        <Ionicons name="person" size={24} color="#d50f0e" />
                       )}
                     </View>
 
@@ -433,9 +433,9 @@ const styles = StyleSheet.create({
     width: 48,
     height: 48,
     borderRadius: 24,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     alignItems: "center",
     justifyContent: "center",
     overflow: "hidden",
@@ -448,7 +448,7 @@ const styles = StyleSheet.create({
   avatarInitials: {
     fontSize: 15,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   infoCol: {
     flex: 1,
@@ -484,7 +484,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 8,
   },
   timingsBtnActive: {
-    backgroundColor: "#0369a1",
+    backgroundColor: "#b00c0b",
   },
   timingsBtnText: {
     fontSize: 12,

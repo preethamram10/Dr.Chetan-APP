@@ -137,7 +137,7 @@ export function LatePunchApprovalSection({ roleLabel }: { roleLabel: "HR" | "ADM
                 type="button"
                 onClick={() => setDays(opt.d)}
                 className={`px-3 py-1.5 rounded-lg text-xs font-extrabold cursor-pointer transition ${
-                  days === opt.d ? "bg-sky-600 text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
+                  days === opt.d ? "bg-[#d50f0e] text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
                 }`}
               >
                 {opt.label}
@@ -203,7 +203,7 @@ export function LatePunchApprovalSection({ roleLabel }: { roleLabel: "HR" | "ADM
           <button
             type="button"
             onClick={fetchLateRecords}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-50 text-sky-700 border border-sky-200 text-xs font-extrabold cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-red-50 text-[#b00c0b] border border-red-200 text-xs font-extrabold cursor-pointer"
           >
             <RefreshCw className={`w-3.5 h-3.5 ${loading ? "animate-spin" : ""}`} />
             <span>Refresh</span>

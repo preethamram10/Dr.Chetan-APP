@@ -92,7 +92,7 @@ const TIME_SLOTS = [
 
 const CALL_OUTCOMES = [
   { id: "Interested", label: "Interested", color: "#16a34a", bg: "#f0fdf4", border: "#bbf7d0" },
-  { id: "Callback", label: "Callback", color: "#0284c7", bg: "#f0f9ff", border: "#bae6fd" },
+  { id: "Callback", label: "Callback", color: "#d50f0e", bg: "#fef2f2", border: "#fecaca" },
   { id: "Not Interested", label: "Not Interested", color: "#ef4444", bg: "#fef2f2", border: "#fecaca" },
   { id: "No Response", label: "No Response", color: "#64748b", bg: "#f1f5f9", border: "#e2e8f0" },
   { id: "Switched Off / Busy", label: "Switched Off / Busy", color: "#d97706", bg: "#fffbeb", border: "#fde68a" },
@@ -1504,7 +1504,7 @@ export default function TelecallerPortalScreen() {
                 fetchMyBookedAppointments();
                 fetchFollowUps();
               }}
-              colors={["#0284c7"]}
+              colors={["#d50f0e"]}
             />
           }
         >
@@ -1514,7 +1514,7 @@ export default function TelecallerPortalScreen() {
               <Text style={{ fontSize: 10, fontWeight: "700", color: "#64748b", textTransform: "uppercase" }}>
                 My Bookings
               </Text>
-              <Text style={{ fontSize: 20, fontWeight: "900", color: "#0284c7", marginTop: 2 }}>
+              <Text style={{ fontSize: 20, fontWeight: "900", color: "#d50f0e", marginTop: 2 }}>
                 {myBookedAppointments.filter((a) => {
                   const targetB = myBookingsBranch.replace(/Spiritual Homeopathy/gi, "").trim().toLowerCase();
                   if (myBookingsDate) {
@@ -1561,12 +1561,12 @@ export default function TelecallerPortalScreen() {
                 onPress={() => openCalendar("dashboard_date")}
                 activeOpacity={0.8}
               >
-                <Ionicons name="calendar" size={15} color={myBookingsDate ? "#0284c7" : "#64748b"} />
+                <Ionicons name="calendar" size={15} color={myBookingsDate ? "#d50f0e" : "#64748b"} />
                 <Text
                   style={[
                     styles.monthFilterBtnText,
                     { fontSize: 12 },
-                    myBookingsDate ? { color: "#0284c7" } : null,
+                    myBookingsDate ? { color: "#d50f0e" } : null,
                   ]}
                   numberOfLines={1}
                 >
@@ -1580,7 +1580,7 @@ export default function TelecallerPortalScreen() {
                   paddingHorizontal: 12,
                   paddingVertical: 8,
                   borderRadius: 10,
-                  backgroundColor: myBookingsDate === getTodayDDMMYYYY() ? "#0284c7" : "#f1f5f9",
+                  backgroundColor: myBookingsDate === getTodayDDMMYYYY() ? "#d50f0e" : "#f1f5f9",
                 }}
                 onPress={() => setMyBookingsDate(getTodayDDMMYYYY())}
                 activeOpacity={0.8}
@@ -1670,7 +1670,7 @@ export default function TelecallerPortalScreen() {
           </Text>
 
           {loadingMyBookings && myBookedAppointments.length === 0 ? (
-            <ActivityIndicator size="large" color="#0284c7" style={{ marginTop: 24 }} />
+            <ActivityIndicator size="large" color="#d50f0e" style={{ marginTop: 24 }} />
           ) : (() => {
             const q = myBookingsSearch.trim().toLowerCase();
             const targetB = myBookingsBranch.replace(/Spiritual Homeopathy/gi, "").trim().toLowerCase();
@@ -1741,7 +1741,7 @@ export default function TelecallerPortalScreen() {
             <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
               <View style={{ flexDirection: "row", alignItems: "center", gap: 8, flex: 1 }}>
                 <View style={styles.rosterIconBox}>
-                  <Ionicons name="calendar-outline" size={17} color="#0284c7" />
+                  <Ionicons name="calendar-outline" size={17} color="#d50f0e" />
                 </View>
                 <View style={{ flex: 1 }}>
                   <Text style={styles.rosterTitle} numberOfLines={1}>Patient Follow-Up Calling Roster</Text>
@@ -1844,12 +1844,12 @@ export default function TelecallerPortalScreen() {
                   setRefreshingFollowUps(true);
                   fetchFollowUps();
                 }}
-                colors={["#0284c7"]}
+                colors={["#d50f0e"]}
               />
             }
           >
             {loadingFollowUps && !refreshingFollowUps ? (
-              <ActivityIndicator size="large" color="#0284c7" style={{ marginTop: 40 }} />
+              <ActivityIndicator size="large" color="#d50f0e" style={{ marginTop: 40 }} />
             ) : followUps.length === 0 ? (
               <View style={styles.emptyCard}>
                 <Ionicons name="checkmark-circle-outline" size={40} color="#cbd5e1" />
@@ -1920,7 +1920,7 @@ export default function TelecallerPortalScreen() {
                                 ? "#b45309"
                                 : isTomorrow
                                 ? "#047857"
-                                : "#0369a1"
+                                : "#b00c0b"
                             }
                           />
                           <Text
@@ -1995,7 +1995,7 @@ export default function TelecallerPortalScreen() {
                           onPress={() => handleDial(item.phone)}
                           activeOpacity={0.7}
                         >
-                          <Ionicons name="call" size={12} color="#0284c7" />
+                          <Ionicons name="call" size={12} color="#d50f0e" />
                         </TouchableOpacity>
 
                         <TouchableOpacity
@@ -2031,7 +2031,7 @@ export default function TelecallerPortalScreen() {
           <View style={styles.formCard}>
             <View style={styles.formHeader}>
               <View style={styles.formIconBox}>
-                <Ionicons name="call" size={18} color="#0284c7" />
+                <Ionicons name="call" size={18} color="#d50f0e" />
               </View>
               <View style={{ flex: 1 }}>
                 <Text style={styles.formTitle}>Enter Telecaller Update</Text>
@@ -2042,15 +2042,15 @@ export default function TelecallerPortalScreen() {
               <TouchableOpacity
                 onPress={() => setActiveTab("logged_calls")}
                 style={{
-                  backgroundColor: "#f0f9ff",
+                  backgroundColor: "#fef2f2",
                   borderWidth: 1,
-                  borderColor: "#bae6fd",
+                  borderColor: "#fecaca",
                   paddingHorizontal: 10,
                   paddingVertical: 6,
                   borderRadius: 8,
                 }}
               >
-                <Text style={{ fontSize: 11, fontWeight: "700", color: "#0284c7" }}>
+                <Text style={{ fontSize: 11, fontWeight: "700", color: "#d50f0e" }}>
                   Logged Calls
                 </Text>
               </TouchableOpacity>
@@ -2091,7 +2091,7 @@ export default function TelecallerPortalScreen() {
               style={styles.dateSelectorBtn}
               activeOpacity={0.8}
             >
-              <Ionicons name="business-outline" size={18} color="#0284c7" />
+              <Ionicons name="business-outline" size={18} color="#d50f0e" />
               <Text
                 style={[
                   styles.dateSelectorBtnText,
@@ -2112,7 +2112,7 @@ export default function TelecallerPortalScreen() {
               style={styles.dateSelectorBtn}
               activeOpacity={0.8}
             >
-              <Ionicons name="list-outline" size={18} color="#0284c7" />
+              <Ionicons name="list-outline" size={18} color="#d50f0e" />
               <Text
                 style={[
                   styles.dateSelectorBtnText,
@@ -2154,7 +2154,7 @@ export default function TelecallerPortalScreen() {
                     style={styles.dateSelectorBtn}
                     activeOpacity={0.8}
                   >
-                    <Ionicons name="calendar-outline" size={16} color="#0284c7" />
+                    <Ionicons name="calendar-outline" size={16} color="#d50f0e" />
                     <Text
                       style={[
                         styles.dateSelectorBtnText,
@@ -2177,7 +2177,7 @@ export default function TelecallerPortalScreen() {
                     style={styles.dateSelectorBtn}
                     activeOpacity={0.8}
                   >
-                    <Ionicons name="time-outline" size={16} color="#0284c7" />
+                    <Ionicons name="time-outline" size={16} color="#d50f0e" />
                     <Text
                       style={[
                         styles.dateSelectorBtnText,
@@ -2252,7 +2252,7 @@ export default function TelecallerPortalScreen() {
                     </Text>
                   </View>
                   <TouchableOpacity onPress={() => setActiveTab("logged_calls")}>
-                    <Text style={{ fontSize: 11.5, fontWeight: "700", color: "#0284c7" }}>View All</Text>
+                    <Text style={{ fontSize: 11.5, fontWeight: "700", color: "#d50f0e" }}>View All</Text>
                   </TouchableOpacity>
                 </View>
                 {list.length === 0 ? (
@@ -2275,8 +2275,8 @@ export default function TelecallerPortalScreen() {
                           <Text style={{ fontSize: 13, fontWeight: "800", color: "#0f172a" }}>{log.patientName}</Text>
                           <Text style={{ fontSize: 11, color: "#64748b" }}>📞 {log.phone} • {log.branch}</Text>
                         </View>
-                        <View style={{ backgroundColor: "#f0f9ff", paddingHorizontal: 8, paddingVertical: 3, borderRadius: 99, borderWidth: 1, borderColor: "#bae6fd" }}>
-                          <Text style={{ fontSize: 10.5, fontWeight: "800", color: "#0369a1" }}>{log.callOutcome}</Text>
+                        <View style={{ backgroundColor: "#fef2f2", paddingHorizontal: 8, paddingVertical: 3, borderRadius: 99, borderWidth: 1, borderColor: "#fecaca" }}>
+                          <Text style={{ fontSize: 10.5, fontWeight: "800", color: "#b00c0b" }}>{log.callOutcome}</Text>
                         </View>
                       </View>
                       {!!log.notes && (
@@ -2289,7 +2289,7 @@ export default function TelecallerPortalScreen() {
                           style={{ paddingHorizontal: 10, paddingVertical: 6, borderRadius: 8, backgroundColor: "#f1f5f9", borderWidth: 1, borderColor: "#cbd5e1", flexDirection: "row", alignItems: "center", gap: 4 }}
                           onPress={() => setHistoryCallLog(log)}
                         >
-                          <Ionicons name="information-circle-outline" size={14} color="#0284c7" />
+                          <Ionicons name="information-circle-outline" size={14} color="#d50f0e" />
                           <Text style={{ fontSize: 11, fontWeight: "700", color: "#334155" }}>Info</Text>
                         </TouchableOpacity>
                         <TouchableOpacity
@@ -2300,7 +2300,7 @@ export default function TelecallerPortalScreen() {
                           <Text style={{ fontSize: 11, fontWeight: "800", color: "#92400e" }}>Update</Text>
                         </TouchableOpacity>
                         <TouchableOpacity
-                          style={{ flex: 1, paddingVertical: 6, borderRadius: 8, backgroundColor: "#0284c7", flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 4 }}
+                          style={{ flex: 1, paddingVertical: 6, borderRadius: 8, backgroundColor: "#d50f0e", flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 4 }}
                           onPress={() => handleBookFromCallLog(log)}
                         >
                           <Ionicons name="calendar-outline" size={13} color="#ffffff" />
@@ -2360,12 +2360,12 @@ export default function TelecallerPortalScreen() {
                 <Ionicons
                   name="calendar-outline"
                   size={15}
-                  color={logMonthFilter ? "#0284c7" : "#64748b"}
+                  color={logMonthFilter ? "#d50f0e" : "#64748b"}
                 />
                 <Text
                   style={[
                     styles.monthFilterBtnText,
-                    logMonthFilter ? { color: "#0284c7" } : null,
+                    logMonthFilter ? { color: "#d50f0e" } : null,
                   ]}
                 >
                   Month: {formatMonthLabel(logMonthFilter)}
@@ -2401,7 +2401,7 @@ export default function TelecallerPortalScreen() {
                 style={styles.monthClearBtn}
                 onPress={() => setActiveTab("log_call")}
               >
-                <Text style={[styles.monthClearBtnText, { color: "#0284c7" }]}>+ Log Call</Text>
+                <Text style={[styles.monthClearBtnText, { color: "#d50f0e" }]}>+ Log Call</Text>
               </TouchableOpacity>
             </View>
           </View>
@@ -2487,12 +2487,12 @@ export default function TelecallerPortalScreen() {
                 <Ionicons
                   name="calendar-outline"
                   size={15}
-                  color={logStartDate ? "#0284c7" : "#64748b"}
+                  color={logStartDate ? "#d50f0e" : "#64748b"}
                 />
                 <Text
                   style={[
                     styles.monthFilterBtnText,
-                    logStartDate ? { color: "#0284c7" } : null,
+                    logStartDate ? { color: "#d50f0e" } : null,
                   ]}
                 >
                   From: {logStartDate || "DD-MM-YYYY"}
@@ -2508,12 +2508,12 @@ export default function TelecallerPortalScreen() {
                 <Ionicons
                   name="calendar-outline"
                   size={15}
-                  color={logEndDate ? "#0284c7" : "#64748b"}
+                  color={logEndDate ? "#d50f0e" : "#64748b"}
                 />
                 <Text
                   style={[
                     styles.monthFilterBtnText,
-                    logEndDate ? { color: "#0284c7" } : null,
+                    logEndDate ? { color: "#d50f0e" } : null,
                   ]}
                 >
                   To: {logEndDate || "DD-MM-YYYY"}
@@ -2559,7 +2559,7 @@ export default function TelecallerPortalScreen() {
           </View>
             {loadingLogs && recentLogs.length === 0 ? (
               <View style={styles.emptyBox}>
-                <ActivityIndicator size="large" color="#0284c7" />
+                <ActivityIndicator size="large" color="#d50f0e" />
                 <Text style={styles.emptyText}>Loading logged call updates...</Text>
               </View>
             ) : paginatedCallLogs.length === 0 ? (
@@ -2590,7 +2590,7 @@ export default function TelecallerPortalScreen() {
                         style={{ paddingHorizontal: 10, paddingVertical: 7, borderRadius: 8, backgroundColor: "#f1f5f9", borderWidth: 1, borderColor: "#cbd5e1", flexDirection: "row", alignItems: "center", gap: 4 }}
                         onPress={() => setHistoryCallLog(log)}
                       >
-                        <Ionicons name="information-circle-outline" size={14} color="#0284c7" />
+                        <Ionicons name="information-circle-outline" size={14} color="#d50f0e" />
                         <Text style={{ fontSize: 11, fontWeight: "800", color: "#334155" }}>Info</Text>
                       </TouchableOpacity>
                       <TouchableOpacity
@@ -2601,7 +2601,7 @@ export default function TelecallerPortalScreen() {
                         <Text style={{ fontSize: 11, fontWeight: "800", color: "#92400e" }}>Update</Text>
                       </TouchableOpacity>
                       <TouchableOpacity
-                        style={{ paddingHorizontal: 12, paddingVertical: 7, borderRadius: 8, backgroundColor: "#0284c7", flexDirection: "row", alignItems: "center", gap: 4 }}
+                        style={{ paddingHorizontal: 12, paddingVertical: 7, borderRadius: 8, backgroundColor: "#d50f0e", flexDirection: "row", alignItems: "center", gap: 4 }}
                         onPress={() => handleBookFromCallLog(log)}
                       >
                         <Ionicons name="calendar-outline" size={13} color="#ffffff" />
@@ -2617,16 +2617,16 @@ export default function TelecallerPortalScreen() {
                             alignItems: "center",
                             justifyContent: "center",
                             gap: 5,
-                            backgroundColor: "#f0f9ff",
+                            backgroundColor: "#fef2f2",
                             borderWidth: 1,
-                            borderColor: "#bae6fd",
+                            borderColor: "#fecaca",
                             paddingVertical: 7,
                             borderRadius: 8,
                           }}
                           onPress={() => Linking.openURL(`tel:${String(log.phone).replace(/\D/g, "")}`)}
                         >
-                          <Ionicons name="call" size={14} color="#0284c7" />
-                          <Text style={{ fontSize: 11.5, fontWeight: "700", color: "#0284c7" }}>Call</Text>
+                          <Ionicons name="call" size={14} color="#d50f0e" />
+                          <Text style={{ fontSize: 11.5, fontWeight: "700", color: "#d50f0e" }}>Call</Text>
                         </TouchableOpacity>
                         <TouchableOpacity
                           style={{
@@ -2718,7 +2718,7 @@ export default function TelecallerPortalScreen() {
           <View style={styles.formCard}>
             <View style={styles.formHeader}>
               <View style={styles.formIconBox}>
-                <Ionicons name="calendar" size={18} color="#0284c7" />
+                <Ionicons name="calendar" size={18} color="#d50f0e" />
               </View>
               <View style={{ flex: 1 }}>
                 <Text style={styles.formTitle}>Book Patient Appointment</Text>
@@ -2751,16 +2751,16 @@ export default function TelecallerPortalScreen() {
                   flexDirection: "row",
                   alignItems: "center",
                   gap: 4,
-                  backgroundColor: "#f0f9ff",
+                  backgroundColor: "#fef2f2",
                   borderWidth: 1,
-                  borderColor: "#bae6fd",
+                  borderColor: "#fecaca",
                   paddingHorizontal: 8,
                   paddingVertical: 3,
                   borderRadius: 6,
                 }}
               >
-                <Ionicons name="people-outline" size={12} color="#0284c7" />
-                <Text style={{ fontSize: 10.5, fontWeight: "700", color: "#0284c7" }}>Check Profiles</Text>
+                <Ionicons name="people-outline" size={12} color="#d50f0e" />
+                <Text style={{ fontSize: 10.5, fontWeight: "700", color: "#d50f0e" }}>Check Profiles</Text>
               </TouchableOpacity>
             </View>
             <TextInput
@@ -2867,7 +2867,7 @@ export default function TelecallerPortalScreen() {
                       <Text style={[styles.dropdownOptionText, active && styles.dropdownOptionTextActive]}>
                         {src}
                       </Text>
-                      {active && <Ionicons name="checkmark" size={15} color="#0284c7" />}
+                      {active && <Ionicons name="checkmark" size={15} color="#d50f0e" />}
                     </TouchableOpacity>
                   );
                 })}
@@ -2893,7 +2893,7 @@ export default function TelecallerPortalScreen() {
                   <Ionicons
                     name={bookMode === "Online" ? "videocam-outline" : "business-outline"}
                     size={16}
-                    color="#0284c7"
+                    color="#d50f0e"
                   />
                   <Text
                     style={[
@@ -2931,7 +2931,7 @@ export default function TelecallerPortalScreen() {
                         <Text style={[styles.dropdownOptionText, active && styles.dropdownOptionTextActive]}>
                           {m.label}
                         </Text>
-                        {active && <Ionicons name="checkmark" size={15} color="#0284c7" />}
+                        {active && <Ionicons name="checkmark" size={15} color="#d50f0e" />}
                       </TouchableOpacity>
                     );
                   })}
@@ -2955,7 +2955,7 @@ export default function TelecallerPortalScreen() {
                   activeOpacity={0.8}
                 >
                   <View style={{ flexDirection: "row", alignItems: "center", gap: 8, flex: 1 }}>
-                    <Ionicons name="business-outline" size={16} color="#0284c7" />
+                    <Ionicons name="business-outline" size={16} color="#d50f0e" />
                     <Text
                       style={[
                         styles.dropdownTriggerText,
@@ -2985,7 +2985,7 @@ export default function TelecallerPortalScreen() {
                           <Text style={[styles.dropdownOptionText, active && styles.dropdownOptionTextActive]}>
                             {b}
                           </Text>
-                          {active && <Ionicons name="checkmark" size={15} color="#0284c7" />}
+                          {active && <Ionicons name="checkmark" size={15} color="#d50f0e" />}
                         </TouchableOpacity>
                       );
                     })}
@@ -3003,7 +3003,7 @@ export default function TelecallerPortalScreen() {
               style={styles.dateSelectorBtn}
               activeOpacity={0.8}
             >
-              <Ionicons name="calendar-outline" size={18} color="#0284c7" />
+              <Ionicons name="calendar-outline" size={18} color="#d50f0e" />
               <Text
                 style={[
                   styles.dateSelectorBtnText,
@@ -3022,7 +3022,7 @@ export default function TelecallerPortalScreen() {
               </Text>
               {loadingBookingDoctors ? (
                 <View style={[styles.dropdownTrigger, { justifyContent: "flex-start", gap: 8 }]}>
-                  <ActivityIndicator size="small" color="#0284c7" />
+                  <ActivityIndicator size="small" color="#d50f0e" />
                   <Text style={{ fontSize: 12, color: "#64748b", fontWeight: "600" }}>
                     Checking doctor availability...
                   </Text>
@@ -3053,7 +3053,7 @@ export default function TelecallerPortalScreen() {
                     activeOpacity={0.8}
                   >
                     <View style={{ flexDirection: "row", alignItems: "center", gap: 8, flex: 1 }}>
-                      <Ionicons name="medkit-outline" size={16} color="#0284c7" />
+                      <Ionicons name="medkit-outline" size={16} color="#d50f0e" />
                       <Text
                         style={[
                           styles.dropdownTriggerText,
@@ -3090,7 +3090,7 @@ export default function TelecallerPortalScreen() {
                                 <Text style={{ fontSize: 10, color: "#64748b" }}>{doc.specialty}</Text>
                               )}
                             </View>
-                            {active && <Ionicons name="checkmark" size={15} color="#0284c7" />}
+                            {active && <Ionicons name="checkmark" size={15} color="#d50f0e" />}
                           </TouchableOpacity>
                         );
                       })}
@@ -3116,7 +3116,7 @@ export default function TelecallerPortalScreen() {
                     Time Slot (15-min intervals): <Text style={{ color: "#ef4444" }}>*</Text>
                   </Text>
                   {!!bookSlot && (
-                    <Text style={{ fontSize: 11, fontWeight: "800", color: "#0284c7" }}>
+                    <Text style={{ fontSize: 11, fontWeight: "800", color: "#d50f0e" }}>
                       Selected: {bookSlot}
                     </Text>
                   )}
@@ -3165,7 +3165,7 @@ export default function TelecallerPortalScreen() {
                                   style={{
                                     fontSize: 8.5,
                                     fontWeight: "700",
-                                    color: isSelected ? "#e0f2fe" : slot.isNoShow ? "#dc2626" : slot.isPast ? "#94a3b8" : slot.isFull ? "#d97706" : "#64748b",
+                                    color: isSelected ? "#fef2f2" : slot.isNoShow ? "#dc2626" : slot.isPast ? "#94a3b8" : slot.isFull ? "#d97706" : "#64748b",
                                     textAlign: "center",
                                   }}
                                 >
@@ -3286,7 +3286,7 @@ export default function TelecallerPortalScreen() {
               style={styles.dateSelectorBtn}
               activeOpacity={0.8}
             >
-              <Ionicons name="calendar-outline" size={18} color="#0284c7" />
+              <Ionicons name="calendar-outline" size={18} color="#d50f0e" />
               <Text style={styles.dateSelectorBtnText}>
                 {rescheduleDate || "Select New Date"}
               </Text>
@@ -3353,7 +3353,7 @@ export default function TelecallerPortalScreen() {
                 }}
                 style={{ padding: 6 }}
               >
-                <Ionicons name="chevron-back" size={20} color="#0284c7" />
+                <Ionicons name="chevron-back" size={20} color="#d50f0e" />
               </TouchableOpacity>
 
               <Text style={styles.calMonthTitle}>
@@ -3371,7 +3371,7 @@ export default function TelecallerPortalScreen() {
                 }}
                 style={{ padding: 6 }}
               >
-                <Ionicons name="chevron-forward" size={20} color="#0284c7" />
+                <Ionicons name="chevron-forward" size={20} color="#d50f0e" />
               </TouchableOpacity>
             </View>
 
@@ -3489,7 +3489,7 @@ export default function TelecallerPortalScreen() {
                   paddingVertical: 12,
                   paddingHorizontal: 14,
                   borderRadius: 10,
-                  backgroundColor: !logMonthFilter ? "#e0f2fe" : "#f8fafc",
+                  backgroundColor: !logMonthFilter ? "#fef2f2" : "#f8fafc",
                   marginBottom: 6,
                 }}
               >
@@ -3497,7 +3497,7 @@ export default function TelecallerPortalScreen() {
                   style={{
                     fontSize: 13.5,
                     fontWeight: "700",
-                    color: !logMonthFilter ? "#0284c7" : "#0f172a",
+                    color: !logMonthFilter ? "#d50f0e" : "#0f172a",
                   }}
                 >
                   All Months
@@ -3516,7 +3516,7 @@ export default function TelecallerPortalScreen() {
                       paddingVertical: 12,
                       paddingHorizontal: 14,
                       borderRadius: 10,
-                      backgroundColor: selected ? "#e0f2fe" : "#f8fafc",
+                      backgroundColor: selected ? "#fef2f2" : "#f8fafc",
                       marginBottom: 6,
                     }}
                   >
@@ -3524,7 +3524,7 @@ export default function TelecallerPortalScreen() {
                       style={{
                         fontSize: 13.5,
                         fontWeight: "700",
-                        color: selected ? "#0284c7" : "#0f172a",
+                        color: selected ? "#d50f0e" : "#0f172a",
                       }}
                     >
                       {formatMonthLabel(mk)}
@@ -3587,11 +3587,11 @@ export default function TelecallerPortalScreen() {
                   }}
                 >
                   <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center" }}>
-                    <Text style={{ fontSize: 11.5, fontWeight: "800", color: "#0369a1" }}>{entry.callOutcome}</Text>
+                    <Text style={{ fontSize: 11.5, fontWeight: "800", color: "#b00c0b" }}>{entry.callOutcome}</Text>
                     <Text style={{ fontSize: 10, color: "#64748b" }}>{entry.updatedBy || "Telecaller"}</Text>
                   </View>
                   {!!entry.followUpDate && (
-                    <Text style={{ fontSize: 11, fontWeight: "700", color: "#0284c7" }}>
+                    <Text style={{ fontSize: 11, fontWeight: "700", color: "#d50f0e" }}>
                       Follow-up: {entry.followUpDate}
                     </Text>
                   )}
@@ -3641,11 +3641,11 @@ export default function TelecallerPortalScreen() {
                       paddingVertical: 6,
                       borderRadius: 8,
                       borderWidth: 1,
-                      borderColor: active ? "#0284c7" : "#cbd5e1",
-                      backgroundColor: active ? "#e0f2fe" : "#f8fafc",
+                      borderColor: active ? "#d50f0e" : "#cbd5e1",
+                      backgroundColor: active ? "#fef2f2" : "#f8fafc",
                     }}
                   >
-                    <Text style={{ fontSize: 11.5, fontWeight: "700", color: active ? "#0284c7" : "#334155" }}>{oc}</Text>
+                    <Text style={{ fontSize: 11.5, fontWeight: "700", color: active ? "#d50f0e" : "#334155" }}>{oc}</Text>
                   </TouchableOpacity>
                 );
               })}
@@ -3674,7 +3674,7 @@ export default function TelecallerPortalScreen() {
                   <Text style={{ fontSize: 12.5, fontWeight: "700", color: editLogFollowUpDate ? "#0f172a" : "#94a3b8" }}>
                     {editLogFollowUpDate || "Select Follow-up Date"}
                   </Text>
-                  <Ionicons name="calendar-outline" size={16} color="#0284c7" />
+                  <Ionicons name="calendar-outline" size={16} color="#d50f0e" />
                 </TouchableOpacity>
               </>
             )}
@@ -3790,7 +3790,7 @@ export default function TelecallerPortalScreen() {
                   disabled={paymentLinkLoading}
                   activeOpacity={0.85}
                   style={{
-                    backgroundColor: "#0284c7",
+                    backgroundColor: "#d50f0e",
                     paddingVertical: 12,
                     borderRadius: 10,
                     alignItems: "center",
@@ -3820,7 +3820,7 @@ export default function TelecallerPortalScreen() {
                     <Text style={{ fontSize: 11, fontWeight: "800", color: "#64748b" }}>
                       RAZORPAY PAYMENT LINK
                     </Text>
-                    <Text selectable style={{ fontSize: 11.5, color: "#0369a1", fontWeight: "700" }}>
+                    <Text selectable style={{ fontSize: 11.5, color: "#b00c0b", fontWeight: "700" }}>
                       {paymentLinkUrl}
                     </Text>
                     <View style={{ flexDirection: "row", gap: 8 }}>
@@ -3926,20 +3926,20 @@ export default function TelecallerPortalScreen() {
                         paddingHorizontal: 14,
                         borderRadius: 10,
                         borderWidth: 1,
-                        borderColor: isSel ? "#0284c7" : "#e2e8f0",
-                        backgroundColor: isSel ? "#f0f9ff" : "#ffffff",
+                        borderColor: isSel ? "#d50f0e" : "#e2e8f0",
+                        backgroundColor: isSel ? "#fef2f2" : "#ffffff",
                       }}
                     >
                       <Text
                         style={{
                           fontSize: 13,
                           fontWeight: isSel ? "800" : "600",
-                          color: isSel ? "#0284c7" : "#334155",
+                          color: isSel ? "#d50f0e" : "#334155",
                         }}
                       >
                         {br}
                       </Text>
-                      {isSel && <Ionicons name="checkmark-circle" size={18} color="#0284c7" />}
+                      {isSel && <Ionicons name="checkmark-circle" size={18} color="#d50f0e" />}
                     </TouchableOpacity>
                   );
                 })}
@@ -3980,7 +3980,7 @@ export default function TelecallerPortalScreen() {
               />
               <TouchableOpacity
                 onPress={() => fetchAndOpenBookProfiles(bookModalSearchInput, false)}
-                style={{ backgroundColor: "#0284c7", paddingHorizontal: 14, borderRadius: 10, justifyContent: "center" }}
+                style={{ backgroundColor: "#d50f0e", paddingHorizontal: 14, borderRadius: 10, justifyContent: "center" }}
               >
                 <Text style={{ color: "#fff", fontSize: 12, fontWeight: "800" }}>Search</Text>
               </TouchableOpacity>
@@ -3988,7 +3988,7 @@ export default function TelecallerPortalScreen() {
 
             <ScrollView style={{ maxHeight: 260, marginTop: 10 }}>
               {isLoadingBookProfiles ? (
-                <ActivityIndicator size="small" color="#0284c7" style={{ marginVertical: 20 }} />
+                <ActivityIndicator size="small" color="#d50f0e" style={{ marginVertical: 20 }} />
               ) : bookPhoneProfiles.length === 0 ? (
                 <Text style={{ textAlign: "center", color: "#64748b", fontSize: 12, marginVertical: 16 }}>
                   No existing profiles found.
@@ -4012,11 +4012,11 @@ export default function TelecallerPortalScreen() {
                     >
                       <View style={{ flex: 1, paddingRight: 8 }}>
                         <Text style={{ fontSize: 13, fontWeight: "800", color: "#0f172a" }}>{prof.name}</Text>
-                        <Text style={{ fontSize: 11, fontWeight: "600", color: "#0284c7" }}>
+                        <Text style={{ fontSize: 11, fontWeight: "600", color: "#d50f0e" }}>
                           {prof.regId} • {prof.phone}
                         </Text>
                       </View>
-                      <View style={{ backgroundColor: "#0284c7", paddingHorizontal: 10, paddingVertical: 5, borderRadius: 6 }}>
+                      <View style={{ backgroundColor: "#d50f0e", paddingHorizontal: 10, paddingVertical: 5, borderRadius: 6 }}>
                         <Text style={{ color: "#fff", fontSize: 11, fontWeight: "800" }}>Select</Text>
                       </View>
                     </TouchableOpacity>
@@ -4080,20 +4080,20 @@ export default function TelecallerPortalScreen() {
                       paddingHorizontal: 14,
                       borderRadius: 10,
                       borderWidth: 1,
-                      borderColor: isSel ? "#0284c7" : "#e2e8f0",
-                      backgroundColor: isSel ? "#f0f9ff" : "#ffffff",
+                      borderColor: isSel ? "#d50f0e" : "#e2e8f0",
+                      backgroundColor: isSel ? "#fef2f2" : "#ffffff",
                     }}
                   >
                     <Text
                       style={{
                         fontSize: 13,
                         fontWeight: isSel ? "800" : "600",
-                        color: isSel ? "#0284c7" : "#0f172a",
+                        color: isSel ? "#d50f0e" : "#0f172a",
                       }}
                     >
                       {o.label}
                     </Text>
-                    {isSel && <Ionicons name="checkmark-circle" size={18} color="#0284c7" />}
+                    {isSel && <Ionicons name="checkmark-circle" size={18} color="#d50f0e" />}
                   </TouchableOpacity>
                 );
               })}
@@ -4176,18 +4176,18 @@ const styles = StyleSheet.create({
     width: 34,
     height: 34,
     borderRadius: 10,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     justifyContent: "center",
     alignItems: "center",
   },
   headerName: { fontSize: 14.5, fontWeight: "800", color: "#0f172a" },
   idChip: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 6,
     paddingVertical: 1,
     borderRadius: 5,
   },
-  idChipText: { fontSize: 10, fontWeight: "900", color: "#0284c7", fontFamily: "monospace" },
+  idChipText: { fontSize: 10, fontWeight: "900", color: "#d50f0e", fontFamily: "monospace" },
   headerBranch: { fontSize: 11, color: "#64748b", fontWeight: "600", marginTop: 1 },
   logoutBtn: {
     flexDirection: "row",
@@ -4219,12 +4219,12 @@ const styles = StyleSheet.create({
     backgroundColor: "#f8fafc",
   },
   navItemActive: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   navText: { fontSize: 12, fontWeight: "700", color: "#64748b" },
-  navTextActive: { color: "#0284c7", fontWeight: "800" },
+  navTextActive: { color: "#d50f0e", fontWeight: "800" },
   rosterHeaderCard: {
     backgroundColor: "#ffffff",
     marginHorizontal: 16,
@@ -4240,11 +4240,11 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 8,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     justifyContent: "center",
     alignItems: "center",
     borderWidth: 1,
-    borderColor: "#e0f2fe",
+    borderColor: "#fef2f2",
   },
   rosterTitle: {
     fontSize: 13,
@@ -4259,17 +4259,17 @@ const styles = StyleSheet.create({
     marginTop: 1,
   },
   rosterCountBadge: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 8,
     paddingVertical: 3,
     borderRadius: 8,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   rosterCountText: {
     fontSize: 10.5,
     fontWeight: "900",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   filterBar: { paddingHorizontal: 16, paddingVertical: 10 },
   branchFilterChip: {
@@ -4280,7 +4280,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "#e2e8f0",
   },
-  branchFilterChipActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  branchFilterChipActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   branchFilterText: { fontSize: 11, fontWeight: "700", color: "#64748b" },
   branchFilterTextActive: { color: "#ffffff" },
   periodFilterBar: {
@@ -4299,8 +4299,8 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   periodChipActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   periodChipText: {
     fontSize: 11,
@@ -4380,10 +4380,10 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
     borderRadius: 10,
     borderWidth: 1,
-    borderColor: "#0284c7",
-    backgroundColor: "#f0f9ff",
+    borderColor: "#d50f0e",
+    backgroundColor: "#fef2f2",
   },
-  actionBtnOutlineText: { fontSize: 11.5, fontWeight: "800", color: "#0284c7" },
+  actionBtnOutlineText: { fontSize: 11.5, fontWeight: "800", color: "#d50f0e" },
   actionBtnSolid: {
     flex: 1,
     flexDirection: "row",
@@ -4392,7 +4392,7 @@ const styles = StyleSheet.create({
     gap: 4,
     paddingVertical: 8,
     borderRadius: 10,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
   },
   actionBtnSolidText: { fontSize: 11.5, fontWeight: "800", color: "#ffffff" },
   formCard: {
@@ -4415,7 +4415,7 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 10,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     justifyContent: "center",
     alignItems: "center",
   },
@@ -4448,7 +4448,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "#e2e8f0",
   },
-  selectorPillActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  selectorPillActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   selectorPillText: { fontSize: 11, fontWeight: "700", color: "#475569" },
   selectorPillTextActive: { color: "#ffffff" },
   outcomePill: {
@@ -4472,7 +4472,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "#e2e8f0",
   },
-  slotChipActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  slotChipActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   slotChipText: { fontSize: 10.5, fontWeight: "700", color: "#475569" },
   slotChipTextActive: { color: "#ffffff" },
   dropdownTrigger: {
@@ -4504,9 +4504,9 @@ const styles = StyleSheet.create({
     borderBottomWidth: 1,
     borderBottomColor: "#f1f5f9",
   },
-  dropdownOptionActive: { backgroundColor: "#f0f9ff" },
+  dropdownOptionActive: { backgroundColor: "#fef2f2" },
   dropdownOptionText: { fontSize: 12.5, fontWeight: "600", color: "#334155" },
-  dropdownOptionTextActive: { fontWeight: "800", color: "#0284c7" },
+  dropdownOptionTextActive: { fontWeight: "800", color: "#d50f0e" },
   modeBtn: {
     flex: 1,
     flexDirection: "row",
@@ -4519,7 +4519,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "#e2e8f0",
   },
-  modeBtnActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  modeBtnActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   modeBtnText: { fontSize: 11.5, fontWeight: "700", color: "#475569" },
   modeBtnTextActive: { color: "#ffffff", fontWeight: "800" },
   submitBtn: {
@@ -4527,11 +4527,11 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     gap: 6,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingVertical: 12,
     borderRadius: 12,
     marginTop: 16,
-    shadowColor: "#0284c7",
+    shadowColor: "#d50f0e",
     shadowOpacity: 0.2,
     shadowRadius: 4,
     elevation: 2,
@@ -4619,7 +4619,7 @@ const styles = StyleSheet.create({
   cancelBtn: { paddingHorizontal: 16, paddingVertical: 10, borderRadius: 10 },
   cancelBtnText: { fontSize: 12.5, fontWeight: "800", color: "#64748b" },
   saveBtn: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 18,
     paddingVertical: 10,
     borderRadius: 10,
@@ -4674,8 +4674,8 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
   },
   monthFilterBtnActive: {
-    backgroundColor: "#f0f9ff",
-    borderColor: "#bae6fd",
+    backgroundColor: "#fef2f2",
+    borderColor: "#fecaca",
   },
   monthFilterBtnText: {
     flex: 1,
@@ -4788,7 +4788,7 @@ const styles = StyleSheet.create({
     marginVertical: 2,
   },
   calDayCellSelected: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
   },
   calDayText: {
     fontSize: 13,
@@ -4812,12 +4812,12 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     paddingVertical: 6,
     borderRadius: 8,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
   },
   calQuickBtnText: {
     fontSize: 11.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   // Reception-style Follow-Up Card Styles
   followUpCard: {
@@ -4883,9 +4883,9 @@ const styles = StyleSheet.create({
     borderColor: "#fecdd3",
   },
   statusUpcoming: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   statusText: {
     fontSize: 9.5,
@@ -4901,7 +4901,7 @@ const styles = StyleSheet.create({
     color: "#e11d48",
   },
   statusTextUpcoming: {
-    color: "#0369a1",
+    color: "#b00c0b",
   },
   cardMetaRow: {
     flexDirection: "row",
@@ -4919,7 +4919,7 @@ const styles = StyleSheet.create({
     color: "#1e293b",
   },
   intervalChipSmall: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 5,
     paddingVertical: 1,
     borderRadius: 4,
@@ -4928,7 +4928,7 @@ const styles = StyleSheet.create({
   intervalChipSmallText: {
     fontSize: 9.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   metaBranchText: {
     fontSize: 10,
@@ -4948,7 +4948,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#2563eb",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 9,
     paddingVertical: 4.5,
     borderRadius: 6,
@@ -4962,7 +4962,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 9,
     paddingVertical: 4.5,
     borderRadius: 6,
@@ -4976,9 +4976,9 @@ const styles = StyleSheet.create({
     width: 26,
     height: 26,
     borderRadius: 13,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     alignItems: "center",
     justifyContent: "center",
     marginLeft: "auto",

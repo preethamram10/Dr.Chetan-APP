@@ -199,7 +199,7 @@ export default function MobileTelecallerAccountsScreen() {
       {/* Cards List */}
       <ScrollView style={styles.scroll} contentContainerStyle={styles.content}>
         {loading ? (
-          <ActivityIndicator size="large" color="#0284c7" style={{ marginTop: 40 }} />
+          <ActivityIndicator size="large" color="#d50f0e" style={{ marginTop: 40 }} />
         ) : filtered.length === 0 ? (
           <View style={styles.emptyCard}>
             <Ionicons name="headset-outline" size={40} color="#cbd5e1" />
@@ -239,7 +239,7 @@ export default function MobileTelecallerAccountsScreen() {
 
               <View style={styles.footerRow}>
                 <View style={styles.branchPill}>
-                  <Ionicons name="business" size={12} color="#0284c7" />
+                  <Ionicons name="business" size={12} color="#d50f0e" />
                   <Text style={styles.branchPillText}>{t.branchName || "All Branches"}</Text>
                 </View>
 
@@ -264,7 +264,7 @@ export default function MobileTelecallerAccountsScreen() {
             <View style={styles.modalHeader}>
               <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
                 <View style={styles.modalIconBox}>
-                  <Ionicons name="headset" size={18} color="#0284c7" />
+                  <Ionicons name="headset" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.modalTitle}>Add Telecaller</Text>
               </View>
@@ -391,7 +391,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 12,
     paddingVertical: 7,
     borderRadius: 10,
@@ -422,14 +422,14 @@ const styles = StyleSheet.create({
   cardTop: { flexDirection: "row", justifyContent: "space-between", alignItems: "flex-start" },
   name: { fontSize: 14.5, fontWeight: "800", color: "#0f172a" },
   idBadge: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 6,
     paddingVertical: 1,
     borderRadius: 6,
   },
-  idBadgeText: { fontSize: 10, fontWeight: "900", color: "#0284c7", fontFamily: "monospace" },
+  idBadgeText: { fontSize: 10, fontWeight: "900", color: "#d50f0e", fontFamily: "monospace" },
   phoneText: { fontSize: 11.5, color: "#475569", fontWeight: "600", marginTop: 2 },
   passwordText: { fontSize: 10.5, color: "#94a3b8", fontFamily: "monospace", marginTop: 2 },
   deleteBtn: { padding: 6, backgroundColor: "#fef2f2", borderRadius: 8 },
@@ -507,7 +507,7 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 8,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     justifyContent: "center",
     alignItems: "center",
   },
@@ -534,7 +534,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "#e2e8f0",
   },
-  branchChipActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  branchChipActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   branchChipText: { fontSize: 11, fontWeight: "700", color: "#475569" },
   branchChipTextActive: { color: "#ffffff" },
   modalActions: {
@@ -549,7 +549,7 @@ const styles = StyleSheet.create({
   cancelBtn: { paddingHorizontal: 16, paddingVertical: 10, borderRadius: 10 },
   cancelBtnText: { fontSize: 12.5, fontWeight: "800", color: "#64748b" },
   saveBtn: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 18,
     paddingVertical: 10,
     borderRadius: 10,

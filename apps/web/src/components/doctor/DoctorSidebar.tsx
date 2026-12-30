@@ -140,9 +140,9 @@ export default function DoctorSidebar({ activePage }: DoctorSidebarProps) {
         </div>
 
         {/* Active Doctor Info Pill */}
-        <div className="mx-2.5 mt-2.5 p-2 bg-sky-50/60 border border-sky-100 rounded-lg">
+        <div className="mx-2.5 mt-2.5 p-2 bg-red-50/60 border border-red-100 rounded-lg">
           <div className="flex items-center gap-1.5 text-[11px] font-bold text-slate-800">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#0284c7] shrink-0"></span>
+            <span className="w-1.5 h-1.5 rounded-full bg-[#d50f0e] shrink-0"></span>
             <span className="truncate">{doctorName}</span>
           </div>
         </div>
@@ -157,7 +157,7 @@ export default function DoctorSidebar({ activePage }: DoctorSidebarProps) {
                 key={item.id}
                 href={item.href}
                 className={`w-full flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all ${isActive
-                  ? "bg-[#0284c7] text-white shadow-xs"
+                  ? "bg-[#d50f0e] text-white shadow-xs"
                   : "text-slate-600 hover:bg-slate-50 hover:text-slate-900"
                   }`}
               >

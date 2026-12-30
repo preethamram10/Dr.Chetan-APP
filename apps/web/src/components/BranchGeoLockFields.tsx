@@ -76,10 +76,10 @@ export default function BranchGeoLockFields({
   };
 
   return (
-    <div className="bg-sky-50/60 border border-sky-200 rounded-xl p-3.5 space-y-3">
+    <div className="bg-red-50/60 border border-red-200 rounded-xl p-3.5 space-y-3">
       <div className="flex items-center justify-between gap-2">
         <div className="flex items-center gap-2">
-          <Shield className="w-4 h-4 text-sky-600" />
+          <Shield className="w-4 h-4 text-[#d50f0e]" />
           <div>
             <div className="text-xs font-extrabold text-slate-800">
               Reception Geo-Tagging &amp; Wi-Fi IP Lock
@@ -147,7 +147,7 @@ export default function BranchGeoLockFields({
           type="button"
           onClick={handleUseCurrentLocation}
           disabled={detectingLoc}
-          className="mt-4 inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-white border border-sky-300 text-sky-700 hover:bg-sky-50 text-[11px] font-bold cursor-pointer"
+          className="mt-4 inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-white border border-red-300 text-[#b00c0b] hover:bg-red-50 text-[11px] font-bold cursor-pointer"
         >
           <Crosshair className="w-3.5 h-3.5" />
           <span>{detectingLoc ? "Detecting..." : "Use Current GPS"}</span>
@@ -157,14 +157,14 @@ export default function BranchGeoLockFields({
       <div>
         <div className="flex items-center justify-between mb-1">
           <label className="text-[10.5px] font-bold text-slate-600 flex items-center gap-1">
-            <Wifi className="w-3 h-3 text-sky-600" />
+            <Wifi className="w-3 h-3 text-[#d50f0e]" />
             <span>Authorized Clinic Wi-Fi Public IPs (comma-separated)</span>
           </label>
           <button
             type="button"
             onClick={handleAddCurrentIp}
             disabled={detectingIp}
-            className="text-[10.5px] font-bold text-sky-700 hover:underline cursor-pointer"
+            className="text-[10.5px] font-bold text-[#b00c0b] hover:underline cursor-pointer"
           >
             {detectingIp ? "Fetching..." : "+ Add Current IP"}
           </button>

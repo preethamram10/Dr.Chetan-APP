@@ -534,7 +534,7 @@ export default function BranchManagementPage() {
                 </span>
                 <button
                   onClick={() => handleOpenEditModal(branch)}
-                  className="inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs font-bold rounded-lg bg-white hover:bg-sky-50 text-sky-700 border border-sky-200/80 shadow-2xs hover:border-sky-300 transition"
+                  className="inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs font-bold rounded-lg bg-white hover:bg-red-50 text-[#b00c0b] border border-red-200/80 shadow-2xs hover:border-red-300 transition"
                 >
                   <Pencil className="w-3.5 h-3.5" />
                   <span>Edit Branch</span>
@@ -735,9 +735,9 @@ export default function BranchManagementPage() {
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 backdrop-blur-xs p-4 overflow-y-auto">
           <div className="bg-white rounded-2xl shadow-xl w-full max-w-lg border border-slate-200 overflow-hidden animate-in fade-in zoom-in-95 duration-200 my-8">
             {/* Modal Header */}
-            <div className="flex items-center justify-between px-6 py-4 border-b border-slate-100 bg-sky-50/50">
+            <div className="flex items-center justify-between px-6 py-4 border-b border-slate-100 bg-red-50/50">
               <div className="flex items-center space-x-2">
-                <div className="w-8 h-8 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center font-bold">
+                <div className="w-8 h-8 rounded-lg bg-red-100 text-[#b00c0b] flex items-center justify-center font-bold">
                   <Pencil className="w-4 h-4" />
                 </div>
                 <div>
@@ -764,7 +764,7 @@ export default function BranchManagementPage() {
                   required
                   value={editBranchName}
                   onChange={(e) => setEditBranchName(e.target.value)}
-                  className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm font-semibold text-slate-900 focus:outline-none focus:ring-2 focus:ring-sky-500/30 focus:border-sky-500"
+                  className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm font-semibold text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 focus:border-[#d50f0e]"
                 />
               </div>
 
@@ -778,7 +778,7 @@ export default function BranchManagementPage() {
                     required
                     value={editPhone}
                     onChange={(e) => setEditPhone(e.target.value)}
-                    className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500/30 focus:border-sky-500"
+                    className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 focus:border-[#d50f0e]"
                   />
                 </div>
 
@@ -789,7 +789,7 @@ export default function BranchManagementPage() {
                   <select
                     value={editIsActive ? "active" : "inactive"}
                     onChange={(e) => setEditIsActive(e.target.value === "active")}
-                    className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500/30 focus:border-sky-500 bg-white"
+                    className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 focus:border-[#d50f0e] bg-white"
                   >
                     <option value="active">Active (Operational)</option>
                     <option value="inactive">Inactive (Closed)</option>
@@ -806,7 +806,7 @@ export default function BranchManagementPage() {
                   rows={2}
                   value={editAddress}
                   onChange={(e) => setEditAddress(e.target.value)}
-                  className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500/30 focus:border-sky-500"
+                  className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 focus:border-[#d50f0e]"
                 />
               </div>
 
@@ -814,10 +814,10 @@ export default function BranchManagementPage() {
               <div className="bg-slate-50 border border-slate-200/90 rounded-xl p-3.5 space-y-3">
                 <div className="flex items-center justify-between">
                   <label className="text-xs font-bold text-slate-800 uppercase tracking-wider flex items-center gap-1.5">
-                    <Clock className="w-4 h-4 text-sky-600" />
+                    <Clock className="w-4 h-4 text-[#d50f0e]" />
                     <span>Working Hours (Clock) *</span>
                   </label>
-                  <span className="text-[11px] font-bold text-sky-700 bg-white border border-sky-300 px-2 py-0.5 rounded-md shadow-xs">
+                  <span className="text-[11px] font-bold text-[#b00c0b] bg-white border border-red-300 px-2 py-0.5 rounded-md shadow-xs">
                     {editFormattedTimings}
                   </span>
                 </div>
@@ -825,7 +825,7 @@ export default function BranchManagementPage() {
                 <div className="grid grid-cols-2 gap-3">
                   <div>
                     <label className="block text-[11px] font-semibold text-slate-600 mb-1 flex items-center gap-1">
-                      <Clock className="w-3 h-3 text-sky-600" />
+                      <Clock className="w-3 h-3 text-[#d50f0e]" />
                       Opening Time
                     </label>
                     <input
@@ -833,7 +833,7 @@ export default function BranchManagementPage() {
                       required
                       value={editOpenTime}
                       onChange={(e) => setEditOpenTime(e.target.value)}
-                      className="w-full px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500/30 focus:border-sky-500 cursor-pointer"
+                      className="w-full px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 focus:border-[#d50f0e] cursor-pointer"
                     />
                   </div>
 
@@ -847,7 +847,7 @@ export default function BranchManagementPage() {
                       required
                       value={editCloseTime}
                       onChange={(e) => setEditCloseTime(e.target.value)}
-                      className="w-full px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500/30 focus:border-sky-500 cursor-pointer"
+                      className="w-full px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 focus:border-[#d50f0e] cursor-pointer"
                     />
                   </div>
                 </div>
@@ -863,7 +863,7 @@ export default function BranchManagementPage() {
                         onClick={() => setEditWorkingDays(dayOpt)}
                         className={`text-[11px] px-2 py-0.5 rounded font-semibold transition-all ${
                           editWorkingDays === dayOpt
-                            ? "bg-sky-600 text-white"
+                            ? "bg-[#d50f0e] text-white"
                             : "bg-white border border-slate-200 text-slate-600 hover:bg-slate-100"
                         }`}
                       >
@@ -880,7 +880,7 @@ export default function BranchManagementPage() {
                         setEditCloseTime("20:30");
                         setEditWorkingDays("Mon - Sat");
                       }}
-                      className="text-[10px] text-sky-600 hover:underline font-semibold"
+                      className="text-[10px] text-[#d50f0e] hover:underline font-semibold"
                     >
                       Reset (9AM - 8:30PM)
                     </button>
@@ -897,7 +897,7 @@ export default function BranchManagementPage() {
                   value={editPhotoUrl}
                   onChange={(e) => setEditPhotoUrl(e.target.value)}
                   placeholder="https://..."
-                  className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-sky-500/30 focus:border-sky-500"
+                  className="w-full px-3.5 py-2 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30 focus:border-[#d50f0e]"
                 />
               </div>
 
@@ -926,7 +926,7 @@ export default function BranchManagementPage() {
                 <button
                   type="submit"
                   disabled={editSubmitting}
-                  className="flex items-center space-x-1.5 px-5 py-2 bg-sky-600 hover:bg-sky-700 text-white rounded-lg text-sm font-semibold shadow transition-colors disabled:opacity-60"
+                  className="flex items-center space-x-1.5 px-5 py-2 bg-[#d50f0e] hover:bg-[#b00c0b] text-white rounded-lg text-sm font-semibold shadow transition-colors disabled:opacity-60"
                 >
                   <CheckCircle2 className="w-4 h-4" />
                   <span>{editSubmitting ? "Saving Changes..." : "Save Changes"}</span>

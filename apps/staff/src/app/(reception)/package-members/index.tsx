@@ -195,7 +195,7 @@ export default function ReceptionPackageMembersScreen() {
             <Text style={styles.addBtnText}>Add</Text>
           </TouchableOpacity>
           <TouchableOpacity style={styles.refreshBtn} onPress={resolveBranchAndFetch} activeOpacity={0.8}>
-            <Ionicons name="refresh" size={15} color="#0284c7" />
+            <Ionicons name="refresh" size={15} color="#d50f0e" />
           </TouchableOpacity>
         </View>
       </View>
@@ -203,7 +203,7 @@ export default function ReceptionPackageMembersScreen() {
       <ScrollView
         style={styles.scroll}
         contentContainerStyle={styles.content}
-        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#0284c7"]} />}
+        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#d50f0e"]} />}
       >
         {/* Compact KPI Strip */}
         <View style={styles.kpiStrip}>
@@ -246,7 +246,7 @@ export default function ReceptionPackageMembersScreen() {
 
         {/* Compact Member Cards List */}
         {loading && !refreshing ? (
-          <ActivityIndicator size="large" color="#0284c7" style={{ marginTop: 28 }} />
+          <ActivityIndicator size="large" color="#d50f0e" style={{ marginTop: 28 }} />
         ) : filtered.length === 0 ? (
           <View style={styles.emptyCard}>
             <Ionicons name="ribbon-outline" size={38} color="#cbd5e1" />
@@ -284,7 +284,7 @@ export default function ReceptionPackageMembersScreen() {
                       onPress={() => handleDial(m.phone)}
                       hitSlop={{ top: 6, bottom: 6, left: 6, right: 6 }}
                     >
-                      <Ionicons name="call" size={14} color="#0284c7" />
+                      <Ionicons name="call" size={14} color="#d50f0e" />
                     </TouchableOpacity>
                     <TouchableOpacity
                       style={styles.waIconBtn}
@@ -315,7 +315,7 @@ export default function ReceptionPackageMembersScreen() {
 
                   <View style={styles.detailsPill}>
                     <Text style={styles.detailsPillText}>Details</Text>
-                    <Ionicons name="chevron-forward" size={12} color="#0284c7" />
+                    <Ionicons name="chevron-forward" size={12} color="#d50f0e" />
                   </View>
                 </View>
               </TouchableOpacity>
@@ -351,7 +351,7 @@ export default function ReceptionPackageMembersScreen() {
               {/* Plan Info */}
               <View style={styles.popupSection}>
                 <View style={{ flexDirection: "row", alignItems: "center", gap: 6, marginBottom: 4 }}>
-                  <Ionicons name="shield-checkmark" size={16} color="#0284c7" />
+                  <Ionicons name="shield-checkmark" size={16} color="#d50f0e" />
                   <Text style={styles.planTitle}>
                     {selectedMember?.packageName || "Annual Treatment Plan"}
                   </Text>
@@ -538,13 +538,13 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 3,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 9,
     paddingVertical: 5,
     borderRadius: 7,
   },
   addBtnText: { color: "#ffffff", fontSize: 11.5, fontWeight: "800" },
-  refreshBtn: { padding: 6, backgroundColor: "#f0f9ff", borderRadius: 7 },
+  refreshBtn: { padding: 6, backgroundColor: "#fef2f2", borderRadius: 7 },
   scroll: { flex: 1 },
   content: { padding: 12, gap: 8, paddingBottom: 24 },
   kpiStrip: {
@@ -588,9 +588,9 @@ const styles = StyleSheet.create({
     width: 30,
     height: 30,
     borderRadius: 8,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -617,7 +617,7 @@ const styles = StyleSheet.create({
   compactAmtText: { fontSize: 11, color: "#475569", fontWeight: "600" },
   compactDot: { fontSize: 11, color: "#cbd5e1" },
   detailsPill: { flexDirection: "row", alignItems: "center", gap: 2 },
-  detailsPillText: { fontSize: 11, fontWeight: "700", color: "#0284c7" },
+  detailsPillText: { fontSize: 11, fontWeight: "700", color: "#d50f0e" },
   emptyCard: {
     backgroundColor: "#ffffff",
     borderRadius: 14,
@@ -631,7 +631,7 @@ const styles = StyleSheet.create({
   emptySub: { fontSize: 11.5, color: "#64748b", textAlign: "center", marginTop: 3 },
   emptyAddBtn: {
     marginTop: 12,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 14,
     paddingVertical: 7,
     borderRadius: 8,
@@ -710,7 +710,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     gap: 6,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingVertical: 10,
     borderRadius: 10,
   },
@@ -746,11 +746,11 @@ const styles = StyleSheet.create({
     alignItems: "center",
     backgroundColor: "#ffffff",
   },
-  durationChipActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  durationChipActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   durationChipText: { fontSize: 12, fontWeight: "700", color: "#64748b" },
   durationChipTextActive: { color: "#ffffff", fontWeight: "800" },
   submitBtn: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     borderRadius: 10,
     paddingVertical: 12,
     alignItems: "center",

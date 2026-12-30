@@ -885,7 +885,7 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
       {/* 1. Header (Matching Screenshot) */}
       <View style={styles.topHeader}>
         <TouchableOpacity style={styles.backBtnPill} onPress={handleBack} activeOpacity={0.7}>
-          <Ionicons name="arrow-back" size={16} color="#0284c7" />
+          <Ionicons name="arrow-back" size={16} color="#d50f0e" />
           <Text style={styles.backBtnText}>Back</Text>
         </TouchableOpacity>
 
@@ -943,7 +943,7 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
             ) : (
               <TouchableOpacity
                 style={{
-                  backgroundColor: "#0284c7",
+                  backgroundColor: "#d50f0e",
                   paddingHorizontal: 10,
                   paddingVertical: 6,
                   borderRadius: 8,
@@ -983,7 +983,7 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
         >
           {isLoading ? (
             <View style={{ padding: 40, alignItems: "center" }}>
-              <ActivityIndicator size="large" color="#0284c7" />
+              <ActivityIndicator size="large" color="#d50f0e" />
               <Text style={{ marginTop: 10, fontSize: 12, color: "#64748b" }}>Loading Patient File...</Text>
             </View>
           ) : (
@@ -994,9 +994,9 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                   <Text style={styles.profileNameText}>{patientData.patientName}</Text>
                   <View style={{ flexDirection: "row", alignItems: "center", gap: 4 }}>
                     {patientData.visitBadge === "In-Dur" ? (
-                      <View style={[styles.durationPill, { backgroundColor: "#e0f2fe", borderColor: "#7dd3fc" }]}>
-                        <Ionicons name="time" size={10} color="#0284c7" />
-                        <Text style={[styles.durationPillText, { color: "#0284c7" }]}>IN-DUR</Text>
+                      <View style={[styles.durationPill, { backgroundColor: "#fef2f2", borderColor: "#7dd3fc" }]}>
+                        <Ionicons name="time" size={10} color="#d50f0e" />
+                        <Text style={[styles.durationPillText, { color: "#d50f0e" }]}>IN-DUR</Text>
                       </View>
                     ) : patientData.visitBadge === "Revisit" ? (
                       <View style={[styles.durationPill, { backgroundColor: "#fffbeb", borderColor: "#fde68a" }]}>
@@ -1208,22 +1208,22 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
 
                   <View style={{ flexDirection: "row", gap: 8, marginTop: 10, flexWrap: "wrap" }}>
                     <TouchableOpacity style={styles.uploadWhiteBtn} onPress={handlePickImage} activeOpacity={0.7}>
-                      <Ionicons name="cloud-upload-outline" size={16} color="#0284c7" />
+                      <Ionicons name="cloud-upload-outline" size={16} color="#d50f0e" />
                       <Text style={styles.uploadWhiteBtnText}>Upload File</Text>
                     </TouchableOpacity>
 
                     <TouchableOpacity style={styles.uploadWhiteBtn} onPress={handleCameraCapture} activeOpacity={0.7}>
-                      <Ionicons name="camera-outline" size={16} color="#0284c7" />
+                      <Ionicons name="camera-outline" size={16} color="#d50f0e" />
                       <Text style={styles.uploadWhiteBtnText}>Camera</Text>
                     </TouchableOpacity>
 
                     <TouchableOpacity
-                      style={[styles.uploadWhiteBtn, { backgroundColor: "#e0f2fe", borderColor: "#bae6fd" }]}
+                      style={[styles.uploadWhiteBtn, { backgroundColor: "#fef2f2", borderColor: "#fecaca" }]}
                       onPress={openSharedMediaPicker}
                       activeOpacity={0.7}
                     >
-                      <Ionicons name="folder-open-outline" size={16} color="#0369a1" />
-                      <Text style={[styles.uploadWhiteBtnText, { color: "#0369a1" }]}>+ From Shared Media</Text>
+                      <Ionicons name="folder-open-outline" size={16} color="#b00c0b" />
+                      <Text style={[styles.uploadWhiteBtnText, { color: "#b00c0b" }]}>+ From Shared Media</Text>
                     </TouchableOpacity>
                   </View>
 
@@ -1267,7 +1267,7 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                           Attached Shared Links ({attachedSharedLinks.length})
                         </Text>
                         <TouchableOpacity onPress={openSharedMediaPicker}>
-                          <Text style={{ fontSize: 11, fontWeight: "700", color: "#0284c7" }}>+ Add More</Text>
+                          <Text style={{ fontSize: 11, fontWeight: "700", color: "#d50f0e" }}>+ Add More</Text>
                         </TouchableOpacity>
                       </View>
 
@@ -1299,7 +1299,7 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                             <Text style={{ fontSize: 12, fontWeight: "700", color: "#0f172a" }} numberOfLines={1}>
                               {item.name}
                             </Text>
-                            <Text style={{ fontSize: 11, color: "#0284c7", marginTop: 2 }} numberOfLines={1}>
+                            <Text style={{ fontSize: 11, color: "#d50f0e", marginTop: 2 }} numberOfLines={1}>
                               {item.url}
                             </Text>
                           </TouchableOpacity>
@@ -1388,8 +1388,8 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                     <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", marginBottom: 6 }}>
                       <Text style={styles.sectionCardTitle}>Digital Prescription</Text>
                       {uploadedImages.length > 0 && (
-                        <View style={[styles.countBadge, { backgroundColor: "#e0f2fe", marginLeft: "auto" }]}>
-                          <Text style={[styles.countBadgeText, { color: "#0284c7" }]}>{uploadedImages.length} attached</Text>
+                        <View style={[styles.countBadge, { backgroundColor: "#fef2f2", marginLeft: "auto" }]}>
+                          <Text style={[styles.countBadgeText, { color: "#d50f0e" }]}>{uploadedImages.length} attached</Text>
                         </View>
                       )}
                     </View>
@@ -1404,10 +1404,10 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                             onPress={() => setIsDrawingModalOpen(true)}
                             activeOpacity={0.7}
                           >
-                            <View style={{ width: 16, height: 16, borderRadius: 8, borderWidth: 2, borderColor: "#0284c7", alignItems: "center", justifyContent: "center" }}>
-                              <View style={{ width: 8, height: 8, borderRadius: 4, backgroundColor: "#0284c7" }} />
+                            <View style={{ width: 16, height: 16, borderRadius: 8, borderWidth: 2, borderColor: "#d50f0e", alignItems: "center", justifyContent: "center" }}>
+                              <View style={{ width: 8, height: 8, borderRadius: 4, backgroundColor: "#d50f0e" }} />
                             </View>
-                            <Ionicons name="pencil" size={13} color="#0284c7" />
+                            <Ionicons name="pencil" size={13} color="#d50f0e" />
                             <Text style={{ fontSize: 12, fontWeight: "700", color: "#0f172a" }}>Digital Pad</Text>
                           </TouchableOpacity>
 
@@ -1436,7 +1436,7 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
 
                         {/* Open Pad Button */}
                         <TouchableOpacity
-                          style={{ flexDirection: "row", alignItems: "center", gap: 4, backgroundColor: "#0284c7", paddingHorizontal: 10, paddingVertical: 6, borderRadius: 8 }}
+                          style={{ flexDirection: "row", alignItems: "center", gap: 4, backgroundColor: "#d50f0e", paddingHorizontal: 10, paddingVertical: 6, borderRadius: 8 }}
                           onPress={() => setIsDrawingModalOpen(true)}
                           activeOpacity={0.8}
                         >
@@ -1529,7 +1529,7 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                       activeOpacity={0.8}
                     >
                       <TouchableOpacity onPress={() => setIsCalendarModalOpen(true)} hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}>
-                        <Ionicons name="calendar" size={16} color="#0284c7" />
+                        <Ionicons name="calendar" size={16} color="#d50f0e" />
                       </TouchableOpacity>
                       <View pointerEvents="none" style={{ flex: 1 }}>
                         <TextInput
@@ -1541,7 +1541,7 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                         />
                       </View>
                       <TouchableOpacity onPress={() => setIsCalendarModalOpen(true)} hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}>
-                        <Ionicons name="calendar-outline" size={16} color="#0284c7" />
+                        <Ionicons name="calendar-outline" size={16} color="#d50f0e" />
                       </TouchableOpacity>
                     </TouchableOpacity>
                   </View>
@@ -1783,8 +1783,8 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                           </Text>
                         ) : null}
                         {h.prescriptionText ? (
-                          <View style={{ marginTop: 6, backgroundColor: "#ffffff", padding: 8, borderRadius: 8, borderWidth: 1, borderColor: "#bae6fd" }}>
-                            <Text style={{ fontSize: 10, fontWeight: "700", color: "#0369a1", marginBottom: 2 }}>
+                          <View style={{ marginTop: 6, backgroundColor: "#ffffff", padding: 8, borderRadius: 8, borderWidth: 1, borderColor: "#fecaca" }}>
+                            <Text style={{ fontSize: 10, fontWeight: "700", color: "#b00c0b", marginBottom: 2 }}>
                               Prescription Remedies & Notes:
                             </Text>
                             <Text style={{ fontSize: 11, color: "#334155" }}>{h.prescriptionText}</Text>
@@ -1955,11 +1955,11 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                       )}
 
                       {(h.medicineDuration || (Array.isArray(h.medicinesList) && h.medicinesList.length > 0) || h.prescriptionText) && (
-                        <View style={{ backgroundColor: "#f0f9ff", borderRadius: 8, padding: 8, marginTop: 6, borderWidth: 1, borderColor: "#bae6fd" }}>
+                        <View style={{ backgroundColor: "#fef2f2", borderRadius: 8, padding: 8, marginTop: 6, borderWidth: 1, borderColor: "#fecaca" }}>
                           <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center" }}>
-                            <Text style={{ fontSize: 10.5, fontWeight: "700", color: "#0369a1" }}>Rx &amp; Medicines</Text>
+                            <Text style={{ fontSize: 10.5, fontWeight: "700", color: "#b00c0b" }}>Rx &amp; Medicines</Text>
                             {!!h.medicineDuration && (
-                              <Text style={{ fontSize: 10, fontWeight: "800", color: "#0284c7" }}>Duration: {h.medicineDuration}</Text>
+                              <Text style={{ fontSize: 10, fontWeight: "800", color: "#d50f0e" }}>Duration: {h.medicineDuration}</Text>
                             )}
                           </View>
                           {Array.isArray(h.medicinesList) && h.medicinesList.length > 0 && (
@@ -2118,8 +2118,8 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
               {/* Header */}
               <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center", marginBottom: 14 }}>
                 <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
-                  <View style={{ backgroundColor: "#e0f2fe", paddingHorizontal: 8, paddingVertical: 4, borderRadius: 8 }}>
-                    <Text style={{ fontSize: 11, fontWeight: "900", color: "#0284c7" }}>PKG</Text>
+                  <View style={{ backgroundColor: "#fef2f2", paddingHorizontal: 8, paddingVertical: 4, borderRadius: 8 }}>
+                    <Text style={{ fontSize: 11, fontWeight: "900", color: "#d50f0e" }}>PKG</Text>
                   </View>
                   <View>
                     <Text style={{ fontSize: 14, fontWeight: "800", color: "#0f172a" }}>Register Treatment Package</Text>
@@ -2181,7 +2181,7 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                       alignItems: "center",
                       justifyContent: "space-between",
                       borderWidth: 1,
-                      borderColor: packageDurationMonths > 0 ? "#0284c7" : "#cbd5e1",
+                      borderColor: packageDurationMonths > 0 ? "#d50f0e" : "#cbd5e1",
                       borderRadius: 8,
                       paddingHorizontal: 12,
                       paddingVertical: 10,
@@ -2208,7 +2208,7 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                             style={{
                               paddingHorizontal: 12,
                               paddingVertical: 9,
-                              backgroundColor: isSelected ? "#e0f2fe" : "#ffffff",
+                              backgroundColor: isSelected ? "#fef2f2" : "#ffffff",
                               borderBottomWidth: m === 6 ? 0 : 1,
                               borderBottomColor: "#f1f5f9",
                               flexDirection: "row",
@@ -2216,10 +2216,10 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                               justifyContent: "space-between",
                             }}
                           >
-                            <Text style={{ fontSize: 12, fontWeight: isSelected ? "800" : "600", color: isSelected ? "#0284c7" : "#334155" }}>
+                            <Text style={{ fontSize: 12, fontWeight: isSelected ? "800" : "600", color: isSelected ? "#d50f0e" : "#334155" }}>
                               {m} Month{m > 1 ? "s" : ""} Course
                             </Text>
-                            {isSelected && <Ionicons name="checkmark" size={14} color="#0284c7" />}
+                            {isSelected && <Ionicons name="checkmark" size={14} color="#d50f0e" />}
                           </TouchableOpacity>
                         );
                       })}
@@ -2246,9 +2246,9 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                 </View>
 
                 {/* Note about fee collection */}
-                <View style={{ backgroundColor: "#f0f9ff", padding: 10, borderRadius: 10, borderWidth: 1, borderColor: "#bae6fd", flexDirection: "row", justifyContent: "space-between", alignItems: "center", marginBottom: 16 }}>
-                  <Text style={{ fontSize: 11, color: "#0369a1" }}>Total Package Amount:</Text>
-                  <Text style={{ fontSize: 13, fontWeight: "900", color: "#0284c7" }}>
+                <View style={{ backgroundColor: "#fef2f2", padding: 10, borderRadius: 10, borderWidth: 1, borderColor: "#fecaca", flexDirection: "row", justifyContent: "space-between", alignItems: "center", marginBottom: 16 }}>
+                  <Text style={{ fontSize: 11, color: "#b00c0b" }}>Total Package Amount:</Text>
+                  <Text style={{ fontSize: 13, fontWeight: "900", color: "#d50f0e" }}>
                     ₹{(parseFloat(packageTotalAmount) || 0).toLocaleString()}
                   </Text>
                 </View>
@@ -2264,7 +2264,7 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                   <TouchableOpacity
                     onPress={handleRegisterPackage}
                     disabled={isRegisteringPackage}
-                    style={{ paddingHorizontal: 18, paddingVertical: 10, borderRadius: 8, backgroundColor: "#0284c7", opacity: isRegisteringPackage ? 0.6 : 1 }}
+                    style={{ paddingHorizontal: 18, paddingVertical: 10, borderRadius: 8, backgroundColor: "#d50f0e", opacity: isRegisteringPackage ? 0.6 : 1 }}
                   >
                     <Text style={{ fontSize: 12, fontWeight: "900", color: "#ffffff" }}>
                       {isRegisteringPackage ? "Registering..." : "Confirm & Register"}
@@ -2316,8 +2316,8 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
             <View style={{ backgroundColor: "#ffffff", borderRadius: 20, width: "100%", maxWidth: 440, padding: 18, maxHeight: "85%" }}>
               <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center", borderBottomWidth: 1, borderBottomColor: "#f1f5f9", paddingBottom: 12, marginBottom: 12 }}>
                 <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
-                  <View style={{ backgroundColor: "#e0f2fe", width: 34, height: 34, borderRadius: 10, alignItems: "center", justifyContent: "center" }}>
-                    <Ionicons name="folder-open" size={18} color="#0284c7" />
+                  <View style={{ backgroundColor: "#fef2f2", width: 34, height: 34, borderRadius: 10, alignItems: "center", justifyContent: "center" }}>
+                    <Ionicons name="folder-open" size={18} color="#d50f0e" />
                   </View>
                   <View>
                     <Text style={{ fontSize: 14, fontWeight: "800", color: "#0f172a" }}>Shared Media Library</Text>
@@ -2337,7 +2337,7 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
               <ScrollView style={{ maxHeight: 380 }}>
                 {loadingSharedFolders ? (
                   <View style={{ padding: 30, alignItems: "center" }}>
-                    <ActivityIndicator size="small" color="#0284c7" />
+                    <ActivityIndicator size="small" color="#d50f0e" />
                     <Text style={{ fontSize: 12, color: "#64748b", marginTop: 8 }}>Loading shared folders...</Text>
                   </View>
                 ) : sharedFolders.length === 0 ? (
@@ -2351,7 +2351,7 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                       <View key={folder.id} style={{ backgroundColor: "#f8fafc", borderWidth: 1, borderColor: "#e2e8f0", borderRadius: 12, padding: 10, marginBottom: 10 }}>
                         <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", marginBottom: 6 }}>
                           <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
-                            <Ionicons name="folder" size={16} color="#0284c7" />
+                            <Ionicons name="folder" size={16} color="#d50f0e" />
                             <Text style={{ fontSize: 13, fontWeight: "800", color: "#0f172a" }}>{folder.name}</Text>
                           </View>
                           <Text style={{ fontSize: 10, fontWeight: "700", color: "#64748b" }}>{links.length} links</Text>
@@ -2369,9 +2369,9 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                                   flexDirection: "row",
                                   alignItems: "center",
                                   justifyContent: "space-between",
-                                  backgroundColor: isSelected ? "#e0f2fe" : "#ffffff",
+                                  backgroundColor: isSelected ? "#fef2f2" : "#ffffff",
                                   borderWidth: 1,
-                                  borderColor: isSelected ? "#38bdf8" : "#cbd5e1",
+                                  borderColor: isSelected ? "#eab308" : "#cbd5e1",
                                   borderRadius: 8,
                                   padding: 8,
                                   marginTop: 6,
@@ -2383,7 +2383,7 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                                   <Ionicons
                                     name={isSelected ? "checkbox" : "square-outline"}
                                     size={18}
-                                    color={isSelected ? "#0284c7" : "#94a3b8"}
+                                    color={isSelected ? "#d50f0e" : "#94a3b8"}
                                   />
                                   <View style={{ flex: 1 }}>
                                     <Text style={{ fontSize: 12, fontWeight: "700", color: "#0f172a" }} numberOfLines={1}>
@@ -2424,7 +2424,7 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
                       paddingHorizontal: 16,
                       paddingVertical: 8,
                       borderRadius: 8,
-                      backgroundColor: "#0284c7",
+                      backgroundColor: "#d50f0e",
                       opacity: Object.keys(selectedSharedLinksMap).length === 0 ? 0.5 : 1,
                     }}
                     disabled={Object.keys(selectedSharedLinksMap).length === 0}
@@ -2501,8 +2501,8 @@ const styles = StyleSheet.create({
     alignItems: "center",
     gap: 4,
     borderWidth: 1,
-    borderColor: "#bae6fd",
-    backgroundColor: "#f0f9ff",
+    borderColor: "#fecaca",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 12,
     paddingVertical: 6,
     borderRadius: 8,
@@ -2510,7 +2510,7 @@ const styles = StyleSheet.create({
   backBtnText: {
     fontSize: 12.5,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   headerInfoCol: {
     flex: 1,
@@ -2530,14 +2530,14 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
   },
   headerAvatarText: {
     fontSize: 13,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   container: {
     flex: 1,
@@ -2596,7 +2596,7 @@ const styles = StyleSheet.create({
   regIdHighlight: {
     fontSize: 12,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   metaText: {
     fontSize: 12,
@@ -2714,7 +2714,7 @@ const styles = StyleSheet.create({
   },
   registerPkgBtn: {
     borderWidth: 1,
-    borderColor: "#0284c7",
+    borderColor: "#d50f0e",
     paddingHorizontal: 9,
     paddingVertical: 4.5,
     borderRadius: 6,
@@ -2723,7 +2723,7 @@ const styles = StyleSheet.create({
   registerPkgBtnText: {
     fontSize: 10.5,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   tabsRow: {
     flexDirection: "row",
@@ -2739,8 +2739,8 @@ const styles = StyleSheet.create({
     marginRight: 8,
   },
   tabChipActive: {
-    backgroundColor: "#e0f2fe",
-    borderColor: "#bae6fd",
+    backgroundColor: "#fef2f2",
+    borderColor: "#fecaca",
   },
   tabChipText: {
     fontSize: 11.5,
@@ -2748,7 +2748,7 @@ const styles = StyleSheet.create({
     color: "#64748b",
   },
   tabChipTextActive: {
-    color: "#0284c7",
+    color: "#d50f0e",
     fontWeight: "700",
   },
   sectionCard: {
@@ -2816,7 +2816,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 5,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 12,
     paddingVertical: 6,
     borderRadius: 6,
@@ -2878,8 +2878,8 @@ const styles = StyleSheet.create({
     alignItems: "center",
     gap: 3,
     borderWidth: 1,
-    borderColor: "#bae6fd",
-    backgroundColor: "#f0f9ff",
+    borderColor: "#fecaca",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 6,
     paddingVertical: 2.5,
     borderRadius: 5,
@@ -2887,7 +2887,7 @@ const styles = StyleSheet.create({
   enlargeSlideBtnText: {
     fontSize: 10,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   uploadButtonsRow: {
     flexDirection: "row",
@@ -2917,7 +2917,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     gap: 5,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingVertical: 6.5,
     borderRadius: 6,
   },
@@ -2963,8 +2963,8 @@ const styles = StyleSheet.create({
   },
   smallUploadBtn: {
     borderWidth: 1,
-    borderColor: "#bae6fd",
-    backgroundColor: "#f0f9ff",
+    borderColor: "#fecaca",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 6,
     paddingVertical: 2.5,
     borderRadius: 5,
@@ -2972,7 +2972,7 @@ const styles = StyleSheet.create({
   smallUploadBtnText: {
     fontSize: 10,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   dashedEmptyBox: {
     borderWidth: 1,
@@ -3042,8 +3042,8 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   intervalChipActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   intervalChipText: {
     fontSize: 10.5,
@@ -3082,7 +3082,7 @@ const styles = StyleSheet.create({
     marginBottom: 14,
   },
   sendToReceptionCta: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingVertical: 12,
     borderRadius: 9,
     alignItems: "center",
@@ -3107,7 +3107,7 @@ const styles = StyleSheet.create({
   historyTitleText: {
     fontSize: 14,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   historySubText: {
     fontSize: 11,
@@ -3209,15 +3209,15 @@ const styles = StyleSheet.create({
     fontWeight: "bold",
   },
   badgePrescriptionCount: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 6,
     paddingVertical: 2,
     borderRadius: 10,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   badgePrescriptionText: {
-    color: "#0369a1",
+    color: "#b00c0b",
     fontSize: 9,
     fontWeight: "700",
   },
@@ -3235,17 +3235,17 @@ const styles = StyleSheet.create({
     color: "#475569",
   },
   currentVisitPill: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 5,
     paddingVertical: 1,
     borderRadius: 4,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   currentVisitPillText: {
     fontSize: 8.5,
     fontWeight: "800",
-    color: "#0369a1",
+    color: "#b00c0b",
   },
   paymentReceiptBox: {
     backgroundColor: "#ffffff",
@@ -3256,17 +3256,17 @@ const styles = StyleSheet.create({
     marginTop: 6,
   },
   paymentModePill: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 6,
     paddingVertical: 2,
     borderRadius: 4,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   paymentModeText: {
     fontSize: 9.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   paymentGrid: {
     flexDirection: "row",
@@ -3397,11 +3397,11 @@ const styles = StyleSheet.create({
     marginBottom: 4,
   },
   calendarDayCellActive: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
   },
   calendarDayCellToday: {
     borderWidth: 1,
-    borderColor: "#0284c7",
+    borderColor: "#d50f0e",
   },
   calendarDayText: {
     fontSize: 11,
@@ -3413,7 +3413,7 @@ const styles = StyleSheet.create({
     fontWeight: "800",
   },
   calendarDayTextToday: {
-    color: "#0284c7",
+    color: "#d50f0e",
     fontWeight: "700",
   },
   calendarActionsRow: {
@@ -3432,8 +3432,8 @@ const styles = StyleSheet.create({
     borderColor: "#cbd5e1",
   },
   calendarActionBtnPrimary: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   calendarActionText: {
     fontSize: 11,

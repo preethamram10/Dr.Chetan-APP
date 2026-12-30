@@ -188,7 +188,7 @@ export default function HRLeaveRequestsScreen() {
           <Text style={styles.headerSub}>Authorize Employee Clinic Leaves</Text>
         </View>
         <TouchableOpacity style={styles.refreshBtn} onPress={fetchLeaves}>
-          <Ionicons name="refresh" size={18} color="#0284c7" />
+          <Ionicons name="refresh" size={18} color="#d50f0e" />
         </TouchableOpacity>
       </View>
 
@@ -219,7 +219,7 @@ export default function HRLeaveRequestsScreen() {
       <ScrollView
         style={styles.scroll}
         contentContainerStyle={styles.content}
-        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#0284c7"]} />}
+        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#d50f0e"]} />}
       >
         {/* Modern Clean White Hero Card (matches Total Revenue / PayLater UI) */}
         <View style={styles.heroCard}>
@@ -229,7 +229,7 @@ export default function HRLeaveRequestsScreen() {
               <Text style={styles.heroTotal}>{leaves.length}</Text>
             </View>
             <View style={styles.heroIconBox}>
-              <Ionicons name="calendar" size={24} color="#0284c7" />
+              <Ionicons name="calendar" size={24} color="#d50f0e" />
             </View>
           </View>
 
@@ -247,7 +247,7 @@ export default function HRLeaveRequestsScreen() {
             <View style={styles.heroSummaryDivider} />
             <View style={styles.heroSummaryItem}>
               <Text style={styles.heroSummaryLabel}>DECISION RATE</Text>
-              <Text style={[styles.heroSummaryValue, { color: "#0284c7" }]}>
+              <Text style={[styles.heroSummaryValue, { color: "#d50f0e" }]}>
                 {leaves.length > 0 ? Math.round(((leaves.length - pendingCount) / leaves.length) * 100) : 0}%
               </Text>
             </View>
@@ -288,7 +288,7 @@ export default function HRLeaveRequestsScreen() {
 
         {/* Leave Requests Card List */}
         {loading && !refreshing ? (
-          <ActivityIndicator size="large" color="#0284c7" style={{ marginTop: 30 }} />
+          <ActivityIndicator size="large" color="#d50f0e" style={{ marginTop: 30 }} />
         ) : filteredLeaves.length === 0 ? (
           <View style={styles.emptyCard}>
             <Ionicons name="checkmark-done-circle-outline" size={44} color="#cbd5e1" />
@@ -444,7 +444,7 @@ const styles = StyleSheet.create({
     borderRadius: 9,
     backgroundColor: "#f1f5f9",
   },
-  sectionSwitchActive: { backgroundColor: "#0284c7" },
+  sectionSwitchActive: { backgroundColor: "#d50f0e" },
   sectionSwitchAmber: { backgroundColor: "#d97706" },
   sectionSwitchText: { fontSize: 11.5, fontWeight: "800", color: "#475569" },
   sectionSwitchTextActive: { color: "#ffffff" },
@@ -460,7 +460,7 @@ const styles = StyleSheet.create({
   backBtn: { padding: 6, marginRight: 8 },
   headerTitle: { fontSize: 16, fontWeight: "800", color: "#0f172a" },
   headerSub: { fontSize: 11, color: "#64748b", fontWeight: "600" },
-  refreshBtn: { padding: 8, backgroundColor: "#f0f9ff", borderRadius: 8 },
+  refreshBtn: { padding: 8, backgroundColor: "#fef2f2", borderRadius: 8 },
   scroll: { flex: 1 },
   content: { padding: 16, gap: 12, paddingBottom: 24 },
   heroCard: {
@@ -482,7 +482,7 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 12,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     justifyContent: "center",
     alignItems: "center",
   },
@@ -522,7 +522,7 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
     alignItems: "center",
   },
-  filterChipActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  filterChipActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   filterChipText: { fontSize: 11, fontWeight: "700", color: "#64748b" },
   filterChipTextActive: { color: "#ffffff", fontWeight: "800" },
   leaveCard: {
@@ -557,7 +557,7 @@ const styles = StyleSheet.create({
   },
   dateItem: { flex: 1 },
   dateLabel: { fontSize: 9.5, fontWeight: "800", color: "#94a3b8" },
-  leaveTypeVal: { fontSize: 12, fontWeight: "800", color: "#0284c7", marginTop: 2 },
+  leaveTypeVal: { fontSize: 12, fontWeight: "800", color: "#d50f0e", marginTop: 2 },
   datesVal: { fontSize: 11.5, fontWeight: "700", color: "#334155", marginTop: 2 },
   dateDivider: { width: 1, backgroundColor: "#e2e8f0", marginHorizontal: 8 },
   reasonBox: { marginTop: 8, paddingHorizontal: 2 },

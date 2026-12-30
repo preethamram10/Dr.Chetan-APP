@@ -452,7 +452,7 @@ export function AppointmentPaymentWebModal({
           name: appointment.patientName || "",
           contact: (appointment.phoneNumber || appointment.phone || "").replace(/\D/g, "").slice(-10),
         },
-        theme: { color: "#0284c7" },
+        theme: { color: "#d50f0e" },
         handler: async function (response: any) {
           alert(`Razorpay Card Payment of ₹${chargeAmount} authorized! Ref ID: ${response.razorpay_payment_id}`);
           if (selectedMethod === "Split") {
@@ -627,19 +627,19 @@ export function AppointmentPaymentWebModal({
         {/* Scrollable Body */}
         <div className="overflow-y-auto p-4 space-y-4 text-xs">
           {/* Target Amount & Presets Card */}
-          <div className="bg-sky-50/60 rounded-xl border border-sky-200 p-3.5 space-y-3">
+          <div className="bg-red-50/60 rounded-xl border border-red-200 p-3.5 space-y-3">
             <span className="font-extrabold text-slate-800 text-[11px] uppercase tracking-wider block">
               Select Payment Type
             </span>
 
-            <div className="bg-white rounded-lg p-3 border border-sky-100 flex items-center justify-between gap-3 shadow-2xs">
+            <div className="bg-white rounded-lg p-3 border border-red-100 flex items-center justify-between gap-3 shadow-2xs">
               <div className="flex-1">
                 <div className="flex items-center gap-2">
                   <span className="font-extrabold text-slate-900 text-xs block">
                     Target Amount (Consultation + Medicine):
                   </span>
                   {isPackageMode && (
-                    <span className="px-1.5 py-0.5 rounded bg-sky-100 text-sky-800 text-[9.5px] font-black uppercase">
+                    <span className="px-1.5 py-0.5 rounded bg-red-100 text-sky-800 text-[9.5px] font-black uppercase">
                       Covered Under Package
                     </span>
                   )}
@@ -650,7 +650,7 @@ export function AppointmentPaymentWebModal({
                     : "Split & presets calculate strictly within this target"}
                 </span>
               </div>
-              <div className={`flex items-center gap-1 border rounded-lg px-2.5 py-1.5 ${isPackageMode ? "bg-slate-100 border-slate-200 opacity-60 cursor-not-allowed" : "bg-slate-50 border-slate-300 focus-within:ring-2 focus-within:ring-sky-500"
+              <div className={`flex items-center gap-1 border rounded-lg px-2.5 py-1.5 ${isPackageMode ? "bg-slate-100 border-slate-200 opacity-60 cursor-not-allowed" : "bg-slate-50 border-slate-300 focus-within:ring-2 focus-within:ring-[#d50f0e]"
                 }`}>
                 <span className="text-slate-600 font-bold text-xs">₹</span>
                 <input
@@ -680,7 +680,7 @@ export function AppointmentPaymentWebModal({
                     type="button"
                     onClick={() => handlePaymentTypeChange(tab.id as any)}
                     className={`py-2 px-1 text-center rounded-lg text-[10.5px] font-bold border transition-all cursor-pointer ${isSelected
-                      ? "bg-white border-sky-500 text-sky-700 shadow-2xs ring-1 ring-sky-500"
+                      ? "bg-white border-[#d50f0e] text-[#b00c0b] shadow-2xs ring-1 ring-[#d50f0e]"
                       : "bg-white/80 border-slate-200 text-slate-600 hover:bg-white"
                       }`}
                   >
@@ -693,10 +693,10 @@ export function AppointmentPaymentWebModal({
 
           {/* PACKAGE MEMBER BANNER & MODE TOGGLE */}
           {isPackageMember && (
-            <div className="rounded-xl border border-sky-300 p-4 bg-linear-to-r from-sky-50 to-blue-50/60 shadow-xs space-y-3">
+            <div className="rounded-xl border border-red-300 p-4 bg-linear-to-r from-sky-50 to-blue-50/60 shadow-xs space-y-3">
               <div className="flex items-center justify-between flex-wrap gap-2">
                 <div className="flex items-center gap-2">
-                  <span className="px-2 py-0.5 rounded-md bg-[#0284c7] text-white text-[10px] font-black uppercase tracking-wider">
+                  <span className="px-2 py-0.5 rounded-md bg-[#d50f0e] text-white text-[10px] font-black uppercase tracking-wider">
                     PKG MEMBER
                   </span>
                   <span className="font-extrabold text-xs text-sky-950">
@@ -725,8 +725,8 @@ export function AppointmentPaymentWebModal({
                     }
                   }}
                   className={`flex-1 py-1.5 px-3 rounded-lg text-xs font-bold transition-all cursor-pointer border flex items-center justify-center gap-1.5 ${billingMode === "package"
-                    ? "bg-sky-600 text-white border-sky-600 shadow-2xs"
-                    : "bg-white text-sky-800 border-sky-200 hover:bg-sky-50"
+                    ? "bg-[#d50f0e] text-white border-[#d50f0e] shadow-2xs"
+                    : "bg-white text-sky-800 border-red-200 hover:bg-red-50"
                     }`}
                 >
                   <span>✓</span>
@@ -748,8 +748,8 @@ export function AppointmentPaymentWebModal({
                     setMedicineFee(0);
                   }}
                   className={`flex-1 py-1.5 px-3 rounded-lg text-xs font-bold transition-all cursor-pointer border flex items-center justify-center gap-1.5 ${billingMode === "regular"
-                    ? "bg-sky-600 text-white border-sky-600 shadow-2xs"
-                    : "bg-white text-sky-800 border-sky-200 hover:bg-sky-50"
+                    ? "bg-[#d50f0e] text-white border-[#d50f0e] shadow-2xs"
+                    : "bg-white text-sky-800 border-red-200 hover:bg-red-50"
                     }`}
                 >
                   <span>⚡</span>
@@ -760,7 +760,7 @@ export function AppointmentPaymentWebModal({
               {billingMode === "package" ? (
                 <>
                   <div className="grid grid-cols-3 gap-2 text-center">
-                    <div className="bg-white/80 p-2 rounded-lg border border-sky-100">
+                    <div className="bg-white/80 p-2 rounded-lg border border-red-100">
                       <div className="text-[9.5px] font-bold text-slate-500 uppercase">Total Package</div>
                       <div className="text-xs font-black text-slate-800">₹{pkgTotal.toLocaleString()}</div>
                     </div>
@@ -768,13 +768,13 @@ export function AppointmentPaymentWebModal({
                       <div className="text-[9.5px] font-bold text-emerald-600 uppercase">Paid So Far</div>
                       <div className="text-xs font-black text-emerald-700">₹{pkgPaid.toLocaleString()}</div>
                     </div>
-                    <div className="bg-white/80 p-2 rounded-lg border border-sky-100">
-                      <div className="text-[9.5px] font-bold text-sky-600 uppercase">Balance Pending</div>
-                      <div className="text-xs font-black text-sky-700">₹{pkgPending.toLocaleString()}</div>
+                    <div className="bg-white/80 p-2 rounded-lg border border-red-100">
+                      <div className="text-[9.5px] font-bold text-[#d50f0e] uppercase">Balance Pending</div>
+                      <div className="text-xs font-black text-[#b00c0b]">₹{pkgPending.toLocaleString()}</div>
                     </div>
                   </div>
 
-                  <div className="bg-white p-3 rounded-xl border border-sky-200">
+                  <div className="bg-white p-3 rounded-xl border border-red-200">
                     <label className="block text-xs font-black text-slate-800 mb-1">
                       Pay Package Installment For This Visit (₹) <span className="text-rose-500">*</span>
                     </label>
@@ -786,7 +786,7 @@ export function AppointmentPaymentWebModal({
                         step="100"
                         value={packageInstallmentAmount}
                         onChange={(e) => setPackageInstallmentAmount(Math.max(0, parseFloat(e.target.value) || 0))}
-                        className="w-full pl-7 pr-3 py-2 rounded-lg border border-sky-300 bg-white font-extrabold text-sky-950 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500/20"
+                        className="w-full pl-7 pr-3 py-2 rounded-lg border border-red-300 bg-white font-extrabold text-sky-950 text-sm focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20"
                         placeholder="Enter installment amount to collect..."
                       />
                     </div>
@@ -815,7 +815,7 @@ export function AppointmentPaymentWebModal({
                     className={`w-5 h-5 rounded-full flex items-center justify-center border transition-colors ${isTelecallerPrePaid
                       ? "bg-emerald-600 border-emerald-600 text-white cursor-not-allowed"
                       : includeConsult
-                        ? "bg-[#0284c7] border-[#0284c7] text-white cursor-pointer"
+                        ? "bg-[#d50f0e] border-[#d50f0e] text-white cursor-pointer"
                         : "border-slate-300 bg-white cursor-pointer"
                       }`}
                   >
@@ -872,7 +872,7 @@ export function AppointmentPaymentWebModal({
                       className={`w-5 h-5 rounded-full flex items-center justify-center border transition-colors ${paymentType === "consultation"
                         ? "border-slate-200 bg-slate-100 cursor-not-allowed"
                         : includeMedicine
-                          ? "bg-[#0284c7] border-[#0284c7] text-white cursor-pointer"
+                          ? "bg-[#d50f0e] border-[#d50f0e] text-white cursor-pointer"
                           : "border-slate-300 bg-white cursor-pointer"
                         }`}
                     >
@@ -919,7 +919,7 @@ export function AppointmentPaymentWebModal({
                             type="button"
                             onClick={() => setMedicineDuration((prev) => (prev === dur ? "" : dur))}
                             className={`px-2.5 py-1 rounded-md text-[10px] font-bold border transition-all cursor-pointer ${medicineDuration === dur
-                              ? "bg-sky-50 border-sky-500 text-sky-700 shadow-2xs ring-1 ring-sky-500"
+                              ? "bg-red-50 border-[#d50f0e] text-[#b00c0b] shadow-2xs ring-1 ring-[#d50f0e]"
                               : "bg-white border-slate-200 text-slate-600 hover:bg-slate-50"
                               }`}
                           >
@@ -937,7 +937,7 @@ export function AppointmentPaymentWebModal({
                       <button
                         type="button"
                         onClick={handleAddMedicine}
-                        className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-sky-50 text-[#0284c7] hover:bg-sky-100 border border-sky-200 font-bold text-[10px] transition-colors cursor-pointer"
+                        className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-red-50 text-[#d50f0e] hover:bg-red-100 border border-red-200 font-bold text-[10px] transition-colors cursor-pointer"
                       >
                         <Plus className="w-3 h-3 stroke-[3]" />
                         <span>Add Medicine</span>
@@ -973,7 +973,7 @@ export function AppointmentPaymentWebModal({
                               placeholder="Enter Medicine Name (e.g. Arnica 30C)"
                               value={med.name}
                               onChange={(e) => handleUpdateMedicine(med.id, "name", e.target.value)}
-                              className="flex-1 p-1.5 rounded-md border border-slate-300 bg-white font-bold text-slate-800 text-[11px] focus:outline-none focus:ring-1 focus:ring-sky-500"
+                              className="flex-1 p-1.5 rounded-md border border-slate-300 bg-white font-bold text-slate-800 text-[11px] focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                             />
                             {medicines.length > 1 && (
                               <button
@@ -1045,7 +1045,7 @@ export function AppointmentPaymentWebModal({
                       setIncludeDiet(next);
                       if (!next) setDietFee(0);
                     }}
-                    className={`w-5 h-5 rounded-full flex items-center justify-center border transition-colors cursor-pointer ${includeDiet ? "bg-[#0284c7] border-[#0284c7] text-white" : "border-slate-300 bg-white"
+                    className={`w-5 h-5 rounded-full flex items-center justify-center border transition-colors cursor-pointer ${includeDiet ? "bg-[#d50f0e] border-[#d50f0e] text-white" : "border-slate-300 bg-white"
                       }`}
                   >
                     {includeDiet && <Check className="w-3.5 h-3.5 stroke-[3]" />}
@@ -1142,11 +1142,11 @@ export function AppointmentPaymentWebModal({
                       }
                     }}
                     className={`py-3 px-2 rounded-xl border flex flex-col items-center justify-center gap-1.5 transition-all cursor-pointer ${isSelected
-                      ? "bg-sky-50 border-[#0284c7] text-[#0284c7] ring-2 ring-[#0284c7] shadow-xs"
+                      ? "bg-red-50 border-[#d50f0e] text-[#d50f0e] ring-2 ring-[#d50f0e] shadow-xs"
                       : "bg-white border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50"
                       }`}
                   >
-                    <Icon className={`w-4 h-4 ${isSelected ? "text-[#0284c7]" : "text-slate-500"}`} />
+                    <Icon className={`w-4 h-4 ${isSelected ? "text-[#d50f0e]" : "text-slate-500"}`} />
                     <span className="font-extrabold text-[11px] text-center leading-tight">
                       {m.label}
                     </span>
@@ -1156,10 +1156,10 @@ export function AppointmentPaymentWebModal({
             </div>
             {/* RAZORPAY DYNAMIC QR CODE DISPLAY - ONLY FOR ONLINE UPI / QR CODE */}
             {selectedMethod === "UPI / QR Code" && (
-              <div className="bg-sky-50/90 border-2 border-sky-400 rounded-2xl p-4 shadow-sm space-y-3 animate-in fade-in duration-200">
+              <div className="bg-red-50/90 border-2 border-sky-400 rounded-2xl p-4 shadow-sm space-y-3 animate-in fade-in duration-200">
                 <div className="flex items-center justify-between flex-wrap gap-2">
                   <div className="flex items-center gap-2.5">
-                    <div className="w-9 h-9 rounded-xl bg-[#0284c7] text-white flex items-center justify-center shadow-xs">
+                    <div className="w-9 h-9 rounded-xl bg-[#d50f0e] text-white flex items-center justify-center shadow-xs">
                       <QrCode className="w-5 h-5" />
                     </div>
                     <div>
@@ -1177,7 +1177,7 @@ export function AppointmentPaymentWebModal({
                       setRazorpayQRAmount(totalAmountDue);
                       setIsRazorpayQROpen(true);
                     }}
-                    className="py-1.5 px-3 rounded-lg bg-[#0284c7] hover:bg-sky-700 text-white font-extrabold text-[11px] shadow-xs transition cursor-pointer flex items-center gap-1.5 whitespace-nowrap"
+                    className="py-1.5 px-3 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold text-[11px] shadow-xs transition cursor-pointer flex items-center gap-1.5 whitespace-nowrap"
                   >
                     <QrCode className="w-3.5 h-3.5" />
                     <span>Open Full Screen QR</span>
@@ -1185,7 +1185,7 @@ export function AppointmentPaymentWebModal({
                 </div>
 
                 {/* Inline QR preview */}
-                <div className="flex flex-col sm:flex-row items-center gap-3 bg-white p-3 rounded-xl border border-sky-200">
+                <div className="flex flex-col sm:flex-row items-center gap-3 bg-white p-3 rounded-xl border border-red-200">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={`https://api.qrserver.com/v1/create-qr-code/?size=180x180&margin=4&data=${encodeURIComponent(
@@ -1196,7 +1196,7 @@ export function AppointmentPaymentWebModal({
                   />
                   <div className="flex-1 space-y-2 text-left">
                     <div className="flex items-center gap-2 text-xs font-bold text-sky-800">
-                      <span className="w-2.5 h-2.5 rounded-full bg-sky-500 animate-ping" />
+                      <span className="w-2.5 h-2.5 rounded-full bg-[#d50f0e] animate-ping" />
                       <span>Ready to scan with any UPI app</span>
                     </div>
                     <p className="text-[11px] text-slate-600">
@@ -1209,7 +1209,7 @@ export function AppointmentPaymentWebModal({
                           setRazorpayQRAmount(totalAmountDue);
                           setIsRazorpayQROpen(true);
                         }}
-                        className="py-1.5 px-3 rounded-lg bg-sky-100 hover:bg-sky-200 text-sky-900 font-bold text-[11px] transition cursor-pointer flex items-center gap-1"
+                        className="py-1.5 px-3 rounded-lg bg-red-100 hover:bg-sky-200 text-sky-900 font-bold text-[11px] transition cursor-pointer flex items-center gap-1"
                       >
                         <RefreshCw className="w-3 h-3" />
                         <span>Live Status Tracker</span>
@@ -1370,7 +1370,7 @@ export function AppointmentPaymentWebModal({
               <div className="bg-slate-50 border-2 border-slate-300 rounded-2xl p-4 space-y-3 animate-in fade-in duration-200">
                 <div className="flex items-center justify-between flex-wrap gap-2">
                   <div className="flex items-center gap-2.5">
-                    <div className={`w-9 h-9 rounded-xl flex items-center justify-center text-white shadow-xs ${appPayStatus === "paid" ? "bg-emerald-600" : "bg-[#0284c7]"}`}>
+                    <div className={`w-9 h-9 rounded-xl flex items-center justify-center text-white shadow-xs ${appPayStatus === "paid" ? "bg-emerald-600" : "bg-[#d50f0e]"}`}>
                       <Smartphone className="w-5 h-5" />
                     </div>
                     <div>
@@ -1389,7 +1389,7 @@ export function AppointmentPaymentWebModal({
                     type="button"
                     disabled={isSubmitting || totalAmountDue <= 0}
                     onClick={() => handleConfirmPayment("Send Pay to app")}
-                    className="w-full py-2.5 px-4 rounded-xl bg-[#0284c7] hover:bg-sky-700 text-white font-extrabold text-xs shadow-xs transition cursor-pointer disabled:opacity-50"
+                    className="w-full py-2.5 px-4 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold text-xs shadow-xs transition cursor-pointer disabled:opacity-50"
                   >
                     {isSubmitting ? "Sending to Patient App..." : `Send Payment Request (₹${totalAmountDue.toLocaleString()})`}
                   </button>
@@ -1413,7 +1413,7 @@ export function AppointmentPaymentWebModal({
                             setAppPaidAppointment(d.appointment);
                           }
                         }}
-                        className="flex-1 py-2 px-3 rounded-lg bg-sky-100 hover:bg-sky-200 text-sky-900 font-bold text-[11px] transition cursor-pointer flex items-center justify-center gap-1"
+                        className="flex-1 py-2 px-3 rounded-lg bg-red-100 hover:bg-sky-200 text-sky-900 font-bold text-[11px] transition cursor-pointer flex items-center justify-center gap-1"
                       >
                         <RefreshCw className="w-3.5 h-3.5" />
                         <span>Check Status</span>
@@ -1460,10 +1460,10 @@ export function AppointmentPaymentWebModal({
 
             {/* SPLIT PAYMENT BREAKDOWN OPTIONS */}
             {selectedMethod === "Split" && (
-              <div className="bg-sky-50/80 border-2 border-sky-400 rounded-2xl p-4 space-y-4 shadow-sm animate-in fade-in slide-in-from-top-2 duration-200">
+              <div className="bg-red-50/80 border-2 border-sky-400 rounded-2xl p-4 space-y-4 shadow-sm animate-in fade-in slide-in-from-top-2 duration-200">
                 <div className="flex items-center justify-between flex-wrap gap-2">
                   <div className="flex items-center gap-2">
-                    <span className="w-6 h-6 rounded-lg bg-[#0284c7] text-white flex items-center justify-center font-black text-xs">
+                    <span className="w-6 h-6 rounded-lg bg-[#d50f0e] text-white flex items-center justify-center font-black text-xs">
                       ⚡
                     </span>
                     <div>
@@ -1488,7 +1488,7 @@ export function AppointmentPaymentWebModal({
                         setIsSplitUpiPaid(false);
                         setIsSplitCardPaid(false);
                       }}
-                      className="text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-white border border-sky-300 text-sky-800 hover:bg-sky-100 transition shadow-2xs cursor-pointer"
+                      className="text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-white border border-red-300 text-sky-800 hover:bg-red-100 transition shadow-2xs cursor-pointer"
                     >
                       Cash + UPI
                     </button>
@@ -1504,7 +1504,7 @@ export function AppointmentPaymentWebModal({
                         setIsSplitUpiPaid(false);
                         setIsSplitCardPaid(false);
                       }}
-                      className="text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-white border border-sky-300 text-sky-800 hover:bg-sky-100 transition shadow-2xs cursor-pointer"
+                      className="text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-white border border-red-300 text-sky-800 hover:bg-red-100 transition shadow-2xs cursor-pointer"
                     >
                       Cash + Card
                     </button>
@@ -1520,7 +1520,7 @@ export function AppointmentPaymentWebModal({
                         setIsSplitUpiPaid(false);
                         setIsSplitCardPaid(false);
                       }}
-                      className="text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-white border border-sky-300 text-sky-800 hover:bg-sky-100 transition shadow-2xs cursor-pointer"
+                      className="text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-white border border-red-300 text-sky-800 hover:bg-red-100 transition shadow-2xs cursor-pointer"
                     >
                       Cash + Counter UPI
                     </button>
@@ -1534,7 +1534,7 @@ export function AppointmentPaymentWebModal({
                         setSplitUpi(quarter);
                         setSplitCard(totalAmountDue - (quarter * 3));
                       }}
-                      className="text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-white border border-sky-300 text-sky-800 hover:bg-sky-100 transition shadow-2xs cursor-pointer"
+                      className="text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-white border border-red-300 text-sky-800 hover:bg-red-100 transition shadow-2xs cursor-pointer"
                     >
                       All 4 Options
                     </button>
@@ -1542,12 +1542,12 @@ export function AppointmentPaymentWebModal({
                 </div>
 
                 {/* OPT-IN SELECTOR BUTTONS */}
-                <div className="bg-white/90 p-3 rounded-xl border border-sky-200 space-y-2">
+                <div className="bg-white/90 p-3 rounded-xl border border-red-200 space-y-2">
                   <div className="flex items-center justify-between">
                     <span className="text-[10.5px] font-black uppercase tracking-wider text-slate-700">
                       Step 1: Choose Modes to Split Between (Tap to Opt-in / Opt-out)
                     </span>
-                    <span className="text-[10px] font-bold text-sky-700">
+                    <span className="text-[10px] font-bold text-[#b00c0b]">
                       {optedSplitModes.length} mode{optedSplitModes.length > 1 ? "s" : ""} opted
                     </span>
                   </div>
@@ -1594,16 +1594,16 @@ export function AppointmentPaymentWebModal({
                             }
                           }}
                           className={`py-2 px-2.5 rounded-xl border flex items-center justify-between text-xs font-black transition-all cursor-pointer ${isOpted
-                            ? "bg-sky-50 border-sky-500 text-sky-950 shadow-xs ring-1 ring-sky-500"
+                            ? "bg-red-50 border-[#d50f0e] text-sky-950 shadow-xs ring-1 ring-[#d50f0e]"
                             : "bg-white border-slate-200 text-slate-400 hover:border-slate-300"
                             }`}
                         >
                           <div className="flex items-center gap-1.5">
-                            <Icon className={`w-3.5 h-3.5 ${isOpted ? "text-sky-600" : "text-slate-400"}`} />
+                            <Icon className={`w-3.5 h-3.5 ${isOpted ? "text-[#d50f0e]" : "text-slate-400"}`} />
                             <span>{opt.label}</span>
                           </div>
                           <span
-                            className={`w-4 h-4 rounded-full flex items-center justify-center text-[9.5px] font-black ${isOpted ? "bg-sky-600 text-white" : "border border-slate-300 text-transparent"
+                            className={`w-4 h-4 rounded-full flex items-center justify-center text-[9.5px] font-black ${isOpted ? "bg-[#d50f0e] text-white" : "border border-slate-300 text-transparent"
                               }`}
                           >
                             ✓
@@ -1623,7 +1623,7 @@ export function AppointmentPaymentWebModal({
                   <div className={`grid grid-cols-1 ${optedSplitModes.length === 1 ? "sm:grid-cols-1" : optedSplitModes.length === 2 ? "sm:grid-cols-2" : optedSplitModes.length === 3 ? "sm:grid-cols-3" : "sm:grid-cols-2 lg:grid-cols-4"} gap-2.5`}>
                     {/* 1. Cash (if opted) */}
                     {optedSplitModes.includes("cash") && (
-                      <div className="bg-white p-3 rounded-xl border border-sky-200 shadow-2xs space-y-1.5">
+                      <div className="bg-white p-3 rounded-xl border border-red-200 shadow-2xs space-y-1.5">
                         <div className="flex items-center justify-between">
                           <label className="text-[11px] font-black text-slate-800 flex items-center gap-1">
                             <Banknote className="w-3.5 h-3.5 text-emerald-600" /> Cash (Desk)
@@ -1637,14 +1637,14 @@ export function AppointmentPaymentWebModal({
                                   const rem = totalAmountDue - splitUpi - splitCard - splitCounterUpi;
                                   setSplitCash(Math.max(0, rem));
                                 }}
-                                className="text-[9.5px] font-bold text-sky-700 underline cursor-pointer"
+                                className="text-[9.5px] font-bold text-[#b00c0b] underline cursor-pointer"
                               >
                                 Fill Remaining
                               </button>
                             );
                           })()}
                         </div>
-                        <div className="flex items-center gap-1 border border-slate-300 rounded-lg px-2.5 py-1.5 bg-slate-50 focus-within:ring-2 focus-within:ring-sky-500 bg-white">
+                        <div className="flex items-center gap-1 border border-slate-300 rounded-lg px-2.5 py-1.5 bg-slate-50 focus-within:ring-2 focus-within:ring-[#d50f0e] bg-white">
                           <span className="text-slate-500 font-bold text-xs">₹</span>
                           <input
                             type="number"
@@ -1664,7 +1664,7 @@ export function AppointmentPaymentWebModal({
 
                     {/* 2. Counter UPI (if opted) */}
                     {optedSplitModes.includes("counterUpi") && (
-                      <div className="bg-white p-3 rounded-xl border border-sky-200 shadow-2xs space-y-1.5">
+                      <div className="bg-white p-3 rounded-xl border border-red-200 shadow-2xs space-y-1.5">
                         <div className="flex items-center justify-between">
                           <label className="text-[11px] font-black text-slate-800 flex items-center gap-1">
                             <Smartphone className="w-3.5 h-3.5 text-indigo-600" /> Counter UPI
@@ -1678,14 +1678,14 @@ export function AppointmentPaymentWebModal({
                                   const rem = totalAmountDue - splitUpi - splitCard - splitCash;
                                   setSplitCounterUpi(Math.max(0, rem));
                                 }}
-                                className="text-[9.5px] font-bold text-sky-700 underline cursor-pointer"
+                                className="text-[9.5px] font-bold text-[#b00c0b] underline cursor-pointer"
                               >
                                 Fill Remaining
                               </button>
                             );
                           })()}
                         </div>
-                        <div className="flex items-center gap-1 border border-slate-300 rounded-lg px-2.5 py-1.5 bg-slate-50 focus-within:ring-2 focus-within:ring-sky-500 bg-white">
+                        <div className="flex items-center gap-1 border border-slate-300 rounded-lg px-2.5 py-1.5 bg-slate-50 focus-within:ring-2 focus-within:ring-[#d50f0e] bg-white">
                           <span className="text-slate-500 font-bold text-xs">₹</span>
                           <input
                             type="number"
@@ -1705,11 +1705,11 @@ export function AppointmentPaymentWebModal({
 
                     {/* 3. Online UPI (if opted) */}
                     {optedSplitModes.includes("upi") && (
-                      <div className={`p-3 rounded-xl border shadow-2xs space-y-2 ${isSplitUpiPaid ? "bg-emerald-50/70 border-emerald-300" : "bg-white border-sky-300"
+                      <div className={`p-3 rounded-xl border shadow-2xs space-y-2 ${isSplitUpiPaid ? "bg-emerald-50/70 border-emerald-300" : "bg-white border-red-300"
                         }`}>
                         <div className="flex items-center justify-between">
                           <label className="text-[11px] font-black text-slate-800 flex items-center gap-1">
-                            <QrCode className="w-3.5 h-3.5 text-sky-600" /> Online UPI (QR)
+                            <QrCode className="w-3.5 h-3.5 text-[#d50f0e]" /> Online UPI (QR)
                           </label>
                           {!isSplitUpiPaid && (() => {
                             const alloc = (splitUpi || 0) + (splitCash || 0) + (splitCard || 0) + (splitCounterUpi || 0);
@@ -1720,7 +1720,7 @@ export function AppointmentPaymentWebModal({
                                   const rem = totalAmountDue - splitCash - splitCard - splitCounterUpi;
                                   setSplitUpi(Math.max(0, rem));
                                 }}
-                                className="text-[9.5px] font-bold text-sky-700 underline cursor-pointer"
+                                className="text-[9.5px] font-bold text-[#b00c0b] underline cursor-pointer"
                               >
                                 Fill Remaining
                               </button>
@@ -1728,8 +1728,8 @@ export function AppointmentPaymentWebModal({
                           })()}
                         </div>
 
-                        <div className="flex items-center gap-1 border border-sky-300 rounded-lg px-2.5 py-1.5 bg-sky-50 focus-within:ring-2 focus-within:ring-sky-500">
-                          <span className="text-sky-700 font-bold text-xs">₹</span>
+                        <div className="flex items-center gap-1 border border-red-300 rounded-lg px-2.5 py-1.5 bg-red-50 focus-within:ring-2 focus-within:ring-[#d50f0e]">
+                          <span className="text-[#b00c0b] font-bold text-xs">₹</span>
                           <input
                             type="number"
                             min="0"
@@ -1766,7 +1766,7 @@ export function AppointmentPaymentWebModal({
                                 setRazorpayQRAmount(splitUpi);
                                 setIsRazorpayQROpen(true);
                               }}
-                              className="w-full py-1.5 px-2 rounded-lg bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-[10.5px] shadow-2xs transition flex items-center justify-center gap-1 cursor-pointer"
+                              className="w-full py-1.5 px-2 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold text-[10.5px] shadow-2xs transition flex items-center justify-center gap-1 cursor-pointer"
                             >
                               <QrCode className="w-3 h-3" />
                               <span>Pay ₹{splitUpi} via Razorpay QR</span>
@@ -2087,7 +2087,7 @@ export function AppointmentPaymentWebModal({
                   placeholder="e.g. 200"
                   value={discountRequestedAmount}
                   onChange={(e) => setDiscountRequestedAmount(e.target.value)}
-                  className="w-full p-2.5 rounded-lg border border-slate-300 font-bold text-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-sky-500"
+                  className="w-full p-2.5 rounded-lg border border-slate-300 font-bold text-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-[#d50f0e]"
                 />
               </div>
 
@@ -2098,7 +2098,7 @@ export function AppointmentPaymentWebModal({
                   placeholder="e.g. Regular patient, financial hardship..."
                   value={discountNotes}
                   onChange={(e) => setDiscountNotes(e.target.value)}
-                  className="w-full p-2.5 rounded-lg border border-slate-300 text-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-sky-500 font-medium"
+                  className="w-full p-2.5 rounded-lg border border-slate-300 text-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-[#d50f0e] font-medium"
                 />
               </div>
             </div>
@@ -2115,7 +2115,7 @@ export function AppointmentPaymentWebModal({
                 type="button"
                 disabled={isRequestingDiscount}
                 onClick={handleRequestDiscount}
-                className="flex-1 py-2 rounded-lg bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-xs shadow-xs disabled:opacity-50"
+                className="flex-1 py-2 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold text-xs shadow-xs disabled:opacity-50"
               >
                 {isRequestingDiscount ? "Sending..." : "Submit Request"}
               </button>

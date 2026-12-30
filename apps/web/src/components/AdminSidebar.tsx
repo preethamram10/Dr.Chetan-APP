@@ -191,7 +191,7 @@ export default function AdminSidebar({ currentPath }: AdminSidebarProps) {
                 alt="Dr.Chetan's Homeo"
                 className="h-7 w-auto max-w-[130px] object-contain shrink-0"
               />
-              <span className="text-[8.5px] font-black text-sky-700 bg-sky-50 border border-sky-200 px-1.5 py-0.5 rounded uppercase tracking-wider shrink-0">
+              <span className="text-[8.5px] font-black text-[#b00c0b] bg-red-50 border border-red-200 px-1.5 py-0.5 rounded uppercase tracking-wider shrink-0">
                 Admin
               </span>
             </div>
@@ -255,7 +255,7 @@ export default function AdminSidebar({ currentPath }: AdminSidebarProps) {
                       effectiveCollapsed ? "justify-center px-1.5 py-2" : "gap-2.5 px-2.5 py-1.5"
                     } rounded-xl text-[11px] font-semibold transition-all ${
                       isActive
-                        ? "bg-[#0284c7] text-white shadow-xs font-bold"
+                        ? "bg-[#d50f0e] text-white shadow-xs font-bold"
                         : "text-slate-600 hover:bg-slate-100/80 hover:text-slate-900"
                     }`}
                   >

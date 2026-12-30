@@ -25,8 +25,8 @@ const { width: SCREEN_WIDTH } = Dimensions.get("window");
 const COLORS = {
   themePurple: "#7c3aed",
   themePurpleLight: "#f3e8ff",
-  themeBlue: "#0284c7",
-  themeBlueLight: "#e0f2fe",
+  themeBlue: "#d50f0e",
+  themeBlueLight: "#fef2f2",
   rose: "#e11d48",
   roseLight: "#ffe4e6",
   amber: "#d97706",

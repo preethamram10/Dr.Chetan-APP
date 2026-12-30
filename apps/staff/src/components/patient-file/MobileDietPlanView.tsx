@@ -167,7 +167,7 @@ export function MobileDietPlanView({
           onPress={() => setShowBMIModal(true)}
           activeOpacity={0.7}
         >
-          <Ionicons name="information-circle-outline" size={16} color="#0284c7" />
+          <Ionicons name="information-circle-outline" size={16} color="#d50f0e" />
           <Text style={styles.bmiInfoBtnText}>BMI Info</Text>
         </TouchableOpacity>
       </View>
@@ -289,7 +289,7 @@ export function MobileDietPlanView({
                 <Ionicons
                   name={isSelected ? "checkbox" : "square-outline"}
                   size={15}
-                  color={isSelected ? "#0284c7" : "#94a3b8"}
+                  color={isSelected ? "#d50f0e" : "#94a3b8"}
                   style={{ marginRight: 4 }}
                 />
                 <Text style={[styles.condChipText, isSelected && styles.condChipTextActive]}>
@@ -364,7 +364,7 @@ export function MobileDietPlanView({
             <TouchableOpacity
               style={[
                 styles.filterTab,
-                viewMode === "table" && { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+                viewMode === "table" && { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
               ]}
               onPress={() => setViewMode("table")}
             >
@@ -376,7 +376,7 @@ export function MobileDietPlanView({
             <TouchableOpacity
               style={[
                 styles.filterTab,
-                viewMode === "raw" && { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+                viewMode === "raw" && { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
               ]}
               onPress={() => setViewMode("raw")}
             >
@@ -547,8 +547,8 @@ export function MobileDietPlanView({
             </View>
 
             <ScrollView style={{ maxHeight: 380 }}>
-              <View style={[styles.infoRow, { backgroundColor: "#eff6ff" }]}>
-                <Text style={[styles.infoRowTitle, { color: "#1e40af" }]}>Underweight (&lt; 18.5)</Text>
+              <View style={[styles.infoRow, { backgroundColor: "#fef2f2" }]}>
+                <Text style={[styles.infoRowTitle, { color: "#991b1b" }]}>Underweight (&lt; 18.5)</Text>
                 <Text style={styles.infoRowDesc}>Requires nutrient-dense healthy calories, protein, and tissue builders.</Text>
               </View>
 
@@ -601,7 +601,7 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 10,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -621,14 +621,14 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     paddingVertical: 6,
     borderRadius: 8,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   bmiInfoBtnText: {
     fontSize: 11,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   card: {
     backgroundColor: "#fff",
@@ -681,7 +681,7 @@ const styles = StyleSheet.create({
     backgroundColor: "#f8fafc",
   },
   genderBtnActive: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
   },
   genderBtnText: {
     fontSize: 11,
@@ -738,7 +738,7 @@ const styles = StyleSheet.create({
     backgroundColor: "#f1f5f9",
   },
   catTabActive: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
   },
   catTabText: {
     fontSize: 11,
@@ -764,8 +764,8 @@ const styles = StyleSheet.create({
     backgroundColor: "#f8fafc",
   },
   condChipActive: {
-    borderColor: "#0284c7",
-    backgroundColor: "#f0f9ff",
+    borderColor: "#d50f0e",
+    backgroundColor: "#fef2f2",
   },
   condChipText: {
     fontSize: 11,
@@ -773,7 +773,7 @@ const styles = StyleSheet.create({
     color: "#475569",
   },
   condChipTextActive: {
-    color: "#0369a1",
+    color: "#b00c0b",
     fontWeight: "700",
   },
   feeLabel: {
@@ -803,8 +803,8 @@ const styles = StyleSheet.create({
     backgroundColor: "#f8fafc",
   },
   feePresetBtnActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   feePresetText: {
     fontSize: 10,
@@ -819,7 +819,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     gap: 6,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingVertical: 10,
     borderRadius: 10,
     marginTop: 10,
@@ -930,7 +930,7 @@ const styles = StyleSheet.create({
     borderTopColor: "#e2e8f0",
   },
   modalSaveBtn: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingVertical: 12,
     borderRadius: 10,
     alignItems: "center",
@@ -984,7 +984,7 @@ const styles = StyleSheet.create({
     lineHeight: 14,
   },
   infoCloseBtn: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingVertical: 10,
     borderRadius: 8,
     alignItems: "center",
@@ -1032,7 +1032,7 @@ const styles = StyleSheet.create({
   dayBadgeRow: {
     marginBottom: 6,
     alignSelf: "flex-start",
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 8,
     paddingVertical: 2,
     borderRadius: 6,
@@ -1040,7 +1040,7 @@ const styles = StyleSheet.create({
   dayBadgeText: {
     fontSize: 11,
     fontWeight: "900",
-    color: "#0369a1",
+    color: "#b00c0b",
   },
   mealRow: {
     paddingVertical: 4,

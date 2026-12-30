@@ -404,7 +404,7 @@ function AllFollowUpsContent() {
           <div className="flex items-center justify-between flex-wrap gap-4">
             <div>
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold">
+                <div className="w-8 h-8 rounded-lg bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                   <CalendarCheck className="w-4 h-4" />
                 </div>
                 <h1 className="text-base font-extrabold text-slate-900 tracking-tight">
@@ -429,7 +429,7 @@ function AllFollowUpsContent() {
                   placeholder="Search patient, phone, MRN..."
                   value={searchTerm}
                   onChange={(e) => handleSearchChange(e.target.value)}
-                  className="pl-8 pr-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500 w-48 sm:w-56"
+                  className="pl-8 pr-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e] w-48 sm:w-56"
                 />
                 {searchTerm && (
                   <button
@@ -445,7 +445,7 @@ function AllFollowUpsContent() {
               <select
                 value={selectedBranch}
                 onChange={(e) => handleBranchChange(e.target.value)}
-                className="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500 cursor-pointer"
+                className="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e] cursor-pointer"
               >
                 {branches.map((b) => (
                   <option key={b} value={b}>
@@ -458,7 +458,7 @@ function AllFollowUpsContent() {
               <select
                 value={statusFilter}
                 onChange={(e) => handleStatusChange(e.target.value)}
-                className="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500 cursor-pointer"
+                className="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e] cursor-pointer"
               >
                 <option value="All">All Statuses</option>
                 <option value="Due Today">Due Today</option>
@@ -476,7 +476,7 @@ function AllFollowUpsContent() {
                 className="p-1.5 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-lg text-slate-600 transition"
                 title="Refresh follow-ups"
               >
-                <RefreshCw className={`w-3.5 h-3.5 text-sky-600 ${refreshing ? "animate-spin" : ""}`} />
+                <RefreshCw className={`w-3.5 h-3.5 text-[#d50f0e] ${refreshing ? "animate-spin" : ""}`} />
               </button>
 
               {/* Excel / CSV Export Button */}
@@ -644,8 +644,8 @@ function AllFollowUpsContent() {
                 onClick={() => handlePeriodChange("this_month")}
                 className={`px-3 py-1.5 rounded-lg text-xs font-bold transition flex items-center gap-1.5 ${
                   periodFilter === "this_month"
-                    ? "bg-[#0284c7] text-white shadow-xs"
-                    : "bg-sky-50 text-sky-700 border border-sky-200/80 hover:bg-sky-100"
+                    ? "bg-[#d50f0e] text-white shadow-xs"
+                    : "bg-red-50 text-[#b00c0b] border border-red-200/80 hover:bg-red-100"
                 }`}
               >
                 <Calendar className="w-3.5 h-3.5" />
@@ -654,7 +654,7 @@ function AllFollowUpsContent() {
                   className={`px-1.5 py-0.2 rounded-full text-[10px] ${
                     periodFilter === "this_month"
                       ? "bg-sky-800 text-white"
-                      : "bg-white text-sky-700 border border-sky-200"
+                      : "bg-white text-[#b00c0b] border border-red-200"
                   }`}
                 >
                   {stats.thisMonth}
@@ -781,7 +781,7 @@ function AllFollowUpsContent() {
                     <tr>
                       <td colSpan={9} className="py-12 text-center text-slate-400">
                         <div className="flex flex-col items-center justify-center gap-2">
-                          <RefreshCw className="w-5 h-5 animate-spin text-sky-600" />
+                          <RefreshCw className="w-5 h-5 animate-spin text-[#d50f0e]" />
                           <span className="text-xs font-semibold">Loading real follow-up records...</span>
                         </div>
                       </td>
@@ -813,18 +813,18 @@ function AllFollowUpsContent() {
 
                           {/* Patient MRN / ID */}
                           <td className="py-3 px-4">
-                            <span className="text-[10.5px] font-mono font-black text-sky-700 bg-sky-50 px-2 py-0.5 rounded border border-sky-200 inline-block">
+                            <span className="text-[10.5px] font-mono font-black text-[#b00c0b] bg-red-50 px-2 py-0.5 rounded border border-red-200 inline-block">
                               {item.mrn}
                             </span>
                           </td>
 
                           {/* Patient Name & Phone */}
                           <td className="py-3 px-4">
-                            <span className="font-bold text-slate-900 group-hover:text-sky-700 transition-colors">
+                            <span className="font-bold text-slate-900 group-hover:text-[#b00c0b] transition-colors">
                               {item.patientName}
                             </span>
                             <p className="text-[11px] text-slate-400 flex items-center gap-1 mt-0.5">
-                              <Phone className="w-3 h-3 text-[#0284c7]" />
+                              <Phone className="w-3 h-3 text-[#d50f0e]" />
                               <span>{item.phone}</span>
                             </p>
                           </td>
@@ -886,7 +886,7 @@ function AllFollowUpsContent() {
                                   : item.status === "Overdue" || item.isOverdue
                                   ? "bg-rose-50 text-rose-700 border-rose-300"
                                   : item.status === "Confirmed"
-                                  ? "bg-sky-50 text-sky-700 border-sky-300"
+                                  ? "bg-red-50 text-[#b00c0b] border-red-300"
                                   : item.status === "Completed"
                                   ? "bg-slate-100 text-slate-700 border-slate-200"
                                   : "bg-blue-50 text-blue-700 border-blue-200"
@@ -918,7 +918,7 @@ function AllFollowUpsContent() {
                               {/* 2. Book Appointment Button */}
                               <button
                                 onClick={() => openBookingModal(item)}
-                                className="inline-flex items-center gap-1 px-2.5 py-1 bg-[#0284c7] hover:bg-[#0369a1] text-white rounded-md text-[11px] font-bold transition shadow-2xs"
+                                className="inline-flex items-center gap-1 px-2.5 py-1 bg-[#d50f0e] hover:bg-[#b00c0b] text-white rounded-md text-[11px] font-bold transition shadow-2xs"
                                 title="Book Clinical Appointment"
                               >
                                 <CalendarPlus className="w-3 h-3" />
@@ -975,7 +975,7 @@ function AllFollowUpsContent() {
                   <select
                     value={pageSize}
                     onChange={(e) => handlePageSizeChange(Number(e.target.value))}
-                    className="px-2 py-1 rounded-md border border-slate-200 text-xs font-bold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500 cursor-pointer"
+                    className="px-2 py-1 rounded-md border border-slate-200 text-xs font-bold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e] cursor-pointer"
                   >
                     <option value={25}>25 / page</option>
                     <option value={35}>35 / page (Default)</option>
@@ -1112,9 +1112,9 @@ function AllFollowUpsContent() {
         {bookingItem && (
           <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/40 backdrop-blur-xs">
             <div className="bg-white rounded-2xl shadow-2xl border border-slate-200 max-w-lg w-full overflow-hidden animate-in fade-in zoom-in-95 duration-150">
-              <div className="flex items-center justify-between p-4 border-b border-slate-100 bg-sky-50/70">
+              <div className="flex items-center justify-between p-4 border-b border-slate-100 bg-red-50/70">
                 <div className="flex items-center gap-2">
-                  <div className="w-8 h-8 rounded-lg bg-sky-100 text-[#0284c7] flex items-center justify-center font-bold">
+                  <div className="w-8 h-8 rounded-lg bg-red-100 text-[#d50f0e] flex items-center justify-center font-bold">
                     <CalendarPlus className="w-4 h-4" />
                   </div>
                   <div>
@@ -1152,7 +1152,7 @@ function AllFollowUpsContent() {
                     <select
                       value={bookBranch}
                       onChange={(e) => setBookBranch(e.target.value)}
-                      className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500"
+                      className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                     >
                       {branches.filter((b) => b !== "All Branches").map((b) => (
                         <option key={b} value={b}>{b}</option>
@@ -1169,7 +1169,7 @@ function AllFollowUpsContent() {
                         setBookDoctorId(e.target.value);
                         if (sel) setBookDoctorName(sel.name);
                       }}
-                      className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500"
+                      className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                     >
                       {DOCTOR_OPTIONS.map((doc) => (
                         <option key={doc.id} value={doc.id}>{doc.name}</option>
@@ -1186,7 +1186,7 @@ function AllFollowUpsContent() {
                       type="date"
                       value={bookDate}
                       onChange={(e) => setBookDate(e.target.value)}
-                      className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500"
+                      className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                     />
                   </div>
 
@@ -1195,7 +1195,7 @@ function AllFollowUpsContent() {
                     <select
                       value={bookTimeSlot}
                       onChange={(e) => setBookTimeSlot(e.target.value)}
-                      className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500"
+                      className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                     >
                       {STANDARD_TIME_SLOTS.map((slot) => (
                         <option key={slot} value={slot}>{slot}</option>
@@ -1212,7 +1212,7 @@ function AllFollowUpsContent() {
                       type="button"
                       onClick={() => setBookMode("In-Clinic")}
                       className={`py-1.5 px-3 rounded-lg border text-xs font-bold transition text-center ${bookMode === "In-Clinic"
-                          ? "bg-sky-50 border-sky-300 text-[#0284c7]"
+                          ? "bg-red-50 border-red-300 text-[#d50f0e]"
                           : "bg-white border-slate-200 text-slate-600"
                         }`}
                     >
@@ -1222,7 +1222,7 @@ function AllFollowUpsContent() {
                       type="button"
                       onClick={() => setBookMode("Video Call")}
                       className={`py-1.5 px-3 rounded-lg border text-xs font-bold transition text-center ${bookMode === "Video Call"
-                          ? "bg-sky-50 border-sky-300 text-[#0284c7]"
+                          ? "bg-red-50 border-red-300 text-[#d50f0e]"
                           : "bg-white border-slate-200 text-slate-600"
                         }`}
                     >
@@ -1239,7 +1239,7 @@ function AllFollowUpsContent() {
                     value={bookReason}
                     onChange={(e) => setBookReason(e.target.value)}
                     placeholder="e.g. Chronic Allergy follow-up check..."
-                    className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs font-medium text-slate-800 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500"
+                    className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs font-medium text-slate-800 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                   />
                 </div>
 
@@ -1250,7 +1250,7 @@ function AllFollowUpsContent() {
                     value={bookNotes}
                     onChange={(e) => setBookNotes(e.target.value)}
                     placeholder="Any patient requests, notes from previous prescription..."
-                    className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs font-medium text-slate-800 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500 resize-none"
+                    className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs font-medium text-slate-800 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e] resize-none"
                   />
                 </div>
               </div>
@@ -1268,7 +1268,7 @@ function AllFollowUpsContent() {
                   type="button"
                   onClick={handleConfirmBooking}
                   disabled={savingBooking || !bookDate || !bookTimeSlot}
-                  className="px-4 py-1.5 bg-[#0284c7] hover:bg-[#0369a1] disabled:opacity-50 text-white font-bold text-xs rounded-lg transition shadow-xs flex items-center gap-1.5"
+                  className="px-4 py-1.5 bg-[#d50f0e] hover:bg-[#b00c0b] disabled:opacity-50 text-white font-bold text-xs rounded-lg transition shadow-xs flex items-center gap-1.5"
                 >
                   {savingBooking ? <RefreshCw className="w-3.5 h-3.5 animate-spin" /> : <CalendarPlus className="w-3.5 h-3.5" />}
                   <span>{savingBooking ? "Confirming Booking..." : "Confirm & Book Appointment"}</span>
@@ -1284,12 +1284,12 @@ function AllFollowUpsContent() {
             <div className="bg-white rounded-2xl shadow-xl border border-slate-200 max-w-lg w-full overflow-hidden animate-in fade-in zoom-in-95 duration-150">
               <div className="flex items-center justify-between p-4 border-b border-slate-100 bg-slate-50/70">
                 <div className="flex items-center gap-2">
-                  <div className="w-8 h-8 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center font-bold">
+                  <div className="w-8 h-8 rounded-lg bg-red-100 text-[#b00c0b] flex items-center justify-center font-bold">
                     <CalendarCheck className="w-4 h-4" />
                   </div>
                   <div>
                     <h3 className="font-extrabold text-slate-900 text-sm">{selectedFollowUp.patientName}</h3>
-                    <span className="text-[10px] font-black text-sky-700 bg-sky-50 px-1.5 py-0.2 rounded border border-sky-200">
+                    <span className="text-[10px] font-black text-[#b00c0b] bg-red-50 px-1.5 py-0.2 rounded border border-red-200">
                       MRN: {selectedFollowUp.mrn}
                     </span>
                   </div>
@@ -1307,7 +1307,7 @@ function AllFollowUpsContent() {
                   <div>
                     <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Mobile Number</span>
                     <div className="font-bold text-slate-900 mt-0.5 flex items-center gap-1.5">
-                      <Phone className="w-3.5 h-3.5 text-sky-600" />
+                      <Phone className="w-3.5 h-3.5 text-[#d50f0e]" />
                       <span>{selectedFollowUp.phone}</span>
                     </div>
                   </div>
@@ -1329,7 +1329,7 @@ function AllFollowUpsContent() {
                   <span className="text-[10.5px] font-bold text-slate-500 uppercase tracking-wider">
                     Clinical Review Notes / Condition
                   </span>
-                  <div className="p-2.5 rounded-lg bg-sky-50/50 border border-sky-100 text-slate-800 font-semibold">
+                  <div className="p-2.5 rounded-lg bg-red-50/50 border border-red-100 text-slate-800 font-semibold">
                     {selectedFollowUp.notes}
                   </div>
                 </div>
@@ -1373,7 +1373,7 @@ function AllFollowUpsContent() {
                       setSelectedFollowUp(null);
                       openBookingModal(item);
                     }}
-                    className="px-3 py-1.5 bg-[#0284c7] hover:bg-[#0369a1] text-white font-bold text-xs rounded-lg transition"
+                    className="px-3 py-1.5 bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-bold text-xs rounded-lg transition"
                   >
                     Book Appointment
                   </button>
@@ -1402,7 +1402,7 @@ export default function AllFollowUpsPage() {
           <AdminSidebar currentPath="/admin/all-follow-ups" />
           <main className="flex-1 flex items-center justify-center p-12 text-slate-400 text-xs">
             <div className="flex flex-col items-center gap-2">
-              <RefreshCw className="w-5 h-5 animate-spin text-sky-600" />
+              <RefreshCw className="w-5 h-5 animate-spin text-[#d50f0e]" />
               <span>Loading Patient Follow-Ups Queue...</span>
             </div>
           </main>

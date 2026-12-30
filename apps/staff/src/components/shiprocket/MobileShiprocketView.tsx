@@ -451,7 +451,7 @@ export const MobileShiprocketView: React.FC<MobileShiprocketViewProps> = ({ role
         return { bg: "#ecfdf5", border: "#a7f3d0", text: "#065f46" };
       case "In Transit":
       case "Dispatched":
-        return { bg: "#eff6ff", border: "#bfdbfe", text: "#1e40af" };
+        return { bg: "#fef2f2", border: "#bfdbfe", text: "#991b1b" };
       case "Pickup Scheduled":
         return { bg: "#fffbeb", border: "#fde68a", text: "#92400e" };
       case "Ready to Ship":
@@ -536,7 +536,7 @@ export const MobileShiprocketView: React.FC<MobileShiprocketViewProps> = ({ role
         </View>
         <View style={styles.metricCard}>
           <Text style={styles.metricLabel}>Transit</Text>
-          <Text style={[styles.metricValue, { color: "#2563eb" }]}>{inTransitCount}</Text>
+          <Text style={[styles.metricValue, { color: "#d50f0e" }]}>{inTransitCount}</Text>
         </View>
         <View style={styles.metricCard}>
           <Text style={styles.metricLabel}>Delivered</Text>

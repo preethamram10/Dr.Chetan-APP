@@ -377,9 +377,9 @@ export default function HRDoctorNoShowPage() {
           <div className="bg-white p-3.5 rounded-2xl border border-slate-200/80 shadow-2xs flex items-center justify-between">
             <div>
               <p className="text-[11px] font-bold text-slate-500 uppercase">Specific Hours</p>
-              <p className="text-xl font-black text-sky-600 mt-0.5">{specificTimeCount}</p>
+              <p className="text-xl font-black text-[#d50f0e] mt-0.5">{specificTimeCount}</p>
             </div>
-            <div className="w-9 h-9 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center font-bold">
+            <div className="w-9 h-9 rounded-xl bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
               <Clock className="w-4 h-4" />
             </div>
           </div>
@@ -499,7 +499,7 @@ export default function HRDoctorNoShowPage() {
                               </span>
                             )}
                             {item.type === "SPECIFIC_TIME" && (
-                              <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold bg-sky-50 text-sky-700 border border-sky-200">
+                              <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold bg-red-50 text-[#b00c0b] border border-red-200">
                                 Specific Hours
                               </span>
                             )}
@@ -807,7 +807,7 @@ export default function HRDoctorNoShowPage() {
                     onClick={() => setNoShowType("SPECIFIC_TIME")}
                     className={`py-2 px-1 text-center rounded-xl border text-[11px] font-bold transition-all ${
                       noShowType === "SPECIFIC_TIME"
-                        ? "border-sky-500 bg-sky-50 text-sky-800 shadow-2xs"
+                        ? "border-[#d50f0e] bg-red-50 text-sky-800 shadow-2xs"
                         : "border-slate-200 bg-slate-50 text-slate-600"
                     }`}
                   >
@@ -856,7 +856,7 @@ export default function HRDoctorNoShowPage() {
 
               {/* Dynamic Specific Time Selection */}
               {noShowType === "SPECIFIC_TIME" && (
-                <div className="p-3 bg-sky-50/70 border border-sky-200/80 rounded-xl space-y-2">
+                <div className="p-3 bg-red-50/70 border border-red-200/80 rounded-xl space-y-2">
                   <label className="block text-xs font-bold text-sky-900">Unavailable Time Window</label>
                   <div className="grid grid-cols-2 gap-2">
                     <div>
@@ -866,7 +866,7 @@ export default function HRDoctorNoShowPage() {
                         placeholder="e.g. 10:00 AM"
                         value={startTime}
                         onChange={(e) => setStartTime(e.target.value)}
-                        className="w-full px-2.5 py-1.5 bg-white border border-sky-200 rounded-lg text-xs font-bold text-slate-800"
+                        className="w-full px-2.5 py-1.5 bg-white border border-red-200 rounded-lg text-xs font-bold text-slate-800"
                       />
                     </div>
                     <div>
@@ -876,7 +876,7 @@ export default function HRDoctorNoShowPage() {
                         placeholder="e.g. 01:00 PM"
                         value={endTime}
                         onChange={(e) => setEndTime(e.target.value)}
-                        className="w-full px-2.5 py-1.5 bg-white border border-sky-200 rounded-lg text-xs font-bold text-slate-800"
+                        className="w-full px-2.5 py-1.5 bg-white border border-red-200 rounded-lg text-xs font-bold text-slate-800"
                       />
                     </div>
                   </div>

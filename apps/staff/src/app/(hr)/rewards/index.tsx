@@ -147,7 +147,7 @@ export default function HRRewardsPointsScreen() {
         </View>
 
         {loading && !refreshing ? (
-          <ActivityIndicator size="large" color="#0284c7" style={{ marginTop: 24 }} />
+          <ActivityIndicator size="large" color="#d50f0e" style={{ marginTop: 24 }} />
         ) : filtered.length === 0 ? (
           <View style={styles.emptyBox}>
             <Ionicons name="gift-outline" size={34} color="#cbd5e1" />
@@ -209,7 +209,7 @@ const styles = StyleSheet.create({
     color: "#0f172a",
   },
   saveBtn: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 18,
     borderRadius: 10,
     alignItems: "center",
@@ -240,6 +240,6 @@ const styles = StyleSheet.create({
   },
   patName: { fontSize: 13.5, fontWeight: "800", color: "#0f172a" },
   meta: { fontSize: 11, color: "#64748b", marginTop: 2 },
-  ptsBadge: { backgroundColor: "#e0f2fe", paddingHorizontal: 10, paddingVertical: 5, borderRadius: 8 },
-  ptsText: { fontSize: 12, fontWeight: "800", color: "#0284c7" },
+  ptsBadge: { backgroundColor: "#fef2f2", paddingHorizontal: 10, paddingVertical: 5, borderRadius: 8 },
+  ptsText: { fontSize: 12, fontWeight: "800", color: "#d50f0e" },
 });

@@ -1470,7 +1470,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
           name: appointment.patientName || "",
           contact: (appointment.phoneNumber || appointment.phone || "").replace(/\D/g, "").slice(-10),
         },
-        theme: { color: "#0284c7" },
+        theme: { color: "#d50f0e" },
         handler: async function (response: any) {
           alert(`Razorpay Card Payment of ₹${chargeAmount} authorized! Ref ID: ${response.razorpay_payment_id}`);
           if (paymentMode === "Split") {
@@ -1845,7 +1845,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
         <div className="mt-3 bg-slate-50 border-2 border-slate-300 rounded-2xl p-4 space-y-3 animate-in fade-in duration-200">
           <div className="flex items-center justify-between flex-wrap gap-2">
             <div className="flex items-center gap-2.5">
-              <div className={`w-9 h-9 rounded-xl text-white flex items-center justify-center shadow-xs ${appPayStatus === "paid" ? "bg-emerald-600" : "bg-sky-600"}`}>
+              <div className={`w-9 h-9 rounded-xl text-white flex items-center justify-center shadow-xs ${appPayStatus === "paid" ? "bg-emerald-600" : "bg-[#d50f0e]"}`}>
                 <Smartphone className="w-5 h-5" />
               </div>
               <div>
@@ -1864,7 +1864,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
               type="button"
               disabled={isSubmitting || targetAmount <= 0}
               onClick={() => handleSendToPatientApp(targetAmount)}
-              className="w-full py-2.5 px-4 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-xs shadow-xs transition cursor-pointer disabled:opacity-50"
+              className="w-full py-2.5 px-4 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold text-xs shadow-xs transition cursor-pointer disabled:opacity-50"
             >
               {isSubmitting ? "Sending to Patient App..." : `Send Payment Request (₹${targetAmount.toLocaleString()})`}
             </button>
@@ -1890,7 +1890,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                       alert("Payment is still pending in Patient App.");
                     }
                   }}
-                  className="flex-1 py-2 px-3 rounded-lg bg-sky-100 hover:bg-sky-200 text-sky-900 font-bold text-[11px] transition cursor-pointer flex items-center justify-center gap-1"
+                  className="flex-1 py-2 px-3 rounded-lg bg-red-100 hover:bg-sky-200 text-sky-900 font-bold text-[11px] transition cursor-pointer flex items-center justify-center gap-1"
                 >
                   <RefreshCw className="w-3.5 h-3.5" />
                   <span>Check Status</span>
@@ -1935,10 +1935,10 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
 
       {/* RAZORPAY DYNAMIC QR CODE DISPLAY - ONLY FOR ONLINE UPI / QR CODE */}
       {paymentMode === "UPI / QR Code" && (
-        <div className="mt-3 bg-sky-50/90 border-2 border-sky-400 rounded-2xl p-4 shadow-sm space-y-3 animate-in fade-in duration-200">
+        <div className="mt-3 bg-red-50/90 border-2 border-sky-400 rounded-2xl p-4 shadow-sm space-y-3 animate-in fade-in duration-200">
           <div className="flex items-center justify-between flex-wrap gap-2">
             <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-xl bg-sky-600 text-white flex items-center justify-center shadow-xs">
+              <div className="w-9 h-9 rounded-xl bg-[#d50f0e] text-white flex items-center justify-center shadow-xs">
                 <QrCode className="w-5 h-5" />
               </div>
               <div>
@@ -1956,7 +1956,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                 setRazorpayQRAmount(targetAmount);
                 setIsRazorpayQROpen(true);
               }}
-              className="py-1.5 px-3 rounded-lg bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-[11px] shadow-xs transition cursor-pointer flex items-center gap-1.5 whitespace-nowrap"
+              className="py-1.5 px-3 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold text-[11px] shadow-xs transition cursor-pointer flex items-center gap-1.5 whitespace-nowrap"
             >
               <QrCode className="w-3.5 h-3.5" />
               <span>Open Full Screen QR</span>
@@ -1964,10 +1964,10 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
           </div>
 
           {/* Dynamic Razorpay QR launcher (avoids untracked static VPA QR) */}
-          <div className="flex flex-col sm:flex-row items-center justify-between gap-3 bg-white p-3.5 rounded-xl border border-sky-200">
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-3 bg-white p-3.5 rounded-xl border border-red-200">
             <div className="space-y-1 text-left">
               <div className="flex items-center gap-2 text-xs font-bold text-sky-800">
-                <span className="w-2.5 h-2.5 rounded-full bg-sky-500 animate-pulse" />
+                <span className="w-2.5 h-2.5 rounded-full bg-[#d50f0e] animate-pulse" />
                 <span>Click &quot;Open Full Screen QR&quot; to generate live Razorpay QR</span>
               </div>
               <p className="text-[11px] text-slate-600">
@@ -1980,7 +1980,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                 setRazorpayQRAmount(targetAmount);
                 setIsRazorpayQROpen(true);
               }}
-              className="py-2 px-3.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-xs transition cursor-pointer flex items-center gap-1.5 shrink-0 shadow-xs"
+              className="py-2 px-3.5 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold text-xs transition cursor-pointer flex items-center gap-1.5 shrink-0 shadow-xs"
             >
               <QrCode className="w-3.5 h-3.5" />
               <span>Generate QR</span>
@@ -1991,10 +1991,10 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
 
       {/* COUNTER UPI (SAME AS CASH) */}
       {paymentMode === "Counter UPI" && (
-        <div className="mt-3 bg-sky-50/60 border border-sky-200 rounded-2xl p-4 shadow-xs space-y-2.5 animate-in fade-in duration-200">
+        <div className="mt-3 bg-red-50/60 border border-red-200 rounded-2xl p-4 shadow-xs space-y-2.5 animate-in fade-in duration-200">
           <div className="flex items-center justify-between flex-wrap gap-2">
             <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-xl bg-sky-600 text-white flex items-center justify-center shadow-xs">
+              <div className="w-9 h-9 rounded-xl bg-[#d50f0e] text-white flex items-center justify-center shadow-xs">
                 <Smartphone className="w-5 h-5" />
               </div>
               <div>
@@ -2006,11 +2006,11 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                 </span>
               </div>
             </div>
-            <span className="px-2.5 py-1 rounded-md text-[10px] font-extrabold bg-sky-100 text-sky-800 border border-sky-200">
+            <span className="px-2.5 py-1 rounded-md text-[10px] font-extrabold bg-red-100 text-sky-800 border border-red-200">
               DIRECT DESK
             </span>
           </div>
-          <div className="bg-white rounded-xl p-3 border border-sky-200/80 text-xs text-slate-700 font-medium leading-relaxed">
+          <div className="bg-white rounded-xl p-3 border border-red-200/80 text-xs text-slate-700 font-medium leading-relaxed">
             • Patient scans clinic counter static QR code directly. Collect <strong className="text-slate-900">₹{targetAmount.toLocaleString()}</strong> at reception.
             <br />
             • Click <strong>&quot;Complete &amp; Print Bill&quot;</strong> below to confirm (No online gateway popup).
@@ -2111,7 +2111,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                     </span>
                     <span className="text-[10px] font-bold text-fuchsia-600">Live Polling</span>
                   </div>
-                  <div className="text-[11px] font-mono text-sky-700 break-all bg-white px-2.5 py-1.5 rounded-lg border border-fuchsia-100">
+                  <div className="text-[11px] font-mono text-[#b00c0b] break-all bg-white px-2.5 py-1.5 rounded-lg border border-fuchsia-100">
                     {cardPaymentLinkData.paymentLinkUrl}
                   </div>
                   <div className="grid grid-cols-2 gap-2">
@@ -2191,10 +2191,10 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
 
       {/* SPLIT BREAKDOWN INPUTS & PRESETS */}
       {paymentMode === "Split" && (
-        <div className="mt-3 bg-sky-50/80 border-2 border-sky-400 rounded-2xl p-4 space-y-4 shadow-sm animate-in fade-in duration-200">
+        <div className="mt-3 bg-red-50/80 border-2 border-sky-400 rounded-2xl p-4 space-y-4 shadow-sm animate-in fade-in duration-200">
           <div className="flex items-center justify-between flex-wrap gap-2">
             <div className="flex items-center gap-2">
-              <span className="w-6 h-6 rounded-lg bg-sky-600 text-white flex items-center justify-center font-black text-xs">
+              <span className="w-6 h-6 rounded-lg bg-[#d50f0e] text-white flex items-center justify-center font-black text-xs">
                 ⚡
               </span>
               <div>
@@ -2219,7 +2219,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                   setIsSplitUpiPaid(false);
                   setIsSplitCardPaid(false);
                 }}
-                className="text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-white border border-sky-300 text-sky-800 hover:bg-sky-100 transition shadow-2xs cursor-pointer"
+                className="text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-white border border-red-300 text-sky-800 hover:bg-red-100 transition shadow-2xs cursor-pointer"
               >
                 Cash + UPI
               </button>
@@ -2235,7 +2235,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                   setIsSplitUpiPaid(false);
                   setIsSplitCardPaid(false);
                 }}
-                className="text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-white border border-sky-300 text-sky-800 hover:bg-sky-100 transition shadow-2xs cursor-pointer"
+                className="text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-white border border-red-300 text-sky-800 hover:bg-red-100 transition shadow-2xs cursor-pointer"
               >
                 Cash + Card
               </button>
@@ -2251,7 +2251,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                   setIsSplitUpiPaid(false);
                   setIsSplitCardPaid(false);
                 }}
-                className="text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-white border border-sky-300 text-sky-800 hover:bg-sky-100 transition shadow-2xs cursor-pointer"
+                className="text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-white border border-red-300 text-sky-800 hover:bg-red-100 transition shadow-2xs cursor-pointer"
               >
                 Cash + Counter UPI
               </button>
@@ -2265,7 +2265,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                   setSplitUpi(quarter);
                   setSplitCard(targetAmount - (quarter * 3));
                 }}
-                className="text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-white border border-sky-300 text-sky-800 hover:bg-sky-100 transition shadow-2xs cursor-pointer"
+                className="text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-white border border-red-300 text-sky-800 hover:bg-red-100 transition shadow-2xs cursor-pointer"
               >
                 All 4 Options
               </button>
@@ -2273,12 +2273,12 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
           </div>
 
           {/* OPT-IN SELECTOR BUTTONS */}
-          <div className="bg-white/90 p-3 rounded-xl border border-sky-200 space-y-2">
+          <div className="bg-white/90 p-3 rounded-xl border border-red-200 space-y-2">
             <div className="flex items-center justify-between">
               <span className="text-[10.5px] font-black uppercase tracking-wider text-slate-700">
                 Step 1: Choose Modes to Split Between (Tap to Opt-in / Opt-out)
               </span>
-              <span className="text-[10px] font-bold text-sky-700">
+              <span className="text-[10px] font-bold text-[#b00c0b]">
                 {optedSplitModes.length} mode{optedSplitModes.length > 1 ? "s" : ""} opted
               </span>
             </div>
@@ -2325,16 +2325,16 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                       }
                     }}
                     className={`py-2 px-2.5 rounded-xl border flex items-center justify-between text-xs font-black transition-all cursor-pointer ${isOpted
-                      ? "bg-sky-50 border-sky-500 text-sky-950 shadow-xs ring-1 ring-sky-500"
+                      ? "bg-red-50 border-[#d50f0e] text-sky-950 shadow-xs ring-1 ring-[#d50f0e]"
                       : "bg-white border-slate-200 text-slate-400 hover:border-slate-300"
                       }`}
                   >
                     <div className="flex items-center gap-1.5">
-                      <Icon className={`w-3.5 h-3.5 ${isOpted ? "text-sky-600" : "text-slate-400"}`} />
+                      <Icon className={`w-3.5 h-3.5 ${isOpted ? "text-[#d50f0e]" : "text-slate-400"}`} />
                       <span>{opt.label}</span>
                     </div>
                     <span
-                      className={`w-4 h-4 rounded-full flex items-center justify-center text-[9.5px] font-black ${isOpted ? "bg-sky-600 text-white" : "border border-slate-300 text-transparent"
+                      className={`w-4 h-4 rounded-full flex items-center justify-center text-[9.5px] font-black ${isOpted ? "bg-[#d50f0e] text-white" : "border border-slate-300 text-transparent"
                         }`}
                     >
                       ✓
@@ -2354,7 +2354,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
             <div className={`grid grid-cols-1 ${optedSplitModes.length === 1 ? "sm:grid-cols-1" : optedSplitModes.length === 2 ? "sm:grid-cols-2" : optedSplitModes.length === 3 ? "sm:grid-cols-3" : "sm:grid-cols-2 lg:grid-cols-4"} gap-2.5`}>
               {/* 1. Cash (if opted) */}
               {optedSplitModes.includes("cash") && (
-                <div className="bg-white p-3 rounded-xl border border-sky-200 shadow-2xs space-y-1.5">
+                <div className="bg-white p-3 rounded-xl border border-red-200 shadow-2xs space-y-1.5">
                   <div className="flex items-center justify-between">
                     <label className="text-[11px] font-black text-slate-800 flex items-center gap-1">
                       <Banknote className="w-3.5 h-3.5 text-emerald-600" /> Cash
@@ -2368,14 +2368,14 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                             const rem = targetAmount - splitUpi - splitCard - splitCounterUpi;
                             setSplitCash(Math.max(0, rem));
                           }}
-                          className="text-[9.5px] font-bold text-sky-700 underline cursor-pointer"
+                          className="text-[9.5px] font-bold text-[#b00c0b] underline cursor-pointer"
                         >
                           Fill Remaining
                         </button>
                       );
                     })()}
                   </div>
-                  <div className="flex items-center gap-1 border border-slate-300 rounded-lg px-2.5 py-1.5 bg-slate-50 focus-within:ring-2 focus-within:ring-sky-500 bg-white">
+                  <div className="flex items-center gap-1 border border-slate-300 rounded-lg px-2.5 py-1.5 bg-slate-50 focus-within:ring-2 focus-within:ring-[#d50f0e] bg-white">
                     <span className="text-slate-500 font-bold text-xs">₹</span>
                     <input
                       type="number"
@@ -2402,7 +2402,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
 
               {/* 2. Counter UPI (if opted) */}
               {optedSplitModes.includes("counterUpi") && (
-                <div className="bg-white p-3 rounded-xl border border-sky-200 shadow-2xs space-y-1.5">
+                <div className="bg-white p-3 rounded-xl border border-red-200 shadow-2xs space-y-1.5">
                   <div className="flex items-center justify-between">
                     <label className="text-[11px] font-black text-slate-800 flex items-center gap-1">
                       <Smartphone className="w-3.5 h-3.5 text-slate-800" /> Counter UPI
@@ -2416,14 +2416,14 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                             const rem = targetAmount - splitUpi - splitCard - splitCash;
                             setSplitCounterUpi(Math.max(0, rem));
                           }}
-                          className="text-[9.5px] font-bold text-sky-700 underline cursor-pointer"
+                          className="text-[9.5px] font-bold text-[#b00c0b] underline cursor-pointer"
                         >
                           Fill Remaining
                         </button>
                       );
                     })()}
                   </div>
-                  <div className="flex items-center gap-1 border border-slate-300 rounded-lg px-2.5 py-1.5 bg-slate-50 focus-within:ring-2 focus-within:ring-sky-500 bg-white">
+                  <div className="flex items-center gap-1 border border-slate-300 rounded-lg px-2.5 py-1.5 bg-slate-50 focus-within:ring-2 focus-within:ring-[#d50f0e] bg-white">
                     <span className="text-slate-500 font-bold text-xs">₹</span>
                     <input
                       type="number"
@@ -2450,11 +2450,11 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
 
               {/* 3. Online UPI (if opted) */}
               {optedSplitModes.includes("upi") && (
-                <div className={`p-3 rounded-xl border shadow-2xs space-y-2 ${isSplitUpiPaid ? "bg-emerald-50/70 border-emerald-300" : "bg-white border-sky-300"
+                <div className={`p-3 rounded-xl border shadow-2xs space-y-2 ${isSplitUpiPaid ? "bg-emerald-50/70 border-emerald-300" : "bg-white border-red-300"
                   }`}>
                   <div className="flex items-center justify-between">
                     <label className="text-[11px] font-black text-slate-800 flex items-center gap-1">
-                      <QrCode className="w-3.5 h-3.5 text-sky-600" /> Online UPI
+                      <QrCode className="w-3.5 h-3.5 text-[#d50f0e]" /> Online UPI
                     </label>
                     {!isSplitUpiPaid && (() => {
                       const alloc = (splitUpi || 0) + (splitCash || 0) + (splitCard || 0) + (splitCounterUpi || 0);
@@ -2465,7 +2465,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                             const rem = targetAmount - splitCash - splitCard - splitCounterUpi;
                             setSplitUpi(Math.max(0, rem));
                           }}
-                          className="text-[9.5px] font-bold text-sky-700 underline cursor-pointer"
+                          className="text-[9.5px] font-bold text-[#b00c0b] underline cursor-pointer"
                         >
                           Fill Remaining
                         </button>
@@ -2473,8 +2473,8 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                     })()}
                   </div>
 
-                  <div className="flex items-center gap-1 border border-sky-300 rounded-lg px-2.5 py-1.5 bg-sky-50 focus-within:ring-2 focus-within:ring-sky-500">
-                    <span className="text-sky-700 font-bold text-xs">₹</span>
+                  <div className="flex items-center gap-1 border border-red-300 rounded-lg px-2.5 py-1.5 bg-red-50 focus-within:ring-2 focus-within:ring-[#d50f0e]">
+                    <span className="text-[#b00c0b] font-bold text-xs">₹</span>
                     <input
                       type="number"
                       min="0"
@@ -2518,7 +2518,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                           setRazorpayQRAmount(splitUpi);
                           setIsRazorpayQROpen(true);
                         }}
-                        className="w-full py-1.5 px-2 rounded-lg bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-[10.5px] shadow-2xs transition flex items-center justify-center gap-1 cursor-pointer"
+                        className="w-full py-1.5 px-2 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold text-[10.5px] shadow-2xs transition flex items-center justify-center gap-1 cursor-pointer"
                       >
                         <QrCode className="w-3 h-3" />
                         <span>Pay ₹{splitUpi} via Razorpay QR</span>
@@ -2767,7 +2767,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
              ======================================================== */}
           <div className="flex items-center justify-between border-b border-slate-100 bg-slate-50/90 px-6 py-3.5 no-print">
             <div className="flex items-center gap-3">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-sky-100 text-sky-700">
+              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-red-100 text-[#b00c0b]">
                 <FileText size={18} />
               </div>
               <div>
@@ -2799,7 +2799,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                   <button
                     type="button"
                     onClick={handleDownloadInvoicePDF}
-                    className="flex items-center gap-1.5 rounded-lg border border-sky-300 bg-sky-50 px-3 py-1.5 text-xs font-bold text-sky-700 hover:bg-sky-100 transition cursor-pointer"
+                    className="flex items-center gap-1.5 rounded-lg border border-red-300 bg-red-50 px-3 py-1.5 text-xs font-bold text-[#b00c0b] hover:bg-red-100 transition cursor-pointer"
                     title="Download Payment Receipt PDF"
                   >
                     <Download size={13} />
@@ -2836,10 +2836,10 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
 
               {/* FAMILY MULTI-PAY DETECTION BANNER */}
               {isMultiPayApplicable && (
-                <div className="rounded-2xl border border-sky-200 bg-sky-50/60 p-4 shadow-xs animate-in fade-in duration-200">
+                <div className="rounded-2xl border border-red-200 bg-red-50/60 p-4 shadow-xs animate-in fade-in duration-200">
                   <div className="flex items-center justify-between flex-wrap gap-3">
                     <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-xl bg-sky-600 text-white flex items-center justify-center font-bold shadow-xs">
+                      <div className="w-10 h-10 rounded-xl bg-[#d50f0e] text-white flex items-center justify-center font-bold shadow-xs">
                         <Users className="w-5 h-5" />
                       </div>
                       <div>
@@ -2847,7 +2847,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                           <span className="text-xs font-black text-slate-900 uppercase tracking-wide">
                             Family Group Detected
                           </span>
-                          <span className="px-2 py-0.5 rounded-full bg-sky-100 text-[10px] font-black text-sky-800 border border-sky-200">
+                          <span className="px-2 py-0.5 rounded-full bg-red-100 text-[10px] font-black text-sky-800 border border-red-200">
                             {samePhoneFamilyAppts.length} Appointments Today
                           </span>
                         </div>
@@ -2861,8 +2861,8 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                       type="button"
                       onClick={() => setIsMultiPayEnabled(!isMultiPayEnabled)}
                       className={`px-4 py-2 rounded-xl text-xs font-bold transition cursor-pointer flex items-center gap-2 shadow-xs ${isMultiPayEnabled
-                        ? "bg-sky-600 text-white hover:bg-sky-700"
-                        : "bg-white text-sky-700 border border-sky-300 hover:bg-sky-50"
+                        ? "bg-[#d50f0e] text-white hover:bg-[#b00c0b]"
+                        : "bg-white text-[#b00c0b] border border-red-300 hover:bg-red-50"
                         }`}
                     >
                       <Sparkles size={14} />
@@ -2885,7 +2885,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                     </div>
                     <div className="flex items-center gap-2">
                       <span className="text-xs font-bold text-slate-600">Selected:</span>
-                      <span className="px-2.5 py-0.5 rounded bg-sky-100 text-sky-800 text-xs font-black border border-sky-200">
+                      <span className="px-2.5 py-0.5 rounded bg-red-100 text-sky-800 text-xs font-black border border-red-200">
                         {multiPayMembers.filter((m) => m.selected).length} of {multiPayMembers.length} Members
                       </span>
                     </div>
@@ -2898,7 +2898,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                       return (
                         <div
                           key={member.appointmentId}
-                          className={`rounded-2xl border transition-all overflow-hidden ${isSelected ? "border-sky-300 bg-white shadow-xs" : "border-slate-200 bg-slate-50/60 opacity-60"
+                          className={`rounded-2xl border transition-all overflow-hidden ${isSelected ? "border-red-300 bg-white shadow-xs" : "border-slate-200 bg-slate-50/60 opacity-60"
                             }`}
                         >
                           {/* CARD TOP BAR */}
@@ -2908,7 +2908,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                 type="checkbox"
                                 checked={isSelected}
                                 onChange={() => handleToggleMemberSelect(member.appointmentId)}
-                                className="w-4 h-4 rounded text-sky-600 accent-sky-600 focus:ring-sky-500 cursor-pointer"
+                                className="w-4 h-4 rounded text-[#d50f0e] accent-sky-600 focus:ring-[#d50f0e] cursor-pointer"
                                 title="Include this member in bill"
                               />
                               <div>
@@ -2918,7 +2918,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                     {member.registrationId}
                                   </span>
                                   {member.token && (
-                                    <span className="text-[10.5px] px-2 py-0.5 rounded bg-sky-100 text-sky-800 font-bold border border-sky-200">
+                                    <span className="text-[10.5px] px-2 py-0.5 rounded bg-red-100 text-sky-800 font-bold border border-red-200">
                                       {member.token}
                                     </span>
                                   )}
@@ -2954,14 +2954,14 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                           {member.isExpanded && isSelected && (
                             <div className="p-4 space-y-4 bg-white">
                               {/* TARGET AMOUNT & PAYMENT TYPE TABS FOR THIS PROFILE */}
-                              <div className="rounded-xl border border-sky-200 bg-sky-50/60 p-3 space-y-2.5">
+                              <div className="rounded-xl border border-red-200 bg-red-50/60 p-3 space-y-2.5">
                                 <div className="flex items-center justify-between gap-3 flex-wrap">
                                   <div>
                                     <span className="text-xs font-black text-sky-950 block">Target Amount ({member.patientName}):</span>
-                                    <span className="text-[10.5px] text-sky-700 font-medium">Split or presets calculate strictly within this target</span>
+                                    <span className="text-[10.5px] text-[#b00c0b] font-medium">Split or presets calculate strictly within this target</span>
                                   </div>
                                   <div className="flex items-center gap-1.5 px-3 py-1 rounded-xl border border-sky-400 bg-white shadow-2xs">
-                                    <span className="text-sm font-black text-sky-600">₹</span>
+                                    <span className="text-sm font-black text-[#d50f0e]">₹</span>
                                     <input
                                       type="number"
                                       value={member.targetAmount || ""}
@@ -2986,7 +2986,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                         type="button"
                                         onClick={() => handleMemberPaymentTypeChange(member.appointmentId, t.id as any)}
                                         className={`min-h-[34px] px-2 py-1.5 rounded-lg text-xs font-black transition-all cursor-pointer border flex items-center justify-center text-center ${isSelectedTab
-                                          ? "bg-sky-600 text-white border-sky-600 shadow-2xs"
+                                          ? "bg-[#d50f0e] text-white border-[#d50f0e] shadow-2xs"
                                           : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
                                           }`}
                                       >
@@ -2998,7 +2998,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                               </div>
 
                               {/* 1. CONSULTATION FEE (OR COMBINED CONSULTATION & MEDICINE FEE) */}
-                              <div className={`rounded-xl border p-3.5 transition-all ${member.includeConsultFee ? "border-sky-300 bg-sky-50/30" : "border-slate-200 bg-slate-50/50"}`}>
+                              <div className={`rounded-xl border p-3.5 transition-all ${member.includeConsultFee ? "border-red-300 bg-red-50/30" : "border-slate-200 bg-slate-50/50"}`}>
                                 <div className="flex items-center justify-between gap-2">
                                   <div className="flex items-center gap-2.5">
                                     <input
@@ -3008,7 +3008,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                       onChange={(e) =>
                                         handleUpdateMemberField(member.appointmentId, "includeConsultFee", e.target.checked)
                                       }
-                                      className="w-4 h-4 rounded text-sky-600 accent-sky-600 cursor-pointer disabled:opacity-50"
+                                      className="w-4 h-4 rounded text-[#d50f0e] accent-sky-600 cursor-pointer disabled:opacity-50"
                                     />
                                     <div>
                                       <span className="text-xs font-black text-slate-900 block">
@@ -3050,7 +3050,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
 
                                 {/* DURATION & OPTIONAL MEDICINE ITEMS FOR COMBINED CONSULTATION & MEDICINE */}
                                 {member.paymentType === "consult_and_med" && member.includeConsultFee && (
-                                  <div className="mt-3 pt-3 border-t border-sky-200/80 space-y-2.5">
+                                  <div className="mt-3 pt-3 border-t border-red-200/80 space-y-2.5">
                                     <div className="flex items-center justify-between flex-wrap gap-2">
                                       <div className="flex items-center gap-2">
                                         <span className="text-xs font-bold text-slate-700">Prescription Duration:</span>
@@ -3079,7 +3079,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                               handleAddMedicineToMember(member.appointmentId);
                                             }
                                           }}
-                                          className="inline-flex items-center gap-1 text-xs font-bold text-sky-600 hover:text-sky-800 cursor-pointer"
+                                          className="inline-flex items-center gap-1 text-xs font-bold text-[#d50f0e] hover:text-sky-800 cursor-pointer"
                                         >
                                           <Plus size={13} /> Add Medicine Items
                                         </button>
@@ -3087,7 +3087,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                         <button
                                           type="button"
                                           onClick={() => handleAddMedicineToMember(member.appointmentId)}
-                                          className="inline-flex items-center gap-1 text-xs font-bold text-sky-600 hover:text-sky-800 cursor-pointer"
+                                          className="inline-flex items-center gap-1 text-xs font-bold text-[#d50f0e] hover:text-sky-800 cursor-pointer"
                                         >
                                           <Plus size={13} /> Add Medicine Item
                                         </button>
@@ -3108,7 +3108,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                                 handleUpdateMedicineInMember(member.appointmentId, med.id, "name", e.target.value)
                                               }
                                               placeholder="Medicine Name (e.g. Arnica)"
-                                              className="flex-1 min-w-[120px] px-2 py-1 rounded border border-slate-300 text-xs font-semibold text-slate-900 focus:ring-1 focus:ring-sky-500"
+                                              className="flex-1 min-w-[120px] px-2 py-1 rounded border border-slate-300 text-xs font-semibold text-slate-900 focus:ring-1 focus:ring-[#d50f0e]"
                                             />
                                             <select
                                               value={med.type || "Pills"}
@@ -3150,7 +3150,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                                     Math.max(0, Number(e.target.value) || 0)
                                                   )
                                                 }
-                                                className="w-20 px-2 py-1 rounded border border-slate-300 text-xs font-bold text-slate-900 focus:ring-1 focus:ring-sky-500 text-right"
+                                                className="w-20 px-2 py-1 rounded border border-slate-300 text-xs font-bold text-slate-900 focus:ring-1 focus:ring-[#d50f0e] text-right"
                                                 placeholder="₹"
                                               />
                                             </div>
@@ -3181,7 +3181,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
 
                               {/* 2. SEPARATE PRESCRIBED MEDICINES CARD (ONLY FOR SPLIT MODE - SAME AS NORMAL CHECKOUT) */}
                               {member.paymentType === "split" && (
-                                <div className={`rounded-xl border p-3.5 transition-all space-y-3 ${member.includeMedicineFee ? "border-sky-300 bg-sky-50/30" : "border-slate-200 bg-slate-50/50"}`}>
+                                <div className={`rounded-xl border p-3.5 transition-all space-y-3 ${member.includeMedicineFee ? "border-red-300 bg-red-50/30" : "border-slate-200 bg-slate-50/50"}`}>
                                   <div className="flex items-center justify-between flex-wrap gap-2">
                                     <label className="flex items-center gap-2 cursor-pointer">
                                       <input
@@ -3190,7 +3190,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                         onChange={(e) =>
                                           handleUpdateMemberField(member.appointmentId, "includeMedicineFee", e.target.checked)
                                         }
-                                        className="w-4 h-4 rounded text-sky-600 accent-sky-600 cursor-pointer"
+                                        className="w-4 h-4 rounded text-[#d50f0e] accent-sky-600 cursor-pointer"
                                       />
                                       <span className="text-xs font-black text-slate-900">Prescribed Homeopathy Medicines</span>
                                     </label>
@@ -3204,7 +3204,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                             type="button"
                                             onClick={() => handleUpdateMemberField(member.appointmentId, "medicineDuration", member.medicineDuration === dur ? "" : dur)}
                                             className={`px-2 py-0.5 rounded text-[10.5px] font-bold border transition cursor-pointer ${member.medicineDuration === dur
-                                              ? "bg-sky-600 text-white border-sky-600 shadow-2xs"
+                                              ? "bg-[#d50f0e] text-white border-[#d50f0e] shadow-2xs"
                                               : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
                                               }`}
                                           >
@@ -3236,7 +3236,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                               handleUpdateMedicineInMember(member.appointmentId, med.id, "name", e.target.value)
                                             }
                                             placeholder="Remedy / Medicine Name"
-                                            className="flex-1 min-w-[130px] px-2 py-1 rounded border border-slate-300 text-xs font-semibold text-slate-900 focus:ring-1 focus:ring-sky-500"
+                                            className="flex-1 min-w-[130px] px-2 py-1 rounded border border-slate-300 text-xs font-semibold text-slate-900 focus:ring-1 focus:ring-[#d50f0e]"
                                           />
                                           <select
                                             value={med.type || "Pills"}
@@ -3278,7 +3278,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                                   Math.max(0, Number(e.target.value) || 0)
                                                 )
                                               }
-                                              className="w-20 px-2 py-1 rounded border border-slate-300 text-xs font-bold text-slate-900 focus:ring-1 focus:ring-sky-500 text-right"
+                                              className="w-20 px-2 py-1 rounded border border-slate-300 text-xs font-bold text-slate-900 focus:ring-1 focus:ring-[#d50f0e] text-right"
                                               placeholder="₹"
                                             />
                                           </div>
@@ -3298,7 +3298,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                       <button
                                         type="button"
                                         onClick={() => handleAddMedicineToMember(member.appointmentId)}
-                                        className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-dashed border-sky-300 bg-sky-50/50 hover:bg-sky-100/70 text-sky-700 text-xs font-bold transition cursor-pointer"
+                                        className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-dashed border-red-300 bg-red-50/50 hover:bg-red-100/70 text-[#b00c0b] text-xs font-bold transition cursor-pointer"
                                       >
                                         <Plus size={13} />
                                         <span>+ Add Remedy to Medical Request</span>
@@ -3350,13 +3350,13 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                         )
                                       }
                                       placeholder="Reason / notes..."
-                                      className="flex-1 min-w-0 px-2.5 py-1 rounded-lg border border-slate-300 bg-white text-xs text-slate-800 focus:outline-none focus:ring-1 focus:ring-sky-500"
+                                      className="flex-1 min-w-0 px-2.5 py-1 rounded-lg border border-slate-300 bg-white text-xs text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                                     />
                                     <button
                                       type="button"
                                       disabled={member.discountRequestStatus === "SUBMITTING"}
                                       onClick={() => handleRequestMemberDiscount(member.appointmentId)}
-                                      className="px-2.5 py-1 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-[11px] font-bold transition cursor-pointer shrink-0 disabled:opacity-50"
+                                      className="px-2.5 py-1 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-[11px] font-bold transition cursor-pointer shrink-0 disabled:opacity-50"
                                     >
                                       {member.discountRequestStatus === "SUBMITTING" ? "..." : "Request"}
                                     </button>
@@ -3474,11 +3474,11 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                             className={`flex flex-col items-center justify-center gap-1.5 p-2.5 rounded-xl border text-xs font-bold transition ${isFreeDisabled
                               ? "border-slate-200 bg-slate-100 text-slate-400 cursor-not-allowed opacity-50"
                               : active
-                                ? "border-sky-600 bg-sky-50 text-sky-800 shadow-xs ring-2 ring-sky-500 cursor-pointer"
+                                ? "border-[#d50f0e] bg-red-50 text-sky-800 shadow-xs ring-2 ring-[#d50f0e] cursor-pointer"
                                 : "border-slate-200 bg-white text-slate-600 hover:bg-slate-50 cursor-pointer"
                               }`}
                           >
-                            <Icon size={17} className={isFreeDisabled ? "text-slate-300" : active ? "text-sky-600" : "text-slate-400"} />
+                            <Icon size={17} className={isFreeDisabled ? "text-slate-300" : active ? "text-[#d50f0e]" : "text-slate-400"} />
                             <span>{m.label}</span>
                           </button>
                         );
@@ -3566,26 +3566,26 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                   )}
 
                   {/* 1. TARGET AMOUNT BOX */}
-                  <div className={`rounded-xl border-2 p-3.5 flex items-center justify-between gap-4 transition-all ${isPackageMode ? "bg-slate-50 border-slate-200 opacity-70" : "bg-sky-50/70 border-sky-300"
+                  <div className={`rounded-xl border-2 p-3.5 flex items-center justify-between gap-4 transition-all ${isPackageMode ? "bg-slate-50 border-slate-200 opacity-70" : "bg-red-50/70 border-red-300"
                     }`}>
                     <div className="flex-1">
                       <div className="flex items-center gap-2 flex-wrap">
                         <span className="text-sm font-extrabold text-sky-950">Target Amount (Consultation + Medicine):</span>
                         {isPackageMode && (
-                          <span className="bg-sky-100 text-sky-700 text-[10px] font-extrabold px-2 py-0.5 rounded">
+                          <span className="bg-red-100 text-[#b00c0b] text-[10px] font-extrabold px-2 py-0.5 rounded">
                             Covered Under Package
                           </span>
                         )}
                       </div>
-                      <p className="text-xs text-sky-700 mt-0.5 font-medium">
+                      <p className="text-xs text-[#b00c0b] mt-0.5 font-medium">
                         {isPackageMode
                           ? "Disabled: Covered by package installment. Tap 'Regular Visit' below to activate target amount."
                           : "Split & presets calculate strictly within this target"}
                       </p>
                     </div>
-                    <div className={`flex items-center gap-1.5 px-3 rounded-xl border-2 bg-white ${isPackageMode ? "border-slate-300 bg-slate-100" : "border-sky-500 shadow-2xs"
+                    <div className={`flex items-center gap-1.5 px-3 rounded-xl border-2 bg-white ${isPackageMode ? "border-slate-300 bg-slate-100" : "border-[#d50f0e] shadow-2xs"
                       }`} style={{ height: "46px", minWidth: "125px" }}>
-                      <span className="text-lg font-black text-sky-600">₹</span>
+                      <span className="text-lg font-black text-[#d50f0e]">₹</span>
                       <input
                         type="number"
                         disabled={isPackageMode}
@@ -3621,7 +3621,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                           type="button"
                           onClick={() => handlePaymentTypeChange(t.id)}
                           className={`min-h-[40px] px-3 py-2 rounded-xl text-xs font-black transition-all cursor-pointer border flex items-center justify-center text-center ${isSelected
-                            ? "bg-sky-600 text-white border-sky-600 shadow-xs"
+                            ? "bg-[#d50f0e] text-white border-[#d50f0e] shadow-xs"
                             : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50 hover:border-slate-300"
                             }`}
                         >
@@ -3633,10 +3633,10 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
 
                   {/* PACKAGE MEMBER BANNER & INSTALLMENT INPUT */}
                   {isPackageMember && (
-                    <div className="rounded-xl border border-sky-300 p-4 bg-linear-to-r from-sky-50 to-blue-50/60 shadow-xs space-y-3">
+                    <div className="rounded-xl border border-red-300 p-4 bg-linear-to-r from-sky-50 to-blue-50/60 shadow-xs space-y-3">
                       <div className="flex items-center justify-between flex-wrap gap-2">
                         <div className="flex items-center gap-2">
-                          <span className="px-2 py-0.5 rounded-md bg-sky-600 text-white text-[10px] font-black uppercase tracking-wider">
+                          <span className="px-2 py-0.5 rounded-md bg-[#d50f0e] text-white text-[10px] font-black uppercase tracking-wider">
                             PKG MEMBER
                           </span>
                           <span className="font-extrabold text-xs text-sky-950">
@@ -3663,8 +3663,8 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                             }
                           }}
                           className={`flex-1 py-1.5 px-3 rounded-lg text-xs font-bold transition-all cursor-pointer border flex items-center justify-center gap-1.5 ${billingMode === "package"
-                            ? "bg-sky-600 text-white border-sky-600 shadow-2xs"
-                            : "bg-white text-sky-800 border-sky-200 hover:bg-sky-50"
+                            ? "bg-[#d50f0e] text-white border-[#d50f0e] shadow-2xs"
+                            : "bg-white text-sky-800 border-red-200 hover:bg-red-50"
                             }`}
                         >
                           <span>✓</span>
@@ -3679,8 +3679,8 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                             setIncludeMedicineFee(true);
                           }}
                           className={`flex-1 py-1.5 px-3 rounded-lg text-xs font-bold transition-all cursor-pointer border flex items-center justify-center gap-1.5 ${billingMode === "regular"
-                            ? "bg-sky-600 text-white border-sky-600 shadow-2xs"
-                            : "bg-white text-sky-800 border-sky-200 hover:bg-sky-50"
+                            ? "bg-[#d50f0e] text-white border-[#d50f0e] shadow-2xs"
+                            : "bg-white text-sky-800 border-red-200 hover:bg-red-50"
                             }`}
                         >
                           <span>⚡</span>
@@ -3691,7 +3691,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                       {billingMode === "package" ? (
                         <>
                           <div className="grid grid-cols-3 gap-2 text-center">
-                            <div className="bg-white/80 p-2 rounded-lg border border-sky-100">
+                            <div className="bg-white/80 p-2 rounded-lg border border-red-100">
                               <div className="text-[9.5px] font-bold text-slate-500 uppercase">Total Package</div>
                               <div className="text-xs font-black text-slate-800">₹{pkgTotal.toLocaleString()}</div>
                             </div>
@@ -3699,13 +3699,13 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                               <div className="text-[9.5px] font-bold text-emerald-600 uppercase">Paid So Far</div>
                               <div className="text-xs font-black text-emerald-700">₹{pkgPaid.toLocaleString()}</div>
                             </div>
-                            <div className="bg-white/80 p-2 rounded-lg border border-sky-100">
-                              <div className="text-[9.5px] font-bold text-sky-600 uppercase">Balance Pending</div>
-                              <div className="text-xs font-black text-sky-700">₹{pkgPending.toLocaleString()}</div>
+                            <div className="bg-white/80 p-2 rounded-lg border border-red-100">
+                              <div className="text-[9.5px] font-bold text-[#d50f0e] uppercase">Balance Pending</div>
+                              <div className="text-xs font-black text-[#b00c0b]">₹{pkgPending.toLocaleString()}</div>
                             </div>
                           </div>
 
-                          <div className="bg-white p-3 rounded-xl border border-sky-200">
+                          <div className="bg-white p-3 rounded-xl border border-red-200">
                             <label className="block text-xs font-black text-slate-800 mb-1">
                               Pay Package Installment For This Visit (₹) <span className="text-rose-500">*</span>
                             </label>
@@ -3721,7 +3721,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                 value={packageInstallmentAmount}
                                 onChange={(e) => setPackageInstallmentAmount(Math.max(0, Number(e.target.value)))}
                                 placeholder="e.g. 2000"
-                                className="w-full pl-7 pr-3 py-2 rounded-lg border border-sky-300 text-sm font-black text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500/20 bg-sky-50/20"
+                                className="w-full pl-7 pr-3 py-2 rounded-lg border border-red-300 text-sm font-black text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 bg-red-50/20"
                               />
                             </div>
                             <div className="flex items-center justify-between text-[11px] mt-2 text-slate-600 font-medium">
@@ -3733,7 +3733,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                           </div>
                         </>
                       ) : (
-                        <div className="p-3 bg-white rounded-xl border border-sky-200 text-xs text-sky-900">
+                        <div className="p-3 bg-white rounded-xl border border-red-200 text-xs text-sky-900">
                           <div className="flex items-center gap-1.5 font-bold mb-1">
                             <span>ℹ️</span>
                             <span>Package Installment Paused for this Visit</span>
@@ -3750,7 +3750,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                     <>
                       {/* 3. CONSULTATION FEE CARD (Hidden when Prescribed Medicines Only is selected) */}
                       {paymentType !== "split" && (
-                        <div className={`rounded-xl border p-4 transition-all ${isTelecallerPrePaid ? "border-emerald-300 bg-emerald-50/60" : includeConsultFee ? "border-sky-300 bg-sky-50/30" : "border-slate-200 bg-slate-50/50"}`}>
+                        <div className={`rounded-xl border p-4 transition-all ${isTelecallerPrePaid ? "border-emerald-300 bg-emerald-50/60" : includeConsultFee ? "border-red-300 bg-red-50/30" : "border-slate-200 bg-slate-50/50"}`}>
                           <div className="flex items-center justify-between">
                             <div className="flex items-center gap-2.5">
                               <input
@@ -3759,7 +3759,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                 disabled={isTelecallerPrePaid || paymentType === "consultation" || paymentType === "consult_and_med"}
                                 checked={isTelecallerPrePaid || includeConsultFee}
                                 onChange={(e) => !isTelecallerPrePaid && handleToggleConsult(e.target.checked)}
-                                className="h-4 w-4 rounded border-slate-300 text-sky-600 focus:ring-sky-500 cursor-pointer disabled:opacity-50"
+                                className="h-4 w-4 rounded border-slate-300 text-[#d50f0e] focus:ring-[#d50f0e] cursor-pointer disabled:opacity-50"
                               />
                               <div>
                                 <div className="flex items-center gap-2 flex-wrap">
@@ -3796,7 +3796,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
 
                           {/* MEDICINE DURATION & DETAILS FOR COMBINED CONSULTATION & MEDICINE */}
                           {paymentType === "consult_and_med" && includeConsultFee && (
-                            <div className="mt-4 pt-3 border-t border-sky-200/80">
+                            <div className="mt-4 pt-3 border-t border-red-200/80">
                               <div className="flex items-center justify-between mb-3">
                                 <div className="flex items-center gap-2">
                                   <span className="text-xs font-bold text-slate-700">Prescription Duration:</span>
@@ -3818,7 +3818,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                   <button
                                     type="button"
                                     onClick={() => setShowDetailedMedicines(true)}
-                                    className="inline-flex items-center gap-1 text-xs font-bold text-sky-600 hover:text-sky-800 cursor-pointer"
+                                    className="inline-flex items-center gap-1 text-xs font-bold text-[#d50f0e] hover:text-sky-800 cursor-pointer"
                                   >
                                     <Plus size={13} /> Add Medicine Items
                                   </button>
@@ -3826,7 +3826,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                   <button
                                     type="button"
                                     onClick={handleAddMedicineRow}
-                                    className="inline-flex items-center gap-1 text-xs font-bold text-sky-600 hover:text-sky-800 cursor-pointer"
+                                    className="inline-flex items-center gap-1 text-xs font-bold text-[#d50f0e] hover:text-sky-800 cursor-pointer"
                                   >
                                     <Plus size={13} /> Add Medicine Item
                                   </button>
@@ -3843,7 +3843,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                         placeholder="Medicine Name (e.g. Arnica)"
                                         value={item.name}
                                         onChange={(e) => handleUpdateMedicine(item.id, "name", e.target.value)}
-                                        className="flex-1 rounded-xl border border-slate-300 px-3 py-2 text-xs md:text-sm text-slate-800 bg-white font-medium focus:outline-none focus:ring-1 focus:ring-sky-500"
+                                        className="flex-1 rounded-xl border border-slate-300 px-3 py-2 text-xs md:text-sm text-slate-800 bg-white font-medium focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                                       />
                                       <select
                                         value={item.type || "Pills"}
@@ -3919,7 +3919,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
 
                       {/* 4. PRESCRIBED MEDICINES CARD */}
                       {paymentType !== "consult_and_med" && (
-                        <div className={`rounded-xl border p-4 transition-all ${includeMedicineFee ? "border-sky-300 bg-sky-50/30" : "border-slate-200 bg-slate-50/50"}`}>
+                        <div className={`rounded-xl border p-4 transition-all ${includeMedicineFee ? "border-red-300 bg-red-50/30" : "border-slate-200 bg-slate-50/50"}`}>
                           <div className="flex items-center justify-between">
                             <div className="flex items-center gap-2.5">
                               <input
@@ -3928,7 +3928,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                 disabled={paymentType === "consultation"}
                                 checked={paymentType === "consultation" ? false : includeMedicineFee}
                                 onChange={(e) => handleToggleMedicine(e.target.checked)}
-                                className="h-4 w-4 rounded border-slate-300 text-sky-600 focus:ring-sky-500 cursor-pointer disabled:opacity-50"
+                                className="h-4 w-4 rounded border-slate-300 text-[#d50f0e] focus:ring-[#d50f0e] cursor-pointer disabled:opacity-50"
                               />
                               <div>
                                 <label htmlFor="incMed" className="text-xs font-black text-slate-800 cursor-pointer block">
@@ -3984,7 +3984,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                     <button
                                       type="button"
                                       onClick={handleAddMedicineRow}
-                                      className="inline-flex items-center gap-1 text-xs font-bold text-sky-600 hover:text-sky-800 cursor-pointer"
+                                      className="inline-flex items-center gap-1 text-xs font-bold text-[#d50f0e] hover:text-sky-800 cursor-pointer"
                                     >
                                       <Plus size={13} /> Add Medicine Item
                                     </button>
@@ -3998,7 +3998,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                         placeholder="Medicine Name (e.g. Arnica)"
                                         value={item.name}
                                         onChange={(e) => handleUpdateMedicine(item.id, "name", e.target.value)}
-                                        className="flex-1 rounded-xl border border-slate-300 px-3 py-2 text-xs md:text-sm text-slate-800 bg-white font-medium focus:outline-none focus:ring-1 focus:ring-sky-500"
+                                        className="flex-1 rounded-xl border border-slate-300 px-3 py-2 text-xs md:text-sm text-slate-800 bg-white font-medium focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                                       />
                                       <select
                                         value={item.type || "Pills"}
@@ -4038,7 +4038,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                           onChange={(e) =>
                                             handleUpdateMedicine(item.id, "amount", Math.max(0, Number(e.target.value)))
                                           }
-                                          className="w-24 min-w-[80px] rounded-xl border border-slate-300 px-2.5 py-2 text-right text-xs md:text-sm font-bold text-slate-800 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500"
+                                          className="w-24 min-w-[80px] rounded-xl border border-slate-300 px-2.5 py-2 text-right text-xs md:text-sm font-bold text-slate-800 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
                                         />
                                       </div>
                                       <button
@@ -4080,7 +4080,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                   <button
                                     type="button"
                                     onClick={() => setShowDetailedMedicines(true)}
-                                    className="inline-flex items-center gap-1 text-xs font-bold text-sky-600 hover:text-sky-800 cursor-pointer"
+                                    className="inline-flex items-center gap-1 text-xs font-bold text-[#d50f0e] hover:text-sky-800 cursor-pointer"
                                   >
                                     <Plus size={13} /> Add Detailed Medicine Items
                                   </button>
@@ -4099,7 +4099,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                       className={`rounded-xl border p-3 flex items-center justify-between transition-colors ${!canChargeDiet || isPackageMode
                         ? "border-slate-200 bg-slate-50/80 opacity-60"
                         : !isPackageMode && includeDietFee
-                          ? "border-[#0284c7] bg-sky-50/40"
+                          ? "border-[#d50f0e] bg-red-50/40"
                           : "border-slate-200 bg-white"
                         }`}
                     >
@@ -4116,7 +4116,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                             }
                           }}
                           disabled={isPackageMode || !canChargeDiet}
-                          className={`rounded text-[#0284c7] focus:ring-[#0284c7] w-4 h-4 ${canChargeDiet && !isPackageMode ? "cursor-pointer" : "cursor-not-allowed"
+                          className={`rounded text-[#d50f0e] focus:ring-[#d50f0e] w-4 h-4 ${canChargeDiet && !isPackageMode ? "cursor-pointer" : "cursor-not-allowed"
                             }`}
                         />
                         <div>
@@ -4349,11 +4349,11 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                             className={`flex flex-col items-center justify-center gap-1.5 p-2.5 rounded-xl border text-xs font-bold transition ${isFreeDisabled
                               ? "border-slate-200 bg-slate-100 text-slate-400 cursor-not-allowed opacity-50"
                               : active
-                                ? "border-sky-600 bg-sky-50 text-sky-800 shadow-xs ring-2 ring-sky-500 cursor-pointer"
+                                ? "border-[#d50f0e] bg-red-50 text-sky-800 shadow-xs ring-2 ring-[#d50f0e] cursor-pointer"
                                 : "border-slate-200 bg-white text-slate-600 hover:bg-slate-50 cursor-pointer"
                               }`}
                           >
-                            <Icon size={17} className={isFreeDisabled ? "text-slate-300" : active ? "text-sky-600" : "text-slate-400"} />
+                            <Icon size={17} className={isFreeDisabled ? "text-slate-300" : active ? "text-[#d50f0e]" : "text-slate-400"} />
                             <span>{mode.label}</span>
                           </button>
                         );
@@ -4480,7 +4480,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                   <h1 className="text-lg font-black tracking-tight text-slate-900">
                     PAYMENT RECEIPT
                   </h1>
-                  <span className="rounded-full bg-sky-50 px-3 py-0.5 text-[11px] font-black tracking-wider text-sky-600 border border-sky-100 uppercase">
+                  <span className="rounded-full bg-red-50 px-3 py-0.5 text-[11px] font-black tracking-wider text-[#d50f0e] border border-red-100 uppercase">
                     RECEIPT
                   </span>
                 </div>
@@ -4531,7 +4531,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                             {activeInvoice.patientName}
                           </div>
                           {(activeInvoice.registrationId || appointment?.registrationId) && (
-                            <div className="text-[11px] font-bold text-[#0284c7] mt-0.5">
+                            <div className="text-[11px] font-bold text-[#d50f0e] mt-0.5">
                               Reg ID: {activeInvoice.registrationId || appointment?.registrationId}
                             </div>
                           )}
@@ -4994,7 +4994,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                 <h3 className="text-sm font-black text-slate-900 tracking-tight">
                                   DR.CHETAN'S HOMEO
                                 </h3>
-                                <p className="text-[10px] font-bold text-sky-700 uppercase tracking-wider">
+                                <p className="text-[10px] font-bold text-[#b00c0b] uppercase tracking-wider">
                                   Personalized 30-Day Regimen • Sheet 1 of 2 (Days 01 – 15)
                                 </p>
                               </div>
@@ -5017,7 +5017,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                               <tr className="bg-slate-100 text-slate-900 font-black uppercase text-[9px] border-b border-slate-300">
                                 <th className="p-1.5 border-r border-slate-300 text-center w-12">Day</th>
                                 <th className="p-1.5 border-r border-slate-300 w-[24%] bg-amber-50/70 text-amber-950">Breakfast (08:30 AM)</th>
-                                <th className="p-1.5 border-r border-slate-300 w-[24%] bg-sky-50/70 text-sky-950">Lunch (01:15 PM)</th>
+                                <th className="p-1.5 border-r border-slate-300 w-[24%] bg-red-50/70 text-sky-950">Lunch (01:15 PM)</th>
                                 <th className="p-1.5 border-r border-slate-300 w-[24%] bg-emerald-50/70 text-emerald-950">Snacks (05:00 PM)</th>
                                 <th className="p-1.5 w-[24%] bg-slate-100 text-slate-900">Dinner (07:45 PM)</th>
                               </tr>
@@ -5051,7 +5051,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                                 <h3 className="text-sm font-black text-slate-900 tracking-tight">
                                   DR.CHETAN'S HOMEO
                                 </h3>
-                                <p className="text-[10px] font-bold text-sky-700 uppercase tracking-wider">
+                                <p className="text-[10px] font-bold text-[#b00c0b] uppercase tracking-wider">
                                   Personalized 30-Day Regimen • Sheet 2 of 2 (Days 16 – 30)
                                 </p>
                               </div>
@@ -5074,7 +5074,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                               <tr className="bg-slate-100 text-slate-900 font-black uppercase text-[9px] border-b border-slate-300">
                                 <th className="p-1.5 border-r border-slate-300 text-center w-12">Day</th>
                                 <th className="p-1.5 border-r border-slate-300 w-[24%] bg-amber-50/70 text-amber-950">Breakfast (08:30 AM)</th>
-                                <th className="p-1.5 border-r border-slate-300 w-[24%] bg-sky-50/70 text-sky-950">Lunch (01:15 PM)</th>
+                                <th className="p-1.5 border-r border-slate-300 w-[24%] bg-red-50/70 text-sky-950">Lunch (01:15 PM)</th>
                                 <th className="p-1.5 border-r border-slate-300 w-[24%] bg-emerald-50/70 text-emerald-950">Snacks (05:00 PM)</th>
                                 <th className="p-1.5 w-[24%] bg-slate-100 text-slate-900">Dinner (07:45 PM)</th>
                               </tr>
@@ -5119,7 +5119,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                   <button
                     type="button"
                     onClick={handleDownloadInvoicePDF}
-                    className="flex items-center gap-1.5 rounded-xl border border-sky-300 bg-sky-50 px-4 py-2 text-xs font-black text-sky-700 hover:bg-sky-100 transition cursor-pointer"
+                    className="flex items-center gap-1.5 rounded-xl border border-red-300 bg-red-50 px-4 py-2 text-xs font-black text-[#b00c0b] hover:bg-red-100 transition cursor-pointer"
                   >
                     <Download size={14} />
                     <span>Download PDF</span>

@@ -260,7 +260,7 @@ export default function PayBillScreen() {
                       verifyPayment(activePayment.appointmentId, activePayment.paymentLinkId)
                     }
                   >
-                    <Ionicons name="refresh-outline" size={15} color="#0369a1" />
+                    <Ionicons name="refresh-outline" size={15} color="#b00c0b" />
                     <Text style={styles.verifyBtnText}>I&apos;ve Paid — Verify Payment Status</Text>
                   </TouchableOpacity>
                 ) : null}
@@ -378,10 +378,10 @@ const styles = StyleSheet.create({
     marginTop: 2,
   },
   totalLabel: { fontSize: 13.5, fontWeight: "800", color: "#0f172a" },
-  totalVal: { fontSize: 15.5, fontWeight: "900", color: "#0369a1" },
+  totalVal: { fontSize: 15.5, fontWeight: "900", color: "#b00c0b" },
   payBtn: {
     marginTop: 6,
-    backgroundColor: "#0369a1",
+    backgroundColor: "#b00c0b",
     borderRadius: 12,
     paddingVertical: 12,
     flexDirection: "row",
@@ -391,9 +391,9 @@ const styles = StyleSheet.create({
   },
   payBtnText: { color: "#ffffff", fontSize: 13.5, fontWeight: "800" },
   verifyBtn: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     borderRadius: 12,
     paddingVertical: 10,
     flexDirection: "row",
@@ -401,5 +401,5 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     gap: 6,
   },
-  verifyBtnText: { color: "#0369a1", fontSize: 12.5, fontWeight: "800" },
+  verifyBtnText: { color: "#b00c0b", fontSize: 12.5, fontWeight: "800" },
 });

@@ -202,7 +202,7 @@ export default function EmployeeAttendancePage() {
           <div className="flex items-center justify-between flex-wrap gap-4">
             <div>
               <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-lg bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold">
+                <div className="w-8 h-8 rounded-lg bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                   <UserCheck className="w-4 h-4" />
                 </div>
                 <div>
@@ -226,7 +226,7 @@ export default function EmployeeAttendancePage() {
                   onClick={() => setViewMode("daily")}
                   className={`px-3 py-1.5 rounded-lg text-xs font-bold transition flex items-center gap-1.5 cursor-pointer ${
                     viewMode === "daily"
-                      ? "bg-white text-[#0284c7] shadow-xs"
+                      ? "bg-white text-[#d50f0e] shadow-xs"
                       : "text-slate-600 hover:text-slate-900"
                   }`}
                 >
@@ -243,7 +243,7 @@ export default function EmployeeAttendancePage() {
                   }}
                   className={`px-3 py-1.5 rounded-lg text-xs font-bold transition flex items-center gap-1.5 cursor-pointer ${
                     viewMode === "full"
-                      ? "bg-[#0284c7] text-white shadow-xs"
+                      ? "bg-[#d50f0e] text-white shadow-xs"
                       : "text-slate-600 hover:text-slate-900"
                   }`}
                 >
@@ -377,7 +377,7 @@ export default function EmployeeAttendancePage() {
                           {/* Report Time */}
                           <td className="py-3.5 px-4">
                             <div className="flex items-center gap-1.5 font-bold text-slate-800">
-                              <Clock className="w-3.5 h-3.5 text-sky-600 shrink-0" />
+                              <Clock className="w-3.5 h-3.5 text-[#d50f0e] shrink-0" />
                               <span>{formatToIST12Hour(item.reportTime || item.shiftStartTime || "09:00 AM")}</span>
                             </div>
                             <span className="text-[10px] text-slate-400">Scheduled IST</span>
@@ -403,7 +403,7 @@ export default function EmployeeAttendancePage() {
                                 {/* Shift 1 Login */}
                                 <div className="space-y-0.5">
                                   <div className="flex items-center gap-1.5">
-                                    <span className="px-1.5 py-0.5 rounded text-[9px] font-black bg-sky-100 text-sky-800 border border-sky-200">S1 In</span>
+                                    <span className="px-1.5 py-0.5 rounded text-[9px] font-black bg-red-100 text-sky-800 border border-red-200">S1 In</span>
                                     {item.shift1PunchInTime || item.punchInTime ? (
                                       <div className="flex items-center gap-1.5">
                                         {(item.shift1PunchInPhoto || item.punchInPhoto) && (
@@ -446,7 +446,7 @@ export default function EmployeeAttendancePage() {
                                         href={getMapLink(item.shift1PunchInLocation || item.punchInLocation, item.shift1PunchInCoords || item.punchInCoords)}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="text-sky-600 font-bold hover:underline shrink-0 text-[10px]"
+                                        className="text-[#d50f0e] font-bold hover:underline shrink-0 text-[10px]"
                                         title="View on Google Maps"
                                       >
                                         Map ↗
@@ -501,7 +501,7 @@ export default function EmployeeAttendancePage() {
                                         href={getMapLink(item.shift2PunchInLocation, item.shift2PunchInCoords)}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="text-sky-600 font-bold hover:underline shrink-0 text-[10px]"
+                                        className="text-[#d50f0e] font-bold hover:underline shrink-0 text-[10px]"
                                         title="View on Google Maps"
                                       >
                                         Map ↗
@@ -546,7 +546,7 @@ export default function EmployeeAttendancePage() {
                                         href={getMapLink(item.punchInLocation, item.punchInCoords)}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="text-sky-600 font-bold hover:underline shrink-0 text-[10px]"
+                                        className="text-[#d50f0e] font-bold hover:underline shrink-0 text-[10px]"
                                         title="View on Google Maps"
                                       >
                                         Map ↗
@@ -567,7 +567,7 @@ export default function EmployeeAttendancePage() {
                                 {/* Shift 1 Logout */}
                                 <div className="space-y-0.5">
                                   <div className="flex items-center gap-1.5">
-                                    <span className="px-1.5 py-0.5 rounded text-[9px] font-black bg-sky-100 text-sky-800 border border-sky-200">S1 Out</span>
+                                    <span className="px-1.5 py-0.5 rounded text-[9px] font-black bg-red-100 text-sky-800 border border-red-200">S1 Out</span>
                                     {item.shift1PunchOutTime ? (
                                       <div className="flex items-center gap-1.5">
                                         {item.shift1PunchOutPhoto && (
@@ -614,7 +614,7 @@ export default function EmployeeAttendancePage() {
                                         href={getMapLink(item.shift1PunchOutLocation, item.shift1PunchOutCoords)}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="text-sky-600 font-bold hover:underline shrink-0 text-[10px]"
+                                        className="text-[#d50f0e] font-bold hover:underline shrink-0 text-[10px]"
                                         title="View on Google Maps"
                                       >
                                         Map ↗
@@ -673,7 +673,7 @@ export default function EmployeeAttendancePage() {
                                         href={getMapLink(item.shift2PunchOutLocation, item.shift2PunchOutCoords)}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="text-sky-600 font-bold hover:underline shrink-0 text-[10px]"
+                                        className="text-[#d50f0e] font-bold hover:underline shrink-0 text-[10px]"
                                         title="View on Google Maps"
                                       >
                                         Map ↗
@@ -718,7 +718,7 @@ export default function EmployeeAttendancePage() {
                                         href={getMapLink(item.punchOutLocation, item.punchOutCoords)}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="text-sky-600 font-bold hover:underline shrink-0 text-[10px]"
+                                        className="text-[#d50f0e] font-bold hover:underline shrink-0 text-[10px]"
                                         title="View on Google Maps"
                                       >
                                         Map ↗
@@ -737,7 +737,7 @@ export default function EmployeeAttendancePage() {
                           </td>
 
                           {/* Duration */}
-                          <td className="py-3.5 px-4 font-bold text-[#0284c7]">
+                          <td className="py-3.5 px-4 font-bold text-[#d50f0e]">
                             {item.workingHours || "In Progress"}
                           </td>
 
@@ -753,7 +753,7 @@ export default function EmployeeAttendancePage() {
                                   ? "bg-purple-50 text-purple-700 border-purple-200"
                                   : item.status === "Absent"
                                   ? "bg-rose-50 text-rose-700 border-rose-200"
-                                  : "bg-sky-50 text-sky-700 border-sky-200"
+                                  : "bg-red-50 text-[#b00c0b] border-red-200"
                               }`}
                             >
                               {item.status}
@@ -772,7 +772,7 @@ export default function EmployeeAttendancePage() {
                             <button
                               type="button"
                               onClick={() => handleOpenFullAttendance(item.staffId)}
-                              className="px-2.5 py-1 rounded-lg bg-sky-50 hover:bg-sky-100 text-[#0284c7] font-bold text-[11px] transition inline-flex items-center gap-1 cursor-pointer border border-sky-200 shadow-2xs"
+                              className="px-2.5 py-1 rounded-lg bg-red-50 hover:bg-red-100 text-[#d50f0e] font-bold text-[11px] transition inline-flex items-center gap-1 cursor-pointer border border-red-200 shadow-2xs"
                               title="View Full Multi-Shift Attendance History"
                             >
                               <span>Full History</span>
@@ -865,7 +865,7 @@ export default function EmployeeAttendancePage() {
                             Multi-Shift / Split Shift
                           </span>
                         ) : (
-                          <span className="px-2.5 py-0.5 rounded-full text-[10.5px] font-extrabold bg-sky-500/30 text-sky-200 border border-sky-400/30">
+                          <span className="px-2.5 py-0.5 rounded-full text-[10.5px] font-extrabold bg-[#d50f0e]/30 text-sky-200 border border-sky-400/30">
                             Single Shift
                           </span>
                         )}
@@ -932,9 +932,9 @@ export default function EmployeeAttendancePage() {
                   <p className="text-[10px] font-extrabold text-amber-600 uppercase">Late Days</p>
                   <h3 className="text-lg font-extrabold text-amber-700 mt-1">{fullAttendanceData.summary.lateDays}</h3>
                 </div>
-                <div className="bg-white rounded-2xl border border-sky-100 bg-sky-50/20 p-3.5 shadow-xs text-center">
-                  <p className="text-[10px] font-extrabold text-[#0284c7] uppercase">Half Days</p>
-                  <h3 className="text-lg font-extrabold text-sky-700 mt-1">{fullAttendanceData.summary.halfDays}</h3>
+                <div className="bg-white rounded-2xl border border-red-100 bg-red-50/20 p-3.5 shadow-xs text-center">
+                  <p className="text-[10px] font-extrabold text-[#d50f0e] uppercase">Half Days</p>
+                  <h3 className="text-lg font-extrabold text-[#b00c0b] mt-1">{fullAttendanceData.summary.halfDays}</h3>
                 </div>
                 <div className="bg-white rounded-2xl border border-purple-100 bg-purple-50/20 p-3.5 shadow-xs text-center">
                   <p className="text-[10px] font-extrabold text-purple-600 uppercase">On Leave</p>
@@ -957,7 +957,7 @@ export default function EmployeeAttendancePage() {
             <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden">
               <div className="px-5 py-3.5 border-b border-slate-100 flex items-center justify-between bg-slate-50/50">
                 <div className="flex items-center gap-2">
-                  <Calendar className="w-4 h-4 text-[#0284c7]" />
+                  <Calendar className="w-4 h-4 text-[#d50f0e]" />
                   <h3 className="text-xs font-black text-slate-800 uppercase tracking-wider">
                     Detailed Punch Log &amp; Multi-Shift Records ({filteredFullLogs.length} Days)
                   </h3>
@@ -982,7 +982,7 @@ export default function EmployeeAttendancePage() {
                     {fullLoading ? (
                       <tr>
                         <td colSpan={7} className="text-center py-12 text-slate-400">
-                          <Clock className="w-6 h-6 text-sky-500 animate-spin mx-auto mb-2" />
+                          <Clock className="w-6 h-6 text-[#d50f0e] animate-spin mx-auto mb-2" />
                           Loading full attendance records...
                         </td>
                       </tr>
@@ -998,7 +998,7 @@ export default function EmployeeAttendancePage() {
                         <tr
                           key={log.date}
                           className={`hover:bg-slate-50/70 transition-colors ${
-                            log.isToday ? "bg-sky-50/40" : log.isSunday ? "bg-slate-50/30 text-slate-400" : ""
+                            log.isToday ? "bg-red-50/40" : log.isSunday ? "bg-slate-50/30 text-slate-400" : ""
                           }`}
                         >
                           {/* Date & Day */}
@@ -1009,7 +1009,7 @@ export default function EmployeeAttendancePage() {
                                 <div className="text-[11px] font-bold text-slate-800">
                                   {log.monthShort} {log.dayName}
                                   {log.isToday && (
-                                    <span className="ml-1.5 px-1.5 py-0.2 rounded text-[9.5px] bg-[#0284c7] text-white font-extrabold">
+                                    <span className="ml-1.5 px-1.5 py-0.2 rounded text-[9.5px] bg-[#d50f0e] text-white font-extrabold">
                                       TODAY
                                     </span>
                                   )}
@@ -1052,7 +1052,7 @@ export default function EmployeeAttendancePage() {
                                           time: formatToIST12Hour(log.shift1PunchInTime || log.punchInTime),
                                         })
                                       }
-                                      className="cursor-pointer text-slate-400 hover:text-sky-600"
+                                      className="cursor-pointer text-slate-400 hover:text-[#d50f0e]"
                                       title="View Punch In Selfie"
                                     >
                                       <Camera className="w-3.5 h-3.5" />
@@ -1078,7 +1078,7 @@ export default function EmployeeAttendancePage() {
                                               time: formatToIST12Hour(log.shift1PunchOutTime || log.punchOutTime),
                                             })
                                           }
-                                          className="cursor-pointer text-slate-400 hover:text-sky-600"
+                                          className="cursor-pointer text-slate-400 hover:text-[#d50f0e]"
                                           title="View Punch Out Selfie"
                                         >
                                           <Camera className="w-3.5 h-3.5" />
@@ -1116,7 +1116,7 @@ export default function EmployeeAttendancePage() {
                                             time: formatToIST12Hour(log.shift2PunchInTime),
                                           })
                                         }
-                                        className="cursor-pointer text-slate-400 hover:text-sky-600"
+                                        className="cursor-pointer text-slate-400 hover:text-[#d50f0e]"
                                         title="View Shift 2 Selfie"
                                       >
                                         <Camera className="w-3.5 h-3.5" />
@@ -1142,7 +1142,7 @@ export default function EmployeeAttendancePage() {
                                                 time: formatToIST12Hour(log.shift2PunchOutTime),
                                               })
                                             }
-                                            className="cursor-pointer text-slate-400 hover:text-sky-600"
+                                            className="cursor-pointer text-slate-400 hover:text-[#d50f0e]"
                                             title="View Shift 2 Selfie"
                                           >
                                             <Camera className="w-3.5 h-3.5" />
@@ -1168,7 +1168,7 @@ export default function EmployeeAttendancePage() {
                               <button
                                 type="button"
                                 onClick={() => setPreviewPunchesDay(log)}
-                                className="px-2 py-0.5 rounded-full bg-slate-100 hover:bg-sky-50 hover:text-sky-700 text-slate-700 font-bold text-[10px] border border-slate-200 transition cursor-pointer"
+                                className="px-2 py-0.5 rounded-full bg-slate-100 hover:bg-red-50 hover:text-[#b00c0b] text-slate-700 font-bold text-[10px] border border-slate-200 transition cursor-pointer"
                               >
                                 {log.punches.length} Punches
                               </button>
@@ -1178,7 +1178,7 @@ export default function EmployeeAttendancePage() {
                           </td>
 
                           {/* Working Hours */}
-                          <td className="py-3.5 px-4 font-bold text-[#0284c7]">
+                          <td className="py-3.5 px-4 font-bold text-[#d50f0e]">
                             {log.workingHours || "-"}
                           </td>
 
@@ -1191,7 +1191,7 @@ export default function EmployeeAttendancePage() {
                                   : log.status === "Late"
                                   ? "bg-amber-50 text-amber-700 border-amber-200"
                                   : log.status === "Half Day"
-                                  ? "bg-sky-50 text-sky-700 border-sky-200"
+                                  ? "bg-red-50 text-[#b00c0b] border-red-200"
                                   : log.status === "On Leave"
                                   ? "bg-purple-50 text-purple-700 border-purple-200"
                                   : log.status === "Weekly Off"
@@ -1228,7 +1228,7 @@ export default function EmployeeAttendancePage() {
           <div className="bg-white rounded-2xl max-w-sm w-full p-5 text-center shadow-2xl border border-slate-200">
             <h4 className="font-bold text-slate-900 text-sm mb-1">{previewPhoto.title}</h4>
             {previewPhoto.time && (
-              <p className="text-[11px] font-extrabold text-[#0284c7] mb-1">
+              <p className="text-[11px] font-extrabold text-[#d50f0e] mb-1">
                 IST Time: {previewPhoto.time}
               </p>
             )}
@@ -1242,9 +1242,9 @@ export default function EmployeeAttendancePage() {
                   href={getMapLink(previewPhoto.location, previewPhoto.coords)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-[11px] font-bold text-sky-700 bg-sky-50 hover:bg-sky-100 px-3 py-1 rounded-full border border-sky-200 transition"
+                  className="inline-flex items-center gap-1 text-[11px] font-bold text-[#b00c0b] bg-red-50 hover:bg-red-100 px-3 py-1 rounded-full border border-red-200 transition"
                 >
-                  <MapPin className="w-3 h-3 text-sky-600" />
+                  <MapPin className="w-3 h-3 text-[#d50f0e]" />
                   Open Exact GPS on Google Maps ↗
                 </a>
               </div>
@@ -1294,7 +1294,7 @@ export default function EmployeeAttendancePage() {
                       /* eslint-disable-next-line @next/next/no-img-element */
                       <img src={p.photo} alt="Punch" className="w-10 h-10 rounded-lg object-cover border border-slate-300" />
                     ) : (
-                      <div className="w-10 h-10 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center font-bold text-xs">
+                      <div className="w-10 h-10 rounded-lg bg-red-100 text-[#b00c0b] flex items-center justify-center font-bold text-xs">
                         {p.type?.toUpperCase()}
                       </div>
                     )}
@@ -1302,7 +1302,7 @@ export default function EmployeeAttendancePage() {
                       <div className="font-bold text-slate-800 text-xs">
                         {p.type === "in" ? "Punch In" : "Punch Out"} {p.shift ? `(${p.shift})` : ""}
                       </div>
-                      <span className="text-[11px] font-black text-[#0284c7]">{formatToIST12Hour(p.time)}</span>
+                      <span className="text-[11px] font-black text-[#d50f0e]">{formatToIST12Hour(p.time)}</span>
                       {p.location && (
                         <p className="text-[10px] text-slate-400 max-w-[200px] truncate">📍 {p.location}</p>
                       )}

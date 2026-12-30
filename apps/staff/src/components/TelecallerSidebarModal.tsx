@@ -57,7 +57,7 @@ export const TelecallerSidebarModal: React.FC<TelecallerSidebarModalProps> = ({
         <View style={styles.drawer}>
           <View style={styles.header}>
             <View style={styles.avatar}>
-              <Ionicons name="headset" size={20} color="#0284c7" />
+              <Ionicons name="headset" size={20} color="#d50f0e" />
             </View>
             <View style={{ flex: 1 }}>
               <Text style={styles.name} numberOfLines={1}>
@@ -89,7 +89,7 @@ export const TelecallerSidebarModal: React.FC<TelecallerSidebarModalProps> = ({
                   <Ionicons
                     name={item.icon}
                     size={18}
-                    color={active ? "#0284c7" : "#64748b"}
+                    color={active ? "#d50f0e" : "#64748b"}
                   />
                   <Text style={[styles.menuText, active && styles.menuTextActive]}>
                     {item.label}
@@ -156,9 +156,9 @@ const styles = StyleSheet.create({
     width: 38,
     height: 38,
     borderRadius: 12,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -189,7 +189,7 @@ const styles = StyleSheet.create({
     borderRadius: 10,
   },
   menuItemActive: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
   },
   menuText: {
     fontSize: 13.5,
@@ -197,7 +197,7 @@ const styles = StyleSheet.create({
     color: "#334155",
   },
   menuTextActive: {
-    color: "#0284c7",
+    color: "#d50f0e",
     fontWeight: "800",
   },
   footer: {

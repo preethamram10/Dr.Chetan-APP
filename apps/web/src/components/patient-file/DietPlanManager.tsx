@@ -212,9 +212,9 @@ export function DietPlanManager({
           <title>Dr.Chetan's Homeo - Diet Plan - ${patientData.patientName || "Patient"}</title>
           <style>
             body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; padding: 24px; color: #1e293b; line-height: 1.5; font-size: 13px; }
-            h1 { color: #0284c7; font-size: 20px; border-bottom: 2px solid #0284c7; padding-bottom: 6px; margin-bottom: 12px; }
+            h1 { color: #d50f0e; font-size: 20px; border-bottom: 2px solid #d50f0e; padding-bottom: 6px; margin-bottom: 12px; }
             pre { white-space: pre-wrap; font-family: monospace; background: #f8fafc; padding: 14px; border-radius: 8px; border: 1px solid #e2e8f0; font-size: 12px; }
-            .badge { display: inline-block; padding: 2px 8px; border-radius: 9999px; background: #e0f2fe; color: #0369a1; font-weight: bold; font-size: 11px; margin-right: 6px; }
+            .badge { display: inline-block; padding: 2px 8px; border-radius: 9999px; background: #fef2f2; color: #b00c0b; font-weight: bold; font-size: 11px; margin-right: 6px; }
             @media print {
               body { padding: 0; }
               button { display: none; }
@@ -251,7 +251,7 @@ export function DietPlanManager({
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-200">
         <div>
           <div className="flex items-center gap-2">
-            <span className="w-8 h-8 rounded-xl bg-sky-500/10 text-sky-600 flex items-center justify-center font-black">
+            <span className="w-8 h-8 rounded-xl bg-[#d50f0e]/10 text-[#d50f0e] flex items-center justify-center font-black">
               🥗
             </span>
             <div>
@@ -322,10 +322,10 @@ export function DietPlanManager({
       </div>
 
       {/* STEP 1: PHYSICAL METRICS & BMI CALCULATOR */}
-      <div className="mt-4 p-4 rounded-xl bg-gradient-to-r from-sky-50/60 via-slate-50 to-blue-50/60 border border-sky-100">
+      <div className="mt-4 p-4 rounded-xl bg-gradient-to-r from-sky-50/60 via-slate-50 to-blue-50/60 border border-red-100">
         <div className="flex items-center justify-between mb-3">
           <div className="flex items-center gap-2">
-            <Activity className="w-4 h-4 text-sky-600" />
+            <Activity className="w-4 h-4 text-[#d50f0e]" />
             <span className="text-xs font-black uppercase tracking-wider text-slate-800">
               1. Physical Parameters & Body Mass Index (BMI)
             </span>
@@ -334,7 +334,7 @@ export function DietPlanManager({
           <button
             type="button"
             onClick={() => setShowBMIInfoModal(true)}
-            className="flex items-center gap-1 text-xs font-bold text-sky-600 hover:text-sky-700 bg-sky-100/60 hover:bg-sky-100 px-2 py-0.5 rounded-md transition-colors"
+            className="flex items-center gap-1 text-xs font-bold text-[#d50f0e] hover:text-[#b00c0b] bg-red-100/60 hover:bg-red-100 px-2 py-0.5 rounded-md transition-colors"
           >
             <Info className="w-3.5 h-3.5" />
             <span>(i) BMI Standards Info</span>
@@ -350,7 +350,7 @@ export function DietPlanManager({
               max={120}
               value={metrics.age || ""}
               onChange={(e) => setMetrics({ ...metrics, age: parseInt(e.target.value) || 0 })}
-              className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-bold text-slate-800 focus:outline-none focus:ring-1 focus:ring-sky-500 bg-white"
+              className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-bold text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e] bg-white"
             />
           </div>
 
@@ -359,7 +359,7 @@ export function DietPlanManager({
             <select
               value={metrics.gender}
               onChange={(e) => setMetrics({ ...metrics, gender: e.target.value })}
-              className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-bold text-slate-800 focus:outline-none focus:ring-1 focus:ring-sky-500 bg-white"
+              className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-bold text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e] bg-white"
             >
               <option value="Female">Female</option>
               <option value="Male">Male</option>
@@ -375,7 +375,7 @@ export function DietPlanManager({
               max={250}
               value={metrics.heightCm || ""}
               onChange={(e) => setMetrics({ ...metrics, heightCm: parseFloat(e.target.value) || 0 })}
-              className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-bold text-slate-800 focus:outline-none focus:ring-1 focus:ring-sky-500 bg-white"
+              className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-bold text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e] bg-white"
             />
           </div>
 
@@ -387,7 +387,7 @@ export function DietPlanManager({
               max={300}
               value={metrics.weightKg || ""}
               onChange={(e) => setMetrics({ ...metrics, weightKg: parseFloat(e.target.value) || 0 })}
-              className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-bold text-slate-800 focus:outline-none focus:ring-1 focus:ring-sky-500 bg-white"
+              className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-bold text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e] bg-white"
             />
           </div>
 
@@ -430,7 +430,7 @@ export function DietPlanManager({
           <div>
             <span className="text-xs font-black uppercase tracking-wider text-slate-800 flex items-center gap-1.5">
               <span>2. Select Medical Conditions & Deficiencies</span>
-              <span className="px-1.5 py-0.2 rounded-full bg-sky-100 text-sky-800 text-[10px] font-black">
+              <span className="px-1.5 py-0.2 rounded-full bg-red-100 text-sky-800 text-[10px] font-black">
                 {selectedConditions.length} Selected
               </span>
             </span>
@@ -490,14 +490,14 @@ export function DietPlanManager({
                 onClick={() => toggleCondition(cond.id)}
                 className={`cursor-pointer p-2.5 rounded-xl border transition-all select-none flex flex-col justify-between ${
                   isSelected
-                    ? "bg-sky-50 border-sky-400 text-sky-950 shadow-2xs ring-1 ring-sky-300"
+                    ? "bg-red-50 border-sky-400 text-sky-950 shadow-2xs ring-1 ring-sky-300"
                     : "bg-white border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50/80"
                 }`}
               >
                 <div className="flex items-start justify-between gap-1">
                   <div className="font-bold text-xs leading-tight">{cond.name}</div>
                   {isSelected ? (
-                    <CheckSquare className="w-4 h-4 text-sky-600 shrink-0 mt-0.5" />
+                    <CheckSquare className="w-4 h-4 text-[#d50f0e] shrink-0 mt-0.5" />
                   ) : (
                     <Square className="w-4 h-4 text-slate-300 shrink-0 mt-0.5" />
                   )}
@@ -540,7 +540,7 @@ export function DietPlanManager({
                 placeholder="Enter amount..."
                 value={dietFeeInput}
                 onChange={(e) => setDietFeeInput(e.target.value.replace(/[^\d]/g, ""))}
-                className="w-36 px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-black text-slate-900 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500"
+                className="w-36 px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-black text-slate-900 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e]"
               />
             </div>
           </div>
@@ -551,7 +551,7 @@ export function DietPlanManager({
           <button
             type="button"
             onClick={handleGeneratePlan}
-            className="px-4 py-2 rounded-xl bg-gradient-to-r from-sky-600 to-blue-600 hover:from-sky-700 hover:to-blue-700 text-white font-bold text-xs flex items-center gap-2 shadow-sm transition-all"
+            className="px-4 py-2 rounded-xl bg-gradient-to-r from-[#d50f0e] to-blue-600 hover:from-sky-700 hover:to-blue-700 text-white font-bold text-xs flex items-center gap-2 shadow-sm transition-all"
           >
             <Sparkles className="w-4 h-4 text-amber-300 animate-pulse" />
             <span>Generate 30-Day Plan</span>
@@ -610,7 +610,7 @@ export function DietPlanManager({
         <div className="mt-4 border border-slate-200 rounded-xl overflow-hidden bg-white shadow-2xs">
           <div className="px-4 py-2.5 bg-slate-100/90 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2">
-              <FileText className="w-4 h-4 text-sky-600" />
+              <FileText className="w-4 h-4 text-[#d50f0e]" />
               <span className="text-xs font-black text-slate-800 uppercase tracking-wider">
                 Personalized 30-Day Regimen (Breakfast, Lunch, Snacks, Dinner)
               </span>
@@ -623,7 +623,7 @@ export function DietPlanManager({
                   type="button"
                   onClick={() => setViewMode("table")}
                   className={`px-3 py-1 rounded-md transition ${
-                    viewMode === "table" ? "bg-sky-600 text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
+                    viewMode === "table" ? "bg-[#d50f0e] text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
                   }`}
                 >
                   📅 30-Day Table
@@ -632,7 +632,7 @@ export function DietPlanManager({
                   type="button"
                   onClick={() => setViewMode("raw")}
                   className={`px-3 py-1 rounded-md transition ${
-                    viewMode === "raw" ? "bg-sky-600 text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
+                    viewMode === "raw" ? "bg-[#d50f0e] text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
                   }`}
                 >
                   📝 Raw Text Editor
@@ -682,7 +682,7 @@ export function DietPlanManager({
                     <th className="py-2.5 px-3 border-r border-slate-200 w-1/4 bg-amber-50/60 text-amber-950">
                       🌅 Breakfast (08:30 AM)
                     </th>
-                    <th className="py-2.5 px-3 border-r border-slate-200 w-1/4 bg-sky-50/60 text-sky-950">
+                    <th className="py-2.5 px-3 border-r border-slate-200 w-1/4 bg-red-50/60 text-sky-950">
                       ☀️ Lunch (01:15 PM)
                     </th>
                     <th className="py-2.5 px-3 border-r border-slate-200 w-1/4 bg-emerald-50/60 text-emerald-950">
@@ -697,9 +697,9 @@ export function DietPlanManager({
                   {displayedDays.map((d) => (
                     <tr
                       key={d.day}
-                      className={d.day % 2 === 0 ? "bg-slate-50/50 hover:bg-sky-50/30" : "bg-white hover:bg-sky-50/30"}
+                      className={d.day % 2 === 0 ? "bg-slate-50/50 hover:bg-red-50/30" : "bg-white hover:bg-red-50/30"}
                     >
-                      <td className="py-2.5 px-3 border-r border-slate-200 font-black text-center text-sky-700 text-xs">
+                      <td className="py-2.5 px-3 border-r border-slate-200 font-black text-center text-[#b00c0b] text-xs">
                         Day {d.day}
                       </td>
                       <td className="p-1.5 border-r border-slate-200 align-top">
@@ -744,7 +744,7 @@ export function DietPlanManager({
               rows={isFullScreen ? 24 : 14}
               value={planText}
               onChange={(e) => setPlanText(e.target.value)}
-              className="w-full p-4 font-mono text-xs leading-relaxed text-slate-800 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500 border-none resize-y"
+              className="w-full p-4 font-mono text-xs leading-relaxed text-slate-800 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e] border-none resize-y"
               placeholder="Diet plan text will appear here once generated..."
             />
           )}
@@ -757,7 +757,7 @@ export function DietPlanManager({
           <div className="bg-white rounded-2xl max-w-lg w-full p-5 shadow-2xl border border-slate-200 space-y-4">
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
               <div className="flex items-center gap-2">
-                <span className="w-7 h-7 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center font-black text-sm">
+                <span className="w-7 h-7 rounded-lg bg-red-100 text-[#b00c0b] flex items-center justify-center font-black text-sm">
                   i
                 </span>
                 <h3 className="font-black text-slate-900 text-sm">
@@ -775,7 +775,7 @@ export function DietPlanManager({
 
             <p className="text-xs text-slate-600 leading-relaxed">
               Body Mass Index is calculated as:{" "}
-              <code className="bg-slate-100 px-1 py-0.5 rounded text-sky-700 font-bold">
+              <code className="bg-slate-100 px-1 py-0.5 rounded text-[#b00c0b] font-bold">
                 Weight (kg) ÷ [Height (m)]²
               </code>
               . It guides daily caloric density and clinical macro-nutrient distribution:
@@ -837,7 +837,7 @@ export function DietPlanManager({
               <button
                 type="button"
                 onClick={() => setShowBMIInfoModal(false)}
-                className="px-4 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs"
+                className="px-4 py-1.5 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-bold text-xs"
               >
                 Close Reference
               </button>

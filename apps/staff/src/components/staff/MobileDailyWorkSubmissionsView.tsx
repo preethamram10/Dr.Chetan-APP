@@ -234,7 +234,7 @@ export function MobileDailyWorkSubmissionsView() {
         {/* Table View */}
         {loading ? (
           <View style={styles.emptyBox}>
-            <ActivityIndicator size="small" color="#0284c7" />
+            <ActivityIndicator size="small" color="#d50f0e" />
             <Text style={styles.emptyText}>Loading submissions...</Text>
           </View>
         ) : filtered.length === 0 ? (
@@ -332,7 +332,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "#e2e8f0",
   },
-  chipActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  chipActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   chipText: { fontSize: 11.5, fontWeight: "700", color: "#334155" },
   chipTextActive: { color: "#ffffff" },
   emptyBox: { paddingVertical: 40, alignItems: "center", gap: 8 },

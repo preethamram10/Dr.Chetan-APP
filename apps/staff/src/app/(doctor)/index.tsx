@@ -24,7 +24,7 @@ import { DoctorBottomNav } from "../../components/doctor/DoctorBottomNav";
 import { NotificationBellButton } from "../../components/NotificationBellButton";
 
 const COLORS = {
-  primary: "#0284c7",
+  primary: "#d50f0e",
   card: "#ffffff",
   textDark: "#0f172a",
   textMuted: "#64748b",
@@ -309,7 +309,7 @@ export default function DoctorDashboard() {
         )}
         {badge === "In-Dur" && (
           <View style={styles.badgeInDur}>
-            <Ionicons name="time" size={9.5} color="#0284c7" />
+            <Ionicons name="time" size={9.5} color="#d50f0e" />
             <Text style={styles.badgeInDurText}>IN-DUR</Text>
           </View>
         )}
@@ -467,7 +467,7 @@ export default function DoctorDashboard() {
               onPress={handlePrevDay}
               activeOpacity={0.7}
             >
-              <Ionicons name="chevron-back" size={15} color="#0284c7" />
+              <Ionicons name="chevron-back" size={15} color="#d50f0e" />
             </TouchableOpacity>
 
             {/* Interactive Calendar Badge (Clickable to open Calendar Modal) */}
@@ -482,7 +482,7 @@ export default function DoctorDashboard() {
               onPress={() => setCalendarModalOpen(true)}
               activeOpacity={0.8}
             >
-              <Ionicons name="calendar" size={13} color="#0284c7" />
+              <Ionicons name="calendar" size={13} color="#d50f0e" />
               <Text style={styles.currentDateBadgeText}>
                 {selectedDate === todayStr
                   ? `Today (${selectedDate})`
@@ -496,7 +496,7 @@ export default function DoctorDashboard() {
               onPress={handleNextDay}
               activeOpacity={0.7}
             >
-              <Ionicons name="chevron-forward" size={15} color="#0284c7" />
+              <Ionicons name="chevron-forward" size={15} color="#d50f0e" />
             </TouchableOpacity>
           </ScrollView>
         </View>
@@ -665,7 +665,7 @@ export default function DoctorDashboard() {
                     style={[
                       styles.startConsultBtn,
                       isCompleted && { backgroundColor: "#16a34a", opacity: 0.9 },
-                      isActive && { backgroundColor: "#0284c7" },
+                      isActive && { backgroundColor: "#d50f0e" },
                       isSentToReception && { backgroundColor: "#f59e0b" },
                     ]}
                     onPress={() => {
@@ -714,8 +714,8 @@ export default function DoctorDashboard() {
                   </View>
 
                   <View style={styles.infoItem}>
-                    <Ionicons name="calendar-outline" size={13} color="#0284c7" />
-                    <Text style={[styles.infoItemText, { color: "#0284c7", fontWeight: "700" }]}>
+                    <Ionicons name="calendar-outline" size={13} color="#d50f0e" />
+                    <Text style={[styles.infoItemText, { color: "#d50f0e", fontWeight: "700" }]}>
                       {(() => {
                         const rawDate = appt.appointmentDate || selectedDate || "";
                         const clean = String(rawDate).trim().split("T")[0].replace(/\//g, "-");
@@ -742,7 +742,7 @@ export default function DoctorDashboard() {
                 {/* Symptoms / Chief Complaints Preview if present */}
                 {appt.symptoms ? (
                   <View style={styles.symptomsRow}>
-                    <Ionicons name="pulse-outline" size={12} color="#0284c7" />
+                    <Ionicons name="pulse-outline" size={12} color="#d50f0e" />
                     <Text style={styles.symptomsText} numberOfLines={1}>
                       {appt.symptoms}
                     </Text>
@@ -781,7 +781,7 @@ export default function DoctorDashboard() {
                       onPress={() => handleCall(cleanPhone)}
                       activeOpacity={0.7}
                     >
-                      <Ionicons name="call-outline" size={14.5} color="#0284c7" />
+                      <Ionicons name="call-outline" size={14.5} color="#d50f0e" />
                     </TouchableOpacity>
 
                     {/* WhatsApp Icon Button */}
@@ -830,7 +830,7 @@ export default function DoctorDashboard() {
                 }}
                 style={{ padding: 6 }}
               >
-                <Ionicons name="chevron-back" size={20} color="#0284c7" />
+                <Ionicons name="chevron-back" size={20} color="#d50f0e" />
               </TouchableOpacity>
 
               <Text style={{ fontWeight: "800", fontSize: 16, color: "#0f172a" }}>
@@ -848,7 +848,7 @@ export default function DoctorDashboard() {
                 }}
                 style={{ padding: 6 }}
               >
-                <Ionicons name="chevron-forward" size={20} color="#0284c7" />
+                <Ionicons name="chevron-forward" size={20} color="#d50f0e" />
               </TouchableOpacity>
             </View>
 
@@ -887,7 +887,7 @@ export default function DoctorDashboard() {
                       style={[
                         styles.calDayText,
                         isSelected && { color: "#ffffff", fontWeight: "800" },
-                        isToday && !isSelected && { color: "#0284c7", fontWeight: "800" },
+                        isToday && !isSelected && { color: "#d50f0e", fontWeight: "800" },
                       ]}
                     >
                       {day}
@@ -906,12 +906,12 @@ export default function DoctorDashboard() {
                   setCalendarModalOpen(false);
                 }}
               >
-                <Ionicons name="sparkles" size={13} color="#0284c7" />
+                <Ionicons name="sparkles" size={13} color="#d50f0e" />
                 <Text style={styles.calFooterBtnText}>All Dates</Text>
               </TouchableOpacity>
 
               <TouchableOpacity
-                style={[styles.calFooterBtn, { backgroundColor: "#0284c7" }]}
+                style={[styles.calFooterBtn, { backgroundColor: "#d50f0e" }]}
                 onPress={() => {
                   setSelectedDate(todayStr);
                   setCalendarModalOpen(false);
@@ -956,9 +956,9 @@ const styles = StyleSheet.create({
     width: 28,
     height: 28,
     borderRadius: 7,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -973,8 +973,8 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   datePillActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   datePillText: {
     fontSize: 11.5,
@@ -989,21 +989,21 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 5,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 10,
     paddingVertical: 6,
     borderRadius: 8,
   },
   currentDateBadgeHighlight: {
-    backgroundColor: "#e0f2fe",
-    borderColor: "#0284c7",
+    backgroundColor: "#fef2f2",
+    borderColor: "#d50f0e",
   },
   currentDateBadgeText: {
     fontSize: 11.5,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   filterRow: {
     flexDirection: "row",
@@ -1022,8 +1022,8 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   filterChipActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   filterChipText: {
     fontSize: 10.5,
@@ -1115,28 +1115,28 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 8,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     justifyContent: "center",
     alignItems: "center",
   },
   queueBoxLabel: {
     fontSize: 7.5,
     fontWeight: "900",
-    color: "#0369a1",
+    color: "#b00c0b",
     lineHeight: 8,
   },
   queueBoxNum: {
     fontSize: 13,
     fontWeight: "900",
-    color: "#0284c7",
+    color: "#d50f0e",
     lineHeight: 15,
   },
   patientIdBadge: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 5,
     paddingVertical: 1,
     borderRadius: 4,
@@ -1144,7 +1144,7 @@ const styles = StyleSheet.create({
   patientIdBadgeText: {
     fontSize: 8.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
     letterSpacing: 0.2,
   },
   apptPatientName: {
@@ -1190,7 +1190,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 2.5,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
     borderColor: "#7dd3fc",
     paddingHorizontal: 5.5,
@@ -1200,7 +1200,7 @@ const styles = StyleSheet.create({
   badgeInDurText: {
     fontSize: 8.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
     letterSpacing: 0.3,
   },
   badgeRevisit: {
@@ -1241,7 +1241,7 @@ const styles = StyleSheet.create({
     marginTop: 1,
   },
   startConsultBtn: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 10,
     paddingVertical: 5.5,
     borderRadius: 7,
@@ -1286,7 +1286,7 @@ const styles = StyleSheet.create({
   },
   symptomsText: {
     fontSize: 10.5,
-    color: "#0284c7",
+    color: "#d50f0e",
     fontWeight: "500",
   },
   cardActionRow: {
@@ -1304,12 +1304,12 @@ const styles = StyleSheet.create({
     width: 32,
     height: 27,
     borderRadius: 7,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     justifyContent: "center",
     alignItems: "center",
   },
   arrowButtonDisabled: {
-    backgroundColor: "#dbeafe",
+    backgroundColor: "#fef2f2",
   },
   iconActionsGroup: {
     flexDirection: "row",
@@ -1352,7 +1352,7 @@ const styles = StyleSheet.create({
   },
   modalSub: {
     fontSize: 11.5,
-    color: "#0284c7",
+    color: "#d50f0e",
     fontWeight: "600",
     marginTop: 1,
   },
@@ -1430,12 +1430,12 @@ const styles = StyleSheet.create({
     marginVertical: 2,
   },
   calDayCellSelected: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
   },
   calDayCellToday: {
     borderWidth: 1,
-    borderColor: "#0284c7",
-    backgroundColor: "#f0f9ff",
+    borderColor: "#d50f0e",
+    backgroundColor: "#fef2f2",
   },
   calDayText: {
     fontSize: 13,
@@ -1458,13 +1458,13 @@ const styles = StyleSheet.create({
     gap: 5,
     paddingVertical: 8,
     borderRadius: 8,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   calFooterBtnText: {
     fontSize: 12,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
 });

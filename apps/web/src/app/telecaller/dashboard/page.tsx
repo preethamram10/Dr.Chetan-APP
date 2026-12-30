@@ -105,7 +105,7 @@ const MARKETING_SOURCES = [
 
 const CALL_OUTCOMES = [
   { id: "Interested", label: "Interested", color: "text-emerald-700 bg-emerald-50 border-emerald-300" },
-  { id: "Callback", label: "Callback", color: "text-sky-700 bg-sky-50 border-sky-300" },
+  { id: "Callback", label: "Callback", color: "text-[#b00c0b] bg-red-50 border-red-300" },
   { id: "Not Interested", label: "Not Interested", color: "text-rose-700 bg-rose-50 border-rose-300" },
   { id: "No Response", label: "No Response", color: "text-slate-700 bg-slate-100 border-slate-300" },
   { id: "Switched Off / Busy", label: "Switched Off / Busy", color: "text-amber-700 bg-amber-50 border-amber-300" },
@@ -1540,7 +1540,7 @@ function TelecallerDashboardContent() {
           <div className="flex items-center justify-between flex-wrap gap-4">
             <div>
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold shadow-2xs">
+                <div className="w-8 h-8 rounded-lg bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold shadow-2xs">
                   {activeTab === "book_appointment" ? (
                     <CalendarPlus className="w-4 h-4" />
                   ) : activeTab === "log_call" ? (
@@ -1579,7 +1579,7 @@ function TelecallerDashboardContent() {
                 href="/telecaller/dashboard"
                 className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 ${
                   activeTab === "dashboard"
-                    ? "bg-white text-sky-700 shadow-2xs ring-1 ring-slate-200/60"
+                    ? "bg-white text-[#b00c0b] shadow-2xs ring-1 ring-slate-200/60"
                     : "text-slate-600 hover:text-slate-900 hover:bg-slate-200/50"
                 }`}
               >
@@ -1590,13 +1590,13 @@ function TelecallerDashboardContent() {
                 href="/telecaller/dashboard?tab=followups"
                 className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 ${
                   activeTab === "followups"
-                    ? "bg-white text-sky-700 shadow-2xs ring-1 ring-slate-200/60"
+                    ? "bg-white text-[#b00c0b] shadow-2xs ring-1 ring-slate-200/60"
                     : "text-slate-600 hover:text-slate-900 hover:bg-slate-200/50"
                 }`}
               >
                 <CalendarCheck className="w-3.5 h-3.5" />
                 <span>Follow-ups</span>
-                <span className="px-1.5 py-0.2 rounded-full text-[9px] bg-sky-100 text-sky-800 font-extrabold">
+                <span className="px-1.5 py-0.2 rounded-full text-[9px] bg-red-100 text-sky-800 font-extrabold">
                   {stats.total}
                 </span>
               </Link>
@@ -1605,7 +1605,7 @@ function TelecallerDashboardContent() {
                 href="/telecaller/dashboard?tab=book_appointment"
                 className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 ${
                   activeTab === "book_appointment"
-                    ? "bg-white text-sky-700 shadow-2xs ring-1 ring-slate-200/60"
+                    ? "bg-white text-[#b00c0b] shadow-2xs ring-1 ring-slate-200/60"
                     : "text-slate-600 hover:text-slate-900 hover:bg-slate-200/50"
                 }`}
               >
@@ -1617,7 +1617,7 @@ function TelecallerDashboardContent() {
                 href="/telecaller/dashboard?tab=log_call"
                 className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 ${
                   activeTab === "log_call"
-                    ? "bg-white text-sky-700 shadow-2xs ring-1 ring-slate-200/60"
+                    ? "bg-white text-[#b00c0b] shadow-2xs ring-1 ring-slate-200/60"
                     : "text-slate-600 hover:text-slate-900 hover:bg-slate-200/50"
                 }`}
               >
@@ -1637,7 +1637,7 @@ function TelecallerDashboardContent() {
                     placeholder="Search patient, phone, MRN..."
                     value={searchTerm}
                     onChange={(e) => handleSearchChange(e.target.value)}
-                    className="pl-8 pr-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500 w-44 sm:w-52"
+                    className="pl-8 pr-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e] w-44 sm:w-52"
                   />
                   {searchTerm && (
                     <button
@@ -1653,7 +1653,7 @@ function TelecallerDashboardContent() {
                 <select
                   value={selectedBranch}
                   onChange={(e) => handleBranchChange(e.target.value)}
-                  className="px-3 py-1.5 rounded-lg border border-sky-200 bg-sky-50 text-xs font-bold text-sky-800 focus:outline-none focus:ring-1 focus:ring-sky-500 cursor-pointer shadow-2xs"
+                  className="px-3 py-1.5 rounded-lg border border-red-200 bg-red-50 text-xs font-bold text-sky-800 focus:outline-none focus:ring-1 focus:ring-[#d50f0e] cursor-pointer shadow-2xs"
                 >
                   <option value="All Branches">🌐 All Branches</option>
                   {branches
@@ -1669,7 +1669,7 @@ function TelecallerDashboardContent() {
                 <select
                   value={statusFilter}
                   onChange={(e) => handleStatusChange(e.target.value)}
-                  className="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500 cursor-pointer shadow-2xs"
+                  className="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e] cursor-pointer shadow-2xs"
                 >
                   <option value="All">All Statuses</option>
                   <option value="Due Today">Due Today</option>
@@ -1688,7 +1688,7 @@ function TelecallerDashboardContent() {
                   className="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-bold text-slate-700 bg-white hover:bg-slate-50 flex items-center gap-1.5 transition-colors shadow-2xs cursor-pointer"
                   title="Refresh Live Data"
                 >
-                  <RefreshCw className={`w-3.5 h-3.5 ${refreshing ? "animate-spin text-sky-600" : ""}`} />
+                  <RefreshCw className={`w-3.5 h-3.5 ${refreshing ? "animate-spin text-[#d50f0e]" : ""}`} />
                   <span className="hidden sm:inline">Refresh</span>
                 </button>
                 <NotificationBellButton role="TELECALLER" branch={selectedBranch} />
@@ -1721,7 +1721,7 @@ function TelecallerDashboardContent() {
                 <div className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">
                   My Booked Appointments
                 </div>
-                <div className="text-2xl font-black text-sky-700 mt-1">
+                <div className="text-2xl font-black text-[#b00c0b] mt-1">
                   {filteredMyBookedAppointments.length}
                 </div>
                 <div className="text-[11px] text-slate-500 mt-1">
@@ -1762,7 +1762,7 @@ function TelecallerDashboardContent() {
                     type="date"
                     value={myBookingsDate}
                     onChange={(e) => setMyBookingsDate(e.target.value)}
-                    className="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-xs font-bold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-sky-500/20"
+                    className="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-xs font-bold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20"
                   />
                   <button
                     type="button"
@@ -1772,7 +1772,7 @@ function TelecallerDashboardContent() {
                         `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`
                       );
                     }}
-                    className="px-2.5 py-1.5 rounded-lg border border-sky-200 bg-sky-50 text-sky-700 text-xs font-bold cursor-pointer"
+                    className="px-2.5 py-1.5 rounded-lg border border-red-200 bg-red-50 text-[#b00c0b] text-xs font-bold cursor-pointer"
                   >
                     Today
                   </button>
@@ -1803,7 +1803,7 @@ function TelecallerDashboardContent() {
                       value={myBookingsSearch}
                       onChange={(e) => setMyBookingsSearch(e.target.value)}
                       placeholder="Search patient, phone, doctor..."
-                      className="pl-8 pr-3 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-xs font-semibold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-sky-500/20"
+                      className="pl-8 pr-3 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-xs font-semibold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20"
                     />
                   </div>
                   <button
@@ -1812,7 +1812,7 @@ function TelecallerDashboardContent() {
                     disabled={loadingMyBookings}
                     className="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-xs font-bold text-slate-700 flex items-center gap-1.5 cursor-pointer"
                   >
-                    <RefreshCw className={`w-3.5 h-3.5 ${loadingMyBookings ? "animate-spin text-sky-600" : ""}`} />
+                    <RefreshCw className={`w-3.5 h-3.5 ${loadingMyBookings ? "animate-spin text-[#d50f0e]" : ""}`} />
                     <span>Refresh</span>
                   </button>
                 </div>
@@ -1854,7 +1854,7 @@ function TelecallerDashboardContent() {
                       </thead>
                       <tbody className="divide-y divide-slate-100 text-xs">
                         {list.map((apt, idx) => (
-                          <tr key={apt.id || idx} className="hover:bg-sky-50/30">
+                          <tr key={apt.id || idx} className="hover:bg-red-50/30">
                             <td className="py-2.5 px-4">
                               <div className="font-extrabold text-slate-900">{apt.patientName}</div>
                               <div className="text-[10px] font-mono text-slate-500">
@@ -1872,7 +1872,7 @@ function TelecallerDashboardContent() {
                             </td>
                             <td className="py-2.5 px-3">
                               <div className="font-bold text-slate-800">{apt.appointmentDate || "—"}</div>
-                              <div className="text-[10px] text-sky-700 font-semibold">
+                              <div className="text-[10px] text-[#b00c0b] font-semibold">
                                 {apt.timeSlot || "—"}
                               </div>
                             </td>
@@ -1880,7 +1880,7 @@ function TelecallerDashboardContent() {
                               {apt.consultationMode || "In-Clinic"}
                             </td>
                             <td className="py-2.5 px-3">
-                              <span className="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-sky-50 text-sky-700 border border-sky-200">
+                              <span className="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-red-50 text-[#b00c0b] border border-red-200">
                                 {apt.status || "BOOKED"}
                               </span>
                             </td>
@@ -1911,7 +1911,7 @@ function TelecallerDashboardContent() {
                                   className={`px-2.5 py-1 rounded-lg text-[10.5px] font-extrabold inline-flex items-center gap-1 cursor-pointer transition-colors ${
                                     apt.telecallerPaymentLinkUrl
                                       ? "bg-amber-50 text-amber-700 border border-amber-200 hover:bg-amber-100"
-                                      : "bg-sky-600 text-white hover:bg-sky-700"
+                                      : "bg-[#d50f0e] text-white hover:bg-[#b00c0b]"
                                   }`}
                                 >
                                   <MessageSquare className="w-3 h-3" />
@@ -1991,8 +1991,8 @@ function TelecallerDashboardContent() {
                   onClick={() => handlePeriodChange("this_month")}
                   className={`px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
                     periodFilter === "this_month"
-                      ? "bg-sky-600 text-white shadow-2xs shadow-sky-200"
-                      : "bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-200"
+                      ? "bg-[#d50f0e] text-white shadow-2xs shadow-sky-200"
+                      : "bg-red-50 hover:bg-red-100 text-sky-800 border border-red-200"
                   }`}
                 >
                   <Calendar className="w-3.5 h-3.5" />
@@ -2107,7 +2107,7 @@ function TelecallerDashboardContent() {
                     setPageSize(Number(e.target.value));
                     setCurrentPage(1);
                   }}
-                  className="px-2 py-1 rounded-md border border-slate-200 text-xs font-bold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500 cursor-pointer shadow-2xs"
+                  className="px-2 py-1 rounded-md border border-slate-200 text-xs font-bold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e] cursor-pointer shadow-2xs"
                 >
                   <option value={25}>25</option>
                   <option value={35}>35 (Default)</option>
@@ -2210,7 +2210,7 @@ function TelecallerDashboardContent() {
                       <tr>
                         <td colSpan={7} className="py-16 text-center text-slate-400">
                           <div className="flex flex-col items-center justify-center gap-2">
-                            <RefreshCw className="w-6 h-6 animate-spin text-sky-600" />
+                            <RefreshCw className="w-6 h-6 animate-spin text-[#d50f0e]" />
                             <span className="font-bold text-xs text-slate-600">Loading follow-ups roster...</span>
                           </div>
                         </td>
@@ -2235,7 +2235,7 @@ function TelecallerDashboardContent() {
                         return (
                           <tr
                             key={item.id}
-                            className="hover:bg-sky-50/40 transition-colors group"
+                            className="hover:bg-red-50/40 transition-colors group"
                           >
                             {/* S.No */}
                             <td className="py-2 px-2 text-center text-slate-400 font-bold text-[10px]">
@@ -2245,11 +2245,11 @@ function TelecallerDashboardContent() {
                             {/* Patient MRN & Name */}
                             <td className="py-2 px-3">
                               <div className="flex items-center gap-1.5">
-                                <div className="w-6 h-6 rounded-full bg-sky-100 text-sky-700 flex items-center justify-center font-bold text-[10px] shrink-0">
+                                <div className="w-6 h-6 rounded-full bg-red-100 text-[#b00c0b] flex items-center justify-center font-bold text-[10px] shrink-0">
                                   {item.patientName.charAt(0).toUpperCase()}
                                 </div>
                                 <div>
-                                  <div className="font-extrabold text-slate-900 group-hover:text-sky-700 transition-colors flex items-center gap-1 text-[11.5px]">
+                                  <div className="font-extrabold text-slate-900 group-hover:text-[#b00c0b] transition-colors flex items-center gap-1 text-[11.5px]">
                                     <span>{item.patientName}</span>
                                   </div>
                                   <div className="text-[9.5px] font-mono text-slate-500 font-semibold">
@@ -2270,7 +2270,7 @@ function TelecallerDashboardContent() {
                                     {/* Direct Dial */}
                                     <a
                                       href={`tel:${cleanPhone}`}
-                                      className="p-1 rounded bg-sky-50 hover:bg-sky-100 text-sky-700 transition"
+                                      className="p-1 rounded bg-red-50 hover:bg-red-100 text-[#b00c0b] transition"
                                       title="Call Patient"
                                     >
                                       <PhoneOutgoing className="w-2.5 h-2.5" />
@@ -2299,7 +2299,7 @@ function TelecallerDashboardContent() {
                             {/* Attending Doctor */}
                             <td className="py-2 px-3">
                               <div className="flex items-center gap-1 text-slate-800 font-bold text-[11px]">
-                                <Stethoscope className="w-3 h-3 text-sky-600 shrink-0" />
+                                <Stethoscope className="w-3 h-3 text-[#d50f0e] shrink-0" />
                                 <span className="truncate max-w-[140px]">{item.doctorName}</span>
                               </div>
                             </td>
@@ -2338,7 +2338,7 @@ function TelecallerDashboardContent() {
                                 {/* Book Appointment Button */}
                                 <button
                                   onClick={() => openBookingModal(item)}
-                                  className="px-2 py-0.5 rounded-md bg-sky-600 hover:bg-sky-700 text-white font-bold text-[10.5px] flex items-center gap-1 shadow-2xs transition-colors cursor-pointer"
+                                  className="px-2 py-0.5 rounded-md bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-bold text-[10.5px] flex items-center gap-1 shadow-2xs transition-colors cursor-pointer"
                                   title="Book Clinical Appointment for any branch"
                                 >
                                   <CalendarPlus className="w-2.5 h-2.5" />
@@ -2416,7 +2416,7 @@ function TelecallerDashboardContent() {
               <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-2xs space-y-5">
                 <div className="flex items-center justify-between border-b border-slate-100 pb-3">
                   <div className="flex items-center gap-2.5">
-                    <div className="w-7 h-7 rounded-lg bg-[#0284c7] text-white flex items-center justify-center text-xs font-extrabold shadow-2xs">
+                    <div className="w-7 h-7 rounded-lg bg-[#d50f0e] text-white flex items-center justify-center text-xs font-extrabold shadow-2xs">
                       1
                     </div>
                     <h2 className="text-sm font-extrabold text-slate-900 uppercase tracking-tight">
@@ -2452,7 +2452,7 @@ function TelecallerDashboardContent() {
                       placeholder="Type patient full name (auto-searches existing roster)"
                       value={deskPatientName}
                       onChange={(e) => handleDeskPatientNameChange(e.target.value)}
-                      className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                      className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                     />
                   </div>
 
@@ -2473,7 +2473,7 @@ function TelecallerDashboardContent() {
                         <div
                           key={p.id}
                           onClick={() => handleSelectSuggestion(p)}
-                          className="flex items-center justify-between p-2 rounded-lg hover:bg-sky-50 cursor-pointer transition text-xs"
+                          className="flex items-center justify-between p-2 rounded-lg hover:bg-red-50 cursor-pointer transition text-xs"
                         >
                           <div>
                             <div className="font-extrabold text-slate-900">{p.name}</div>
@@ -2481,7 +2481,7 @@ function TelecallerDashboardContent() {
                               📞 {p.phone} {p.diseases ? `• ${p.diseases}` : ""}
                             </div>
                           </div>
-                          <span className="px-2 py-0.5 rounded bg-sky-100 text-sky-800 font-mono font-bold text-[10px]">
+                          <span className="px-2 py-0.5 rounded bg-red-100 text-sky-800 font-mono font-bold text-[10px]">
                             {p.regId}
                           </span>
                         </div>
@@ -2500,7 +2500,7 @@ function TelecallerDashboardContent() {
                       <button
                         type="button"
                         onClick={handleDeskCheckProfiles}
-                        className="flex items-center gap-1 text-[11px] font-bold text-[#0284c7] hover:text-[#0369a1] bg-sky-50 hover:bg-sky-100 border border-sky-200 px-2 py-0.5 rounded-lg transition-colors cursor-pointer"
+                        className="flex items-center gap-1 text-[11px] font-bold text-[#d50f0e] hover:text-[#b00c0b] bg-red-50 hover:bg-red-100 border border-red-200 px-2 py-0.5 rounded-lg transition-colors cursor-pointer"
                       >
                         <Users className="w-3 h-3" />
                         <span>Check Profiles</span>
@@ -2515,7 +2515,7 @@ function TelecallerDashboardContent() {
                         placeholder="10-digit mobile number"
                         value={deskPhone}
                         onChange={(e) => handleDeskPhoneChange(e.target.value)}
-                        className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-mono font-semibold text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                        className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-mono font-semibold text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                       />
                     </div>
                     {deskRegId && (
@@ -2547,7 +2547,7 @@ function TelecallerDashboardContent() {
                         placeholder="e.g. Migraine, Allergy, Chronic Cough, Joint Pain"
                         value={deskDiseases}
                         onChange={(e) => setDeskDiseases(e.target.value)}
-                        className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                        className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                       />
                     </div>
                   </div>
@@ -2570,11 +2570,11 @@ function TelecallerDashboardContent() {
                           }}
                           className={`py-2 px-3 rounded-xl border text-xs font-bold transition-all flex items-center justify-center gap-1.5 cursor-pointer ${
                             bookMode === m.id
-                              ? "bg-sky-50 border-sky-500 text-sky-700 ring-1 ring-sky-500 shadow-2xs"
+                              ? "bg-red-50 border-[#d50f0e] text-[#b00c0b] ring-1 ring-[#d50f0e] shadow-2xs"
                               : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-white"
                           }`}
                         >
-                          <span className={`w-2 h-2 rounded-full ${bookMode === m.id ? "bg-sky-600" : "bg-slate-300"}`} />
+                          <span className={`w-2 h-2 rounded-full ${bookMode === m.id ? "bg-[#d50f0e]" : "bg-slate-300"}`} />
                           <span>{m.label}</span>
                         </button>
                       ))}
@@ -2589,7 +2589,7 @@ function TelecallerDashboardContent() {
                       required
                       value={deskSource}
                       onChange={(e) => setDeskSource(e.target.value)}
-                      className={`w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-bold focus:bg-white focus:outline-none focus:ring-2 focus:ring-sky-500 cursor-pointer ${
+                      className={`w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-bold focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e] cursor-pointer ${
                         deskSource ? "text-slate-800" : "text-slate-400"
                       }`}
                     >
@@ -2607,7 +2607,7 @@ function TelecallerDashboardContent() {
               {/* CARD 2: APPOINTMENT DETAILS (WITH EXTRA BRANCH DROPDOWN) */}
               <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-2xs space-y-5">
                 <div className="flex items-center gap-2.5 border-b border-slate-100 pb-3">
-                  <div className="w-7 h-7 rounded-lg bg-[#0284c7] text-white flex items-center justify-center text-xs font-extrabold shadow-2xs">
+                  <div className="w-7 h-7 rounded-lg bg-[#d50f0e] text-white flex items-center justify-center text-xs font-extrabold shadow-2xs">
                     2
                   </div>
                   <h2 className="text-sm font-extrabold text-slate-900 uppercase tracking-tight">
@@ -2631,7 +2631,7 @@ function TelecallerDashboardContent() {
                           setBookBranch(e.target.value);
                           setBookTimeSlot("");
                         }}
-                        className={`w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-bold focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7] cursor-pointer ${
+                        className={`w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-bold focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e] cursor-pointer ${
                           deskBranch ? "text-slate-900" : "text-slate-400"
                         }`}
                       >
@@ -2656,7 +2656,7 @@ function TelecallerDashboardContent() {
                     </label>
                     {loadingBookingDoctors ? (
                       <div className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-xs text-slate-400 font-semibold flex items-center gap-2">
-                        <RefreshCw className="w-3.5 h-3.5 animate-spin text-sky-600" />
+                        <RefreshCw className="w-3.5 h-3.5 animate-spin text-[#d50f0e]" />
                         <span>Loading doctor schedule...</span>
                       </div>
                     ) : !bookDate || (bookMode === "In-Clinic" && !deskBranch) ? (
@@ -2680,7 +2680,7 @@ function TelecallerDashboardContent() {
                             const doc = bookingAvailableDoctors.find((d: any) => (d.doctorId || d.id) === e.target.value);
                             setBookDoctorName(doc ? doc.name : "");
                           }}
-                          className={`w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-bold focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7] cursor-pointer ${
+                          className={`w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-bold focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e] cursor-pointer ${
                             bookDoctorId ? "text-slate-900" : "text-slate-400"
                           }`}
                         >
@@ -2704,11 +2704,11 @@ function TelecallerDashboardContent() {
                       onClick={() => setIsCalendarOpen(true)}
                       className="w-full pl-10 pr-4 py-2.5 bg-slate-50 hover:bg-white border border-slate-200 hover:border-slate-300 rounded-xl text-xs font-bold text-slate-900 flex items-center justify-between cursor-pointer transition-all shadow-2xs group text-left relative"
                     >
-                      <Calendar className="w-4 h-4 text-[#0284c7] absolute left-3.5 top-1/2 -translate-y-1/2 group-hover:scale-110 transition-transform" />
+                      <Calendar className="w-4 h-4 text-[#d50f0e] absolute left-3.5 top-1/2 -translate-y-1/2 group-hover:scale-110 transition-transform" />
                       <span className={bookDate ? "text-slate-900" : "text-slate-400 font-semibold"}>
                         {bookDate ? toDDMMYYYY(bookDate) : "Select Appointment Date"}
                       </span>
-                      <span className="text-[10px] text-sky-600 font-bold bg-sky-50 px-2 py-0.5 rounded border border-sky-200">
+                      <span className="text-[10px] text-[#d50f0e] font-bold bg-red-50 px-2 py-0.5 rounded border border-red-200">
                         Choose Date
                       </span>
                     </button>
@@ -2731,7 +2731,7 @@ function TelecallerDashboardContent() {
                         Select Available Time Slot (15-min intervals) <span className="text-rose-500">*</span>
                       </label>
                       {bookTimeSlot && (
-                        <span className="text-xs font-extrabold text-sky-700 bg-sky-50 px-2.5 py-0.5 rounded-lg border border-sky-200">
+                        <span className="text-xs font-extrabold text-[#b00c0b] bg-red-50 px-2.5 py-0.5 rounded-lg border border-red-200">
                           Selected Slot: {bookTimeSlot}
                         </span>
                       )}
@@ -2764,10 +2764,10 @@ function TelecallerDashboardContent() {
                                     onClick={() => setBookTimeSlot(slot.time)}
                                     className={`p-2 rounded-xl border text-center transition-all flex flex-col items-center justify-center cursor-pointer ${
                                       isSelected
-                                        ? "bg-sky-600 text-white border-sky-600 ring-2 ring-sky-300 font-bold shadow-2xs"
+                                        ? "bg-[#d50f0e] text-white border-[#d50f0e] ring-2 ring-sky-300 font-bold shadow-2xs"
                                         : isFull
                                         ? "bg-slate-100 border-slate-200 text-slate-400 cursor-not-allowed opacity-60"
-                                        : "bg-white border-slate-200 text-slate-700 hover:border-sky-400 hover:bg-sky-50/50"
+                                        : "bg-white border-slate-200 text-slate-700 hover:border-sky-400 hover:bg-red-50/50"
                                     }`}
                                   >
                                     <span className="text-[10.5px] font-bold">{slot.time}</span>
@@ -2856,7 +2856,7 @@ function TelecallerDashboardContent() {
                     onChange={(e) => setBookNotes(e.target.value)}
                     rows={2}
                     placeholder="Enter any specific notes from telecaller..."
-                    className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]"
+                    className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]"
                   />
                 </div>
 
@@ -2871,7 +2871,7 @@ function TelecallerDashboardContent() {
                   <button
                     type="submit"
                     disabled={savingBooking || !bookDate || !bookTimeSlot}
-                    className="px-6 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-extrabold flex items-center gap-2 shadow-2xs disabled:opacity-50 cursor-pointer"
+                    className="px-6 py-2.5 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold flex items-center gap-2 shadow-2xs disabled:opacity-50 cursor-pointer"
                   >
                     {savingBooking ? (
                       <>
@@ -2900,7 +2900,7 @@ function TelecallerDashboardContent() {
             <div className="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden">
               <div className="bg-white border-b border-slate-200 px-6 py-4 flex items-center justify-between flex-wrap gap-3">
                 <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-xl bg-sky-50 text-[#0284c7] border border-sky-200 flex items-center justify-center">
+                  <div className="w-9 h-9 rounded-xl bg-red-50 text-[#d50f0e] border border-red-200 flex items-center justify-center">
                     <PhoneCall className="w-4 h-4" />
                   </div>
                   <div>
@@ -2916,7 +2916,7 @@ function TelecallerDashboardContent() {
                 <div className="flex items-center gap-2">
                   <Link
                     href="/telecaller/logged-calls"
-                    className="px-3 py-1.5 rounded-lg bg-sky-50 hover:bg-sky-100 text-[#0284c7] text-xs font-bold transition flex items-center gap-1.5 border border-sky-200"
+                    className="px-3 py-1.5 rounded-lg bg-red-50 hover:bg-red-100 text-[#d50f0e] text-xs font-bold transition flex items-center gap-1.5 border border-red-200"
                   >
                     <ClipboardList className="w-3.5 h-3.5" />
                     <span>Logged Call Updates</span>
@@ -2947,7 +2947,7 @@ function TelecallerDashboardContent() {
                         placeholder="Type name (auto-searches roster)"
                         value={logPatientName}
                         onChange={(e) => handleLogPatientNameChange(e.target.value)}
-                        className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                        className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                       />
                     </div>
 
@@ -2968,7 +2968,7 @@ function TelecallerDashboardContent() {
                           <div
                             key={p.id}
                             onClick={() => handleSelectLogSuggestion(p)}
-                            className="flex items-center justify-between p-2 rounded-lg hover:bg-sky-50 cursor-pointer transition text-xs"
+                            className="flex items-center justify-between p-2 rounded-lg hover:bg-red-50 cursor-pointer transition text-xs"
                           >
                             <div>
                               <div className="font-extrabold text-slate-900">{p.name}</div>
@@ -2976,7 +2976,7 @@ function TelecallerDashboardContent() {
                                 📞 {p.phone} {p.diseases ? `• ${p.diseases}` : ""}
                               </div>
                             </div>
-                            <span className="px-2 py-0.5 rounded bg-sky-50 text-[#0284c7] border border-sky-200 font-mono font-bold text-[10px]">
+                            <span className="px-2 py-0.5 rounded bg-red-50 text-[#d50f0e] border border-red-200 font-mono font-bold text-[10px]">
                               {p.regId}
                             </span>
                           </div>
@@ -2999,7 +2999,7 @@ function TelecallerDashboardContent() {
                         placeholder="10-digit mobile number"
                         value={logPhone}
                         onChange={(e) => setLogPhone(e.target.value.replace(/\D/g, ""))}
-                        className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-mono font-semibold text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                        className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-mono font-semibold text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                       />
                     </div>
                   </div>
@@ -3015,7 +3015,7 @@ function TelecallerDashboardContent() {
                         required
                         value={logBranch}
                         onChange={(e) => setLogBranch(e.target.value)}
-                        className={`w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-bold focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7] cursor-pointer ${
+                        className={`w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-bold focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e] cursor-pointer ${
                           logBranch ? "text-slate-900" : "text-slate-400"
                         }`}
                       >
@@ -3043,7 +3043,7 @@ function TelecallerDashboardContent() {
                       required
                       value={callOutcome}
                       onChange={(e) => setCallOutcome(e.target.value)}
-                      className={`w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-bold focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7] cursor-pointer ${
+                      className={`w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-bold focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e] cursor-pointer ${
                         callOutcome ? "text-slate-900" : "text-slate-400"
                       }`}
                     >
@@ -3068,7 +3068,7 @@ function TelecallerDashboardContent() {
                         className="w-full px-3.5 py-2.5 bg-slate-50 hover:bg-white border border-slate-200 rounded-xl text-xs font-bold text-slate-900 flex items-center justify-between transition cursor-pointer"
                       >
                         <span className="flex items-center gap-2">
-                          <Calendar className="w-4 h-4 text-[#0284c7]" />
+                          <Calendar className="w-4 h-4 text-[#d50f0e]" />
                           <span className={logCallbackDate ? "text-slate-900" : "text-slate-400 font-semibold"}>
                             {logCallbackDate || "Select Follow-up Date"}
                           </span>
@@ -3090,7 +3090,7 @@ function TelecallerDashboardContent() {
                         className="w-full px-3.5 py-2.5 bg-slate-50 hover:bg-white border border-slate-200 rounded-xl text-xs font-bold text-slate-900 flex items-center justify-between transition cursor-pointer"
                       >
                         <span className="flex items-center gap-2">
-                          <Clock className="w-4 h-4 text-[#0284c7]" />
+                          <Clock className="w-4 h-4 text-[#d50f0e]" />
                           <span className={logCallbackTime ? "text-slate-900" : "text-slate-400 font-semibold"}>
                             {logCallbackTime || "Select Follow-up Time"}
                           </span>
@@ -3113,7 +3113,7 @@ function TelecallerDashboardContent() {
                       placeholder="Enter custom call outcome..."
                       value={customCallOutcome}
                       onChange={(e) => setCustomCallOutcome(e.target.value)}
-                      className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                      className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                     />
                   </div>
                 )}
@@ -3138,7 +3138,7 @@ function TelecallerDashboardContent() {
                         onClick={() => {
                           setCallRemarks((prev) => (prev ? `${prev} • ${chip}` : chip));
                         }}
-                        className="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-sky-50 hover:text-[#0284c7] hover:border-sky-200 border border-slate-200 text-[11px] font-semibold text-slate-600 transition cursor-pointer"
+                        className="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-red-50 hover:text-[#d50f0e] hover:border-red-200 border border-slate-200 text-[11px] font-semibold text-slate-600 transition cursor-pointer"
                       >
                         + {chip}
                       </button>
@@ -3156,7 +3156,7 @@ function TelecallerDashboardContent() {
                     onChange={(e) => setCallRemarks(e.target.value)}
                     rows={3}
                     placeholder="Enter discussion notes: patient condition, requested callback time, medicine status..."
-                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-800 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-800 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                   />
                 </div>
 
@@ -3171,7 +3171,7 @@ function TelecallerDashboardContent() {
                   <button
                     type="submit"
                     disabled={savingCallLog}
-                    className="px-6 py-2.5 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white font-extrabold text-xs flex items-center gap-2 shadow-sm transition disabled:opacity-50 cursor-pointer"
+                    className="px-6 py-2.5 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold text-xs flex items-center gap-2 shadow-sm transition disabled:opacity-50 cursor-pointer"
                   >
                     {savingCallLog ? (
                       <>
@@ -3218,7 +3218,7 @@ function TelecallerDashboardContent() {
                     </div>
                     <Link
                       href="/telecaller/logged-calls"
-                      className="text-xs font-bold text-[#0284c7] hover:underline flex items-center gap-1"
+                      className="text-xs font-bold text-[#d50f0e] hover:underline flex items-center gap-1"
                     >
                       <span>View All</span>
                       <ExternalLink className="w-3 h-3" />
@@ -3254,7 +3254,7 @@ function TelecallerDashboardContent() {
                                 </span>
                               </td>
                               <td className="py-2.5 px-3">
-                                <span className="px-2 py-0.5 rounded-full text-[10.5px] font-extrabold bg-sky-50 text-sky-700 border border-sky-200">
+                                <span className="px-2 py-0.5 rounded-full text-[10.5px] font-extrabold bg-red-50 text-[#b00c0b] border border-red-200">
                                   {log.callOutcome}
                                 </span>
                               </td>
@@ -3266,7 +3266,7 @@ function TelecallerDashboardContent() {
                                   <button
                                     type="button"
                                     onClick={() => setHistoryLog(log)}
-                                    className="w-7 h-7 rounded-lg bg-slate-100 hover:bg-sky-100 text-slate-700 hover:text-[#0284c7] border border-slate-200 flex items-center justify-center transition cursor-pointer"
+                                    className="w-7 h-7 rounded-lg bg-slate-100 hover:bg-red-100 text-slate-700 hover:text-[#d50f0e] border border-slate-200 flex items-center justify-center transition cursor-pointer"
                                     title="View Update History"
                                   >
                                     <Info className="w-3.5 h-3.5" />
@@ -3291,7 +3291,7 @@ function TelecallerDashboardContent() {
                                       });
                                       router.push(`/telecaller/dashboard?${qp.toString()}`);
                                     }}
-                                    className="px-2.5 py-1 rounded-lg bg-[#0284c7] hover:bg-[#0369a1] text-white text-[11px] font-bold flex items-center gap-1 transition cursor-pointer"
+                                    className="px-2.5 py-1 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-[11px] font-bold flex items-center gap-1 transition cursor-pointer"
                                     title="Book Appointment"
                                   >
                                     <CalendarPlus className="w-3 h-3" />
@@ -3379,8 +3379,8 @@ function TelecallerDashboardContent() {
                           }}
                           className={`py-1.5 rounded-lg text-xs font-bold cursor-pointer transition ${
                             isSel
-                              ? "bg-[#0284c7] text-white"
-                              : "text-slate-700 hover:bg-sky-50 hover:text-[#0284c7]"
+                              ? "bg-[#d50f0e] text-white"
+                              : "text-slate-700 hover:bg-red-50 hover:text-[#d50f0e]"
                           }`}
                         >
                           {day}
@@ -3414,7 +3414,7 @@ function TelecallerDashboardContent() {
                     <button
                       type="button"
                       onClick={() => setShowLogClockModal(false)}
-                      className="px-4 py-2 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-bold cursor-pointer"
+                      className="px-4 py-2 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-bold cursor-pointer"
                     >
                       Confirm Time
                     </button>
@@ -3527,7 +3527,7 @@ function TelecallerDashboardContent() {
       {bookingItem && (
         <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
           <div className="bg-white rounded-2xl shadow-2xl border border-slate-200 max-w-2xl w-full overflow-hidden animate-scaleIn">
-            <div className="bg-gradient-to-r from-sky-600 to-sky-700 px-5 py-4 text-white flex items-center justify-between">
+            <div className="bg-gradient-to-r from-[#d50f0e] to-[#b00c0b] px-5 py-4 text-white flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <div className="w-8 h-8 rounded-lg bg-white/20 flex items-center justify-center">
                   <CalendarPlus className="w-4 h-4 text-white" />
@@ -3549,7 +3549,7 @@ function TelecallerDashboardContent() {
 
             <div className="p-5 space-y-3.5 text-xs font-medium text-slate-700 max-h-[82vh] overflow-y-auto">
               {/* Patient info bar */}
-              <div className="p-2.5 rounded-lg bg-sky-50 border border-sky-100 flex items-center justify-between text-sky-950">
+              <div className="p-2.5 rounded-lg bg-red-50 border border-red-100 flex items-center justify-between text-sky-950">
                 <div>
                   <span className="font-black text-slate-900">{bookingItem.patientName}</span>
                   <span className="ml-2 text-slate-500 font-mono">({bookingItem.phone})</span>
@@ -3558,7 +3558,7 @@ function TelecallerDashboardContent() {
                   <span className="px-2 py-0.5 rounded bg-sky-200 text-sky-900 font-bold text-[10px]">
                     {bookingItem.mrn || "SPH-PAT"}
                   </span>
-                  <span className="px-2 py-0.5 rounded bg-white text-sky-800 font-bold text-[10px] border border-sky-200">
+                  <span className="px-2 py-0.5 rounded bg-white text-sky-800 font-bold text-[10px] border border-red-200">
                     Registered: {bookingItem.branch}
                   </span>
                 </div>
@@ -3580,11 +3580,11 @@ function TelecallerDashboardContent() {
                       }}
                       className={`py-2 px-3 rounded-lg border text-xs font-bold transition-all flex items-center justify-center gap-1.5 cursor-pointer ${
                         bookMode === m.id
-                          ? "bg-sky-50 border-sky-500 text-sky-700 ring-1 ring-sky-500 shadow-2xs"
+                          ? "bg-red-50 border-[#d50f0e] text-[#b00c0b] ring-1 ring-[#d50f0e] shadow-2xs"
                           : "bg-white border-slate-200 text-slate-600 hover:bg-slate-50"
                       }`}
                     >
-                      <span className={`w-2 h-2 rounded-full ${bookMode === m.id ? "bg-sky-600" : "bg-slate-300"}`} />
+                      <span className={`w-2 h-2 rounded-full ${bookMode === m.id ? "bg-[#d50f0e]" : "bg-slate-300"}`} />
                       <span>{m.label}</span>
                     </button>
                   ))}
@@ -3602,7 +3602,7 @@ function TelecallerDashboardContent() {
                     setBookBranch(e.target.value);
                     setBookTimeSlot("");
                   }}
-                  className="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500 cursor-pointer"
+                  className="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e] cursor-pointer"
                 >
                   {branches
                     .filter((b) => b !== "All Branches")
@@ -3622,7 +3622,7 @@ function TelecallerDashboardContent() {
                   </label>
                   {loadingBookingDoctors ? (
                     <div className="w-full px-3 py-2 rounded-lg border border-slate-200 bg-slate-50 text-xs text-slate-400 font-semibold flex items-center gap-1.5">
-                      <RefreshCw className="w-3 h-3 animate-spin text-sky-600" />
+                      <RefreshCw className="w-3 h-3 animate-spin text-[#d50f0e]" />
                       <span>Loading doctors...</span>
                     </div>
                   ) : bookingAvailableDoctors.length === 0 ? (
@@ -3639,7 +3639,7 @@ function TelecallerDashboardContent() {
                         const doc = bookingAvailableDoctors.find((d: any) => (d.doctorId || d.id) === e.target.value);
                         if (doc) setBookDoctorName(doc.name);
                       }}
-                      className="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500 cursor-pointer"
+                      className="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e] cursor-pointer"
                     >
                       {bookingAvailableDoctors.map((doc: any) => (
                         <option key={doc.doctorId || doc.id} value={doc.doctorId || doc.id}>
@@ -3660,7 +3660,7 @@ function TelecallerDashboardContent() {
                     className="w-full px-3 py-2 bg-slate-50 hover:bg-white border border-slate-300 rounded-lg text-xs font-bold text-slate-800 flex items-center justify-between cursor-pointer transition-all shadow-2xs group text-left"
                   >
                     <span>{toDDMMYYYY(bookDate)}</span>
-                    <Calendar className="w-4 h-4 text-[#0284c7] group-hover:scale-110 transition-transform" />
+                    <Calendar className="w-4 h-4 text-[#d50f0e] group-hover:scale-110 transition-transform" />
                   </button>
                 </div>
               </div>
@@ -3681,7 +3681,7 @@ function TelecallerDashboardContent() {
                       Select Time Slot (15-min intervals) *
                     </label>
                     {bookTimeSlot && (
-                      <span className="text-[11px] font-bold text-sky-700 bg-sky-50 px-2 py-0.5 rounded border border-sky-200">
+                      <span className="text-[11px] font-bold text-[#b00c0b] bg-red-50 px-2 py-0.5 rounded border border-red-200">
                         Selected: {bookTimeSlot}
                       </span>
                     )}
@@ -3714,10 +3714,10 @@ function TelecallerDashboardContent() {
                                   onClick={() => setBookTimeSlot(slot.time)}
                                   className={`p-1.5 rounded-lg border text-center transition-all flex flex-col items-center justify-center cursor-pointer ${
                                     isSelected
-                                      ? "bg-sky-600 text-white border-sky-600 ring-2 ring-sky-300 font-bold"
+                                      ? "bg-[#d50f0e] text-white border-[#d50f0e] ring-2 ring-sky-300 font-bold"
                                       : isFull
                                       ? "bg-slate-100 border-slate-200 text-slate-400 cursor-not-allowed opacity-60"
-                                      : "bg-white border-slate-200 text-slate-700 hover:border-sky-400 hover:bg-sky-50/50"
+                                      : "bg-white border-slate-200 text-slate-700 hover:border-sky-400 hover:bg-red-50/50"
                                   }`}
                                 >
                                   <span className="text-[10px] font-semibold">{slot.time}</span>
@@ -3806,7 +3806,7 @@ function TelecallerDashboardContent() {
                   value={bookReason}
                   onChange={(e) => setBookReason(e.target.value)}
                   placeholder="Follow-up consultation, medication refill, symptom review"
-                  className="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500"
+                  className="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]"
                 />
               </div>
 
@@ -3820,7 +3820,7 @@ function TelecallerDashboardContent() {
                   onChange={(e) => setBookNotes(e.target.value)}
                   rows={2}
                   placeholder="Notes from telecaller..."
-                  className="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500"
+                  className="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]"
                 />
               </div>
 
@@ -3836,7 +3836,7 @@ function TelecallerDashboardContent() {
                   type="button"
                   onClick={handleConfirmModalBooking}
                   disabled={savingBooking || !bookDate || !bookTimeSlot}
-                  className="px-4 py-2 rounded-lg bg-sky-600 hover:bg-sky-700 text-white font-extrabold flex items-center gap-1.5 shadow-2xs disabled:opacity-50 cursor-pointer"
+                  className="px-4 py-2 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold flex items-center gap-1.5 shadow-2xs disabled:opacity-50 cursor-pointer"
                 >
                   {savingBooking ? "Booking..." : "Confirm & Book Slot"}
                 </button>
@@ -3852,7 +3852,7 @@ function TelecallerDashboardContent() {
           <div className="bg-white rounded-2xl shadow-2xl border border-slate-200 max-w-md w-full overflow-hidden animate-scaleIn">
             <div className="bg-white border-b border-slate-200 px-5 py-4 flex items-center justify-between">
               <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-lg bg-sky-50 text-[#0284c7] border border-sky-200 flex items-center justify-center">
+                <div className="w-8 h-8 rounded-lg bg-red-50 text-[#d50f0e] border border-red-200 flex items-center justify-center">
                   <PhoneCall className="w-4 h-4" />
                 </div>
                 <div>
@@ -3878,7 +3878,7 @@ function TelecallerDashboardContent() {
                 <select
                   value={callOutcome}
                   onChange={(e) => setCallOutcome(e.target.value)}
-                  className="w-full px-3 py-2 rounded-lg border border-slate-300 bg-slate-50 text-xs font-bold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                  className="w-full px-3 py-2 rounded-lg border border-slate-300 bg-slate-50 text-xs font-bold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                 >
                   {CALL_OUTCOMES.map((oc) => (
                     <option key={oc.id} value={oc.id}>
@@ -3897,7 +3897,7 @@ function TelecallerDashboardContent() {
                   onChange={(e) => setCallRemarks(e.target.value)}
                   rows={3}
                   placeholder="Patient asked for Saturday slot, traveling out of town, medicine still running..."
-                  className="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#0284c7]/20 focus:border-[#0284c7]"
+                  className="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20 focus:border-[#d50f0e]"
                 />
               </div>
 
@@ -3913,7 +3913,7 @@ function TelecallerDashboardContent() {
                   type="button"
                   onClick={handleSaveCallLog}
                   disabled={savingCallLog}
-                  className="px-4 py-2 rounded-lg bg-[#0284c7] hover:bg-[#0369a1] text-white font-extrabold flex items-center gap-1.5 shadow-2xs disabled:opacity-50 cursor-pointer"
+                  className="px-4 py-2 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold flex items-center gap-1.5 shadow-2xs disabled:opacity-50 cursor-pointer"
                 >
                   {savingCallLog ? "Saving..." : "Save Call Log"}
                 </button>
@@ -3930,7 +3930,7 @@ function TelecallerDashboardContent() {
             {/* Header: Month Year & Nav */}
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
               <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-xl bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold">
+                <div className="w-8 h-8 rounded-xl bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                   <Calendar className="w-4 h-4" />
                 </div>
                 <div>
@@ -4042,9 +4042,9 @@ function TelecallerDashboardContent() {
                       isPastDate
                         ? "text-slate-300 bg-slate-50/50 cursor-not-allowed line-through opacity-50"
                         : isSelected
-                        ? "bg-[#0284c7] text-white shadow-md shadow-sky-500/30 font-extrabold scale-105 cursor-pointer"
+                        ? "bg-[#d50f0e] text-white shadow-md shadow-sky-500/30 font-extrabold scale-105 cursor-pointer"
                         : isToday
-                        ? "border-2 border-[#0284c7] text-[#0284c7] font-extrabold hover:bg-sky-50 cursor-pointer"
+                        ? "border-2 border-[#d50f0e] text-[#d50f0e] font-extrabold hover:bg-red-50 cursor-pointer"
                         : "text-slate-700 hover:bg-slate-100 hover:text-slate-900 cursor-pointer"
                     }`}
                   >
@@ -4068,7 +4068,7 @@ function TelecallerDashboardContent() {
                   setCalYear(y);
                   setIsCalendarOpen(false);
                 }}
-                className="text-xs font-extrabold text-[#0284c7] hover:underline cursor-pointer"
+                className="text-xs font-extrabold text-[#d50f0e] hover:underline cursor-pointer"
               >
                 Today
               </button>
@@ -4120,12 +4120,12 @@ function TelecallerDashboardContent() {
                     }
                   }}
                   placeholder="Search by phone, name, or Reg ID..."
-                  className="flex-1 px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-xs font-semibold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-sky-500/20"
+                  className="flex-1 px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-xs font-semibold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/20"
                 />
                 <button
                   type="button"
                   onClick={() => fetchAndOpenProfiles(modalSearchInput, false)}
-                  className="px-4 py-2 rounded-xl bg-[#0284c7] text-white text-xs font-bold cursor-pointer"
+                  className="px-4 py-2 rounded-xl bg-[#d50f0e] text-white text-xs font-bold cursor-pointer"
                 >
                   Search
                 </button>
@@ -4144,14 +4144,14 @@ function TelecallerDashboardContent() {
                   phoneProfiles.map((prof: any, idx: number) => (
                     <div
                       key={prof.regId || idx}
-                      className="p-3 rounded-xl border border-slate-200 hover:border-sky-300 hover:bg-sky-50/40 flex items-center justify-between gap-3"
+                      className="p-3 rounded-xl border border-slate-200 hover:border-red-300 hover:bg-red-50/40 flex items-center justify-between gap-3"
                     >
                       <div className="min-w-0">
                         <div className="flex items-center gap-2">
                           <span className="font-extrabold text-xs text-slate-900 truncate">
                             {prof.name}
                           </span>
-                          <span className="px-2 py-0.5 rounded bg-sky-50 border border-sky-200 text-[#0284c7] font-mono font-bold text-[10px]">
+                          <span className="px-2 py-0.5 rounded bg-red-50 border border-red-200 text-[#d50f0e] font-mono font-bold text-[10px]">
                             {prof.regId}
                           </span>
                         </div>
@@ -4162,7 +4162,7 @@ function TelecallerDashboardContent() {
                       <button
                         type="button"
                         onClick={() => handleDeskSelectProfile(prof)}
-                        className="px-3 py-1.5 rounded-lg bg-[#0284c7] hover:bg-[#0369a1] text-white text-[11px] font-bold shrink-0 cursor-pointer"
+                        className="px-3 py-1.5 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-[11px] font-bold shrink-0 cursor-pointer"
                       >
                         Select
                       </button>
@@ -4213,7 +4213,7 @@ function TelecallerDashboardContent() {
             <div className="p-4 bg-slate-50 rounded-xl border border-slate-200/80 text-left space-y-2 text-xs">
               <div className="flex justify-between items-center pb-2 border-b border-slate-200">
                 <span className="text-slate-500 font-bold">Token Number:</span>
-                <span className="text-base font-black text-[#0284c7] font-mono">
+                <span className="text-base font-black text-[#d50f0e] font-mono">
                   {bookedSuccessDetails.token}
                 </span>
               </div>
@@ -4248,7 +4248,7 @@ function TelecallerDashboardContent() {
                 setBookedSuccessDetails(null);
                 router.push("/telecaller/dashboard");
               }}
-              className="w-full py-2.5 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white font-extrabold text-sm shadow-md transition-all cursor-pointer"
+              className="w-full py-2.5 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold text-sm shadow-md transition-all cursor-pointer"
             >
               Done &amp; View Follow-up Queue
             </button>
@@ -4307,7 +4307,7 @@ function TelecallerDashboardContent() {
                       placeholder="Enter consultation amount (e.g. 500)"
                       value={paymentLinkAmount}
                       onChange={(e) => setPaymentLinkAmount(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-sky-500/30"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]/30"
                     />
                   </div>
 
@@ -4315,7 +4315,7 @@ function TelecallerDashboardContent() {
                     type="button"
                     onClick={handleGeneratePaymentLink}
                     disabled={paymentLinkLoading}
-                    className="w-full py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-xs shadow-xs cursor-pointer disabled:opacity-60"
+                    className="w-full py-2.5 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold text-xs shadow-xs cursor-pointer disabled:opacity-60"
                   >
                     {paymentLinkLoading
                       ? "Generating Razorpay Link..."
@@ -4407,7 +4407,7 @@ export default function TelecallerDashboardPage() {
       fallback={
         <div className="flex h-screen items-center justify-center bg-[#f8fafc] text-slate-400 font-semibold text-xs">
           <div className="flex flex-col items-center gap-2">
-            <div className="w-8 h-8 border-3 border-sky-600 border-t-transparent rounded-full animate-spin" />
+            <div className="w-8 h-8 border-3 border-[#d50f0e] border-t-transparent rounded-full animate-spin" />
             <span>Loading Telecaller Follow-Ups Roster...</span>
           </div>
         </div>

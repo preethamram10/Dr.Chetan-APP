@@ -369,7 +369,7 @@ export const ImageCropModal: React.FC<ImageCropModalProps> = ({
               type="button"
               onClick={handleConfirmCrop}
               disabled={isProcessing}
-              className="px-4 py-1.5 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-xs font-extrabold text-white flex items-center gap-1.5 cursor-pointer shadow-sm"
+              className="px-4 py-1.5 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-xs font-extrabold text-white flex items-center gap-1.5 cursor-pointer shadow-sm"
             >
               <Check className="w-3.5 h-3.5" />
               <span>{isProcessing ? "Cropping..." : "Crop & Upload"}</span>

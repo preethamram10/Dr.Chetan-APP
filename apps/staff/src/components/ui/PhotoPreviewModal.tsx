@@ -109,7 +109,7 @@ export const PhotoPreviewModal: React.FC<PhotoPreviewModalProps> = ({
           {/* Left: Title & Subtitle & optional counter */}
           <View style={styles.headerInfo}>
             <View style={styles.titleRow}>
-              <Ionicons name="sparkles" size={16} color="#38bdf8" />
+              <Ionicons name="sparkles" size={16} color="#eab308" />
               <Text style={styles.headerTitle} numberOfLines={1}>
                 {title}
               </Text>
@@ -189,7 +189,7 @@ export const PhotoPreviewModal: React.FC<PhotoPreviewModalProps> = ({
           {/* Loading Indicator */}
           {isLoading && !hasError && (
             <View style={styles.loadingOverlay}>
-              <ActivityIndicator size="large" color="#38bdf8" />
+              <ActivityIndicator size="large" color="#eab308" />
               <Text style={styles.loadingText}>Loading inspection photo...</Text>
             </View>
           )}
@@ -277,7 +277,7 @@ export const PhotoPreviewModal: React.FC<PhotoPreviewModalProps> = ({
 
         {/* BOTTOM HINT PILL */}
         <View style={styles.bottomHintRow}>
-          <Ionicons name="hand-left-outline" size={13} color="#38bdf8" />
+          <Ionicons name="hand-left-outline" size={13} color="#eab308" />
           <Text style={styles.bottomHintText}>
             Pinch with 2 fingers or double tap to zoom • Drag to pan
           </Text>
@@ -328,7 +328,7 @@ const styles = StyleSheet.create({
     borderColor: "rgba(56, 189, 248, 0.35)",
   },
   counterText: {
-    color: "#38bdf8",
+    color: "#eab308",
     fontSize: 10,
     fontWeight: "800",
   },
@@ -360,7 +360,7 @@ const styles = StyleSheet.create({
     opacity: 0.35,
   },
   resetText: {
-    color: "#38bdf8",
+    color: "#eab308",
     fontSize: 11,
     fontWeight: "700",
   },

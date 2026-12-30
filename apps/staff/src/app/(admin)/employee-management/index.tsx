@@ -15,8 +15,8 @@ import { apiFetch } from "../../../services/auth";
 
 const COLORS = {
   blue: "#d50f0e",
-  themeBlue: "#0284c7",
-  themeBlueLight: "#e0f2fe",
+  themeBlue: "#d50f0e",
+  themeBlueLight: "#fef2f2",
   purple: "#8b5cf6",
   purpleLight: "#f3e8ff",
   green: "#16a34a",
@@ -273,7 +273,7 @@ const styles = StyleSheet.create({
     paddingVertical: 4,
     borderRadius: 8,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   badgeAdminText: {
     color: COLORS.themeBlue,

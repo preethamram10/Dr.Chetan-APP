@@ -253,7 +253,7 @@ export default function MobilePackageMembersScreen() {
             <Text style={styles.addBtnText}>Add</Text>
           </TouchableOpacity>
           <TouchableOpacity style={styles.refreshBtn} onPress={fetchMembers}>
-            <Ionicons name="refresh" size={16} color="#0284c7" />
+            <Ionicons name="refresh" size={16} color="#d50f0e" />
           </TouchableOpacity>
         </View>
       </View>
@@ -261,7 +261,7 @@ export default function MobilePackageMembersScreen() {
       <ScrollView
         style={styles.scroll}
         contentContainerStyle={styles.content}
-        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#0284c7"]} />}
+        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#d50f0e"]} />}
       >
         {/* Hero KPI Card */}
         <View style={styles.heroCard}>
@@ -271,7 +271,7 @@ export default function MobilePackageMembersScreen() {
               <Text style={styles.heroTotal}>{totalMembers}</Text>
             </View>
             <View style={styles.heroIconBox}>
-              <Ionicons name="ribbon" size={24} color="#0284c7" />
+              <Ionicons name="ribbon" size={24} color="#d50f0e" />
             </View>
           </View>
 
@@ -292,7 +292,7 @@ export default function MobilePackageMembersScreen() {
             <View style={styles.heroSummaryDivider} />
             <View style={styles.heroSummaryItem}>
               <Text style={styles.heroSummaryLabel}>TOTAL VALUE</Text>
-              <Text style={[styles.heroSummaryValue, { color: "#0284c7" }]}>
+              <Text style={[styles.heroSummaryValue, { color: "#d50f0e" }]}>
                 ₹{(totalRevenue + totalPending).toLocaleString("en-IN")}
               </Text>
             </View>
@@ -334,7 +334,7 @@ export default function MobilePackageMembersScreen() {
 
         {/* Cards List */}
         {loading && !refreshing ? (
-          <ActivityIndicator size="large" color="#0284c7" style={{ marginTop: 30 }} />
+          <ActivityIndicator size="large" color="#d50f0e" style={{ marginTop: 30 }} />
         ) : filtered.length === 0 ? (
           <View style={styles.emptyCard}>
             <Ionicons name="ribbon-outline" size={42} color="#cbd5e1" />
@@ -360,7 +360,7 @@ export default function MobilePackageMembersScreen() {
                   </View>
 
                   <TouchableOpacity style={styles.dialBtn} onPress={() => handleDial(m.phone)}>
-                    <Ionicons name="call" size={12} color="#0284c7" />
+                    <Ionicons name="call" size={12} color="#d50f0e" />
                     <Text style={styles.dialBtnText}>{m.phone}</Text>
                   </TouchableOpacity>
                 </View>
@@ -368,7 +368,7 @@ export default function MobilePackageMembersScreen() {
                 {/* Plan Info Box */}
                 <View style={styles.planBox}>
                   <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
-                    <Ionicons name="shield-checkmark" size={15} color="#0284c7" />
+                    <Ionicons name="shield-checkmark" size={15} color="#d50f0e" />
                     <Text style={styles.planTitle}>{m.packageName || "Annual Treatment Plan"}</Text>
                   </View>
                   <Text style={styles.validityText}>
@@ -564,13 +564,13 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 10,
     paddingVertical: 6,
     borderRadius: 8,
   },
   addBtnText: { color: "#ffffff", fontSize: 12, fontWeight: "800" },
-  refreshBtn: { padding: 8, backgroundColor: "#f0f9ff", borderRadius: 8 },
+  refreshBtn: { padding: 8, backgroundColor: "#fef2f2", borderRadius: 8 },
   scroll: { flex: 1 },
   content: { padding: 16, gap: 12, paddingBottom: 24 },
   heroCard: {
@@ -592,7 +592,7 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 12,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     justifyContent: "center",
     alignItems: "center",
   },
@@ -633,7 +633,7 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
     alignItems: "center",
   },
-  branchChipActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  branchChipActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   branchChipText: { fontSize: 10.5, fontWeight: "700", color: "#64748b" },
   branchChipTextActive: { color: "#ffffff", fontWeight: "800" },
   memberCard: {
@@ -655,14 +655,14 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 8,
     paddingVertical: 4,
     borderRadius: 8,
   },
-  dialBtnText: { color: "#0284c7", fontSize: 11, fontWeight: "800" },
+  dialBtnText: { color: "#d50f0e", fontSize: 11, fontWeight: "800" },
   planBox: {
     backgroundColor: "#f8fafc",
     borderRadius: 12,
@@ -709,7 +709,7 @@ const styles = StyleSheet.create({
   emptySub: { fontSize: 12, color: "#64748b", textAlign: "center", marginTop: 4 },
   emptyAddBtn: {
     marginTop: 12,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 16,
     paddingVertical: 8,
     borderRadius: 8,
@@ -760,11 +760,11 @@ const styles = StyleSheet.create({
     alignItems: "center",
     backgroundColor: "#ffffff",
   },
-  durationChipActive: { backgroundColor: "#0284c7", borderColor: "#0284c7" },
+  durationChipActive: { backgroundColor: "#d50f0e", borderColor: "#d50f0e" },
   durationChipText: { fontSize: 12, fontWeight: "700", color: "#64748b" },
   durationChipTextActive: { color: "#ffffff", fontWeight: "800" },
   submitBtn: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     borderRadius: 10,
     paddingVertical: 12,
     alignItems: "center",

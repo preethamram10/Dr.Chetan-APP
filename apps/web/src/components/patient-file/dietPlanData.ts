@@ -632,7 +632,7 @@ export function calculateBMI(heightCm: number, weightKg: number): {
   const idealWeightRange = `${minIdeal} - ${maxIdeal} kg`;
 
   if (bmiVal < 18.5) {
-    return { bmi: bmiVal, category: "Underweight", color: "#3b82f6", idealWeightRange };
+    return { bmi: bmiVal, category: "Underweight", color: "#d50f0e", idealWeightRange };
   } else if (bmiVal <= 24.9) {
     return { bmi: bmiVal, category: "Normal", color: "#10b981", idealWeightRange };
   } else if (bmiVal <= 29.9) {

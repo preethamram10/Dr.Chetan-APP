@@ -103,7 +103,7 @@ export default function AdminSettingsPage() {
         <header className="sticky top-0 z-10 bg-white border-b border-slate-200 px-7 py-4 shadow-xs">
           <div className="flex items-center justify-between flex-wrap gap-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-sky-50 border border-sky-200 flex items-center justify-center text-[#0284c7]">
+              <div className="w-10 h-10 rounded-xl bg-red-50 border border-red-200 flex items-center justify-center text-[#d50f0e]">
                 <Settings className="w-5 h-5" />
               </div>
               <div>
@@ -125,7 +125,7 @@ export default function AdminSettingsPage() {
           >
             <div className="flex items-center justify-between gap-3 pb-4 border-b border-slate-100">
               <div className="flex items-center gap-2">
-                <KeyRound className="w-4 h-4 text-[#0284c7]" />
+                <KeyRound className="w-4 h-4 text-[#d50f0e]" />
                 <h2 className="text-sm font-extrabold text-slate-900">
                   Razorpay Payment Gateway Credentials
                 </h2>
@@ -171,7 +171,7 @@ export default function AdminSettingsPage() {
                       placeholder="rzp_live_..."
                       value={keyId}
                       onChange={(e) => setKeyId(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-mono font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-mono font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]"
                     />
                   </div>
 
@@ -186,7 +186,7 @@ export default function AdminSettingsPage() {
                         placeholder="Enter Key Secret"
                         value={keySecret}
                         onChange={(e) => setKeySecret(e.target.value)}
-                        className="w-full pl-3.5 pr-10 py-2.5 rounded-xl border border-slate-200 text-xs font-mono font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500"
+                        className="w-full pl-3.5 pr-10 py-2.5 rounded-xl border border-slate-200 text-xs font-mono font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]"
                       />
                       <button
                         type="button"
@@ -206,7 +206,7 @@ export default function AdminSettingsPage() {
                       type="text"
                       value={vpa}
                       onChange={(e) => setVpa(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]"
                     />
                   </div>
 
@@ -218,7 +218,7 @@ export default function AdminSettingsPage() {
                       type="text"
                       value={merchantName}
                       onChange={(e) => setMerchantName(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500"
+                      className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]"
                     />
                   </div>
                 </div>
@@ -246,7 +246,7 @@ export default function AdminSettingsPage() {
                   <button
                     type="submit"
                     disabled={saving}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-extrabold shadow-xs cursor-pointer disabled:opacity-50"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-xs font-extrabold shadow-xs cursor-pointer disabled:opacity-50"
                   >
                     <Save className="w-4 h-4" />
                     <span>{saving ? "Verifying & Saving..." : "Verify & Save Keys"}</span>

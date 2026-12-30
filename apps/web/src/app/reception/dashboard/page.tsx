@@ -89,8 +89,8 @@ const renderVisitBadge = (appt: any) => {
         </span>
       )}
       {badge === "In-Dur" && (
-        <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[8.5px] font-extrabold bg-sky-50 text-sky-700 border border-sky-200 shadow-xs">
-          <Clock className="w-2.5 h-2.5 text-sky-600" />
+        <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[8.5px] font-extrabold bg-red-50 text-[#b00c0b] border border-red-200 shadow-xs">
+          <Clock className="w-2.5 h-2.5 text-[#d50f0e]" />
           IN-DUR
         </span>
       )}
@@ -1027,11 +1027,11 @@ export default function ReceptionDashboardPage() {
         <main className="flex-1 px-4 py-3 max-w-7xl w-full mx-auto space-y-3">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-2.5">
             {/* 1. Compact Branch Target Card */}
-            <div className="bg-white rounded-xl border border-sky-100 p-3 shadow-2xs bg-gradient-to-r from-sky-50/40 via-white to-emerald-50/30 flex flex-col justify-between">
+            <div className="bg-white rounded-xl border border-red-100 p-3 shadow-2xs bg-gradient-to-r from-sky-50/40 via-white to-emerald-50/30 flex flex-col justify-between">
               <div className="flex items-center justify-between gap-2 mb-2">
                 <div className="flex items-center gap-2">
-                  <div className="w-6 h-6 rounded-lg bg-[#0284c7]/10 text-[#0284c7] flex items-center justify-center font-bold">
-                    <Target className="w-3.5 h-3.5 text-[#0284c7]" />
+                  <div className="w-6 h-6 rounded-lg bg-[#d50f0e]/10 text-[#d50f0e] flex items-center justify-center font-bold">
+                    <Target className="w-3.5 h-3.5 text-[#d50f0e]" />
                   </div>
                   <div>
                     <h3 className="text-xs font-black text-slate-900 tracking-wide flex items-center gap-1.5">
@@ -1041,8 +1041,8 @@ export default function ReceptionDashboardPage() {
                 </div>
 
                 <div className="flex items-center gap-1.5">
-                  <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[9.5px] font-black bg-sky-50 text-sky-700 border border-sky-200">
-                    <TrendingUp className="w-3 h-3 text-[#0284c7]" />
+                  <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[9.5px] font-black bg-red-50 text-[#b00c0b] border border-red-200">
+                    <TrendingUp className="w-3 h-3 text-[#d50f0e]" />
                     <span>{branchTarget ? `${branchTarget.percentage}% Achieved` : "0% Achieved"}</span>
                   </span>
                   {branchTarget?.status && (
@@ -1051,7 +1051,7 @@ export default function ReceptionDashboardPage() {
                         branchTarget.status === "Achieved"
                           ? "bg-emerald-50 text-emerald-700 border-emerald-200"
                           : branchTarget.status === "On Track"
-                          ? "bg-sky-50 text-sky-700 border-sky-200"
+                          ? "bg-red-50 text-[#b00c0b] border-red-200"
                           : branchTarget.status === "In Progress"
                           ? "bg-amber-50 text-amber-700 border-amber-200"
                           : "bg-slate-100 text-slate-500 border-slate-200"
@@ -1100,7 +1100,7 @@ export default function ReceptionDashboardPage() {
                     (branchTarget?.percentage || 0) >= 100
                       ? "bg-emerald-500"
                       : (branchTarget?.percentage || 0) >= 75
-                      ? "bg-[#0284c7]"
+                      ? "bg-[#d50f0e]"
                       : (branchTarget?.percentage || 0) >= 40
                       ? "bg-amber-500"
                       : "bg-rose-500"
@@ -1121,7 +1121,7 @@ export default function ReceptionDashboardPage() {
                   </span>
                 </div>
 
-                <div className="flex items-center gap-1 text-[11px] font-bold text-[#0284c7]">
+                <div className="flex items-center gap-1 text-[11px] font-bold text-[#d50f0e]">
                   <Calendar className="w-3 h-3" />
                   <span>{selectedDate}</span>
                 </div>
@@ -1130,17 +1130,17 @@ export default function ReceptionDashboardPage() {
               {/* Top 5 Stats in 1 row */}
               <div className="grid grid-cols-4 gap-1.5">
                 <div className="bg-slate-50/70 p-1.5 rounded-lg border border-slate-100 text-center">
-                  <span className="text-sm font-black text-[#0284c7] block leading-tight">{totalCount}</span>
+                  <span className="text-sm font-black text-[#d50f0e] block leading-tight">{totalCount}</span>
                   <span className="text-[9px] font-bold text-slate-500 truncate block">Total</span>
                 </div>
 
                 <div className="bg-slate-50/70 p-1.5 rounded-lg border border-slate-100 text-center">
-                  <span className="text-sm font-black text-[#0284c7] block leading-tight">{waitingCount}</span>
+                  <span className="text-sm font-black text-[#d50f0e] block leading-tight">{waitingCount}</span>
                   <span className="text-[9px] font-bold text-slate-500 truncate block">Waiting</span>
                 </div>
 
                 <div className="bg-slate-50/70 p-1.5 rounded-lg border border-slate-100 text-center">
-                  <span className="text-sm font-black text-sky-600 block leading-tight">{inConsultationCount}</span>
+                  <span className="text-sm font-black text-[#d50f0e] block leading-tight">{inConsultationCount}</span>
                   <span className="text-[9px] font-bold text-slate-500 truncate block">In Consult</span>
                 </div>
 
@@ -1167,10 +1167,10 @@ export default function ReceptionDashboardPage() {
                     setFollowUpModalType("OPTED");
                     setFollowUpModalSearch("");
                   }}
-                  className="py-1 px-2 rounded-lg border border-sky-100 bg-sky-50/40 hover:bg-sky-50 flex items-center justify-between text-left transition-all cursor-pointer group"
+                  className="py-1 px-2 rounded-lg border border-red-100 bg-red-50/40 hover:bg-red-50 flex items-center justify-between text-left transition-all cursor-pointer group"
                 >
-                  <span className="text-[9.5px] font-bold text-sky-700 group-hover:underline">Follow-up Opted</span>
-                  <span className="text-[11px] font-black text-[#0284c7]">
+                  <span className="text-[9.5px] font-bold text-[#b00c0b] group-hover:underline">Follow-up Opted</span>
+                  <span className="text-[11px] font-black text-[#d50f0e]">
                     {optedFollowUpAppointments.length}
                   </span>
                 </button>
@@ -1227,7 +1227,7 @@ export default function ReceptionDashboardPage() {
                 <h3 className="text-xs font-black text-slate-900 uppercase tracking-wide">
                   Appointments Schedule
                 </h3>
-                <span className="px-1.5 py-0.2 rounded-full text-[10px] font-extrabold bg-sky-50 text-[#0284c7] border border-sky-200">
+                <span className="px-1.5 py-0.2 rounded-full text-[10px] font-extrabold bg-red-50 text-[#d50f0e] border border-red-200">
                   {appointments.length}
                 </span>
               </div>
@@ -1235,7 +1235,7 @@ export default function ReceptionDashboardPage() {
               <button
                 type="button"
                 onClick={handleRestoreRefresh}
-                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-[10.5px] font-bold text-[#0284c7] bg-sky-50 hover:bg-sky-100 border border-sky-200 transition-colors cursor-pointer w-fit"
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-[10.5px] font-bold text-[#d50f0e] bg-red-50 hover:bg-red-100 border border-red-200 transition-colors cursor-pointer w-fit"
               >
                 <RefreshCw className={`w-3 h-3 ${isLoadingDeleted ? "animate-spin" : ""}`} />
                 <span>Restore (24h)</span>
@@ -1250,7 +1250,7 @@ export default function ReceptionDashboardPage() {
                   onClick={() => setSelectedDate(todayStr)}
                   className={`px-2.5 py-1 rounded-md text-[10.5px] font-bold transition-all ${
                     selectedDate === todayStr
-                      ? "bg-[#0284c7] text-white shadow-xs"
+                      ? "bg-[#d50f0e] text-white shadow-xs"
                       : "bg-slate-100 text-slate-700 hover:bg-slate-200 border border-slate-200"
                   }`}
                 >
@@ -1262,7 +1262,7 @@ export default function ReceptionDashboardPage() {
                   onClick={() => setSelectedDate(tomorrowStr)}
                   className={`px-2.5 py-1 rounded-md text-[10.5px] font-bold transition-all ${
                     selectedDate === tomorrowStr
-                      ? "bg-[#0284c7] text-white shadow-xs"
+                      ? "bg-[#d50f0e] text-white shadow-xs"
                       : "bg-slate-100 text-slate-700 hover:bg-slate-200 border border-slate-200"
                   }`}
                 >
@@ -1281,7 +1281,7 @@ export default function ReceptionDashboardPage() {
                     }}
                     className={`pl-2 pr-1.5 py-0.8 rounded-md text-[10.5px] font-bold border transition-all cursor-pointer ${
                       selectedDate !== todayStr && selectedDate !== tomorrowStr
-                        ? "bg-[#0284c7] text-white border-[#0284c7]"
+                        ? "bg-[#d50f0e] text-white border-[#d50f0e]"
                         : "bg-slate-100 text-slate-700 hover:bg-slate-200 border-slate-200"
                     }`}
                   />
@@ -1341,7 +1341,7 @@ export default function ReceptionDashboardPage() {
             {/* Appointments List or Empty State */}
             {isLoadingAppointments && appointments.length === 0 ? (
               <div className="py-12 flex flex-col items-center justify-center gap-2 text-slate-400">
-                <div className="w-6 h-6 border-2 border-[#0284c7] border-t-transparent rounded-full animate-spin" />
+                <div className="w-6 h-6 border-2 border-[#d50f0e] border-t-transparent rounded-full animate-spin" />
                 <span className="text-xs font-semibold">Loading appointments for {selectedDate}...</span>
               </div>
             ) : filteredAppointments.length === 0 ? (
@@ -1357,7 +1357,7 @@ export default function ReceptionDashboardPage() {
                 </div>
                 <Link
                   href="/reception/appointments"
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold text-white bg-[#0284c7] hover:bg-[#0369a1] shadow-sm transition-all"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold text-white bg-[#d50f0e] hover:bg-[#b00c0b] shadow-sm transition-all"
                 >
                   <Plus className="w-3.5 h-3.5" />
                   <span>Book Appointment</span>
@@ -1395,9 +1395,9 @@ export default function ReceptionDashboardPage() {
                           <td className="py-2 px-3">
                             <div className="flex items-center gap-1.5">
                               {/* Queue Number Box starting from 1 */}
-                              <div className="w-7 h-7 rounded-md bg-sky-50 border border-sky-200 flex flex-col items-center justify-center shrink-0">
-                                <span className="text-[7px] font-black text-[#0369a1] leading-none">Q</span>
-                                <span className="text-[11px] font-black text-[#0284c7] leading-none">{index + 1}</span>
+                              <div className="w-7 h-7 rounded-md bg-red-50 border border-red-200 flex flex-col items-center justify-center shrink-0">
+                                <span className="text-[7px] font-black text-[#b00c0b] leading-none">Q</span>
+                                <span className="text-[11px] font-black text-[#d50f0e] leading-none">{index + 1}</span>
                               </div>
                               <div>
                                 <span className="px-1.5 py-0.5 rounded font-bold bg-slate-100 text-slate-700 border border-slate-200 text-[10px]">
@@ -1412,14 +1412,14 @@ export default function ReceptionDashboardPage() {
                                 {isCompleted ? (
                                   <Link
                                     href={`/reception/patient-history?id=${appt.registrationId || appt.patientId || appt.id}&name=${encodeURIComponent(appt.patientName || "")}&phone=${encodeURIComponent(cleanPhone)}&branch=${encodeURIComponent(branchName)}`}
-                                    className="font-bold text-slate-900 text-xs hover:text-[#0284c7] hover:underline"
+                                    className="font-bold text-slate-900 text-xs hover:text-[#d50f0e] hover:underline"
                                   >
                                     {appt.patientName}
                                   </Link>
                                 ) : (
                                   <Link
                                     href={`/reception/patient-file?id=${appt.id}&name=${encodeURIComponent(appt.patientName || "")}&phone=${encodeURIComponent(cleanPhone)}&branch=${encodeURIComponent(branchName)}&registrationId=${encodeURIComponent(appt.registrationId || appt.patientId || "")}`}
-                                    className="font-bold text-slate-900 text-xs hover:text-[#0284c7] hover:underline"
+                                    className="font-bold text-slate-900 text-xs hover:text-[#d50f0e] hover:underline"
                                   >
                                     {appt.patientName}
                                   </Link>
@@ -1448,7 +1448,7 @@ export default function ReceptionDashboardPage() {
                                 {appt.consultationMode || "In-Clinic"}
                               </span>
                               {(appt.appointmentDate || selectedDate) && (
-                                <span className="inline-block px-1.5 py-0.2 rounded text-[9px] font-bold bg-sky-50 text-[#0284c7] border border-sky-100">
+                                <span className="inline-block px-1.5 py-0.2 rounded text-[9px] font-bold bg-red-50 text-[#d50f0e] border border-red-100">
                                   📅 {formatDateDDMMYYYY(appt.appointmentDate || selectedDate)}
                                 </span>
                               )}
@@ -1460,7 +1460,7 @@ export default function ReceptionDashboardPage() {
                                 <button
                                   type="button"
                                   onClick={() => handleStartConsultation(appt)}
-                                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-[10.5px] font-black text-white bg-[#0284c7] hover:bg-[#0369a1] shadow-xs transition-all cursor-pointer whitespace-nowrap active:scale-95"
+                                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-[10.5px] font-black text-white bg-[#d50f0e] hover:bg-[#b00c0b] shadow-xs transition-all cursor-pointer whitespace-nowrap active:scale-95"
                                   title="Click to start prescription and open Patient File"
                                 >
                                   <Play className="w-3 h-3 fill-white" />
@@ -1497,7 +1497,7 @@ export default function ReceptionDashboardPage() {
                                       `/reception/patient-file?id=${appt.id}&name=${encodeURIComponent(appt.patientName || appt.name || "")}&phone=${encodeURIComponent(cleanPhone)}&branch=${encodeURIComponent(branchName)}&registrationId=${encodeURIComponent(appt.registrationId || appt.patientId || "SPH-GEN")}`
                                     );
                                   }}
-                                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-[10.5px] font-black text-white bg-[#0284c7] hover:bg-[#0369a1] shadow-xs transition-all cursor-pointer whitespace-nowrap active:scale-95"
+                                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-[10.5px] font-black text-white bg-[#d50f0e] hover:bg-[#b00c0b] shadow-xs transition-all cursor-pointer whitespace-nowrap active:scale-95"
                                   title="Currently In Consultation - Click to view Patient File"
                                 >
                                   <Activity className="w-3 h-3 text-white" />
@@ -1559,7 +1559,7 @@ export default function ReceptionDashboardPage() {
                                 className={`w-6 h-6 rounded flex items-center justify-center transition-all ${
                                   isFirst
                                     ? "bg-slate-200/50 text-slate-300 cursor-not-allowed"
-                                    : "bg-white text-[#0284c7] hover:bg-[#0284c7] hover:text-white shadow-xs cursor-pointer"
+                                    : "bg-white text-[#d50f0e] hover:bg-[#d50f0e] hover:text-white shadow-xs cursor-pointer"
                                 }`}
                                 title="Move Up in Queue Line"
                               >
@@ -1572,7 +1572,7 @@ export default function ReceptionDashboardPage() {
                                 className={`w-6 h-6 rounded flex items-center justify-center transition-all ${
                                   isLast
                                     ? "bg-slate-200/50 text-slate-300 cursor-not-allowed"
-                                    : "bg-white text-[#0284c7] hover:bg-[#0284c7] hover:text-white shadow-xs cursor-pointer"
+                                    : "bg-white text-[#d50f0e] hover:bg-[#d50f0e] hover:text-white shadow-xs cursor-pointer"
                                 }`}
                                 title="Move Down in Queue Line"
                               >
@@ -1611,7 +1611,7 @@ export default function ReceptionDashboardPage() {
                               {!isCompleted && (
                                 <Link
                                   href={`/reception/patient-file?id=${appt.id}&name=${encodeURIComponent(appt.patientName || "")}&phone=${encodeURIComponent(cleanPhone)}&branch=${encodeURIComponent(branchName)}&registrationId=${encodeURIComponent(appt.registrationId || appt.patientId || "")}`}
-                                  className="inline-flex items-center justify-center w-7 h-7 rounded-md text-sky-700 bg-sky-50 hover:bg-[#0284c7] hover:text-white border border-sky-200 transition-all cursor-pointer"
+                                  className="inline-flex items-center justify-center w-7 h-7 rounded-md text-[#b00c0b] bg-red-50 hover:bg-[#d50f0e] hover:text-white border border-red-200 transition-all cursor-pointer"
                                   title="Open Patient File (Prescription, Diet, Fees)"
                                 >
                                   <FileText className="w-3.5 h-3.5" />
@@ -1639,7 +1639,7 @@ export default function ReceptionDashboardPage() {
                               <button
                                 type="button"
                                 onClick={() => openRescheduleModal(appt)}
-                                className="inline-flex items-center justify-center w-7 h-7 rounded-md text-[#0284c7] bg-sky-50 hover:bg-[#0284c7] hover:text-white border border-sky-200 transition-all cursor-pointer"
+                                className="inline-flex items-center justify-center w-7 h-7 rounded-md text-[#d50f0e] bg-red-50 hover:bg-[#d50f0e] hover:text-white border border-red-200 transition-all cursor-pointer"
                                 title="Reschedule Date & Time"
                               >
                                 <CalendarRange className="w-3.5 h-3.5" />
@@ -1674,7 +1674,7 @@ export default function ReceptionDashboardPage() {
                 {/* Modal Header */}
                 <div className="p-3.5 border-b border-slate-100 flex items-center justify-between bg-slate-50/70">
                   <div className="flex items-center gap-2">
-                    <div className="w-7 h-7 rounded-lg bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold">
+                    <div className="w-7 h-7 rounded-lg bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                       <RotateCcw className="w-4 h-4" />
                     </div>
                     <div>
@@ -1715,11 +1715,11 @@ export default function ReceptionDashboardPage() {
                       {deletedAppointments.map((item) => (
                         <div
                           key={item.id}
-                          className="p-2.5 rounded-xl border border-slate-200 bg-white hover:border-[#0284c7]/40 shadow-xs flex items-center justify-between gap-3 transition-all"
+                          className="p-2.5 rounded-xl border border-slate-200 bg-white hover:border-[#d50f0e]/40 shadow-xs flex items-center justify-between gap-3 transition-all"
                         >
                           <div className="space-y-0.5 min-w-0">
                             <div className="flex items-center gap-1.5">
-                              <span className="px-1.5 py-0.2 rounded font-black bg-sky-50 text-[#0284c7] border border-sky-200 text-[10px]">
+                              <span className="px-1.5 py-0.2 rounded font-black bg-red-50 text-[#d50f0e] border border-red-200 text-[10px]">
                                 {item.token}
                               </span>
                               <span className="font-bold text-slate-900 text-xs truncate">
@@ -1787,7 +1787,7 @@ export default function ReceptionDashboardPage() {
                 {/* Header */}
                 <div className="p-4 border-b border-slate-100 flex items-center justify-between bg-slate-50/70">
                   <div className="flex items-center gap-2.5">
-                    <div className="w-8 h-8 rounded-lg bg-sky-100 text-[#0284c7] flex items-center justify-center">
+                    <div className="w-8 h-8 rounded-lg bg-red-100 text-[#d50f0e] flex items-center justify-center">
                       <CalendarRange className="w-4 h-4" />
                     </div>
                     <div>
@@ -1818,7 +1818,7 @@ export default function ReceptionDashboardPage() {
                           onClick={() => handleRescheduleDateChange(toISODate(getTodayStr()))}
                           className={`px-2 py-0.5 rounded text-[10px] font-bold cursor-pointer transition-colors ${
                             newRescheduleDate === toISODate(getTodayStr())
-                              ? "bg-[#0284c7] text-white"
+                              ? "bg-[#d50f0e] text-white"
                               : "bg-slate-100 hover:bg-slate-200 text-slate-600"
                           }`}
                         >
@@ -1829,7 +1829,7 @@ export default function ReceptionDashboardPage() {
                           onClick={() => handleRescheduleDateChange(toISODate(getTomorrowStr()))}
                           className={`px-2 py-0.5 rounded text-[10px] font-bold cursor-pointer transition-colors ${
                             newRescheduleDate === toISODate(getTomorrowStr())
-                              ? "bg-[#0284c7] text-white"
+                              ? "bg-[#d50f0e] text-white"
                               : "bg-slate-100 hover:bg-slate-200 text-slate-600"
                           }`}
                         >
@@ -1841,7 +1841,7 @@ export default function ReceptionDashboardPage() {
                       type="date"
                       value={newRescheduleDate}
                       onChange={(e) => handleRescheduleDateChange(e.target.value)}
-                      className="w-full px-3 py-2 rounded-lg border border-slate-200 bg-slate-50 focus:bg-white focus:border-[#0284c7] text-xs font-bold text-slate-800 outline-none transition-all cursor-pointer"
+                      className="w-full px-3 py-2 rounded-lg border border-slate-200 bg-slate-50 focus:bg-white focus:border-[#d50f0e] text-xs font-bold text-slate-800 outline-none transition-all cursor-pointer"
                     />
                   </div>
 
@@ -1872,7 +1872,7 @@ export default function ReceptionDashboardPage() {
                               isSelected
                                 ? mode === "Online"
                                   ? "bg-purple-600 text-white border-purple-600 shadow-sm"
-                                  : "bg-[#0284c7] text-white border-[#0284c7] shadow-sm"
+                                  : "bg-[#d50f0e] text-white border-[#d50f0e] shadow-sm"
                                 : "bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100"
                             }`}
                           >
@@ -1898,7 +1898,7 @@ export default function ReceptionDashboardPage() {
 
                     {loadingRescheduleDoctors ? (
                       <div className="flex items-center gap-2 py-3 text-slate-400">
-                        <div className="w-3.5 h-3.5 border-2 border-[#0284c7] border-t-transparent rounded-full animate-spin" />
+                        <div className="w-3.5 h-3.5 border-2 border-[#d50f0e] border-t-transparent rounded-full animate-spin" />
                         <span className="text-[10.5px]">Loading doctors on duty...</span>
                       </div>
                     ) : rescheduleDoctors.length === 0 ? (
@@ -1920,12 +1920,12 @@ export default function ReceptionDashboardPage() {
                               onClick={() => setSelectedRescheduleDoctor(doc)}
                               className={`p-2 rounded-lg border text-left cursor-pointer transition-all ${
                                 isSel
-                                  ? "bg-sky-50 border-[#0284c7] text-[#0284c7] shadow-xs"
+                                  ? "bg-red-50 border-[#d50f0e] text-[#d50f0e] shadow-xs"
                                   : "bg-white border-slate-200 hover:bg-slate-50 text-slate-700"
                               }`}
                             >
                               <div className="font-bold text-xs truncate flex items-center gap-1">
-                                <Stethoscope className="w-3 h-3 text-[#0284c7]" />
+                                <Stethoscope className="w-3 h-3 text-[#d50f0e]" />
                                 {dName}
                               </div>
                               <div className="text-[9.5px] text-slate-400 truncate mt-0.5">
@@ -1951,7 +1951,7 @@ export default function ReceptionDashboardPage() {
                   ) : (
                     <div>
                       <label className="block font-bold text-slate-700 mb-1.5">
-                        New Time Slot: <span className="text-[#0284c7] font-black">{newRescheduleSlot}</span> *
+                        New Time Slot: <span className="text-[#d50f0e] font-black">{newRescheduleSlot}</span> *
                       </label>
 
                       <div className="space-y-2">
@@ -1970,8 +1970,8 @@ export default function ReceptionDashboardPage() {
                                     onClick={() => setNewRescheduleSlot(slot)}
                                     className={`px-2 py-1 rounded-md text-[10.5px] font-bold cursor-pointer transition-all ${
                                       isSel
-                                        ? "bg-[#0284c7] text-white shadow-xs"
-                                        : "bg-white text-slate-700 border border-slate-200 hover:border-sky-300"
+                                        ? "bg-[#d50f0e] text-white shadow-xs"
+                                        : "bg-white text-slate-700 border border-slate-200 hover:border-red-300"
                                     }`}
                                   >
                                     {slot}
@@ -1999,7 +1999,7 @@ export default function ReceptionDashboardPage() {
                     type="button"
                     disabled={isSubmittingReschedule}
                     onClick={handleConfirmReschedule}
-                    className="px-4 py-1.5 rounded-lg text-xs font-extrabold text-white bg-[#0284c7] hover:bg-[#0369a1] shadow-xs transition-all cursor-pointer disabled:opacity-50"
+                    className="px-4 py-1.5 rounded-lg text-xs font-extrabold text-white bg-[#d50f0e] hover:bg-[#b00c0b] shadow-xs transition-all cursor-pointer disabled:opacity-50"
                   >
                     {isSubmittingReschedule ? "Rescheduling..." : "Confirm Reschedule"}
                   </button>
@@ -2054,7 +2054,7 @@ export default function ReceptionDashboardPage() {
                         setSelectedPaymentAppt(target);
                         setIsPaymentModalOpen(true);
                       }}
-                      className="w-full py-3 px-4 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-xs text-left flex items-center justify-between cursor-pointer"
+                      className="w-full py-3 px-4 rounded-xl bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold text-xs text-left flex items-center justify-between cursor-pointer"
                     >
                       <span>Add Medicine Fee</span>
                       <span className="text-[11px] opacity-90">Collect Medicine / Split →</span>
@@ -2191,7 +2191,7 @@ export default function ReceptionDashboardPage() {
                   <div className="flex items-center gap-3">
                     <div
                       className={`w-9 h-9 rounded-xl flex items-center justify-center text-white shadow-xs ${
-                        followUpModalType === "OPTED" ? "bg-[#0284c7]" : "bg-slate-700"
+                        followUpModalType === "OPTED" ? "bg-[#d50f0e]" : "bg-slate-700"
                       }`}
                     >
                       <CalendarDays className="w-5 h-5" />
@@ -2204,7 +2204,7 @@ export default function ReceptionDashboardPage() {
                         <span
                           className={`px-2 py-0.5 rounded-full text-[11px] font-black ${
                             followUpModalType === "OPTED"
-                              ? "bg-sky-100 text-sky-800 border border-sky-300"
+                              ? "bg-red-100 text-sky-800 border border-red-300"
                               : "bg-slate-200 text-slate-800 border border-slate-300"
                           }`}
                         >
@@ -2235,7 +2235,7 @@ export default function ReceptionDashboardPage() {
                       onClick={() => setFollowUpModalType("OPTED")}
                       className={`px-3 py-1 rounded-lg text-xs font-extrabold transition-all cursor-pointer ${
                         followUpModalType === "OPTED"
-                          ? "bg-white text-[#0284c7] shadow-xs"
+                          ? "bg-white text-[#d50f0e] shadow-xs"
                           : "text-slate-600 hover:text-slate-900"
                       }`}
                     >
@@ -2262,7 +2262,7 @@ export default function ReceptionDashboardPage() {
                       value={followUpModalSearch}
                       onChange={(e) => setFollowUpModalSearch(e.target.value)}
                       placeholder="Search patient name, phone, MRN..."
-                      className="w-full pl-9 pr-3 py-1.5 rounded-xl border border-slate-200 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#0284c7]"
+                      className="w-full pl-9 pr-3 py-1.5 rounded-xl border border-slate-200 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#d50f0e]"
                     />
                     {followUpModalSearch && (
                       <button
@@ -2307,7 +2307,7 @@ export default function ReceptionDashboardPage() {
                           {/* Left: Patient Info */}
                           <div className="space-y-1 min-w-0 flex-1">
                             <div className="flex flex-wrap items-center gap-1.5">
-                              <span className="px-1.5 py-0.5 rounded font-black bg-sky-50 text-[#0284c7] border border-sky-200 text-[10px]">
+                              <span className="px-1.5 py-0.5 rounded font-black bg-red-50 text-[#d50f0e] border border-red-200 text-[10px]">
                                 Token #{item.token || idx + 1}
                               </span>
                               <span className="font-extrabold text-slate-900 text-sm truncate">
@@ -2338,7 +2338,7 @@ export default function ReceptionDashboardPage() {
                                   <span>•</span>
                                   <a
                                     href={`tel:${cleanPhone}`}
-                                    className="text-sky-600 hover:underline font-bold inline-flex items-center gap-1"
+                                    className="text-[#d50f0e] hover:underline font-bold inline-flex items-center gap-1"
                                   >
                                     <Phone className="w-3 h-3" />
                                     <span>+91 {cleanPhone}</span>
@@ -2378,7 +2378,7 @@ export default function ReceptionDashboardPage() {
                                 </button>
                                 <a
                                   href={`tel:${cleanPhone}`}
-                                  className="p-1.5 rounded-lg border border-sky-200 bg-sky-50 hover:bg-sky-100 text-[#0284c7] transition-colors"
+                                  className="p-1.5 rounded-lg border border-red-200 bg-red-50 hover:bg-red-100 text-[#d50f0e] transition-colors"
                                   title="Call Patient"
                                 >
                                   <Phone className="w-4 h-4" />
@@ -2393,7 +2393,7 @@ export default function ReceptionDashboardPage() {
                                   setFollowUpModalType(null);
                                   openRescheduleModal(item);
                                 }}
-                                className="px-2.5 py-1 rounded-lg bg-[#0284c7] hover:bg-[#0369a1] text-white text-[11px] font-extrabold flex items-center gap-1 shadow-xs transition-all cursor-pointer"
+                                className="px-2.5 py-1 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white text-[11px] font-extrabold flex items-center gap-1 shadow-xs transition-all cursor-pointer"
                               >
                                 <Calendar className="w-3 h-3" />
                                 <span>Schedule</span>

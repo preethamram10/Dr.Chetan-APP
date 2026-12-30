@@ -195,7 +195,7 @@ export function confirmAndCancelAppointment(
       <>
         {Boolean(branchPhone) && (
           <View style={styles.branchPhoneStrip}>
-            <Ionicons name="call-outline" size={12.5} color="#0369a1" />
+            <Ionicons name="call-outline" size={12.5} color="#b00c0b" />
             <Text style={styles.branchPhoneText} numberOfLines={1}>
               {branchLabel}: {branchPhone}
             </Text>
@@ -709,7 +709,7 @@ export function confirmAndCancelAppointment(
                               {doc.name}
                             </Text>
                             {doc.specialty ? (
-                              <Text style={[styles.docChipSpec, active && { color: "#e0f2fe" }]}>
+                              <Text style={[styles.docChipSpec, active && { color: "#fef2f2" }]}>
                                 {doc.specialty}
                               </Text>
                             ) : null}
@@ -761,7 +761,7 @@ export function confirmAndCancelAppointment(
                           <Text
                             style={[
                               styles.slotCap,
-                              active && { color: "#e0f2fe" },
+                              active && { color: "#fef2f2" },
                               s.isFull && { color: "#ef4444" },
                             ]}
                           >
@@ -807,7 +807,7 @@ export function confirmAndCancelAppointment(
     branchPhoneText: {
       fontSize: 11.5,
       fontWeight: "700",
-      color: "#0369a1",
+      color: "#b00c0b",
     },
     actionsRow: {
       flexDirection: "row",
@@ -826,7 +826,7 @@ export function confirmAndCancelAppointment(
       borderRadius: 10,
     },
     callBtn: {
-      backgroundColor: "#0369a1",
+      backgroundColor: "#b00c0b",
     },
     rescheduleBtn: {
       backgroundColor: "#4d7c0f",

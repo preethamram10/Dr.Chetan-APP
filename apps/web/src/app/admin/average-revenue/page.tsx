@@ -64,7 +64,7 @@ export default function AdminAverageRevenuePage() {
           {/* Top Header Bar */}
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 bg-white p-3.5 px-4 rounded-xl border border-slate-200/90 shadow-2xs">
             <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-xl bg-sky-50 text-sky-700 flex items-center justify-center shadow-2xs">
+              <div className="w-9 h-9 rounded-xl bg-red-50 text-[#b00c0b] flex items-center justify-center shadow-2xs">
                 <TrendingUp className="w-4.5 h-4.5" />
               </div>
               <div>
@@ -72,7 +72,7 @@ export default function AdminAverageRevenuePage() {
                   <h1 className="text-base font-bold text-slate-900 tracking-tight">
                     Average Revenue & Quality Metrics
                   </h1>
-                  <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-sky-50 text-sky-700 border border-sky-200">
+                  <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-red-50 text-[#b00c0b] border border-red-200">
                     High-Performance Fast Read
                   </span>
                 </div>
@@ -87,7 +87,7 @@ export default function AdminAverageRevenuePage() {
                 type="button"
                 onClick={handleBackfill}
                 disabled={isBackfilling}
-                className="flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-sky-600 hover:bg-sky-700 text-white shadow-2xs transition-all disabled:opacity-50 cursor-pointer"
+                className="flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white shadow-2xs transition-all disabled:opacity-50 cursor-pointer"
               >
                 <RefreshCw className={`w-3.5 h-3.5 ${isBackfilling ? "animate-spin" : ""}`} />
                 <span>Sync Summary</span>
@@ -96,8 +96,8 @@ export default function AdminAverageRevenuePage() {
           </div>
 
           {backfillMsg && (
-            <div className="p-2.5 px-3 bg-sky-50 border border-sky-200 text-sky-800 rounded-xl text-xs font-semibold flex items-center gap-2">
-              <Layers className="w-4 h-4 text-sky-600 shrink-0" />
+            <div className="p-2.5 px-3 bg-red-50 border border-red-200 text-sky-800 rounded-xl text-xs font-semibold flex items-center gap-2">
+              <Layers className="w-4 h-4 text-[#d50f0e] shrink-0" />
               <span>{backfillMsg}</span>
             </div>
           )}

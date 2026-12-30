@@ -268,7 +268,7 @@ export default function DoctorNoShowPage() {
 
         {/* Informational Callout */}
         <div className="px-8 pt-4">
-          <div className="p-3.5 bg-sky-50/70 border border-sky-100 rounded-2xl flex items-start gap-3">
+          <div className="p-3.5 bg-red-50/70 border border-red-100 rounded-2xl flex items-start gap-3">
             <Info className="w-4 h-4 text-[#d50f0e] shrink-0 mt-0.5" />
             <div className="text-xs text-slate-600 leading-relaxed">
               <span className="font-bold text-slate-800">Master Schedule Sync:</span> Only doctors assigned to{" "}
@@ -481,7 +481,7 @@ export default function DoctorNoShowPage() {
                     onClick={() => setBranchScope("CURRENT")}
                     className={`py-2 px-3 rounded-xl border text-xs font-bold transition-all text-center ${
                       branchScope === "CURRENT"
-                        ? "border-[#d50f0e] bg-sky-50 text-[#b00c0b] shadow-sm"
+                        ? "border-[#d50f0e] bg-red-50 text-[#b00c0b] shadow-sm"
                         : "border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100"
                     }`}
                   >

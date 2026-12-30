@@ -420,9 +420,9 @@ export default function BranchListScreen() {
               <TouchableOpacity
                 onPress={handleDetectGps}
                 disabled={detectingGps}
-                style={{ backgroundColor: "#e0f2fe", borderRadius: 8, paddingHorizontal: 12, paddingVertical: 10 }}
+                style={{ backgroundColor: "#fef2f2", borderRadius: 8, paddingHorizontal: 12, paddingVertical: 10 }}
               >
-                <Text style={{ fontSize: 11.5, fontWeight: "800", color: "#0284c7" }}>
+                <Text style={{ fontSize: 11.5, fontWeight: "800", color: "#d50f0e" }}>
                   {detectingGps ? "Detecting..." : "Use Current GPS"}
                 </Text>
               </TouchableOpacity>
@@ -432,7 +432,7 @@ export default function BranchListScreen() {
               <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center", marginBottom: 4 }}>
                 <Text style={{ fontSize: 11, fontWeight: "700", color: "#475569" }}>Clinic Wi-Fi Public IPs</Text>
                 <TouchableOpacity onPress={handleDetectIp} disabled={detectingIp}>
-                  <Text style={{ fontSize: 11, fontWeight: "800", color: "#0284c7" }}>
+                  <Text style={{ fontSize: 11, fontWeight: "800", color: "#d50f0e" }}>
                     {detectingIp ? "Fetching..." : "+ Add Current IP"}
                   </Text>
                 </TouchableOpacity>
@@ -448,7 +448,7 @@ export default function BranchListScreen() {
             <TouchableOpacity
               onPress={handleSaveGeo}
               disabled={savingGeo}
-              style={{ backgroundColor: "#0284c7", borderRadius: 10, paddingVertical: 12, alignItems: "center", marginTop: 4 }}
+              style={{ backgroundColor: "#d50f0e", borderRadius: 10, paddingVertical: 12, alignItems: "center", marginTop: 4 }}
             >
               <Text style={{ color: "#fff", fontSize: 13, fontWeight: "800" }}>
                 {savingGeo ? "Saving..." : "Save Settings"}

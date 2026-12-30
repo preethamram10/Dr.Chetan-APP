@@ -19,9 +19,9 @@ import { saveFilters, getFilters } from "../../services/appSession";
 const { width: SCREEN_WIDTH } = Dimensions.get("window");
 
 export const REVENUE_COLORS = {
-  blue: "#0284c7",
-  blueLight: "#e0f2fe",
-  blueDark: "#0369a1",
+  blue: "#d50f0e",
+  blueLight: "#fef2f2",
+  blueDark: "#b00c0b",
   green: "#16a34a",
   greenLight: "#dcfce7",
   amber: "#d97706",
@@ -658,7 +658,7 @@ export function MobileRevenueLedgerView({
               <Text style={styles.heroAmount}>₹{metrics.grandTotal.toLocaleString("en-IN")}</Text>
             </View>
             <View style={styles.heroCountPill}>
-              <Ionicons name="receipt-outline" size={12} color="#0284c7" />
+              <Ionicons name="receipt-outline" size={12} color="#d50f0e" />
               <Text style={styles.heroCountText}>{metrics.count} bills</Text>
             </View>
           </View>
@@ -690,7 +690,7 @@ export function MobileRevenueLedgerView({
           <View style={styles.heroModeBreakdown}>
             <View style={styles.heroModeBoxInClinic}>
               <View style={{ flexDirection: "row", alignItems: "center", gap: 4 }}>
-                <Ionicons name="business-outline" size={12} color="#0369a1" />
+                <Ionicons name="business-outline" size={12} color="#b00c0b" />
                 <Text style={styles.heroModeLabelInClinic}>IN-CLINIC ({metrics.inClinicCount})</Text>
               </View>
               <Text style={styles.heroModeValInClinic}>₹{metrics.inClinicTotal.toLocaleString("en-IN")}</Text>
@@ -1352,16 +1352,16 @@ const styles = StyleSheet.create({
   },
   heroModeBoxInClinic: {
     flex: 1,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderRadius: 10,
     padding: 8,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   heroModeLabelInClinic: {
     fontSize: 9,
     fontWeight: "800",
-    color: "#0369a1",
+    color: "#b00c0b",
     letterSpacing: 0.5,
   },
   heroModeValInClinic: {
@@ -1411,8 +1411,8 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   quickModeBtnActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   quickModeBtnText: {
     fontSize: 11,
@@ -1456,18 +1456,18 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     height: 40,
     borderRadius: 10,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   filterToggleBtnActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   filterToggleBtnText: {
     fontSize: 11.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
 
   /* Date Presets */
@@ -1482,8 +1482,8 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   presetChipActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   presetChipText: {
     fontSize: 11,
@@ -1497,14 +1497,14 @@ const styles = StyleSheet.create({
     backgroundColor: "#ffffff",
     borderRadius: 10,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     padding: 10,
     marginBottom: 12,
   },
   customDateTitle: {
     fontSize: 10.5,
     fontWeight: "800",
-    color: "#0369a1",
+    color: "#b00c0b",
     marginBottom: 6,
   },
   customInputsRow: {
@@ -1555,7 +1555,7 @@ const styles = StyleSheet.create({
   resetActionText: {
     fontSize: 10.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   filterSection: {},
   filterSectionLabel: {
@@ -1578,8 +1578,8 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   filterChipActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   filterChipText: {
     fontSize: 10.5,
@@ -1625,8 +1625,8 @@ const styles = StyleSheet.create({
     padding: 10,
   },
   branchCardSelected: {
-    borderColor: "#0284c7",
-    backgroundColor: "#f0f9ff",
+    borderColor: "#d50f0e",
+    backgroundColor: "#fef2f2",
   },
   branchCardTop: {
     flexDirection: "row",
@@ -1645,7 +1645,7 @@ const styles = StyleSheet.create({
     marginTop: 1,
   },
   branchShareBadge: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 5,
     paddingVertical: 2,
     borderRadius: 4,
@@ -1653,7 +1653,7 @@ const styles = StyleSheet.create({
   branchShareText: {
     fontSize: 9,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   branchCardAmt: {
     fontSize: 14,
@@ -1761,8 +1761,8 @@ const styles = StyleSheet.create({
     borderWidth: 1,
   },
   modeBadgeInClinic: {
-    backgroundColor: "#f0f9ff",
-    borderColor: "#bae6fd",
+    backgroundColor: "#fef2f2",
+    borderColor: "#fecaca",
   },
   modeBadgeOnline: {
     backgroundColor: "#faf5ff",
@@ -1773,7 +1773,7 @@ const styles = StyleSheet.create({
     fontWeight: "800",
   },
   modeBadgeTextInClinic: {
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   modeBadgeTextOnline: {
     color: "#7c3aed",
@@ -1796,11 +1796,11 @@ const styles = StyleSheet.create({
   txMethodTextCounter: { color: "#4338ca" },
   txMethodUpi: { backgroundColor: "#dcfce7" },
   txMethodCash: { backgroundColor: "#fef3c7" },
-  txMethodOther: { backgroundColor: "#e0f2fe" },
+  txMethodOther: { backgroundColor: "#fef2f2" },
   txMethodText: { fontSize: 9.5, fontWeight: "800" },
   txMethodTextUpi: { color: "#16a34a" },
   txMethodTextCash: { color: "#d97706" },
-  txMethodTextOther: { color: "#0284c7" },
+  txMethodTextOther: { color: "#d50f0e" },
 
   /* Pagination Bar */
   paginationBar: {
@@ -1829,7 +1829,7 @@ const styles = StyleSheet.create({
   pageBtnText: {
     fontSize: 11,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   pageBtnTextDisabled: {
     color: "#94a3b8",

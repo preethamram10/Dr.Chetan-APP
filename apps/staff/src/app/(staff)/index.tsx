@@ -38,9 +38,9 @@ import { showToast } from "../../components/ToastHost";
 import { StaffBottomNav, StaffTabType } from "../../components/staff/StaffBottomNav";
 
 const COLORS = {
-  blue: "#0284c7",
-  blueLight: "#e0f2fe",
-  blueDark: "#0369a1",
+  blue: "#d50f0e",
+  blueLight: "#fef2f2",
+  blueDark: "#b00c0b",
   green: "#16a34a",
   greenLight: "#dcfce7",
   amber: "#d97706",
@@ -1313,7 +1313,7 @@ export default function MobileStaffDashboard() {
 
               {/* Shift & Grace Policy Pill */}
               <View style={styles.shiftPolicyPill}>
-                <Ionicons name="time-outline" size={14} color="#0284c7" />
+                <Ionicons name="time-outline" size={14} color="#d50f0e" />
                 <Text style={styles.shiftPolicyText}>
                   {staffShiftType === "MULTI_STRICT" || todayRecord?.shiftType === "MULTI_STRICT"
                     ? `Split Shift: ${shiftHoursText || todayRecord?.shiftHours || (shift1Range && shift2Range ? `${shift1Range} & ${shift2Range}` : "09:00 AM - 01:00 PM & 04:30 PM - 08:30 PM")}`
@@ -1328,7 +1328,7 @@ export default function MobileStaffDashboard() {
                   <View style={{ backgroundColor: "rgba(2, 132, 199, 0.08)", borderRadius: 12, padding: 10, borderWidth: 1, borderColor: "rgba(2, 132, 199, 0.2)" }}>
                     <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center", marginBottom: 6 }}>
                       <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
-                        <View style={{ backgroundColor: "#0284c7", paddingHorizontal: 6, paddingVertical: 2, borderRadius: 4 }}>
+                        <View style={{ backgroundColor: "#d50f0e", paddingHorizontal: 6, paddingVertical: 2, borderRadius: 4 }}>
                           <Text style={{ fontSize: 9.5, fontWeight: "900", color: "#ffffff" }}>SHIFT 1</Text>
                         </View>
                         <Text style={{ fontSize: 11, fontWeight: "700", color: "#0f172a" }}>Morning Session</Text>
@@ -1336,7 +1336,7 @@ export default function MobileStaffDashboard() {
                       {todayRecord?.shift1PunchOutTime ? (
                         <Text style={{ fontSize: 10, fontWeight: "800", color: "#16a34a" }}>✓ Completed</Text>
                       ) : (todayRecord?.shift1PunchInTime || punchInTime) ? (
-                        <Text style={{ fontSize: 10, fontWeight: "800", color: "#0284c7" }}>● Active</Text>
+                        <Text style={{ fontSize: 10, fontWeight: "800", color: "#d50f0e" }}>● Active</Text>
                       ) : (
                         <Text style={{ fontSize: 10, fontWeight: "700", color: "#94a3b8" }}>Pending</Text>
                       )}
@@ -1687,8 +1687,8 @@ export default function MobileStaffDashboard() {
               </View>
 
               <View style={styles.kpiCard}>
-                <View style={[styles.kpiIconBox, { backgroundColor: "#e0f2fe" }]}>
-                  <Ionicons name="calendar-outline" size={18} color="#0284c7" />
+                <View style={[styles.kpiIconBox, { backgroundColor: "#fef2f2" }]}>
+                  <Ionicons name="calendar-outline" size={18} color="#d50f0e" />
                 </View>
                 <Text style={styles.kpiVal}>{monthlyTotalDays}</Text>
                 <Text style={styles.kpiLabel}>Working Days</Text>
@@ -1713,7 +1713,7 @@ export default function MobileStaffDashboard() {
             <View style={styles.dailyHistorySection}>
               <View style={styles.dailyHistoryHeader}>
                 <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
-                  <Ionicons name="calendar-sharp" size={16} color="#0284c7" />
+                  <Ionicons name="calendar-sharp" size={16} color="#d50f0e" />
                   <Text style={styles.dailyHistoryTitle}>DAILY PUNCH & DUTY HISTORY</Text>
                 </View>
                 <Text style={styles.dailyHistoryCount}>{activeDailyLogs.length} Days Logged</Text>
@@ -1732,7 +1732,7 @@ export default function MobileStaffDashboard() {
                   <Ionicons
                     name="calendar-outline"
                     size={13}
-                    color={attendanceMonthFilter === "this_month" ? "#0284c7" : "#64748b"}
+                    color={attendanceMonthFilter === "this_month" ? "#d50f0e" : "#64748b"}
                   />
                   <Text
                     style={[
@@ -1755,7 +1755,7 @@ export default function MobileStaffDashboard() {
                   <Ionicons
                     name="time-outline"
                     size={13}
-                    color={attendanceMonthFilter === "last_month" ? "#0284c7" : "#64748b"}
+                    color={attendanceMonthFilter === "last_month" ? "#d50f0e" : "#64748b"}
                   />
                   <Text
                     style={[
@@ -1857,7 +1857,7 @@ export default function MobileStaffDashboard() {
 
               {loadingWorkReport ? (
                 <View style={{ paddingVertical: 28, alignItems: "center" }}>
-                  <ActivityIndicator size="small" color="#0284c7" />
+                  <ActivityIndicator size="small" color="#d50f0e" />
                   <Text style={{ fontSize: 12, color: "#64748b", marginTop: 8 }}>Checking today&apos;s submission...</Text>
                 </View>
               ) : todayWorkReport ? (
@@ -1952,7 +1952,7 @@ export default function MobileStaffDashboard() {
                   </View>
 
                   <TouchableOpacity
-                    style={{ backgroundColor: "#0284c7", paddingVertical: 13, borderRadius: 12, alignItems: "center", opacity: submittingWorkReport ? 0.6 : 1 }}
+                    style={{ backgroundColor: "#d50f0e", paddingVertical: 13, borderRadius: 12, alignItems: "center", opacity: submittingWorkReport ? 0.6 : 1 }}
                     onPress={handleSubmitWorkReport}
                     disabled={submittingWorkReport}
                     activeOpacity={0.85}
@@ -2102,8 +2102,8 @@ export default function MobileStaffDashboard() {
                               marginTop: 5,
                             }}
                           >
-                            <Ionicons name="document-attach" size={14} color="#0284c7" />
-                            <Text style={{ fontSize: 11, fontWeight: "700", color: "#0284c7" }}>
+                            <Ionicons name="document-attach" size={14} color="#d50f0e" />
+                            <Text style={{ fontSize: 11, fontWeight: "700", color: "#d50f0e" }}>
                               View Attachment Proof (AWS S3)
                             </Text>
                           </TouchableOpacity>
@@ -2128,7 +2128,7 @@ export default function MobileStaffDashboard() {
 
             {/* Payout Direct Deposit Information */}
             <View style={styles.payoutInfoCard}>
-              <Ionicons name="card-outline" size={20} color="#0284c7" />
+              <Ionicons name="card-outline" size={20} color="#d50f0e" />
               <View style={{ flex: 1 }}>
                 <Text style={styles.payoutInfoTitle}>Direct Bank Transfer</Text>
                 <Text style={styles.payoutInfoDesc}>
@@ -2187,7 +2187,7 @@ export default function MobileStaffDashboard() {
             {/* Live Leave Applications List */}
             <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", marginVertical: 10 }}>
               <Text style={styles.sectionTitle}>MY LEAVE APPLICATIONS</Text>
-              {loadingLeaves && <ActivityIndicator size="small" color="#0284c7" />}
+              {loadingLeaves && <ActivityIndicator size="small" color="#d50f0e" />}
             </View>
 
             {leavesList.length === 0 ? (
@@ -2225,7 +2225,7 @@ export default function MobileStaffDashboard() {
                   </View>
 
                   <View style={styles.leaveDatesRow}>
-                    <Ionicons name="calendar-clear-outline" size={15} color="#0284c7" />
+                    <Ionicons name="calendar-clear-outline" size={15} color="#d50f0e" />
                     <Text style={styles.leaveDateText}>
                       {item.fromDate} to {item.toDate}
                     </Text>
@@ -2288,7 +2288,7 @@ export default function MobileStaffDashboard() {
             {/* Location & Time Stamp Row */}
             <View style={styles.verifyDetailsBox}>
               <View style={styles.verifyRow}>
-                <Ionicons name="time-outline" size={16} color="#0284c7" />
+                <Ionicons name="time-outline" size={16} color="#d50f0e" />
                 <Text style={styles.verifyLabel}>Time Stamp:</Text>
                 <Text style={styles.verifyVal}>{currentTime} • {currentDate}</Text>
               </View>
@@ -2305,8 +2305,8 @@ export default function MobileStaffDashboard() {
                   disabled={detectingLocation}
                   style={{ flexDirection: "row", alignItems: "center", gap: 4, paddingVertical: 3, paddingHorizontal: 8, backgroundColor: "#f1f5f9", borderRadius: 6 }}
                 >
-                  <Ionicons name="refresh" size={12} color="#0284c7" />
-                  <Text style={{ fontSize: 10.5, fontWeight: "700", color: "#0284c7" }}>
+                  <Ionicons name="refresh" size={12} color="#d50f0e" />
+                  <Text style={{ fontSize: 10.5, fontWeight: "700", color: "#d50f0e" }}>
                     {detectingLocation ? "Locating..." : "Retry GPS"}
                   </Text>
                 </TouchableOpacity>
@@ -2315,10 +2315,10 @@ export default function MobileStaffDashboard() {
                     onPress={() => {
                       Linking.openURL(`https://www.google.com/maps?q=${detectedCoords.lat},${detectedCoords.lng}`);
                     }}
-                    style={{ flexDirection: "row", alignItems: "center", gap: 4, paddingVertical: 3, paddingHorizontal: 8, backgroundColor: "#e0f2fe", borderRadius: 6 }}
+                    style={{ flexDirection: "row", alignItems: "center", gap: 4, paddingVertical: 3, paddingHorizontal: 8, backgroundColor: "#fef2f2", borderRadius: 6 }}
                   >
-                    <Ionicons name="map-outline" size={12} color="#0369a1" />
-                    <Text style={{ fontSize: 10.5, fontWeight: "700", color: "#0369a1" }}>View on Map ↗</Text>
+                    <Ionicons name="map-outline" size={12} color="#b00c0b" />
+                    <Text style={{ fontSize: 10.5, fontWeight: "700", color: "#b00c0b" }}>View on Map ↗</Text>
                   </TouchableOpacity>
                 )}
               </View>
@@ -2337,7 +2337,7 @@ export default function MobileStaffDashboard() {
               ) : (
                 <View style={styles.selfiePlaceholder}>
                   <View style={styles.cameraIconCircle}>
-                    <Ionicons name="camera" size={32} color="#0284c7" />
+                    <Ionicons name="camera" size={32} color="#d50f0e" />
                   </View>
                   <Text style={styles.selfiePromptTitle}>Facial Verification Required</Text>
                   <Text style={styles.selfiePromptSub}>
@@ -2361,7 +2361,7 @@ export default function MobileStaffDashboard() {
                 onPress={handleTakeSelfie}
                 activeOpacity={0.7}
               >
-                <Ionicons name="refresh-outline" size={16} color="#0284c7" />
+                <Ionicons name="refresh-outline" size={16} color="#d50f0e" />
                 <Text style={styles.retakeBtnText}>Retake Selfie</Text>
               </TouchableOpacity>
             )}
@@ -2526,7 +2526,7 @@ export default function MobileStaffDashboard() {
                     onPress={() => openCalendarPicker("from")}
                     activeOpacity={0.8}
                   >
-                    <Ionicons name="calendar-outline" size={18} color="#0284c7" />
+                    <Ionicons name="calendar-outline" size={18} color="#d50f0e" />
                     <View style={{ flex: 1 }}>
                       <Text style={[styles.datePickerVal, !fromDate && styles.datePickerPlaceholder]}>
                         {fromDate ? formatDisplayDate(fromDate) : "Select Date"}
@@ -2546,7 +2546,7 @@ export default function MobileStaffDashboard() {
                     onPress={() => openCalendarPicker("to")}
                     activeOpacity={0.8}
                   >
-                    <Ionicons name="calendar-outline" size={18} color="#0284c7" />
+                    <Ionicons name="calendar-outline" size={18} color="#d50f0e" />
                     <View style={{ flex: 1 }}>
                       <Text style={[styles.datePickerVal, !toDate && styles.datePickerPlaceholder]}>
                         {toDate ? formatDisplayDate(toDate) : "Select Date"}
@@ -2563,10 +2563,10 @@ export default function MobileStaffDashboard() {
               {/* Total Leave Duration Badge */}
               {leaveDurationDays > 0 ? (
                 <View style={styles.durationBanner}>
-                  <Ionicons name="hourglass-outline" size={15} color="#0284c7" />
+                  <Ionicons name="hourglass-outline" size={15} color="#d50f0e" />
                   <Text style={styles.durationText}>
                     Total Leave Duration:{" "}
-                    <Text style={{ fontWeight: "800", color: "#0284c7" }}>
+                    <Text style={{ fontWeight: "800", color: "#d50f0e" }}>
                       {["1 Hour", "2 Hours", "3 Hours", "4 Hours", "5 Hours", "Half Day"].includes(leaveType) &&
                         leaveDurationDays === 1
                         ? leaveType
@@ -2847,12 +2847,12 @@ const styles = StyleSheet.create({
   headerTitle: { fontSize: 15, fontWeight: "800", color: "#0f172a" },
   headerSub: { fontSize: 11, color: "#64748b", marginTop: 2 },
   staffBadge: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 6,
     paddingVertical: 1.5,
     borderRadius: 4,
   },
-  staffBadgeText: { fontSize: 9, fontWeight: "900", color: "#0284c7" },
+  staffBadgeText: { fontSize: 9, fontWeight: "900", color: "#d50f0e" },
   logoutBtn: {
     width: 36,
     height: 36,
@@ -2893,7 +2893,7 @@ const styles = StyleSheet.create({
     backgroundColor: "#16a34a",
   },
   clockSub: { fontSize: 10.5, fontWeight: "800", color: "#64748b", letterSpacing: 0.8 },
-  clockDateText: { fontSize: 11, color: "#0284c7", fontWeight: "700", marginLeft: "auto" },
+  clockDateText: { fontSize: 11, color: "#d50f0e", fontWeight: "700", marginLeft: "auto" },
   clockDisplay: {
     fontSize: 34,
     fontWeight: "900",
@@ -2905,15 +2905,15 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 6,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 10,
     paddingVertical: 4,
     borderRadius: 20,
     marginBottom: 10,
   },
-  shiftPolicyText: { fontSize: 11, color: "#0369a1", fontWeight: "700" },
+  shiftPolicyText: { fontSize: 11, color: "#b00c0b", fontWeight: "700" },
 
   punchDetailsRow: {
     flexDirection: "row",
@@ -3081,7 +3081,7 @@ const styles = StyleSheet.create({
     color: "#64748b",
   },
   monthToggleTextActive: {
-    color: "#0284c7",
+    color: "#d50f0e",
     fontWeight: "900",
   },
   dailyLogList: {
@@ -3173,7 +3173,7 @@ const styles = StyleSheet.create({
     color: "#64748b",
   },
   statusPillActive: {
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 7,
     paddingVertical: 2,
     borderRadius: 5,
@@ -3181,7 +3181,7 @@ const styles = StyleSheet.create({
   statusPillActiveText: {
     fontSize: 9.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   statusPillPending: {
     backgroundColor: "#f1f5f9",
@@ -3202,7 +3202,7 @@ const styles = StyleSheet.create({
 
   /* Payout Card */
   payoutCard: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     borderRadius: 18,
     padding: 18,
     alignItems: "center",
@@ -3213,7 +3213,7 @@ const styles = StyleSheet.create({
     justifyContent: "space-between",
     width: "100%",
   },
-  payoutMonthLabel: { fontSize: 10.5, fontWeight: "800", color: "#bae6fd", letterSpacing: 0.6 },
+  payoutMonthLabel: { fontSize: 10.5, fontWeight: "800", color: "#fecaca", letterSpacing: 0.6 },
   payoutStatusBadge: {
     backgroundColor: "#16a34a",
     paddingHorizontal: 8,
@@ -3222,7 +3222,7 @@ const styles = StyleSheet.create({
   },
   payoutStatusText: { fontSize: 9, fontWeight: "900", color: "#ffffff" },
   payoutAmount: { fontSize: 34, fontWeight: "900", color: "#ffffff", marginVertical: 6 },
-  payoutSub: { fontSize: 11, color: "#e0f2fe", fontWeight: "600" },
+  payoutSub: { fontSize: 11, color: "#fef2f2", fontWeight: "600" },
   payoutMetricsRow: {
     flexDirection: "row",
     width: "100%",
@@ -3234,7 +3234,7 @@ const styles = StyleSheet.create({
   payoutMetricItem: { flex: 1, alignItems: "center" },
   payoutMetricDivider: { width: 1, backgroundColor: "rgba(255,255,255,0.2)" },
   payoutMetricVal: { fontSize: 13, fontWeight: "800", color: "#ffffff" },
-  payoutMetricLabel: { fontSize: 9.5, color: "#bae6fd", marginTop: 2 },
+  payoutMetricLabel: { fontSize: 9.5, color: "#fecaca", marginTop: 2 },
 
   breakdownCard: {
     backgroundColor: "#ffffff",
@@ -3260,20 +3260,20 @@ const styles = StyleSheet.create({
     marginTop: 4,
   },
   breakdownTotalLabel: { fontSize: 13.5, fontWeight: "800", color: "#0f172a" },
-  breakdownTotalVal: { fontSize: 14, fontWeight: "900", color: "#0284c7" },
+  breakdownTotalVal: { fontSize: 14, fontWeight: "900", color: "#d50f0e" },
 
   payoutInfoCard: {
     flexDirection: "row",
     alignItems: "center",
     gap: 10,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     borderRadius: 12,
     padding: 12,
   },
-  payoutInfoTitle: { fontSize: 12, fontWeight: "800", color: "#0369a1" },
-  payoutInfoDesc: { fontSize: 11, color: "#0284c7", marginTop: 1 },
+  payoutInfoTitle: { fontSize: 12, fontWeight: "800", color: "#b00c0b" },
+  payoutInfoDesc: { fontSize: 11, color: "#d50f0e", marginTop: 1 },
 
   /* Leaves Hero Card */
   leavesHeroCard: {
@@ -3290,7 +3290,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 12,
     paddingVertical: 7,
     borderRadius: 8,
@@ -3444,9 +3444,9 @@ const styles = StyleSheet.create({
   },
   selfiePlaceholder: {
     width: "100%",
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 2,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     borderStyle: "dashed",
     borderRadius: 16,
     padding: 20,
@@ -3457,11 +3457,11 @@ const styles = StyleSheet.create({
     width: 54,
     height: 54,
     borderRadius: 27,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     justifyContent: "center",
     alignItems: "center",
   },
-  selfiePromptTitle: { fontSize: 13, fontWeight: "800", color: "#0369a1" },
+  selfiePromptTitle: { fontSize: 13, fontWeight: "800", color: "#b00c0b" },
   selfiePromptSub: {
     fontSize: 11,
     color: "#64748b",
@@ -3472,7 +3472,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 6,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 16,
     paddingVertical: 9,
     borderRadius: 10,
@@ -3511,7 +3511,7 @@ const styles = StyleSheet.create({
     gap: 4,
     paddingVertical: 4,
   },
-  retakeBtnText: { fontSize: 11.5, color: "#0284c7", fontWeight: "700" },
+  retakeBtnText: { fontSize: 11.5, color: "#d50f0e", fontWeight: "700" },
 
   confirmPunchBtn: {
     flexDirection: "row",
@@ -3546,8 +3546,8 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   typePillActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   typePillText: { fontSize: 11, fontWeight: "700", color: "#475569" },
   typePillTextActive: { color: "#ffffff" },
@@ -3563,7 +3563,7 @@ const styles = StyleSheet.create({
     color: "#0f172a",
   },
   submitLeaveBtn: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingVertical: 13,
     borderRadius: 12,
     alignItems: "center",
@@ -3604,9 +3604,9 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 6,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     borderRadius: 8,
     paddingHorizontal: 10,
     paddingVertical: 6,
@@ -3614,7 +3614,7 @@ const styles = StyleSheet.create({
   },
   durationText: {
     fontSize: 11.5,
-    color: "#0369a1",
+    color: "#b00c0b",
     fontWeight: "600",
   },
 
@@ -3724,7 +3724,7 @@ const styles = StyleSheet.create({
     backgroundColor: "transparent",
   },
   calDayCircleSelected: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
   },
   calDayCircleToday: {
     borderWidth: 1.5,
@@ -3756,12 +3756,12 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     paddingVertical: 5.5,
     borderRadius: 8,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
   },
   calQuickBtnText: {
     fontSize: 11,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   proofModalBackdrop: {
     flex: 1,

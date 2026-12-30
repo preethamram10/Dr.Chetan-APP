@@ -367,21 +367,21 @@ export default function HRAttendanceScreen() {
           }}
           activeOpacity={0.7}
         >
-          <Ionicons name="refresh" size={18} color="#0284c7" />
+          <Ionicons name="refresh" size={18} color="#d50f0e" />
         </TouchableOpacity>
       </View>
 
       <ScrollView
         style={styles.scroll}
         contentContainerStyle={styles.content}
-        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#0284c7"]} />}
+        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={onRefresh} colors={["#d50f0e"]} />}
         keyboardShouldPersistTaps="handled"
       >
         {/* DATE & QUICK SELECTOR */}
         <View style={styles.dateSelectorCard}>
           <View style={styles.dateRow}>
             <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
-              <Ionicons name="calendar-outline" size={16} color="#0284c7" />
+              <Ionicons name="calendar-outline" size={16} color="#d50f0e" />
               <Text style={styles.dateDisplayTitle}>{formattedDisplayDate}</Text>
             </View>
             <View style={styles.quickDateToggle}>
@@ -438,8 +438,8 @@ export default function HRAttendanceScreen() {
             <Text style={[styles.metricNumber, { color: "#d97706" }]}>{counts.late}</Text>
             <Text style={styles.metricLabel}>Late</Text>
           </View>
-          <View style={[styles.metricCard, { borderLeftColor: "#0284c7", borderLeftWidth: 3 }]}>
-            <Text style={[styles.metricNumber, { color: "#0284c7" }]}>{counts.onLeave}</Text>
+          <View style={[styles.metricCard, { borderLeftColor: "#d50f0e", borderLeftWidth: 3 }]}>
+            <Text style={[styles.metricNumber, { color: "#d50f0e" }]}>{counts.onLeave}</Text>
             <Text style={styles.metricLabel}>On Leave</Text>
           </View>
         </View>
@@ -489,7 +489,7 @@ export default function HRAttendanceScreen() {
 
         {loading && !refreshing ? (
           <View style={styles.loadingBox}>
-            <ActivityIndicator size="small" color="#0284c7" />
+            <ActivityIndicator size="small" color="#d50f0e" />
             <Text style={styles.loadingText}>Loading attendance punches...</Text>
           </View>
         ) : filteredRecords.length === 0 ? (
@@ -518,8 +518,8 @@ export default function HRAttendanceScreen() {
               badgeBg = "#fef3c7";
               badgeColor = "#d97706";
             } else if (isOnLeave) {
-              badgeBg = "#e0f2fe";
-              badgeColor = "#0284c7";
+              badgeBg = "#fef2f2";
+              badgeColor = "#d50f0e";
             } else if (isAbsent) {
               badgeBg = "#fee2e2";
               badgeColor = "#ef4444";
@@ -553,18 +553,18 @@ export default function HRAttendanceScreen() {
                 {item.shiftType === "MULTI_STRICT" || Boolean(item.shift2PunchInTime || item.shift2PunchOutTime || item.shift2Start) ? (
                   <View style={{ marginTop: 10, gap: 7 }}>
                     {/* Shift 1 Strip */}
-                    <View style={{ backgroundColor: "#f0f9ff", borderRadius: 10, padding: 8, borderWidth: 1, borderColor: "#bae6fd" }}>
+                    <View style={{ backgroundColor: "#fef2f2", borderRadius: 10, padding: 8, borderWidth: 1, borderColor: "#fecaca" }}>
                       <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center", marginBottom: 4 }}>
                         <View style={{ flexDirection: "row", alignItems: "center", gap: 5 }}>
-                          <View style={{ backgroundColor: "#0284c7", paddingHorizontal: 5, paddingVertical: 1.5, borderRadius: 4 }}>
+                          <View style={{ backgroundColor: "#d50f0e", paddingHorizontal: 5, paddingVertical: 1.5, borderRadius: 4 }}>
                             <Text style={{ fontSize: 9, fontWeight: "900", color: "#ffffff" }}>SHIFT 1</Text>
                           </View>
-                          <Text style={{ fontSize: 10, fontWeight: "700", color: "#0369a1" }}>Morning Shift</Text>
+                          <Text style={{ fontSize: 10, fontWeight: "700", color: "#b00c0b" }}>Morning Shift</Text>
                         </View>
                         {item.shift1PunchOutTime ? (
                           <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#16a34a" }}>✓ Completed</Text>
                         ) : (item.shift1PunchInTime || item.punchInTime) ? (
-                          <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#0284c7" }}>● Active</Text>
+                          <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#d50f0e" }}>● Active</Text>
                         ) : (
                           <Text style={{ fontSize: 9.5, fontWeight: "700", color: "#94a3b8" }}>Pending</Text>
                         )}
@@ -595,8 +595,8 @@ export default function HRAttendanceScreen() {
                                 onPress={() => openMap(item.shift1PunchInLocation || item.punchInLocation, item.shift1PunchInCoords || item.punchInCoords)}
                                 style={{ flexDirection: "row", alignItems: "center", gap: 2, marginTop: 1 }}
                               >
-                                <Ionicons name="location" size={9} color="#0284c7" />
-                                <Text style={{ fontSize: 8.5, color: "#0284c7", fontWeight: "700", maxWidth: 95 }} numberOfLines={1}>
+                                <Ionicons name="location" size={9} color="#d50f0e" />
+                                <Text style={{ fontSize: 8.5, color: "#d50f0e", fontWeight: "700", maxWidth: 95 }} numberOfLines={1}>
                                   {item.shift1PunchInLocation || item.punchInLocation}
                                 </Text>
                               </TouchableOpacity>
@@ -614,8 +614,8 @@ export default function HRAttendanceScreen() {
                                 onPress={() => openMap(item.shift1PunchOutLocation, item.shift1PunchOutCoords)}
                                 style={{ flexDirection: "row", alignItems: "center", gap: 2, marginTop: 1 }}
                               >
-                                <Ionicons name="location" size={9} color="#0284c7" />
-                                <Text style={{ fontSize: 8.5, color: "#0284c7", fontWeight: "700", maxWidth: 95 }} numberOfLines={1}>
+                                <Ionicons name="location" size={9} color="#d50f0e" />
+                                <Text style={{ fontSize: 8.5, color: "#d50f0e", fontWeight: "700", maxWidth: 95 }} numberOfLines={1}>
                                   {item.shift1PunchOutLocation}
                                 </Text>
                               </TouchableOpacity>
@@ -729,7 +729,7 @@ export default function HRAttendanceScreen() {
                     {/* Total Hours & Logs Footnote */}
                     <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center", paddingTop: 2, paddingHorizontal: 2 }}>
                       <Text style={{ fontSize: 10.5, color: "#475569" }}>
-                        Total Hours: <Text style={{ color: "#0284c7", fontWeight: "800" }}>{item.workingHours && item.workingHours !== "-" ? item.workingHours : "—"}</Text>
+                        Total Hours: <Text style={{ color: "#d50f0e", fontWeight: "800" }}>{item.workingHours && item.workingHours !== "-" ? item.workingHours : "—"}</Text>
                       </Text>
                       <View style={{ backgroundColor: "#e2e8f0", paddingHorizontal: 6, paddingVertical: 1.5, borderRadius: 4 }}>
                         <Text style={{ fontSize: 9.5, fontWeight: "800", color: "#334155" }}>
@@ -759,7 +759,7 @@ export default function HRAttendanceScreen() {
                     <View style={styles.timingDivider} />
                     <View style={styles.timingCol}>
                       <Text style={styles.timingLabel}>Total Hours</Text>
-                      <Text style={[styles.timingValue, { color: "#0284c7", fontWeight: "800" }]}>
+                      <Text style={[styles.timingValue, { color: "#d50f0e", fontWeight: "800" }]}>
                         {item.workingHours && item.workingHours !== "-" ? item.workingHours : "—"}
                       </Text>
                     </View>
@@ -774,8 +774,8 @@ export default function HRAttendanceScreen() {
                         onPress={() => openMap(item.punchInLocation, item.punchInCoords)}
                         style={{ flexDirection: "row", alignItems: "center", gap: 4, flex: 1 }}
                       >
-                        <Ionicons name="location-outline" size={12} color="#0284c7" />
-                        <Text style={[styles.footnoteText, { color: "#0284c7", fontWeight: "700" }]} numberOfLines={1}>
+                        <Ionicons name="location-outline" size={12} color="#d50f0e" />
+                        <Text style={[styles.footnoteText, { color: "#d50f0e", fontWeight: "700" }]} numberOfLines={1}>
                           {item.punchInLocation} ↗
                         </Text>
                       </TouchableOpacity>
@@ -793,7 +793,7 @@ export default function HRAttendanceScreen() {
                         }
                         activeOpacity={0.8}
                       >
-                        <Ionicons name="camera" size={11} color="#0284c7" />
+                        <Ionicons name="camera" size={11} color="#d50f0e" />
                         <Text style={styles.photoPillText}>Photo</Text>
                       </TouchableOpacity>
                     )}
@@ -819,8 +819,8 @@ export default function HRAttendanceScreen() {
                     onPress={() => openMap(previewPhoto.location, previewPhoto.coords)}
                     style={{ flexDirection: "row", alignItems: "center", gap: 3, marginTop: 3 }}
                   >
-                    <Ionicons name="location" size={12} color="#0284c7" />
-                    <Text style={[styles.photoModalSub, { color: "#0284c7", fontWeight: "700" }]} numberOfLines={1}>
+                    <Ionicons name="location" size={12} color="#d50f0e" />
+                    <Text style={[styles.photoModalSub, { color: "#d50f0e", fontWeight: "700" }]} numberOfLines={1}>
                       {previewPhoto.location} ↗ (View on Map)
                     </Text>
                   </TouchableOpacity>
@@ -859,7 +859,7 @@ const styles = StyleSheet.create({
   refreshBtn: {
     padding: 7,
     borderRadius: 8,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
   },
   scroll: { flex: 1 },
   content: { padding: 14, gap: 12 },
@@ -896,7 +896,7 @@ const styles = StyleSheet.create({
     borderRadius: 6,
   },
   quickDateBtnActive: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
   },
   quickDateText: {
     fontSize: 11,
@@ -925,8 +925,8 @@ const styles = StyleSheet.create({
     borderColor: "#e2e8f0",
   },
   branchPillActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   branchPillText: {
     fontSize: 11.5,
@@ -1124,17 +1124,17 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 3,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 6,
     paddingVertical: 2.5,
     borderRadius: 6,
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   photoPillText: {
     fontSize: 10,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
 
   // Loading & Empty

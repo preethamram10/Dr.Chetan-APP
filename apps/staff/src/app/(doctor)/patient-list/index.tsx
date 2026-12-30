@@ -26,8 +26,8 @@ const PAGE_SIZE = 25;
 type SessionTab = "TODAY" | "YESTERDAY" | "ALL";
 
 const COLORS = {
-  primary: "#0284c7",
-  primaryDark: "#0369a1",
+  primary: "#d50f0e",
+  primaryDark: "#b00c0b",
   white: "#ffffff",
   textDark: "#0f172a",
   textMuted: "#64748b",

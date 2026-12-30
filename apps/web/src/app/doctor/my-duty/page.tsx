@@ -173,7 +173,7 @@ export default function DoctorMyDutyPage() {
               type="button"
               onClick={() => setActiveTab("attendance")}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-extrabold cursor-pointer transition ${
-                activeTab === "attendance" ? "bg-[#0284c7] text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
+                activeTab === "attendance" ? "bg-[#d50f0e] text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
               }`}
             >
               <Clock className="w-3.5 h-3.5" />
@@ -183,7 +183,7 @@ export default function DoctorMyDutyPage() {
               type="button"
               onClick={() => setActiveTab("daily_work")}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-extrabold cursor-pointer transition ${
-                activeTab === "daily_work" ? "bg-[#0284c7] text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
+                activeTab === "daily_work" ? "bg-[#d50f0e] text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
               }`}
             >
               <Briefcase className="w-3.5 h-3.5" />
@@ -193,7 +193,7 @@ export default function DoctorMyDutyPage() {
               type="button"
               onClick={() => setActiveTab("leaves")}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-extrabold cursor-pointer transition ${
-                activeTab === "leaves" ? "bg-[#0284c7] text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
+                activeTab === "leaves" ? "bg-[#d50f0e] text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
               }`}
             >
               <Calendar className="w-3.5 h-3.5" />

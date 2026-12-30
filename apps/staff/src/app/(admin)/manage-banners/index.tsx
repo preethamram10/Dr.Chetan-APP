@@ -41,7 +41,7 @@ export default function MobileManageBannersScreen() {
         {banners.map((b) => (
           <View key={b.id} style={styles.bannerCard}>
             <View style={styles.bannerVisual}>
-              <Ionicons name="image" size={24} color="#0284c7" />
+              <Ionicons name="image" size={24} color="#d50f0e" />
               <View style={{ flex: 1 }}>
                 <Text style={styles.bannerTitle}>{b.title}</Text>
                 <Text style={styles.audience}>{b.audience}</Text>

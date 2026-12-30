@@ -173,7 +173,7 @@ export default function TargetManagementPage() {
           <div className="flex items-center justify-between flex-wrap gap-4">
             <div>
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold">
+                <div className="w-8 h-8 rounded-lg bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                   <Target className="w-4 h-4" />
                 </div>
                 <h1 className="text-base font-extrabold text-slate-900">
@@ -213,7 +213,7 @@ export default function TargetManagementPage() {
 
               {/* Month Selector (Historical, Current & Next Month) */}
               <div className="flex items-center gap-1.5 bg-white border border-slate-200 rounded-xl px-2.5 py-1.5 shadow-2xs">
-                <Calendar className="w-4 h-4 text-[#0284c7]" />
+                <Calendar className="w-4 h-4 text-[#d50f0e]" />
                 <select
                   value={selectedMonth}
                   onChange={(e) => setSelectedMonth(e.target.value)}
@@ -297,10 +297,10 @@ export default function TargetManagementPage() {
               <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">
                 Overall Progress
               </span>
-              <p className="text-2xl font-black text-[#0284c7] mt-1">{overallPercentage}%</p>
+              <p className="text-2xl font-black text-[#d50f0e] mt-1">{overallPercentage}%</p>
               <div className="w-full bg-slate-100 rounded-full h-1.5 mt-2 overflow-hidden">
                 <div
-                  className="bg-[#0284c7] h-full rounded-full transition-all duration-500"
+                  className="bg-[#d50f0e] h-full rounded-full transition-all duration-500"
                   style={{ width: `${Math.min(100, overallPercentage)}%` }}
                 />
               </div>
@@ -372,7 +372,7 @@ export default function TargetManagementPage() {
                         <tr key={b.branchId} className="hover:bg-slate-50/70 transition-colors">
                           <td className="py-3.5 px-4 font-black text-slate-900">
                             <div className="flex items-center gap-2">
-                              <Building2 className="w-3.5 h-3.5 text-[#0284c7]" />
+                              <Building2 className="w-3.5 h-3.5 text-[#d50f0e]" />
                               <span>{b.branch}</span>
                             </div>
                             <span className="text-[10px] text-slate-400 font-semibold pl-5.5">
@@ -394,7 +394,7 @@ export default function TargetManagementPage() {
 
                           <td className="py-3.5 px-4 min-w-[130px]">
                             <div className="flex items-center justify-between text-[11px] font-extrabold mb-1">
-                              <span className="text-[#0284c7]">{b.percentage}%</span>
+                              <span className="text-[#d50f0e]">{b.percentage}%</span>
                             </div>
                             <div className="w-full bg-slate-100 rounded-full h-1.5 overflow-hidden">
                               <div
@@ -402,7 +402,7 @@ export default function TargetManagementPage() {
                                   b.percentage >= 100
                                     ? "bg-emerald-500"
                                     : b.percentage >= 75
-                                    ? "bg-[#0284c7]"
+                                    ? "bg-[#d50f0e]"
                                     : b.percentage >= 40
                                     ? "bg-amber-500"
                                     : "bg-rose-500"
@@ -422,7 +422,7 @@ export default function TargetManagementPage() {
                                 b.status === "Achieved"
                                   ? "bg-emerald-50 text-emerald-700 border-emerald-200"
                                   : b.status === "On Track"
-                                  ? "bg-sky-50 text-sky-700 border-sky-200"
+                                  ? "bg-red-50 text-[#b00c0b] border-red-200"
                                   : b.status === "In Progress"
                                   ? "bg-amber-50 text-amber-700 border-amber-200"
                                   : b.status === "Not Set"
@@ -468,7 +468,7 @@ export default function TargetManagementPage() {
                               <button
                                 type="button"
                                 onClick={() => handleOpenEdit(b)}
-                                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-sky-50 text-[#0284c7] hover:bg-[#0284c7] hover:text-white border border-sky-200 text-xs font-extrabold transition-all cursor-pointer shadow-2xs"
+                                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-red-50 text-[#d50f0e] hover:bg-[#d50f0e] hover:text-white border border-red-200 text-xs font-extrabold transition-all cursor-pointer shadow-2xs"
                               >
                                 <Edit2 className="w-3 h-3" />
                                 <span>{b.targetGoal > 0 ? "Edit Target" : "Set Target"}</span>
@@ -511,7 +511,7 @@ export default function TargetManagementPage() {
                 <label className="block font-bold text-slate-700 text-xs mb-1">
                   Target Revenue Amount (₹)
                 </label>
-                <div className="flex items-center gap-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 focus-within:ring-2 focus-within:ring-sky-500">
+                <div className="flex items-center gap-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 focus-within:ring-2 focus-within:ring-[#d50f0e]">
                   <span className="font-bold text-slate-500 text-sm">₹</span>
                   <input
                     type="number"
@@ -545,7 +545,7 @@ export default function TargetManagementPage() {
                 type="button"
                 disabled={isSavingTarget}
                 onClick={handleSaveTarget}
-                className="flex-1 py-2 rounded-lg bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-xs shadow-xs disabled:opacity-50"
+                className="flex-1 py-2 rounded-lg bg-[#d50f0e] hover:bg-[#b00c0b] text-white font-extrabold text-xs shadow-xs disabled:opacity-50"
               >
                 {isSavingTarget ? "Saving..." : "Save Target"}
               </button>

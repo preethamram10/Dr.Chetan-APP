@@ -34,7 +34,7 @@ export const StaffBottomNav: React.FC<StaffBottomNavProps> = ({
         <Ionicons
           name={activeTab === "attendance" ? "finger-print" : "finger-print-outline"}
           size={22}
-          color={activeTab === "attendance" ? "#0284c7" : "#64748b"}
+          color={activeTab === "attendance" ? "#d50f0e" : "#64748b"}
         />
         <Text
           style={[
@@ -55,7 +55,7 @@ export const StaffBottomNav: React.FC<StaffBottomNavProps> = ({
         <Ionicons
           name={activeTab === "work_report" ? "document-text" : "document-text-outline"}
           size={22}
-          color={activeTab === "work_report" ? "#0284c7" : "#64748b"}
+          color={activeTab === "work_report" ? "#d50f0e" : "#64748b"}
         />
         <Text
           style={[
@@ -76,7 +76,7 @@ export const StaffBottomNav: React.FC<StaffBottomNavProps> = ({
         <Ionicons
           name={activeTab === "payroll" ? "wallet" : "wallet-outline"}
           size={22}
-          color={activeTab === "payroll" ? "#0284c7" : "#64748b"}
+          color={activeTab === "payroll" ? "#d50f0e" : "#64748b"}
         />
         <Text
           style={[
@@ -97,7 +97,7 @@ export const StaffBottomNav: React.FC<StaffBottomNavProps> = ({
         <Ionicons
           name={activeTab === "leaves" ? "calendar" : "calendar-outline"}
           size={22}
-          color={activeTab === "leaves" ? "#0284c7" : "#64748b"}
+          color={activeTab === "leaves" ? "#d50f0e" : "#64748b"}
         />
         <Text
           style={[
@@ -137,7 +137,7 @@ const styles = StyleSheet.create({
     letterSpacing: 0.2,
   },
   tabLabelActive: {
-    color: "#0284c7",
+    color: "#d50f0e",
     fontWeight: "700",
   },
   tabLabelInactive: {

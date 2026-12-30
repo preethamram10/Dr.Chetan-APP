@@ -125,7 +125,7 @@ export const PatientCard = memo(function PatientCard({
                   {locked ? (
                     <Ionicons name="lock-closed" size={9} color="#b45309" />
                   ) : canEdit ? (
-                    <Ionicons name="pencil" size={9} color="#0284c7" />
+                    <Ionicons name="pencil" size={9} color="#d50f0e" />
                   ) : null}
                 </TouchableOpacity>
               );
@@ -151,7 +151,7 @@ export const PatientCard = memo(function PatientCard({
         <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
           {totalVisits > 0 && (
             <View style={styles.visitsBadge}>
-              <Ionicons name="repeat" size={11} color="#0284c7" />
+              <Ionicons name="repeat" size={11} color="#d50f0e" />
               <Text style={styles.visitsText}>
                 {totalVisits} {totalVisits === 1 ? "Visit" : "Visits"}
               </Text>
@@ -200,7 +200,7 @@ export const PatientCard = memo(function PatientCard({
       {/* Phone + Action Buttons */}
       <View style={styles.cardBottomRow}>
         <View style={styles.phoneRow}>
-          <Ionicons name="call-outline" size={13} color="#0284c7" />
+          <Ionicons name="call-outline" size={13} color="#d50f0e" />
           <Text style={styles.phoneText}>{displayPhone}</Text>
         </View>
         <View style={styles.actionBtns}>
@@ -210,7 +210,7 @@ export const PatientCard = memo(function PatientCard({
             activeOpacity={0.7}
           >
             <Text style={styles.historyBtnText}>History & Rx</Text>
-            <Ionicons name="chevron-forward" size={12} color="#0284c7" />
+            <Ionicons name="chevron-forward" size={12} color="#d50f0e" />
           </TouchableOpacity>
         </View>
       </View>
@@ -296,9 +296,9 @@ const styles = StyleSheet.create({
     borderRadius: 4,
   },
   sourceBadgeEditable: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   sourceBadgeLocked: {
     backgroundColor: "#fffbeb",
@@ -332,9 +332,9 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 3,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 8,
     paddingVertical: 3,
     borderRadius: 8,
@@ -342,7 +342,7 @@ const styles = StyleSheet.create({
   visitsText: {
     fontSize: 10.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   infoRow: {
     flexDirection: "row",
@@ -385,9 +385,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     paddingVertical: 4,
     borderRadius: 8,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
   },
   moreBtn: {
     width: 28,
@@ -402,6 +402,6 @@ const styles = StyleSheet.create({
   historyBtnText: {
     fontSize: 11,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
 });

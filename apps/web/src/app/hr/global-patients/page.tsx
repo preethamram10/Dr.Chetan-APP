@@ -215,7 +215,7 @@ function GlobalPatientsContent() {
           <div className="flex items-center justify-between flex-wrap gap-4">
             <div>
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-sky-50 text-[#0284c7] flex items-center justify-center font-bold">
+                <div className="w-8 h-8 rounded-lg bg-red-50 text-[#d50f0e] flex items-center justify-center font-bold">
                   <Globe className="w-4 h-4" />
                 </div>
                 <h1 className="text-base font-extrabold text-slate-900 tracking-tight">
@@ -240,7 +240,7 @@ function GlobalPatientsContent() {
                   placeholder="Search MRN, Name, Phone..."
                   value={searchTerm}
                   onChange={(e) => handleSearchChange(e.target.value)}
-                  className="pl-8 pr-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500 w-52 sm:w-64"
+                  className="pl-8 pr-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e] w-52 sm:w-64"
                 />
                 {searchTerm && (
                   <button
@@ -256,7 +256,7 @@ function GlobalPatientsContent() {
               <select
                 value={selectedBranch}
                 onChange={(e) => handleBranchChange(e.target.value)}
-                className="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500 cursor-pointer"
+                className="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e] cursor-pointer"
               >
                 {branches.map((b) => (
                   <option key={b} value={b}>
@@ -269,7 +269,7 @@ function GlobalPatientsContent() {
               <select
                 value={selectedDoctor}
                 onChange={(e) => handleDoctorChange(e.target.value)}
-                className="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500 cursor-pointer"
+                className="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e] cursor-pointer"
               >
                 {doctors.map((d) => (
                   <option key={d} value={d}>
@@ -282,7 +282,7 @@ function GlobalPatientsContent() {
               <select
                 value={sortBy}
                 onChange={(e) => handleSortChange(e.target.value as any)}
-                className="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500 cursor-pointer"
+                className="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e] cursor-pointer"
               >
                 <option value="newest">Newest to Oldest</option>
                 <option value="oldest">Oldest to Newest</option>
@@ -297,14 +297,14 @@ function GlobalPatientsContent() {
                 className="p-1.5 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-lg text-slate-600 transition"
                 title="Refresh master directory"
               >
-                <RefreshCw className={`w-3.5 h-3.5 text-sky-600 ${refreshing ? "animate-spin" : ""}`} />
+                <RefreshCw className={`w-3.5 h-3.5 text-[#d50f0e] ${refreshing ? "animate-spin" : ""}`} />
               </button>
 
               {/* Export CSV Button */}
               <button
                 onClick={handleExportCSV}
                 disabled={totalCount === 0 || exporting}
-                className="flex items-center gap-1.5 px-3 py-1.5 bg-[#0284c7] hover:bg-[#0369a1] disabled:opacity-50 text-white text-xs font-bold rounded-lg shadow-2xs transition-colors"
+                className="flex items-center gap-1.5 px-3 py-1.5 bg-[#d50f0e] hover:bg-[#b00c0b] disabled:opacity-50 text-white text-xs font-bold rounded-lg shadow-2xs transition-colors"
               >
                 <Download className={`w-3.5 h-3.5 ${exporting ? "animate-bounce" : ""}`} />
                 <span>{exporting ? "Exporting..." : "Export Master List"}</span>
@@ -337,7 +337,7 @@ function GlobalPatientsContent() {
                     <tr>
                       <td colSpan={9} className="py-12 text-center text-slate-400">
                         <div className="flex flex-col items-center justify-center gap-2">
-                          <RefreshCw className="w-5 h-5 animate-spin text-sky-600" />
+                          <RefreshCw className="w-5 h-5 animate-spin text-[#d50f0e]" />
                           <span className="text-xs font-semibold">Loading master patient directory...</span>
                         </div>
                       </td>
@@ -369,18 +369,18 @@ function GlobalPatientsContent() {
 
                           {/* Patient MRN / ID */}
                           <td className="py-3 px-4">
-                            <span className="text-[10.5px] font-mono font-black text-sky-700 bg-sky-50 px-2 py-0.5 rounded border border-sky-200 inline-block">
+                            <span className="text-[10.5px] font-mono font-black text-[#b00c0b] bg-red-50 px-2 py-0.5 rounded border border-red-200 inline-block">
                               {item.mrn}
                             </span>
                           </td>
 
                           {/* Patient Name & Phone */}
                           <td className="py-3 px-4">
-                            <span className="font-bold text-slate-900 group-hover:text-sky-700 transition-colors">
+                            <span className="font-bold text-slate-900 group-hover:text-[#b00c0b] transition-colors">
                               {item.name}
                             </span>
                             <p className="text-[11px] text-slate-400 flex items-center gap-1 mt-0.5">
-                              <Phone className="w-3 h-3 text-[#0284c7]" />
+                              <Phone className="w-3 h-3 text-[#d50f0e]" />
                               <span>{item.phone}</span>
                             </p>
                             {Array.isArray(item.phoneLogs) && item.phoneLogs.length > 0 && (
@@ -393,7 +393,7 @@ function GlobalPatientsContent() {
                                     <span className="font-bold text-slate-700">
                                       {log.previousPhone} → {log.newPhone}
                                     </span>{" "}
-                                    <span className="font-semibold text-[#0284c7]">
+                                    <span className="font-semibold text-[#d50f0e]">
                                       by {formatSourceRoleLabel(log.changedByRole)}
                                     </span>
                                     <div className="text-[9.5px] text-slate-400">
@@ -442,7 +442,7 @@ function GlobalPatientsContent() {
 
                           {/* Visits */}
                           <td className="py-3 px-3 text-center">
-                            <span className="font-black text-[#0284c7] bg-sky-50 px-2.5 py-0.5 rounded-full text-xs border border-sky-100">
+                            <span className="font-black text-[#d50f0e] bg-red-50 px-2.5 py-0.5 rounded-full text-xs border border-red-100">
                               {item.totalVisits}
                             </span>
                           </td>
@@ -474,7 +474,7 @@ function GlobalPatientsContent() {
                                 className="inline-flex items-center gap-1 px-2 py-1 bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 rounded-md text-[11px] font-bold transition shadow-2xs cursor-pointer"
                                 title="Change Mobile Number (Keeps same Patient ID)"
                               >
-                                <Phone className="w-3 h-3 text-[#0284c7]" />
+                                <Phone className="w-3 h-3 text-[#d50f0e]" />
                                 <span>Change Mobile</span>
                               </button>
 
@@ -517,7 +517,7 @@ function GlobalPatientsContent() {
                   <select
                     value={pageSize}
                     onChange={(e) => handlePageSizeChange(Number(e.target.value))}
-                    className="px-2 py-1 rounded-md border border-slate-200 text-xs font-bold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-sky-500 cursor-pointer"
+                    className="px-2 py-1 rounded-md border border-slate-200 text-xs font-bold text-slate-700 bg-white focus:outline-none focus:ring-1 focus:ring-[#d50f0e] cursor-pointer"
                   >
                     <option value={25}>25 / page</option>
                     <option value={50}>50 / page</option>
@@ -559,12 +559,12 @@ function GlobalPatientsContent() {
               {/* Modal Header */}
               <div className="flex items-center justify-between p-4 border-b border-slate-100 bg-slate-50/70">
                 <div className="flex items-center gap-2">
-                  <div className="w-8 h-8 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center font-bold">
+                  <div className="w-8 h-8 rounded-lg bg-red-100 text-[#b00c0b] flex items-center justify-center font-bold">
                     <User className="w-4 h-4" />
                   </div>
                   <div>
                     <h3 className="font-extrabold text-slate-900 text-sm">{selectedPatient.name}</h3>
-                    <span className="text-[10px] font-black text-sky-700 bg-sky-50 px-1.5 py-0.2 rounded border border-sky-200">
+                    <span className="text-[10px] font-black text-[#b00c0b] bg-red-50 px-1.5 py-0.2 rounded border border-red-200">
                       MRN: {selectedPatient.mrn}
                     </span>
                   </div>
@@ -589,7 +589,7 @@ function GlobalPatientsContent() {
                   <div>
                     <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Mobile Number</span>
                     <div className="font-bold text-slate-900 mt-0.5 flex items-center gap-1.5">
-                      <Phone className="w-3.5 h-3.5 text-sky-600" />
+                      <Phone className="w-3.5 h-3.5 text-[#d50f0e]" />
                       <span>{selectedPatient.phone}</span>
                     </div>
                   </div>
@@ -611,7 +611,7 @@ function GlobalPatientsContent() {
                   <span className="text-[10.5px] font-bold text-slate-500 uppercase tracking-wider">
                     Primary Clinical Condition / Symptoms
                   </span>
-                  <div className="p-2.5 rounded-lg bg-sky-50/50 border border-sky-100 text-slate-800 font-semibold">
+                  <div className="p-2.5 rounded-lg bg-red-50/50 border border-red-100 text-slate-800 font-semibold">
                     {selectedPatient.condition}
                   </div>
                 </div>
@@ -691,7 +691,7 @@ export default function GlobalPatientsListPage() {
           <HRSidebar currentPath="/hr/global-patients" />
           <main className="flex-1 flex items-center justify-center p-12 text-slate-400 text-xs">
             <div className="flex flex-col items-center gap-2">
-              <RefreshCw className="w-5 h-5 animate-spin text-sky-600" />
+              <RefreshCw className="w-5 h-5 animate-spin text-[#d50f0e]" />
               <span>Loading Global Patients Directory...</span>
             </div>
           </main>

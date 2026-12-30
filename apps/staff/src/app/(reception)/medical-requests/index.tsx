@@ -530,8 +530,8 @@ export default function MedicalRequestsScreen() {
                       </View>
                     ))}
                     {item.notes ? (
-                      <View style={{ marginTop: 6, backgroundColor: "#f0f9ff", padding: 6, borderRadius: 6, borderLeftWidth: 2, borderLeftColor: "#0284c7" }}>
-                        <Text style={{ fontSize: 10, fontWeight: "800", color: "#0284c7" }}>
+                      <View style={{ marginTop: 6, backgroundColor: "#fef2f2", padding: 6, borderRadius: 6, borderLeftWidth: 2, borderLeftColor: "#d50f0e" }}>
+                        <Text style={{ fontSize: 10, fontWeight: "800", color: "#d50f0e" }}>
                           Notes: <Text style={{ fontWeight: "500", color: "#334155" }}>{item.notes}</Text>
                         </Text>
                       </View>
@@ -563,7 +563,7 @@ export default function MedicalRequestsScreen() {
                         }}
                         activeOpacity={0.8}
                       >
-                        <Ionicons name="document-text-outline" size={13} color="#0284c7" />
+                        <Ionicons name="document-text-outline" size={13} color="#d50f0e" />
                         <Text style={styles.cardPdfBtnText}>PDF</Text>
                       </TouchableOpacity>
                       {isCompleted ? (
@@ -732,8 +732,8 @@ export default function MedicalRequestsScreen() {
                             paddingHorizontal: 6,
                             borderRadius: 10,
                             borderWidth: 1.5,
-                            borderColor: active ? "#0284c7" : "#cbd5e1",
-                            backgroundColor: active ? "#e0f2fe" : "#ffffff",
+                            borderColor: active ? "#d50f0e" : "#cbd5e1",
+                            backgroundColor: active ? "#fef2f2" : "#ffffff",
                             alignItems: "center",
                             justifyContent: "center",
                           }}
@@ -742,7 +742,7 @@ export default function MedicalRequestsScreen() {
                             style={{
                               fontSize: 11,
                               fontWeight: "800",
-                              color: active ? "#0284c7" : "#334155",
+                              color: active ? "#d50f0e" : "#334155",
                               textAlign: "center",
                             }}
                           >
@@ -789,7 +789,7 @@ export default function MedicalRequestsScreen() {
                     style={styles.addMedBtn}
                     onPress={handleAddMedicineRow}
                   >
-                    <Ionicons name="add" size={13} color="#0284c7" />
+                    <Ionicons name="add" size={13} color="#d50f0e" />
                     <Text style={styles.addMedBtnText}>Add Row</Text>
                   </TouchableOpacity>
                 </View>
@@ -890,7 +890,7 @@ export default function MedicalRequestsScreen() {
               {/* Step 3: Clinical Notes / Special Instructions */}
               <View style={styles.formCard}>
                 <View style={styles.formSectionHeader}>
-                  <View style={[styles.stepNumBadge, { backgroundColor: "#0284c7" }]}>
+                  <View style={[styles.stepNumBadge, { backgroundColor: "#d50f0e" }]}>
                     <Text style={styles.stepNumText}>3</Text>
                   </View>
                   <Text style={styles.formSectionTitle}>Clinical Notes / Instructions</Text>
@@ -1034,7 +1034,7 @@ export default function MedicalRequestsScreen() {
                         <Text style={[styles.certCell, { flex: 1, fontWeight: "800", color: "#0f172a" }]} numberOfLines={1}>
                           {m.name || "-"}
                         </Text>
-                        <Text style={[styles.certCell, { width: 60, textAlign: "center", color: "#0284c7" }]}>
+                        <Text style={[styles.certCell, { width: 60, textAlign: "center", color: "#d50f0e" }]}>
                           {m.type || "Pills"}
                         </Text>
                         <Text style={[styles.certCell, { width: 75, color: "#334155" }]} numberOfLines={1}>
@@ -1504,9 +1504,9 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 9,
     paddingVertical: 5,
     borderRadius: 8,
@@ -1514,7 +1514,7 @@ const styles = StyleSheet.create({
   cardPdfBtnText: {
     fontSize: 11,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   completedBadgeBtn: {
     flexDirection: "row",
@@ -1567,7 +1567,7 @@ const styles = StyleSheet.create({
     width: 20,
     height: 20,
     borderRadius: 10,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     justifyContent: "center",
     alignItems: "center",
   },
@@ -1693,9 +1693,9 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 3,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 8,
     paddingVertical: 3,
     borderRadius: 6,
@@ -1703,7 +1703,7 @@ const styles = StyleSheet.create({
   addMedBtnText: {
     fontSize: 10.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   medItemCard: {
     backgroundColor: "#f8fafc",
@@ -1967,7 +1967,7 @@ const styles = StyleSheet.create({
   certBrandPillText: {
     fontSize: 10.5,
     fontWeight: "900",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   certWebLink: {
     fontSize: 9,
@@ -2187,16 +2187,16 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     gap: 8,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1.5,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     height: 40,
     borderRadius: 10,
   },
   pdfShareBtnText: {
     fontSize: 12.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   doneBtn: {
     backgroundColor: "#0f172a",

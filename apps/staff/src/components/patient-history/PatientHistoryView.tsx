@@ -407,7 +407,7 @@ export const PatientHistoryView: React.FC<PatientHistoryViewProps> = ({ role, bo
         <View style={styles.headerActionGroup}>
           {/* Call button */}
           <TouchableOpacity style={styles.callIconBtn} onPress={handleCall} activeOpacity={0.7}>
-            <Ionicons name="call" size={17} color="#0284c7" />
+            <Ionicons name="call" size={17} color="#d50f0e" />
           </TouchableOpacity>
 
           {/* WhatsApp button */}
@@ -425,14 +425,14 @@ export const PatientHistoryView: React.FC<PatientHistoryViewProps> = ({ role, bo
       <ScrollView
         style={styles.scrollView}
         contentContainerStyle={styles.scrollContent}
-        refreshControl={<RefreshControl refreshing={isRefreshing} onRefresh={() => loadData(true)} colors={["#0284c7"]} />}
+        refreshControl={<RefreshControl refreshing={isRefreshing} onRefresh={() => loadData(true)} colors={["#d50f0e"]} />}
       >
         {/* Profile Switcher for Same Mobile Number */}
         {siblingProfiles.length > 1 && (
           <View style={styles.profileSectionBox}>
             <View style={styles.profileSectionHeader}>
               <View style={{ flexDirection: "row", alignItems: "center", gap: 5 }}>
-                <Ionicons name="people-circle" size={17} color="#0284c7" />
+                <Ionicons name="people-circle" size={17} color="#d50f0e" />
                 <Text style={styles.profileSectionTitle}>
                   PROFILES ({siblingProfiles.length})
                 </Text>
@@ -455,7 +455,7 @@ export const PatientHistoryView: React.FC<PatientHistoryViewProps> = ({ role, bo
                     <Ionicons
                       name={isSelected ? "checkmark-circle" : "person-circle-outline"}
                       size={15}
-                      color={isSelected ? "#ffffff" : "#0284c7"}
+                      color={isSelected ? "#ffffff" : "#d50f0e"}
                     />
                     <View>
                       <Text style={[styles.profileChipName, isSelected && styles.profileChipNameActive]} numberOfLines={1}>
@@ -535,7 +535,7 @@ export const PatientHistoryView: React.FC<PatientHistoryViewProps> = ({ role, bo
             <View style={styles.infoBlockItem}>
               <Text style={styles.infoBlockLabel}>BRANCH</Text>
               <View style={styles.infoBlockValRow}>
-                <Ionicons name="location-outline" size={13} color="#0284c7" />
+                <Ionicons name="location-outline" size={13} color="#d50f0e" />
                 <Text style={styles.infoBlockValText} numberOfLines={1}>
                   {patient.branch || "Clinic Branch"}
                 </Text>
@@ -560,12 +560,12 @@ export const PatientHistoryView: React.FC<PatientHistoryViewProps> = ({ role, bo
                     onPress={() => setIsMoreMenuOpen(true)}
                     hitSlop={{ top: 6, bottom: 6, left: 6, right: 6 }}
                   >
-                    <Ionicons name="ellipsis-vertical" size={14} color="#0284c7" />
+                    <Ionicons name="ellipsis-vertical" size={14} color="#d50f0e" />
                   </TouchableOpacity>
                 ) : null}
               </View>
               <View style={styles.infoBlockValRow}>
-                <Ionicons name="call-outline" size={13} color="#0284c7" />
+                <Ionicons name="call-outline" size={13} color="#d50f0e" />
                 <Text style={styles.infoBlockValText} numberOfLines={1}>
                   {cleanPhone ? `+91 ${cleanPhone.slice(0, 5)} ${cleanPhone.slice(5)}` : "No Mobile"}
                 </Text>
@@ -680,7 +680,7 @@ export const PatientHistoryView: React.FC<PatientHistoryViewProps> = ({ role, bo
 
         {isLoading && !isRefreshing ? (
           <View style={styles.loadingContainer}>
-            <ActivityIndicator size="large" color="#0284c7" />
+            <ActivityIndicator size="large" color="#d50f0e" />
             <Text style={styles.loadingText}>Loading patient history...</Text>
           </View>
         ) : (
@@ -752,7 +752,7 @@ export const PatientHistoryView: React.FC<PatientHistoryViewProps> = ({ role, bo
                     onPress={() => setIsSortNewest((prev) => !prev)}
                     activeOpacity={0.7}
                   >
-                    <Ionicons name="calendar-outline" size={14} color="#0284c7" />
+                    <Ionicons name="calendar-outline" size={14} color="#d50f0e" />
                     <Text style={styles.sortToggleText}>
                       {isSortNewest ? "Last to First (Newest)" : "First to Last (Oldest)"}
                     </Text>
@@ -796,7 +796,7 @@ export const PatientHistoryView: React.FC<PatientHistoryViewProps> = ({ role, bo
                         {/* Doctor & Branch Row */}
                         <View style={styles.docBranchRow}>
                           <View style={{ flexDirection: "row", alignItems: "center", gap: 5, flex: 1 }}>
-                            <Ionicons name="fitness-outline" size={14} color="#0284c7" />
+                            <Ionicons name="fitness-outline" size={14} color="#d50f0e" />
                             <Text style={styles.docNameText} numberOfLines={1}>
                               {item.doctorName || "Doctor"}
                             </Text>
@@ -813,7 +813,7 @@ export const PatientHistoryView: React.FC<PatientHistoryViewProps> = ({ role, bo
                         {/* Visit Meta Row: Mobile & Consultation Mode */}
                         <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: 2, marginTop: 2, marginBottom: 4 }}>
                           <View style={{ flexDirection: "row", alignItems: "center", gap: 4 }}>
-                            <Ionicons name="call-outline" size={12} color="#0284c7" />
+                            <Ionicons name="call-outline" size={12} color="#d50f0e" />
                             <Text style={{ fontSize: 11, color: "#475569", fontWeight: "600" }}>{cleanPhone || "N/A"}</Text>
                           </View>
                           <View style={{ flexDirection: "row", alignItems: "center", gap: 4, backgroundColor: "#f0fdf4", paddingHorizontal: 7, paddingVertical: 2, borderRadius: 6, borderWidth: 1, borderColor: "#bbf7d0" }}>
@@ -863,7 +863,7 @@ export const PatientHistoryView: React.FC<PatientHistoryViewProps> = ({ role, bo
                         <View style={styles.rxSection}>
                           <View style={styles.rxHeaderRow}>
                             <View style={{ flexDirection: "row", alignItems: "center", gap: 5 }}>
-                              <Ionicons name="medical-outline" size={14} color="#0284c7" />
+                              <Ionicons name="medical-outline" size={14} color="#d50f0e" />
                               <Text style={styles.rxTitleText}>Updated Prescriptions & Remedies</Text>
                             </View>
 
@@ -874,7 +874,7 @@ export const PatientHistoryView: React.FC<PatientHistoryViewProps> = ({ role, bo
                                 onPress={() => handleEditRx(item.id)}
                                 activeOpacity={0.7}
                               >
-                                <Ionicons name="pencil" size={12} color="#0284c7" />
+                                <Ionicons name="pencil" size={12} color="#d50f0e" />
                                 <Text style={styles.editRxSmallBtnText}>Edit Rx</Text>
                               </TouchableOpacity>
                             )}
@@ -893,9 +893,9 @@ export const PatientHistoryView: React.FC<PatientHistoryViewProps> = ({ role, bo
                               item.followUpInterval !== "No Follow-up" &&
                               item.followUpInterval !== "None" &&
                               item.followUpInterval !== "Custom Date")) && (
-                            <View style={{ flexDirection: "row", alignItems: "center", gap: 6, backgroundColor: "#f0f9ff", borderRadius: 8, paddingHorizontal: 8, paddingVertical: 6, marginTop: 6, borderWidth: 1, borderColor: "#bae6fd" }}>
-                              <Ionicons name="calendar-outline" size={13} color="#0284c7" />
-                              <Text style={{ fontSize: 11, fontWeight: "700", color: "#0369a1", flex: 1 }}>
+                            <View style={{ flexDirection: "row", alignItems: "center", gap: 6, backgroundColor: "#fef2f2", borderRadius: 8, paddingHorizontal: 8, paddingVertical: 6, marginTop: 6, borderWidth: 1, borderColor: "#fecaca" }}>
+                              <Ionicons name="calendar-outline" size={13} color="#d50f0e" />
+                              <Text style={{ fontSize: 11, fontWeight: "700", color: "#b00c0b", flex: 1 }}>
                                 Recommended Follow-up:{" "}
                                 {item.followUpDate
                                   ? item.followUpInterval &&
@@ -927,7 +927,7 @@ export const PatientHistoryView: React.FC<PatientHistoryViewProps> = ({ role, bo
                             const hasRxText = Boolean(item.prescriptionText && String(item.prescriptionText).trim());
                             if (namedMedicines.length === 0 && !hasRxText) return null;
                             return (
-                              <View style={{ backgroundColor: "#f0f9ff", borderRadius: 8, padding: 8, marginTop: 6, borderWidth: 1, borderColor: "#bae6fd" }}>
+                              <View style={{ backgroundColor: "#fef2f2", borderRadius: 8, padding: 8, marginTop: 6, borderWidth: 1, borderColor: "#fecaca" }}>
                                 {namedMedicines.length > 0 && (
                                   <Text style={{ fontSize: 11, color: "#0f172a", fontWeight: "600" }}>
                                     Rx: {namedMedicines.join(", ")}
@@ -1023,7 +1023,7 @@ export const PatientHistoryView: React.FC<PatientHistoryViewProps> = ({ role, bo
                     onPress={() => setIsSortNewest((prev) => !prev)}
                     activeOpacity={0.7}
                   >
-                    <Ionicons name="calendar-outline" size={14} color="#0284c7" />
+                    <Ionicons name="calendar-outline" size={14} color="#d50f0e" />
                     <Text style={styles.sortToggleText}>
                       {isSortNewest ? "Last to First (Newest)" : "First to Last (Oldest)"}
                     </Text>
@@ -1129,7 +1129,7 @@ export const PatientHistoryView: React.FC<PatientHistoryViewProps> = ({ role, bo
                     onPress={() => setIsSortNewest((prev) => !prev)}
                     activeOpacity={0.7}
                   >
-                    <Ionicons name="calendar-outline" size={14} color="#0284c7" />
+                    <Ionicons name="calendar-outline" size={14} color="#d50f0e" />
                     <Text style={styles.sortToggleText}>
                       {isSortNewest ? "Last to First (Newest)" : "First to Last (Oldest)"}
                     </Text>
@@ -1201,7 +1201,7 @@ export const PatientHistoryView: React.FC<PatientHistoryViewProps> = ({ role, bo
                       {/* Doctor & Branch */}
                       <View style={styles.docBranchRow}>
                         <View style={{ flexDirection: "row", alignItems: "center", gap: 5, flex: 1 }}>
-                          <Ionicons name="fitness-outline" size={14} color="#0284c7" />
+                          <Ionicons name="fitness-outline" size={14} color="#d50f0e" />
                           <Text style={styles.docNameText} numberOfLines={1}>
                             {item.doctorName || "Doctor"}
                           </Text>
@@ -1403,9 +1403,9 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 9,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -1476,8 +1476,8 @@ const styles = StyleSheet.create({
     marginRight: 8,
   },
   profileChipActive: {
-    backgroundColor: "#0284c7",
-    borderColor: "#0284c7",
+    backgroundColor: "#d50f0e",
+    borderColor: "#d50f0e",
   },
   profileChipName: {
     fontSize: 11.5,
@@ -1493,7 +1493,7 @@ const styles = StyleSheet.create({
     marginTop: 1,
   },
   profileChipIdActive: {
-    color: "#e0f2fe",
+    color: "#fef2f2",
   },
   heroCard: {
     backgroundColor: "#ffffff",
@@ -1530,9 +1530,9 @@ const styles = StyleSheet.create({
     alignItems: "flex-end",
   },
   visitsPill: {
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 10,
     paddingVertical: 3.5,
     borderRadius: 8,
@@ -1541,7 +1541,7 @@ const styles = StyleSheet.create({
   visitsPillText: {
     fontSize: 11.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   branchSubText: {
     fontSize: 11.5,
@@ -1553,7 +1553,7 @@ const styles = StyleSheet.create({
   },
   heroBlueBtn: {
     flex: 1,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     borderRadius: 10,
     paddingVertical: 10,
     paddingHorizontal: 12,
@@ -1569,7 +1569,7 @@ const styles = StyleSheet.create({
   },
   heroBtnSub: {
     fontSize: 10.5,
-    color: "#e0f2fe",
+    color: "#fef2f2",
     marginTop: 1,
   },
   patientInfoBlock: {
@@ -1629,7 +1629,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   tabButtonActive: {
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
   },
   tabButtonText: {
     fontSize: 11.5,
@@ -1665,8 +1665,8 @@ const styles = StyleSheet.create({
     alignItems: "center",
     gap: 4,
     borderWidth: 1,
-    borderColor: "#bae6fd",
-    backgroundColor: "#f0f9ff",
+    borderColor: "#fecaca",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 8,
     paddingVertical: 4,
     borderRadius: 6,
@@ -1674,7 +1674,7 @@ const styles = StyleSheet.create({
   sortToggleText: {
     fontSize: 10.5,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   visitCard: {
     backgroundColor: "#ffffff",
@@ -1735,7 +1735,7 @@ const styles = StyleSheet.create({
   docNameText: {
     fontSize: 12.5,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   branchNameText: {
     fontSize: 11.5,
@@ -1814,8 +1814,8 @@ const styles = StyleSheet.create({
     alignItems: "center",
     gap: 3,
     borderWidth: 1,
-    borderColor: "#bae6fd",
-    backgroundColor: "#f0f9ff",
+    borderColor: "#fecaca",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 8,
     paddingVertical: 3.5,
     borderRadius: 6,
@@ -1823,7 +1823,7 @@ const styles = StyleSheet.create({
   editRxSmallBtnText: {
     fontSize: 10.5,
     fontWeight: "700",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   diagnosisBox: {
     backgroundColor: "#f1f5f9",
@@ -1872,7 +1872,7 @@ const styles = StyleSheet.create({
     top: 4,
     left: 4,
     zIndex: 2,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 5,
     paddingVertical: 2,
     borderRadius: 4,
@@ -1925,7 +1925,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 3,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 12,
     paddingVertical: 7,
     borderRadius: 8,
@@ -2116,7 +2116,7 @@ const styles = StyleSheet.create({
   summaryVisitsBlue: {
     fontSize: 14,
     fontWeight: "800",
-    color: "#0284c7",
+    color: "#d50f0e",
   },
   quickPillsScroll: {
     borderTopWidth: 1,

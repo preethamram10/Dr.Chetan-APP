@@ -289,7 +289,7 @@ export const PrescriptionViewerModal: React.FC<PrescriptionViewerModalProps> = (
 
         {/* Swipe & Zoom Navigation Hint */}
         <View style={styles.swipeHintRow}>
-          <Ionicons name="hand-left-outline" size={12} color="#38bdf8" />
+          <Ionicons name="hand-left-outline" size={12} color="#eab308" />
           <Text style={styles.swipeHintText}>
             Pinch to zoom • Drag to pan
             {images.length > 1 ? ` • Swipe (${currentIndex + 1} of ${images.length})` : ""}
@@ -386,7 +386,7 @@ const styles = StyleSheet.create({
     opacity: 0.35,
   },
   resetText: {
-    color: "#38bdf8",
+    color: "#eab308",
     fontSize: 11,
     fontWeight: "700",
   },
@@ -482,7 +482,7 @@ const styles = StyleSheet.create({
     position: "relative",
   },
   thumbWrapperActive: {
-    borderColor: "#0284c7",
+    borderColor: "#d50f0e",
     transform: [{ scale: 1.08 }],
   },
   thumbImage: {
@@ -497,7 +497,7 @@ const styles = StyleSheet.create({
     width: 6,
     height: 6,
     borderRadius: 3,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
   },
 });
 

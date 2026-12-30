@@ -21,8 +21,8 @@ import { API_BASE_URL } from "../../config/api";
 import { PhotoPreviewModal } from "../ui/PhotoPreviewModal";
 
 const COLORS = {
-  primary: "#0284c7",
-  primaryDark: "#0369a1",
+  primary: "#d50f0e",
+  primaryDark: "#b00c0b",
   teal: "#0d9488",
   tealLight: "#ccfbf1",
   success: "#16a34a",
@@ -994,7 +994,7 @@ const styles = StyleSheet.create({
   areaChip: { paddingHorizontal: 8, paddingVertical: 4, borderRadius: 8, borderWidth: 1 },
   areaChipApproved: { backgroundColor: COLORS.successLight, borderColor: "#bbf7d0" },
   areaChipRejected: { backgroundColor: COLORS.dangerLight, borderColor: "#fecdd3" },
-  areaChipUploaded: { backgroundColor: "#f0f9ff", borderColor: "#bae6fd" },
+  areaChipUploaded: { backgroundColor: "#fef2f2", borderColor: "#fecaca" },
   areaChipPending: { backgroundColor: COLORS.bg, borderColor: COLORS.border },
   areaChipText: { fontSize: 10.5, fontWeight: "700" },
   areaChipTextApproved: { color: COLORS.success },

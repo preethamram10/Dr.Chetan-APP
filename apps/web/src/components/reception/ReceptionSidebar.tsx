@@ -194,7 +194,7 @@ export default function ReceptionSidebar({ activePage }: ReceptionSidebarProps) 
                 alt="Dr.Chetan's Homeo"
                 className="h-7 w-auto max-w-[125px] object-contain shrink-0"
               />
-              <span className="text-[8px] font-black text-sky-700 bg-sky-50 px-1.5 py-0.5 rounded uppercase tracking-wider shrink-0">
+              <span className="text-[8px] font-black text-[#b00c0b] bg-red-50 px-1.5 py-0.5 rounded uppercase tracking-wider shrink-0">
                 Reception
               </span>
             </div>
@@ -256,13 +256,13 @@ export default function ReceptionSidebar({ activePage }: ReceptionSidebarProps) 
                   isCollapsed ? "justify-center px-1.5" : "gap-2.5 px-2.5"
                 } py-1 rounded-lg text-[11px] transition-all ${
                   isActive
-                    ? "text-[#0284c7] font-extrabold bg-transparent"
+                    ? "text-[#d50f0e] font-extrabold bg-transparent"
                     : "text-slate-600 font-semibold hover:text-slate-900 bg-transparent"
                 }`}
               >
                 <Icon
                   className={`w-3.5 h-3.5 shrink-0 ${
-                    isActive ? "text-[#0284c7]" : "text-slate-400"
+                    isActive ? "text-[#d50f0e]" : "text-slate-400"
                   }`}
                 />
                 {!isCollapsed && <span className="truncate">{item.name}</span>}

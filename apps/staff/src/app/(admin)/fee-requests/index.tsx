@@ -149,7 +149,7 @@ export default function MobileFeeRequestsScreen() {
           <Text style={styles.headerSub}>HR &amp; Admin Approvals • Last 2 Months</Text>
         </View>
         <TouchableOpacity style={styles.refreshBtn} onPress={fetchDiscounts} disabled={isLoading}>
-          <Ionicons name="refresh" size={19} color="#0284c7" />
+          <Ionicons name="refresh" size={19} color="#d50f0e" />
         </TouchableOpacity>
       </View>
 
@@ -411,7 +411,7 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 8,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
   },

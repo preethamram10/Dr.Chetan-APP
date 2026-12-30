@@ -316,7 +316,7 @@ export default function AdminGenerateOtpScreen() {
           onPress={() => (activeTab === "otp" ? fetchEmployees(true) : fetchBranchesGeo())}
           style={styles.refreshBtn}
         >
-          <Ionicons name="refresh" size={18} color="#0284c7" />
+          <Ionicons name="refresh" size={18} color="#d50f0e" />
         </TouchableOpacity>
       </View>
 
@@ -415,10 +415,10 @@ export default function AdminGenerateOtpScreen() {
                     style={styles.geoUtilBtn}
                   >
                     {detectingBranchId === b.id ? (
-                      <ActivityIndicator size="small" color="#0284c7" />
+                      <ActivityIndicator size="small" color="#d50f0e" />
                     ) : (
                       <>
-                        <Ionicons name="navigate" size={14} color="#0284c7" />
+                        <Ionicons name="navigate" size={14} color="#d50f0e" />
                         <Text style={styles.geoUtilBtnText}>Use GPS</Text>
                       </>
                     )}
@@ -427,7 +427,7 @@ export default function AdminGenerateOtpScreen() {
                     onPress={() => handleAddCurrentIp(b.id)}
                     style={styles.geoUtilBtn}
                   >
-                    <Ionicons name="wifi" size={14} color="#0284c7" />
+                    <Ionicons name="wifi" size={14} color="#d50f0e" />
                     <Text style={styles.geoUtilBtnText}>Add Current IP</Text>
                   </TouchableOpacity>
                   <TouchableOpacity
@@ -488,7 +488,7 @@ export default function AdminGenerateOtpScreen() {
 
       {loading ? (
         <View style={styles.centerBox}>
-          <ActivityIndicator size="large" color="#0284c7" />
+          <ActivityIndicator size="large" color="#d50f0e" />
         </View>
       ) : (
         <ScrollView
@@ -536,7 +536,7 @@ export default function AdminGenerateOtpScreen() {
                         <Text selectable style={styles.otpValue}>{emp.activeOtp.otp}</Text>
                       </View>
                       <View style={styles.timerPill}>
-                        <Ionicons name="time-outline" size={13} color="#0369a1" />
+                        <Ionicons name="time-outline" size={13} color="#b00c0b" />
                         <Text style={styles.timerText}>{rem}</Text>
                       </View>
                     </View>
@@ -588,7 +588,7 @@ const styles = StyleSheet.create({
     width: 34,
     height: 34,
     borderRadius: 10,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -616,7 +616,7 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     backgroundColor: "#f1f5f9",
   },
-  roleChipActive: { backgroundColor: "#0284c7" },
+  roleChipActive: { backgroundColor: "#d50f0e" },
   roleChipText: { fontSize: 11.5, fontWeight: "800", color: "#475569" },
   roleChipTextActive: { color: "#ffffff" },
   centerBox: { flex: 1, alignItems: "center", justifyContent: "center" },
@@ -640,12 +640,12 @@ const styles = StyleSheet.create({
   cardTop: { flexDirection: "row", alignItems: "center", gap: 10 },
   empName: { fontSize: 14.5, fontWeight: "900", color: "#0f172a" },
   empMeta: { fontSize: 11.5, fontWeight: "700", color: "#64748b", marginTop: 2 },
-  empPhone: { fontSize: 12, fontWeight: "800", color: "#0284c7", marginTop: 3 },
+  empPhone: { fontSize: 12, fontWeight: "800", color: "#d50f0e", marginTop: 3 },
   genBtn: {
     flexDirection: "row",
     alignItems: "center",
     gap: 5,
-    backgroundColor: "#0284c7",
+    backgroundColor: "#d50f0e",
     paddingHorizontal: 12,
     paddingVertical: 8,
     borderRadius: 10,
@@ -655,25 +655,25 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     borderRadius: 10,
     paddingHorizontal: 12,
     paddingVertical: 8,
   },
-  otpLabel: { fontSize: 9.5, fontWeight: "800", color: "#0369a1" },
+  otpLabel: { fontSize: 9.5, fontWeight: "800", color: "#b00c0b" },
   otpValue: { fontSize: 20, fontWeight: "900", letterSpacing: 4, color: "#0c4a6e", marginTop: 1 },
   timerPill: {
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#e0f2fe",
+    backgroundColor: "#fef2f2",
     paddingHorizontal: 8,
     paddingVertical: 4,
     borderRadius: 99,
   },
-  timerText: { fontSize: 11, fontWeight: "800", color: "#0369a1" },
+  timerText: { fontSize: 11, fontWeight: "800", color: "#b00c0b" },
   ackBanner: {
     flexDirection: "row",
     alignItems: "center",
@@ -705,7 +705,7 @@ const styles = StyleSheet.create({
     borderRadius: 10,
     backgroundColor: "#f1f5f9",
   },
-  tabBtnActive: { backgroundColor: "#0284c7" },
+  tabBtnActive: { backgroundColor: "#d50f0e" },
   tabBtnActiveEmerald: { backgroundColor: "#059669" },
   tabBtnText: { fontSize: 12.5, fontWeight: "800", color: "#475569" },
   tabBtnTextActive: { color: "#ffffff" },
@@ -734,14 +734,14 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
-    backgroundColor: "#f0f9ff",
+    backgroundColor: "#fef2f2",
     borderWidth: 1,
-    borderColor: "#bae6fd",
+    borderColor: "#fecaca",
     paddingHorizontal: 10,
     paddingVertical: 7,
     borderRadius: 8,
   },
-  geoUtilBtnText: { fontSize: 11.5, fontWeight: "800", color: "#0284c7" },
+  geoUtilBtnText: { fontSize: 11.5, fontWeight: "800", color: "#d50f0e" },
   geoSaveBtn: {
     marginLeft: "auto",
     flexDirection: "row",

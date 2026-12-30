@@ -104,8 +104,8 @@ const styles = StyleSheet.create({
   cardHeader: { fontSize: 10.5, fontWeight: "800", color: "#8da2b5", letterSpacing: 0.6, marginBottom: 10 },
   row: { flexDirection: "row", justifyContent: "space-between", marginBottom: 4 },
   rowLabel: { fontSize: 11.5, color: "#475569", fontWeight: "600" },
-  rowVal: { fontSize: 11.5, fontWeight: "800", color: "#0284c7" },
+  rowVal: { fontSize: 11.5, fontWeight: "800", color: "#d50f0e" },
   bar: { height: 6, backgroundColor: "#f1f5f9", borderRadius: 3, overflow: "hidden" },
-  barFill: { height: 6, backgroundColor: "#0284c7", borderRadius: 3 },
+  barFill: { height: 6, backgroundColor: "#d50f0e", borderRadius: 3 },
 });
 

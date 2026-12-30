@@ -247,7 +247,7 @@ export default function HRSidebar({ currentPath }: HRSidebarProps) {
                     title={effectiveCollapsed ? item.label : undefined}
                     className={`flex items-center gap-2.5 px-2.5 py-2 rounded-xl text-xs font-bold transition-all ${
                       isActive
-                        ? "bg-[#0284c7] text-white shadow-xs font-extrabold"
+                        ? "bg-[#d50f0e] text-white shadow-xs font-extrabold"
                         : "text-slate-600 hover:bg-slate-50 hover:text-slate-900"
                     } ${effectiveCollapsed ? "justify-center px-0" : ""}`}
                   >
