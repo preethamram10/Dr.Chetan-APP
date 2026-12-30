@@ -185,7 +185,7 @@ export default function HRSidebar({ currentPath }: HRSidebarProps) {
             <div className="flex items-center gap-2 overflow-hidden min-w-0">
               <img
                 src="/assets/SH logo.png"
-                alt="Spiritual Homeopathy"
+                alt="Dr.Chetan's Homeo"
                 className="h-7 w-auto max-w-[130px] object-contain shrink-0"
               />
               <span className="text-[8.5px] font-black text-purple-700 bg-purple-50 border border-purple-200 px-1.5 py-0.5 rounded uppercase tracking-wider shrink-0">
@@ -195,7 +195,7 @@ export default function HRSidebar({ currentPath }: HRSidebarProps) {
           ) : (
             <div
               className="w-7 h-7 rounded-lg overflow-hidden flex items-center justify-center shrink-0 bg-white"
-              title="Spiritual Homeopathy HR"
+              title="Dr.Chetan's Homeo HR"
             >
               <img
                 src="/assets/SH logo.png"

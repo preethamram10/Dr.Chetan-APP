@@ -28,7 +28,7 @@ export async function GET(req: NextRequest) {
 
     // Robust branch resolution:
     // If branch is explicitly "ALL" or "All Branches", return all branches.
-    // If no branch provided or it's a generic placeholder like "Spiritual Homeopathy Clinic",
+    // If no branch provided or it's a generic placeholder like "Dr.Chetan's Homeo",
     // fallback cleanly to primary "Kphb Branch" so valid clinic appointments always load on initial mount.
     const isExplicitAll = rawBranch === "ALL" || rawBranch === "All Branches" || rawBranch?.toLowerCase() === "all";
     let cleanBranch = (rawBranch || "").replace(/Spiritual Homeopathy/gi, "").trim();

@@ -351,7 +351,7 @@ export default function ReceptionDashboardPage() {
     const formattedDoc = /^dr\.?\s+/i.test((doctorName || "").trim())
       ? (doctorName || "").trim()
       : `Dr. ${(doctorName || "Doctor").trim()}`;
-    const msg = `Hello ${patientName || "Patient"}, regarding your appointment with ${formattedDoc} at Spiritual Homeopathy (${timeSlot || "today"}). Please let us know if you need any assistance.`;
+    const msg = `Hello ${patientName || "Patient"}, regarding your appointment with ${formattedDoc} at Dr.Chetan's Homeo (${timeSlot || "today"}). Please let us know if you need any assistance.`;
     const url = `https://wa.me/91${clean}?text=${encodeURIComponent(msg)}`;
     window.open(url, "_blank");
   };
@@ -714,7 +714,7 @@ export default function ReceptionDashboardPage() {
 
   // Fetch appointments live from API
   const fetchAppointments = async (branch: string, dt: string, isSilent: boolean = false) => {
-    const safeBranch = branch && branch.toLowerCase() !== "clinic" && branch !== "Spiritual Homeopathy Clinic"
+    const safeBranch = branch && branch.toLowerCase() !== "clinic" && branch !== "Dr.Chetan's Homeo"
       ? branch
       : "Kphb Branch";
     const safeDt = dt || getTodayStr();
@@ -771,7 +771,7 @@ export default function ReceptionDashboardPage() {
   };
 
   useEffect(() => {
-    const activeBranchToUse = branchName && branchName.toLowerCase() !== "clinic" && branchName !== "Spiritual Homeopathy Clinic"
+    const activeBranchToUse = branchName && branchName.toLowerCase() !== "clinic" && branchName !== "Dr.Chetan's Homeo"
       ? branchName
       : "Kphb Branch";
     const dateToUse = selectedDate || getTodayStr();

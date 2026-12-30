@@ -214,7 +214,7 @@ export const PatientHistoryView: React.FC<PatientHistoryViewProps> = ({ role, bo
       Alert.alert("No Phone Number", "No valid contact number registered for this patient.");
       return;
     }
-    const msg = `Hello ${patient.name}, greetings from Spiritual Homeopathy Clinic! This is regarding your consultation and health follow-up.`;
+    const msg = `Hello ${patient.name}, greetings from Dr.Chetan's Homeo! This is regarding your consultation and health follow-up.`;
     Linking.openURL(`https://wa.me/91${cleanPhone}?text=${encodeURIComponent(msg)}`);
   };
 

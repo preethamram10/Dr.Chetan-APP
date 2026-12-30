@@ -131,7 +131,7 @@ export default function DoctorSidebar({ activePage }: DoctorSidebarProps) {
         <div className="p-3 border-b border-slate-100 flex items-center justify-between gap-1.5">
           <img
             src="/assets/SH logo.png"
-            alt="Spiritual Homeopathy"
+            alt="Dr.Chetan's Homeo"
             className="h-7 w-auto max-w-[130px] object-contain shrink-0"
           />
           <span className="text-[8.5px] font-black text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded border border-emerald-200 uppercase tracking-wider shrink-0">

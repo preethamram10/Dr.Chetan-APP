@@ -539,7 +539,7 @@ export default function MobileOldPrescriptionEntryScreen() {
     }
   };
 
-  const branchTitle = activeBranch?.name || activeBranch?.branch || "Spiritual Homeopathy Clinic";
+  const branchTitle = activeBranch?.name || activeBranch?.branch || "Dr.Chetan's Homeo";
 
   return (
     <SafeAreaView style={styles.safeArea} edges={["top", "bottom", "left", "right"]}>

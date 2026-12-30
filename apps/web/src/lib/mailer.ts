@@ -96,7 +96,7 @@ export async function sendEmail(opts: SendMailOptions): Promise<{ ok: boolean; e
     await sendCmd(socket, `DATA`, "354");
 
     const mime =
-      `From: Spiritual Homeopathy <${from}>\r\n` +
+      `From: Dr.Chetan's Homeo <${from}>\r\n` +
       `To: <${opts.to}>\r\n` +
       `Subject: ${opts.subject}\r\n` +
       `Content-Type: text/plain; charset=UTF-8\r\n` +

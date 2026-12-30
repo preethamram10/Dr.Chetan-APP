@@ -445,7 +445,7 @@ export function AppointmentPaymentWebModal({
         key: orderData.keyId,
         amount: orderData.amountInPaise,
         currency: "INR",
-        name: "Spiritual Homeopathy",
+        name: "Dr.Chetan's Homeo",
         description: `Consultation Card (₹${chargeAmount}) - ${appointment.patientName || "Patient"}`,
         order_id: orderData.orderId,
         prefill: {
@@ -1219,7 +1219,7 @@ export function AppointmentPaymentWebModal({
                         onClick={() => {
                           const cleanPh = (appointment?.phoneNumber || appointment?.phone || "").replace(/\D/g, "").slice(-10);
                           const upiUri = `upi://pay?pa=sseomni9k9v0j291124pos@mairtel&pn=SPIRITUAL%20HOMEO%20PRIVATE%20LIMITED&am=${totalAmountDue.toFixed(2)}&cu=INR&tn=${encodeURIComponent('Payment for ' + (appointment?.patientName || 'Patient'))}`;
-                          const msg = encodeURIComponent(`Hello ${appointment?.patientName || 'Patient'},\nPlease pay ₹${totalAmountDue} for your consultation at Spiritual Homeopathy using this UPI link:\n${upiUri}`);
+                          const msg = encodeURIComponent(`Hello ${appointment?.patientName || 'Patient'},\nPlease pay ₹${totalAmountDue} for your consultation at Dr.Chetan's Homeo using this UPI link:\n${upiUri}`);
                           window.open(`https://wa.me/91${cleanPh}?text=${msg}`, "_blank");
                         }}
                         className="py-1.5 px-3 rounded-lg bg-emerald-100 hover:bg-emerald-200 text-emerald-900 font-bold text-[11px] transition cursor-pointer flex items-center gap-1"

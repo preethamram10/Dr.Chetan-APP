@@ -843,7 +843,7 @@ export default function PatientDashboardScreen() {
               >
                 <View style={styles.branchCardLeft}>
                   <Text style={styles.branchName} numberOfLines={1}>{b.name}</Text>
-                  <Text style={styles.branchBrand}>Spiritual Homeopathy</Text>
+                  <Text style={styles.branchBrand}>Dr.Chetan's Homeo</Text>
 
                   <View style={styles.branchAddrRow}>
                     <Ionicons name="location-outline" size={13} color="#cbd5e1" />
@@ -990,7 +990,7 @@ export default function PatientDashboardScreen() {
                   {selectedBranch?.name || "Clinic Branch"}
                 </Text>
                 <Text style={styles.branchModalSub}>
-                  Spiritual Homeopathy • {selectedBranch?.city || "Hyderabad"}
+                  Dr.Chetan's Homeo • {selectedBranch?.city || "Hyderabad"}
                 </Text>
               </View>
               <TouchableOpacity
@@ -1050,7 +1050,7 @@ export default function PatientDashboardScreen() {
                     style={{ width: 90, height: 42 }}
                     resizeMode="contain"
                   />
-                  <Text style={styles.branchGalleryEmptyText}>Spiritual Homeopathy Clinic</Text>
+                  <Text style={styles.branchGalleryEmptyText}>Dr.Chetan's Homeo</Text>
                 </View>
               );
             })()}

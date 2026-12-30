@@ -313,7 +313,7 @@ export default function TelecallerPortalScreen() {
       return;
     }
     const amtText = paymentLinkAmount ? `₹${paymentLinkAmount}` : "Consultation Fee";
-    const msg = `Hello ${paymentLinkAppt.patientName || "Patient"},\n\nThank you for booking your appointment at Spiritual Homeopathy Clinic (${paymentLinkAppt.branch || "Clinic"}).\nDate: ${paymentLinkAppt.appointmentDate || ""} at ${paymentLinkAppt.timeSlot || ""}\nDoctor: ${paymentLinkAppt.doctorName || "Doctor"}\n\nPlease complete your Consultation Fee payment of ${amtText} using this secure Razorpay link:\n${paymentLinkUrl}\n\nOnce paid, our clinic team will confirm it immediately.`;
+    const msg = `Hello ${paymentLinkAppt.patientName || "Patient"},\n\nThank you for booking your appointment at Dr.Chetan's Homeo (${paymentLinkAppt.branch || "Clinic"}).\nDate: ${paymentLinkAppt.appointmentDate || ""} at ${paymentLinkAppt.timeSlot || ""}\nDoctor: ${paymentLinkAppt.doctorName || "Doctor"}\n\nPlease complete your Consultation Fee payment of ${amtText} using this secure Razorpay link:\n${paymentLinkUrl}\n\nOnce paid, our clinic team will confirm it immediately.`;
     Linking.openURL(`https://wa.me/91${digits}?text=${encodeURIComponent(msg)}`);
   };
 
@@ -1720,7 +1720,7 @@ export default function TelecallerPortalScreen() {
                   onWhatsAppPatient={(ph, nm) => {
                     const digits = String(ph || "").replace(/\D/g, "").slice(-10);
                     if (!digits) return;
-                    const msg = `Hello ${nm || "Patient"}, following up from Spiritual Homeopathy Clinic (${apt.branch || "Clinic"}).`;
+                    const msg = `Hello ${nm || "Patient"}, following up from Dr.Chetan's Homeo (${apt.branch || "Clinic"}).`;
                     Linking.openURL(`https://wa.me/91${digits}?text=${encodeURIComponent(msg)}`);
                   }}
                   onSendPaymentLink={(a) => openPaymentLinkModal(a)}
@@ -2001,7 +2001,7 @@ export default function TelecallerPortalScreen() {
                         <TouchableOpacity
                           style={styles.whatsAppIconBtn}
                           onPress={() => {
-                            const msg = `Hello ${item.patientName},\nThis is Spiritual Homeopathy Clinic. Your follow-up consultation with ${docName} is scheduled on ${dueDateStr || "soon"}.\nPlease let us know if you would like to confirm your appointment.`;
+                            const msg = `Hello ${item.patientName},\nThis is Dr.Chetan's Homeo. Your follow-up consultation with ${docName} is scheduled on ${dueDateStr || "soon"}.\nPlease let us know if you would like to confirm your appointment.`;
                             Linking.openURL(`https://wa.me/91${cleanPhone}?text=${encodeURIComponent(msg)}`);
                           }}
                           activeOpacity={0.7}
@@ -2644,7 +2644,7 @@ export default function TelecallerPortalScreen() {
                           onPress={() => {
                             const digits = String(log.phone).replace(/\D/g, "");
                             const clean10 = digits.length > 10 ? digits.slice(-10) : digits;
-                            const msg = `Hello ${log.patientName || "Patient"}, following up from Spiritual Homeopathy Clinic (${log.branch || "Clinic"}).`;
+                            const msg = `Hello ${log.patientName || "Patient"}, following up from Dr.Chetan's Homeo (${log.branch || "Clinic"}).`;
                             Linking.openURL(`https://wa.me/91${clean10}?text=${encodeURIComponent(msg)}`);
                           }}
                         >

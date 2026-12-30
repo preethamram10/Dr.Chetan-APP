@@ -288,7 +288,7 @@ export default function PatientLoginScreen() {
                 style={styles.registerLinkRow}
                 onPress={() => setStep("NEW_USER")}
               >
-                <Text style={styles.registerPrompt}>New to Spiritual Homeopathy? </Text>
+                <Text style={styles.registerPrompt}>New to Dr.Chetan's Homeo? </Text>
                 <Text style={styles.registerLink}>Register New User</Text>
               </TouchableOpacity>
             </View>
@@ -453,9 +453,9 @@ export default function PatientLoginScreen() {
             </View>
             <ScrollView style={styles.modalBody}>
               <Text style={styles.modalText}>
-                1. Your mobile number and health records are used solely for managing your appointments, prescriptions, diet plans, and clinic communication at Spiritual Homeopathy Clinics.{"\n\n"}
+                1. Your mobile number and health records are used solely for managing your appointments, prescriptions, diet plans, and clinic communication at Dr.Chetan's Homeo.{"\n\n"}
                 2. Appointment slots and follow-up schedules are subject to doctor availability at your chosen clinic branch.{"\n\n"}
-                3. By continuing, you consent to receive appointment, receipt, and prescription notifications from Spiritual Homeopathy Clinics.
+                3. By continuing, you consent to receive appointment, receipt, and prescription notifications from Dr.Chetan's Homeo.
               </Text>
             </ScrollView>
             <TouchableOpacity

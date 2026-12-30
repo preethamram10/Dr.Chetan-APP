@@ -132,7 +132,7 @@ function buildDietPlanPdfBuffer(appt: any): Buffer {
 
     ops.push("0.114 0.557 0.804 rg 36 770 523 48 re f");
     ops.push("1 1 1 rg");
-    text(50, 790, "SPIRITUAL HOMEOPATHY - PERSONALIZED DIET PLAN", 13, true);
+    text(50, 790, "DR.CHETAN'S HOMEO - PERSONALIZED DIET PLAN", 13, true);
     text(495, 790, `Page ${pageNum}`, 9, false);
 
     ops.push("0.08 0.12 0.20 rg");

@@ -19,7 +19,7 @@ const DEFAULT_RAZORPAY: RazorpaySettingsData = {
   keyId: process.env.RAZORPAY_KEY_ID || "rzp_live_U6ks1Obq1hTjUw",
   keySecret: process.env.RAZORPAY_KEY_SECRET || "sAmxC1ZQIFsYlI7h0nXOw8NQ",
   vpa: "sseomni9k9v0j291124pos@mairtel",
-  merchantName: "SPIRITUAL HOMEO PRIVATE LIMITED",
+  merchantName: "DR.CHETAN'S HOMEO",
 };
 
 function getRazorpayCachePath(): string {

@@ -96,7 +96,7 @@ async function compressImageFile(file: File, maxWidth = 1600, quality = 0.75): P
 }
 
 function OldPrescriptionEntryContent() {
-  const [branchName, setBranchName] = useState("Spiritual Homeopathy Clinic");
+  const [branchName, setBranchName] = useState("Dr.Chetan's Homeo");
 
   // Form States
   const [regId, setRegId] = useState("");

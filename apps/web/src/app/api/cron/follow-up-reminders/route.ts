@@ -35,7 +35,7 @@ export async function GET() {
 
       const res = await sendFcmNotification({
         title: "Follow-Up Reminder (In 3 Days)",
-        body: `Hi ${appt.patientName || "Patient"}, your follow-up visit is due on ${appt.followUpDate}. Book your slot in the Spiritual Homeopathy app!`,
+        body: `Hi ${appt.patientName || "Patient"}, your follow-up visit is due on ${appt.followUpDate}. Book your slot in the Dr.Chetan's Homeo app!`,
         roles: ["PATIENT"],
         phones: [appt.phone],
         includeAllBranchesForRoles: [],

@@ -474,7 +474,7 @@ function ReceptionFollowUpsContent() {
     setBookingItem(item);
     const initialBranch =
       item.branch ||
-      (branchName && branchName !== "Spiritual Homeopathy Clinic" && branchName !== "All Branches"
+      (branchName && branchName !== "Dr.Chetan's Homeo" && branchName !== "All Branches"
         ? branchName
         : "KPHB Branch");
     setBookBranch(initialBranch);
@@ -906,7 +906,7 @@ function ReceptionFollowUpsContent() {
       return;
     }
     const message = encodeURIComponent(
-      `Hello ${f.patientName},\nThis is a gentle follow-up reminder from Spiritual Homeopathy Clinics (${f.branch}).\nYour follow-up consultation with ${f.doctorName} is scheduled on ${f.dueDate}.\nPlease reply to confirm or reschedule your visit.`
+      `Hello ${f.patientName},\nThis is a gentle follow-up reminder from Dr.Chetan's Homeo (${f.branch}).\nYour follow-up consultation with ${f.doctorName} is scheduled on ${f.dueDate}.\nPlease reply to confirm or reschedule your visit.`
     );
     window.open(`https://wa.me/91${cleanPhone}?text=${message}`, "_blank");
   };

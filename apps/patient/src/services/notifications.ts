@@ -21,7 +21,7 @@ async function ensureAndroidChannelAndPermissions(): Promise<boolean> {
   if (Platform.OS === "web") return false;
   if (Platform.OS === "android") {
     await Notifications.setNotificationChannelAsync("default", {
-      name: "Spiritual Homeopathy Alerts",
+      name: "Dr.Chetan's Homeo Alerts",
       importance: Notifications.AndroidImportance.MAX,
       vibrationPattern: [0, 250, 250, 250],
       lightColor: "#0284c7",
@@ -113,7 +113,7 @@ export async function sendLocalLoginSuccessNotification(patientName?: string): P
     await Notifications.scheduleNotificationAsync({
       content: {
         title: "Successfully Logged In ✓",
-        body: `Welcome ${patientName || "to Spiritual Homeopathy"}! You will receive appointment, prescription & follow-up updates here.`,
+        body: `Welcome ${patientName || "to Dr.Chetan's Homeo"}! You will receive appointment, prescription & follow-up updates here.`,
       },
       trigger: null,
     });

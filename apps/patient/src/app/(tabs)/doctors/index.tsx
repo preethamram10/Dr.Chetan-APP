@@ -172,7 +172,7 @@ export default function DoctorsScreen() {
         <View style={styles.header}>
           <View style={styles.headerTextCol}>
             <Text style={styles.heading}>Doctors</Text>
-            <Text style={styles.sub}>Spiritual Homeopathy Clinic</Text>
+            <Text style={styles.sub}>Dr.Chetan's Homeo</Text>
           </View>
           <Text style={styles.headerCountText}>
             {filteredDoctors.length} {filteredDoctors.length === 1 ? "Specialist" : "Specialists"}

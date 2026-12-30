@@ -136,7 +136,7 @@ export function MobileDietPlanView({
     try {
       await Share.share({
         message: planText,
-        title: `Spiritual Homeopathy - Diet Plan for ${patientData.patientName || "Patient"}`,
+        title: `Dr.Chetan's Homeo - Diet Plan for ${patientData.patientName || "Patient"}`,
       });
     } catch (e: any) {
       Alert.alert("Error sharing", e.message);

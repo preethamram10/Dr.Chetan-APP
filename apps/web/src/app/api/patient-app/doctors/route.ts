@@ -94,7 +94,7 @@ export async function GET() {
         experience: doc.experience || "10+ Years",
         rating: "4.8 (120)",
         photoUrl: doc.photoUrl || "",
-        branch: doc.branch || branchSchedules[0]?.branchName || "Spiritual Homeopathy",
+        branch: doc.branch || branchSchedules[0]?.branchName || "Dr.Chetan's Homeo",
         hasActiveSchedule: branchSchedules.some((b: any) => b.availableDays.length > 0),
         branchSchedules,
       });
@@ -113,7 +113,7 @@ export async function GET() {
         experience: "10+ Years",
         rating: "4.8 (120)",
         photoUrl: "",
-        branch: branchSchedules[0]?.branchName || "Spiritual Homeopathy",
+        branch: branchSchedules[0]?.branchName || "Dr.Chetan's Homeo",
         hasActiveSchedule: branchSchedules.some((b: any) => b.availableDays.length > 0),
         branchSchedules,
       });

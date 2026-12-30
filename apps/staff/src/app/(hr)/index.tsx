@@ -136,7 +136,7 @@ export default function HRDashboard() {
         </TouchableOpacity>
 
         <View style={styles.topBarTitleContainer}>
-          <Text style={styles.topBarClinicName}>Spiritual Homeopathy</Text>
+          <Text style={styles.topBarClinicName}>Dr.Chetan's Homeo</Text>
           <View style={styles.hrPill}>
             <Text style={styles.hrPillText}>HR PORTAL</Text>
           </View>
@@ -603,7 +603,7 @@ export default function HRDashboard() {
                   resizeMode="contain"
                 />
                 <View style={styles.drawerTitleBox}>
-                  <Text style={styles.drawerClinicName}>Spiritual Homeopathy</Text>
+                  <Text style={styles.drawerClinicName}>Dr.Chetan's Homeo</Text>
                   <View style={styles.drawerRoleBadge}>
                     <Text style={styles.drawerRoleText}>HR PORTAL</Text>
                   </View>

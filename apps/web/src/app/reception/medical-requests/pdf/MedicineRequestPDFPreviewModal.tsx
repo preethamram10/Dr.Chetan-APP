@@ -40,7 +40,7 @@ export const MedicineRequestPDFPreviewModal: React.FC<PreviewModalProps> = ({
             <div>
               <h3 className="font-bold text-sm">Medicine Request Certificate Preview</h3>
               <p className="text-[11px] text-slate-400">
-                Official A4 Letterhead Format • Spiritual Homeopathy
+                Official A4 Letterhead Format • Dr.Chetan's Homeo
               </p>
             </div>
           </div>
@@ -68,7 +68,7 @@ export const MedicineRequestPDFPreviewModal: React.FC<PreviewModalProps> = ({
             {/* Top Blue Header */}
             <div className="bg-[#1d8ecd] h-14 px-4 flex items-center justify-between text-white">
               <div className="bg-white text-sky-700 px-3 py-1 rounded shadow-xs">
-                <span className="font-extrabold text-xs tracking-tight">Spiritual Homeopathy</span>
+                <span className="font-extrabold text-xs tracking-tight">Dr.Chetan's Homeo</span>
               </div>
               <span className="text-[11px] font-bold tracking-wider uppercase">
                 spiritualhomeoclinic.com
@@ -96,7 +96,7 @@ export const MedicineRequestPDFPreviewModal: React.FC<PreviewModalProps> = ({
                     AGED ABOUT <strong className="text-slate-900">{request.age} YEARS</strong>,
                   </span>
                 ) : null}{" "}
-                HAS BEEN UNDER OUR TREATMENT AT SPIRITUAL HOMEOPATHY.
+                HAS BEEN UNDER OUR TREATMENT AT DR.CHETAN'S HOMEO.
               </p>
 
               <p className="text-slate-700 leading-6 text-justify">

@@ -375,7 +375,7 @@ export default function WebLoginPage() {
         {/* Header Branding */}
         <div className="text-center">
           <h1 className="text-xl sm:text-2xl font-bold text-slate-800 tracking-tight">
-            Spiritual Homeopathy
+            Dr.Chetan's Homeo
           </h1>
           <p className="text-xs sm:text-[13px] text-slate-500 font-medium mt-1">
             Doctor, Reception, Admin, HR &amp; Telecaller Portal
@@ -753,7 +753,7 @@ export default function WebLoginPage() {
         {/* Footer Info */}
         <div className="mt-8 pt-4 border-t border-slate-100 text-center">
           <p className="text-[11px] text-slate-400">
-            Secure Clinic Management System • Spiritual Homeopathy
+            Secure Clinic Management System • Dr.Chetan's Homeo
           </p>
         </div>
       </div>

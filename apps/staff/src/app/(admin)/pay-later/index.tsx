@@ -316,12 +316,12 @@ export default function MobilePayLaterScreen() {
 
     const msg = encodeURIComponent(
       `Dear ${r.patientName},\n\n` +
-      `This is a gentle reminder regarding your pending balance of ₹${r.dueAmount.toLocaleString()} from your visit at ${r.branch || "Spiritual Homeopathy"}.\n\n` +
+      `This is a gentle reminder regarding your pending balance of ₹${r.dueAmount.toLocaleString()} from your visit at ${r.branch || "Dr.Chetan's Homeo"}.\n\n` +
       `Total Bill: ₹${r.totalBill.toLocaleString()}\n` +
       `Paid at Clinic: ₹${r.paidAmount.toLocaleString()}\n` +
       `Pending Pay Later Due: ₹${r.dueAmount.toLocaleString()}\n\n` +
       `You may clear this balance at your next visit or via UPI to sseomni9k9v0j291124pos@mairtel.\n\n` +
-      `Spiritual Homeopathy Clinics (${r.branch || "Clinic"})\nBranch Contact: ${getBranchPhone(r.branch)}`
+      `Dr.Chetan's Homeo (${r.branch || "Clinic"})\nBranch Contact: ${getBranchPhone(r.branch)}`
     );
 
     Linking.openURL(`https://wa.me/91${cleanPhone}?text=${msg}`).catch(() => {

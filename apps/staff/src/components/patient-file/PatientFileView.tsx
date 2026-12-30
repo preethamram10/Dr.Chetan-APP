@@ -118,7 +118,7 @@ export const PatientFileView: React.FC<PatientFileViewProps> = ({ role, bottomNa
   const initialName = (params.name as string) || (params.patientName as string) || "Patient";
   const initialPhone = (params.phone as string) || (params.phoneNumber as string) || "";
   const initialRegId = (params.registrationId as string) || (params.regId as string) || (params.patientId as string) || "SPH-GEN";
-  const initialBranch = (params.branch as string) || "Spiritual Homeopathy";
+  const initialBranch = (params.branch as string) || "Dr.Chetan's Homeo";
 
   const [isLoading, setIsLoading] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);

@@ -719,7 +719,7 @@ export default function ReceptionDashboard() {
       Alert.alert("Invalid Phone Number", "Cannot send WhatsApp to this phone number.");
       return;
     }
-    const msg = `Hello ${patientName || "Patient"}, your appointment is confirmed at Spiritual Homeopathy. Please reach 10 minutes prior.`;
+    const msg = `Hello ${patientName || "Patient"}, your appointment is confirmed at Dr.Chetan's Homeo. Please reach 10 minutes prior.`;
     const waUrl = `whatsapp://send?phone=91${clean}&text=${encodeURIComponent(msg)}`;
     const webUrl = `https://wa.me/91${clean}?text=${encodeURIComponent(msg)}`;
 
@@ -758,7 +758,7 @@ export default function ReceptionDashboard() {
     const targetBranch = appt.branch || activeBranch?.name || "KPHB Branch";
 
     const msg =
-      `*SPIRITUAL HOMEOPATHY - PAYMENT RECEIPT*\n` +
+      `*DR.CHETAN'S HOMEO - PAYMENT RECEIPT*\n` +
       `--------------------------------\n` +
       `Receipt No: ${invoiceNum}\n` +
       `Patient Name: ${appt.patientName || "Patient"}\n` +
@@ -771,7 +771,7 @@ export default function ReceptionDashboard() {
       `*TOTAL AMOUNT PAID: ₹${totalPaidNum}*\n` +
       `Payment Status: PAID ✓\n` +
       `--------------------------------\n` +
-      `Thank you for choosing Spiritual Homeopathy!`;
+      `Thank you for choosing Dr.Chetan's Homeo!`;
 
     const waUrl = `whatsapp://send?phone=91${cleanPhone}&text=${encodeURIComponent(msg)}`;
     const webUrl = `https://wa.me/91${cleanPhone}?text=${encodeURIComponent(msg)}`;
@@ -1721,7 +1721,7 @@ export default function ReceptionDashboard() {
                   resizeMode="contain"
                 />
                 <View style={styles.drawerTitleBox}>
-                  <Text style={styles.drawerClinicName}>Spiritual Homeopathy</Text>
+                  <Text style={styles.drawerClinicName}>Dr.Chetan's Homeo</Text>
                   <View style={styles.drawerRoleBadge}>
                     <Text style={styles.drawerRoleText}>RECEPTION DESK</Text>
                   </View>

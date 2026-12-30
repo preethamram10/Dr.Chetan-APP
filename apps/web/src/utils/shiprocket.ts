@@ -1,6 +1,6 @@
 /**
  * Shiprocket Logistics & Courier Integration Service
- * Real-time API v2 integration for Spiritual Homeopathy Clinics
+ * Real-time API v2 integration for Dr.Chetan's Homeo
  */
 
 const SHIPROCKET_BASE_URL = "https://apiv2.shiprocket.in/v1/external";

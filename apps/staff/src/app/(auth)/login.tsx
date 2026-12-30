@@ -551,13 +551,13 @@ export default function StaffLoginScreen() {
           />
           {!isKeyboardVisible ? (
             <>
-              <Text style={styles.mainTitle}>Spiritual Homeopathy</Text>
+              <Text style={styles.mainTitle}>Dr.Chetan's Homeo</Text>
               <Text style={styles.subtitle}>
                 Doctor, Staff, HR, Reception &amp; Admin Portal
               </Text>
             </>
           ) : (
-            <Text style={styles.mainTitleCompact}>Spiritual Homeopathy</Text>
+            <Text style={styles.mainTitleCompact}>Dr.Chetan's Homeo</Text>
           )}
         </View>
 

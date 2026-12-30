@@ -834,7 +834,7 @@ export function generate30DayDietPlan(
 
   const planText = `
 ================================================================================
-           SPIRITUAL HOMEOPATHY CLINICS - PERSONALIZED 30-DAY DIET PLAN
+           DR.CHETAN'S HOMEO - PERSONALIZED 30-DAY DIET PLAN
 ================================================================================
 PATIENT DETAILS:
 • Patient Name: ${patient.name || "Patient"}

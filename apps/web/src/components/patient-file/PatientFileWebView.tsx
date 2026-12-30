@@ -129,7 +129,7 @@ export default function PatientFileWebView({ role, sidebar }: PatientFileWebView
   const initialName = searchParams.get("name") || searchParams.get("patientName") || "Patient";
   const initialPhone = searchParams.get("phone") || searchParams.get("phoneNumber") || "";
   const initialRegId = searchParams.get("registrationId") || searchParams.get("regId") || searchParams.get("patientId") || "SPH-GEN";
-  const initialBranch = searchParams.get("branch") || "Spiritual Homeopathy";
+  const initialBranch = searchParams.get("branch") || "Dr.Chetan's Homeo";
 
   const [isLoading, setIsLoading] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);

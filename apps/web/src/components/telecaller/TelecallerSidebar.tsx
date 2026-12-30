@@ -133,7 +133,7 @@ export default function TelecallerSidebar({
             <div className="flex items-center gap-1.5 overflow-hidden min-w-0">
               <img
                 src="/assets/SH logo.png"
-                alt="Spiritual Homeopathy"
+                alt="Dr.Chetan's Homeo"
                 className="h-7 w-auto max-w-[125px] object-contain shrink-0"
               />
               <span className="text-[8px] font-black text-sky-700 bg-sky-50 px-1.5 py-0.5 rounded uppercase tracking-wider shrink-0">
@@ -143,7 +143,7 @@ export default function TelecallerSidebar({
           ) : (
             <div
               className="w-7 h-7 rounded-lg overflow-hidden flex items-center justify-center shrink-0"
-              title="Spiritual Homeopathy Telecaller"
+              title="Dr.Chetan's Homeo Telecaller"
             >
               <img
                 src="/assets/SH logo.png"

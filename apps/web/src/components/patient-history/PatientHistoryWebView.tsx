@@ -91,7 +91,7 @@ export default function PatientHistoryWebView({ role, sidebar }: PatientHistoryW
   const patientId = searchParams.get("id") || searchParams.get("regId") || "";
   const paramName = searchParams.get("name") || searchParams.get("patientName") || "Patient";
   const paramPhone = searchParams.get("phone") || searchParams.get("phoneNumber") || "";
-  const paramBranch = searchParams.get("branch") || "Spiritual Homeopathy Clinic";
+  const paramBranch = searchParams.get("branch") || "Dr.Chetan's Homeo";
 
   const [currentPatientId, setCurrentPatientId] = useState(patientId);
   const [siblingProfiles, setSiblingProfiles] = useState<any[]>([]);
@@ -258,7 +258,7 @@ export default function PatientHistoryWebView({ role, sidebar }: PatientHistoryW
       alert("No valid phone number for this patient.");
       return;
     }
-    const msg = `Hello ${patient.name}, greetings from Spiritual Homeopathy Clinic! This is regarding your consultation and medical records.`;
+    const msg = `Hello ${patient.name}, greetings from Dr.Chetan's Homeo! This is regarding your consultation and medical records.`;
     window.open(`https://wa.me/91${cleanPhone}?text=${encodeURIComponent(msg)}`, "_blank");
   };
 
@@ -477,7 +477,7 @@ export default function PatientHistoryWebView({ role, sidebar }: PatientHistoryW
                   </span>
                 </div>
                 <p className="text-xs text-slate-500 truncate">
-                  📞 {cleanPhone || "No Mobile"} • {patient.branch || "Spiritual Homeopathy"}
+                  📞 {cleanPhone || "No Mobile"} • {patient.branch || "Dr.Chetan's Homeo"}
                   {patient.activeFollowUpDate ? ` • Next Follow-Up: ${formatDDMMYYYY(patient.activeFollowUpDate)}` : ""}
                 </p>
               </div>
@@ -636,7 +636,7 @@ export default function PatientHistoryWebView({ role, sidebar }: PatientHistoryW
                 </span>
                 <div className="flex items-center gap-1.5 font-bold text-slate-800">
                   <MapPin className="w-4 h-4 text-[#0284c7] shrink-0" />
-                  <span className="truncate">{patient.branch || "Spiritual Homeopathy"}</span>
+                  <span className="truncate">{patient.branch || "Dr.Chetan's Homeo"}</span>
                 </div>
               </div>
 

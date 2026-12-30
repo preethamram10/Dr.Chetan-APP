@@ -396,7 +396,7 @@ function MedicalRequestsContent() {
       : "";
 
     const text = encodeURIComponent(
-      `*SPIRITUAL HOMEOPATHY CLINICS*\n` +
+      `*DR.CHETAN'S HOMEO*\n` +
       `*Official Medical Request & Remedy Slip*\n` +
       `--------------------------------\n` +
       `*Patient:* ${sharePopupData.gender} ${sharePopupData.patientName} ${sharePopupData.age ? `(${sharePopupData.age}y)` : ""}\n` +
@@ -408,7 +408,7 @@ function MedicalRequestsContent() {
       `${notesBlock}` +
       `*Prescribed Remedies:*\n\n${medsList}\n\n` +
       `--------------------------------\n` +
-      `Spiritual Homeopathy Clinics (${sharePopupData.branchName || "Clinic"})\nHelpline: ${getBranchPhone(sharePopupData.branchName)} | spiritualhomeoclinic.com`
+      `Dr.Chetan's Homeo (${sharePopupData.branchName || "Clinic"})\nHelpline: ${getBranchPhone(sharePopupData.branchName)} | spiritualhomeoclinic.com`
     );
 
     window.open(`https://wa.me/91${cleanP}?text=${text}`, "_blank");
@@ -1145,7 +1145,7 @@ function MedicalRequestsContent() {
                     {/* Top Header: Left White with Logo, Right Blue Banner */}
                     <div className="bg-white h-14 flex items-stretch justify-between border-b border-slate-100">
                       <div className="flex-1 bg-white px-4 flex items-center">
-                        <img src={CLINIC_LOGO_BASE64} alt="Spiritual Homeopathy Logo" className="h-8 w-auto object-contain" />
+                        <img src={CLINIC_LOGO_BASE64} alt="Dr.Chetan's Homeo Logo" className="h-8 w-auto object-contain" />
                       </div>
                       <div className="bg-[#1d8ecd] px-4 flex flex-col justify-center text-right text-white">
                         <span className="text-[10px] font-bold tracking-wider uppercase block">
@@ -1179,7 +1179,7 @@ function MedicalRequestsContent() {
                             AGED ABOUT <strong className="text-slate-900">{sharePopupData.age} YEARS</strong>,
                           </span>
                         ) : null}{" "}
-                        HAS BEEN UNDER OUR TREATMENT AT SPIRITUAL HOMEOPATHY.
+                        HAS BEEN UNDER OUR TREATMENT AT DR.CHETAN'S HOMEO.
                       </p>
 
                       <p className="text-slate-700 leading-5 text-justify">
@@ -1351,7 +1351,7 @@ function MedicalRequestsContent() {
             <div className="flex justify-between items-center border-b-2 border-sky-600 pb-4 mb-6">
               <div>
                 <h1 className="text-2xl font-black tracking-tight text-slate-900 font-sans">
-                  SPIRITUAL HOMEOPATHY CLINICS
+                  DR.CHETAN'S HOMEO
                 </h1>
                 <p className="text-xs text-slate-600 font-semibold mt-1 font-sans">
                   Holistic Healing • Modern Homeopathic Diagnostics • {printCertificateData.branchName}
@@ -1378,7 +1378,7 @@ function MedicalRequestsContent() {
                 {printCertificateData.gender} {printCertificateData.patientName.toUpperCase() || "PATIENT"}
               </strong>
               {printCertificateData.age ? `, aged about ${printCertificateData.age} years,` : ""}{" "}
-              has been consulting and receiving homeopathic treatment at Spiritual Homeopathy Clinic (
+              has been consulting and receiving homeopathic treatment at Dr.Chetan's Homeo (
               {printCertificateData.branchName}).
             </p>
 
@@ -1425,13 +1425,13 @@ function MedicalRequestsContent() {
               <div>
                 <div className="text-slate-400">Clinic Seal:</div>
                 <div className="font-bold text-slate-700 mt-1">
-                  Spiritual Homeopathy - {printCertificateData.branchName}
+                  Dr.Chetan's Homeo - {printCertificateData.branchName}
                 </div>
               </div>
               <div className="text-center">
                 <div className="w-48 border-b border-slate-400 mb-1" />
                 <div className="font-bold">Authorized Medical Officer</div>
-                <div className="text-slate-500 text-[10px]">Spiritual Homeopathy Clinics</div>
+                <div className="text-slate-500 text-[10px]">Dr.Chetan's Homeo</div>
               </div>
             </div>
           </div>

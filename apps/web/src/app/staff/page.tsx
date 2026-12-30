@@ -465,7 +465,7 @@ export default function StaffDashboardPage() {
                 <div>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src="/assets/SH logo.png" alt="Clinic Logo" className="h-10 w-auto object-contain" />
-                  <p className="text-[10px] text-slate-500 font-bold mt-1">Spiritual Homeopathy Clinics</p>
+                  <p className="text-[10px] text-slate-500 font-bold mt-1">Dr.Chetan's Homeo</p>
                 </div>
                 <div className="text-right text-[10px] text-slate-600">
                   <div className="font-extrabold uppercase text-slate-900">{selectedPayCut.branch}</div>
@@ -520,7 +520,7 @@ export default function StaffDashboardPage() {
               <div className="pt-6 flex justify-between items-end text-[10px] text-slate-500 border-t border-slate-100">
                 <div>
                   <p className="italic">Computer-generated deduction slip.</p>
-                  <p>Spiritual Homeopathy HR Department</p>
+                  <p>Dr.Chetan's Homeo HR Department</p>
                 </div>
                 <div className="text-center">
                   <div className="w-24 border-b border-slate-400 mb-1" />

@@ -357,7 +357,7 @@ function TelecallerDashboardContent() {
       return;
     }
     const amtText = paymentLinkAmount ? `₹${paymentLinkAmount}` : "Consultation Fee";
-    const msg = `Hello ${paymentLinkAppt.patientName || "Patient"},\n\nThank you for booking your appointment at Spiritual Homeopathy Clinic (${paymentLinkAppt.branch || "Clinic"}).\nDate: ${paymentLinkAppt.appointmentDate || ""} at ${paymentLinkAppt.timeSlot || ""}\nDoctor: ${paymentLinkAppt.doctorName || "Doctor"}\n\nPlease complete your Consultation Fee payment of ${amtText} using this secure Razorpay link:\n${paymentLinkUrl}\n\nOnce paid, our clinic team will confirm it immediately.`;
+    const msg = `Hello ${paymentLinkAppt.patientName || "Patient"},\n\nThank you for booking your appointment at Dr.Chetan's Homeo (${paymentLinkAppt.branch || "Clinic"}).\nDate: ${paymentLinkAppt.appointmentDate || ""} at ${paymentLinkAppt.timeSlot || ""}\nDoctor: ${paymentLinkAppt.doctorName || "Doctor"}\n\nPlease complete your Consultation Fee payment of ${amtText} using this secure Razorpay link:\n${paymentLinkUrl}\n\nOnce paid, our clinic team will confirm it immediately.`;
     window.open(`https://wa.me/91${digits}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
   };
 
@@ -609,7 +609,7 @@ function TelecallerDashboardContent() {
         localStorage.getItem("user_assigned_branch") ||
         localStorage.getItem("user_branch") ||
         localStorage.getItem("branch_name");
-      if (saved && saved !== "Spiritual Homeopathy Clinic" && saved !== "All Branches") {
+      if (saved && saved !== "Dr.Chetan's Homeo" && saved !== "All Branches") {
         setSelectedBranch(saved);
         setBookBranch(saved);
       }
@@ -1531,7 +1531,7 @@ function TelecallerDashboardContent() {
       return;
     }
     const message = encodeURIComponent(
-      `Hello ${f.patientName},\nThis is a gentle follow-up reminder from Spiritual Homeopathy Clinics (${f.branch}).\nYour follow-up consultation with ${f.doctorName} is scheduled on ${f.dueDate}.\nPlease reply to confirm or reschedule your visit.`
+      `Hello ${f.patientName},\nThis is a gentle follow-up reminder from Dr.Chetan's Homeo (${f.branch}).\nYour follow-up consultation with ${f.doctorName} is scheduled on ${f.dueDate}.\nPlease reply to confirm or reschedule your visit.`
     );
     window.open(`https://wa.me/91${cleanPhone}?text=${message}`, "_blank");
   };

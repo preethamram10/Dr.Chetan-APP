@@ -120,7 +120,7 @@ export default function AdminPayCutsPage() {
 
   const handleCopyMemo = () => {
     if (!selectedSlip) return;
-    const text = `SPIRITUAL HOMEOPATHY CLINICS - SALARY DEDUCTION NOTICE
+    const text = `DR.CHETAN'S HOMEO - SALARY DEDUCTION NOTICE
 Ref: ${selectedSlip.id}
 Employee: ${selectedSlip.employeeName} (${selectedSlip.branch})
 Mobile: ${empPhone || "On File"}
@@ -691,7 +691,7 @@ ${selectedSlip.image ? `Proof: ${selectedSlip.image}` : ""}`;
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src="/assets/SH logo.png" alt="Clinic Logo" className="h-12 w-auto object-contain" />
                   <h3 className="font-black text-slate-900 text-sm tracking-tight mt-1">
-                    Spiritual Homeopathy Clinics
+                    Dr.Chetan's Homeo
                   </h3>
                   <p className="text-[10px] text-slate-500 font-semibold">
                     Center of Excellence in Classical Homeopathy
@@ -840,7 +840,7 @@ ${selectedSlip.image ? `Proof: ${selectedSlip.image}` : ""}`;
               {/* Lower Clinic Footer & Sign-Off */}
               <div className="pt-5 border-t border-slate-200 grid grid-cols-2 items-end text-[10px] text-slate-500">
                 <div className="space-y-0.5">
-                  <p className="font-bold text-slate-700">Spiritual Homeopathy Administration</p>
+                  <p className="font-bold text-slate-700">Dr.Chetan's Homeo Administration</p>
                   <p className="italic">Computer-generated official disciplinary &amp; salary deduction memo.</p>
                   <p>Retain this notice for personal accounting and tax filing purposes.</p>
                 </div>

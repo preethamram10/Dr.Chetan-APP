@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Spiritual Homeo Staff",
+    "name": "Dr.Chetan's Homeo Staff",
     "slug": "spiritualhomeo-staff",
     "version": "1.0.16",
     "orientation": "portrait",
@@ -18,9 +18,9 @@
       "icon": "./assets/images/icon.png",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
-        "NSPhotoLibraryUsageDescription": "Spiritual Homeo Staff accesses your photo library so you can upload prescription scans, branch photos, and cleaning verification photos.",
-        "NSCameraUsageDescription": "Spiritual Homeo Staff accesses your camera to scan prescriptions and take attendance and cleaning photos.",
-        "NSLocationWhenInUseUsageDescription": "Allow Spiritual Homeo Staff to access your precise GPS location for attendance punch-in and punch-out."
+        "NSPhotoLibraryUsageDescription": "Dr.Chetan's Homeo Staff accesses your photo library so you can upload prescription scans, branch photos, and cleaning verification photos.",
+        "NSCameraUsageDescription": "Dr.Chetan's Homeo Staff accesses your camera to scan prescriptions and take attendance and cleaning photos.",
+        "NSLocationWhenInUseUsageDescription": "Allow Dr.Chetan's Homeo Staff to access your precise GPS location for attendance punch-in and punch-out."
       }
     },
     "android": {
@@ -71,7 +71,7 @@
       [
         "expo-location",
         {
-          "locationWhenInUsePermission": "Allow Spiritual Homeo Staff to access your precise GPS location for attendance punch-in and punch-out."
+          "locationWhenInUsePermission": "Allow Dr.Chetan's Homeo Staff to access your precise GPS location for attendance punch-in and punch-out."
         }
       ],
       [

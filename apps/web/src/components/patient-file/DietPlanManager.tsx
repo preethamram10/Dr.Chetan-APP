@@ -209,7 +209,7 @@ export function DietPlanManager({
     printWindow.document.write(`
       <html>
         <head>
-          <title>Spiritual Homeopathy - Diet Plan - ${patientData.patientName || "Patient"}</title>
+          <title>Dr.Chetan's Homeo - Diet Plan - ${patientData.patientName || "Patient"}</title>
           <style>
             body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; padding: 24px; color: #1e293b; line-height: 1.5; font-size: 13px; }
             h1 { color: #0284c7; font-size: 20px; border-bottom: 2px solid #0284c7; padding-bottom: 6px; margin-bottom: 12px; }
@@ -222,7 +222,7 @@ export function DietPlanManager({
           </style>
         </head>
         <body>
-          <h1>Spiritual Homeopathy Clinics - 30-Day Diet & Regimen Chart</h1>
+          <h1>Dr.Chetan's Homeo - 30-Day Diet & Regimen Chart</h1>
           <p><strong>Patient:</strong> ${patientData.patientName || "N/A"} (${patientData.registrationId || "Reg ID N/A"}) | <strong>Doctor:</strong> ${patientData.doctorName || "Dr. Prashant K Vaidya"}</p>
           <pre>${planText || "No diet plan generated yet."}</pre>
           <script>

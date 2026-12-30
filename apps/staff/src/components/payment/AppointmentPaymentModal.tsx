@@ -2230,7 +2230,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
         : "");
 
     const message = encodeURIComponent(
-      `*SPIRITUAL HOMEOPATHY - PAYMENT RECEIPT*\n` +
+      `*DR.CHETAN'S HOMEO - PAYMENT RECEIPT*\n` +
       `--------------------------------\n` +
       `Receipt No: ${invoiceNum}\n` +
       `Patient Name: ${completedInvoice?.patientName || appointment?.patientName}\n` +
@@ -2336,7 +2336,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
     }
 
     const summary =
-      `SPIRITUAL HOMEOPATHY - PAYMENT RECEIPT\n` +
+      `DR.CHETAN'S HOMEO - PAYMENT RECEIPT\n` +
       `Receipt No: ${invoiceNum}\n` +
       `Patient: ${completedInvoice?.patientName || appointment?.patientName} (+91 ${phone})\n` +
       `Doctor: ${completedInvoice?.doctorName || appointment?.doctorName || "Dr. Prashant K Vaidya"}\n` +
@@ -2368,7 +2368,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
           </View>
           <View>
             <Text style={{ fontSize: 13, fontWeight: "900", color: "#0f172a" }}>Razorpay UPI QR Code</Text>
-            <Text style={{ fontSize: 10, fontWeight: "600", color: "#64748b" }}>Spiritual Homeopathy • Auto-Detect</Text>
+            <Text style={{ fontSize: 10, fontWeight: "600", color: "#64748b" }}>Dr.Chetan's Homeo • Auto-Detect</Text>
           </View>
         </View>
         <View style={{ backgroundColor: "#e0f2fe", paddingHorizontal: 8, paddingVertical: 3, borderRadius: 8 }}>
@@ -2481,7 +2481,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
               onPress={() => {
                 const cleanPh = (appointment?.phoneNumber || appointment?.phone || "").replace(/\D/g, "").slice(-10);
                 const upiUri = razorpayQrData?.shortUrl || razorpayQrData?.upiIntentUri || `upi://pay?pa=sseomni9k9v0j291124pos@mairtel&pn=SPIRITUAL%20HOMEO%20PRIVATE%20LIMITED&am=${qrAmount.toFixed(2)}&cu=INR&tn=${encodeURIComponent('Payment for ' + (appointment?.patientName || 'Patient'))}`;
-                const msg = encodeURIComponent(`Hello ${appointment?.patientName || 'Patient'},\nPlease pay ₹${qrAmount} for your consultation at Spiritual Homeopathy using this UPI link:\n${upiUri}`);
+                const msg = encodeURIComponent(`Hello ${appointment?.patientName || 'Patient'},\nPlease pay ₹${qrAmount} for your consultation at Dr.Chetan's Homeo using this UPI link:\n${upiUri}`);
                 Linking.openURL(`https://wa.me/91${cleanPh}?text=${msg}`).catch(() => {
                   Alert.alert("Unable to open WhatsApp", "Please make sure WhatsApp is installed.");
                 });
@@ -4871,7 +4871,7 @@ export const AppointmentPaymentModal: React.FC<AppointmentPaymentModalProps> = (
                                     <TouchableOpacity
                                       onPress={() => {
                                         const cleanPhone = String(appointment?.phoneNumber || appointment?.phone || "").replace(/\D/g, "").slice(-10);
-                                        const msg = `Hello ${appointment?.patientName || "Patient"}, please complete your Card payment of ₹${cardPaymentLinkData.amount || totalAmountDue} for Spiritual Homeopathy Clinic using this Razorpay link:\n${cardPaymentLinkData.paymentLinkUrl}`;
+                                        const msg = `Hello ${appointment?.patientName || "Patient"}, please complete your Card payment of ₹${cardPaymentLinkData.amount || totalAmountDue} for Dr.Chetan's Homeo using this Razorpay link:\n${cardPaymentLinkData.paymentLinkUrl}`;
                                         if (cleanPhone.length >= 10) {
                                           Linking.openURL(`https://wa.me/91${cleanPhone}?text=${encodeURIComponent(msg)}`);
                                         } else {
@@ -6010,7 +6010,7 @@ ${upiUri}`);
                   Scan &amp; Pay via UPI
                 </Text>
                 <Text style={{ color: "#94a3b8", fontSize: 12, fontWeight: "600", marginTop: 2 }}>
-                  {appointment?.patientName || "Patient"} • Spiritual Homeopathy
+                  {appointment?.patientName || "Patient"} • Dr.Chetan's Homeo
                 </Text>
               </View>
               <TouchableOpacity

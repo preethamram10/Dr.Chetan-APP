@@ -96,7 +96,7 @@ export async function GET(req: Request) {
     // Active branches
     const activeBranches = branches.filter((b) => b.isActive !== false);
 
-    // Helper: clean branch name for matching (e.g. "Spiritual Homeopathy - KPHB Branch" -> "kphb")
+    // Helper: clean branch name for matching (e.g. "Dr.Chetan's Homeo - KPHB Branch" -> "kphb")
     const cleanBranch = (name: string) => {
       return (name || "")
         .toLowerCase()

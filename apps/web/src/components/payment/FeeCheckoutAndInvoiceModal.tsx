@@ -1463,7 +1463,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
         key: orderData.keyId,
         amount: orderData.amountInPaise,
         currency: "INR",
-        name: "Spiritual Homeopathy",
+        name: "Dr.Chetan's Homeo",
         description: `Fee Collection Card - ${appointment.patientName || "Patient"}`,
         order_id: orderData.orderId,
         prefill: {
@@ -2119,7 +2119,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                       type="button"
                       onClick={() => {
                         const cleanPhone = String(appointment?.phoneNumber || appointment?.phone || "").replace(/\D/g, "").slice(-10);
-                        const msg = `Hello ${appointment?.patientName || "Patient"}, please complete your Card payment of ₹${cardPaymentLinkData.amount || grandTotalDue} for Spiritual Homeopathy Clinic using this Razorpay link:\n${cardPaymentLinkData.paymentLinkUrl}`;
+                        const msg = `Hello ${appointment?.patientName || "Patient"}, please complete your Card payment of ₹${cardPaymentLinkData.amount || grandTotalDue} for Dr.Chetan's Homeo using this Razorpay link:\n${cardPaymentLinkData.paymentLinkUrl}`;
                         window.open(
                           cleanPhone.length >= 10
                             ? `https://wa.me/91${cleanPhone}?text=${encodeURIComponent(msg)}`
@@ -4457,11 +4457,11 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                 {/* 1. TOP HEADER: LOGO LEFT, CONTACT INFO RIGHT */}
                 <div className="flex items-start justify-between">
                   <div className="flex items-center gap-2">
-                    {/* Official Spiritual Homeopathy Logo */}
+                    {/* Official Dr.Chetan's Homeo Logo */}
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src="/assets/SH logo.png"
-                      alt="Spiritual Homeopathy Logo"
+                      alt="Dr.Chetan's Homeo Logo"
                       className="h-12 w-auto object-contain"
                     />
                   </div>
@@ -4992,7 +4992,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                               <img src="/assets/SH logo.png" alt="Logo" className="h-10 w-auto object-contain" />
                               <div>
                                 <h3 className="text-sm font-black text-slate-900 tracking-tight">
-                                  SPIRITUAL HOMEOPATHY CLINICS
+                                  DR.CHETAN'S HOMEO
                                 </h3>
                                 <p className="text-[10px] font-bold text-sky-700 uppercase tracking-wider">
                                   Personalized 30-Day Regimen • Sheet 1 of 2 (Days 01 – 15)
@@ -5049,7 +5049,7 @@ export const FeeCheckoutAndInvoiceModal: React.FC<FeeCheckoutModalProps> = ({
                               <img src="/assets/SH logo.png" alt="Logo" className="h-10 w-auto object-contain" />
                               <div>
                                 <h3 className="text-sm font-black text-slate-900 tracking-tight">
-                                  SPIRITUAL HOMEOPATHY CLINICS
+                                  DR.CHETAN'S HOMEO
                                 </h3>
                                 <p className="text-[10px] font-bold text-sky-700 uppercase tracking-wider">
                                   Personalized 30-Day Regimen • Sheet 2 of 2 (Days 16 – 30)

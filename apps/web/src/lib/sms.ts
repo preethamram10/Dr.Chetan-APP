@@ -104,7 +104,7 @@ export async function sendSms(params: {
 }
 
 export async function sendOtpSms(mobile: string, otp: string) {
-  const message = `Your OTP is ${otp}. It is valid for 5 minutes. Please do not share this OTP with anyone.\n\nSpiritual Homeopathy Clinics`;
+  const message = `Your OTP is ${otp}. It is valid for 5 minutes. Please do not share this OTP with anyone.\n\nDr.Chetan's Homeo`;
   return sendSms({
     mobile,
     message,
@@ -163,7 +163,7 @@ export async function sendAppointmentBookedAndLocationSms(params: {
     `Branch: ${params.branch}\n` +
     `Website: www.spiritualhomeoclinic.com\n` +
     `Phone: 9069 176 176\n` +
-    `Spiritual Homeopathy Clinics`;
+    `Dr.Chetan's Homeo`;
 
   const bookedRes = await sendSms({
     mobile: params.mobile,
@@ -180,7 +180,7 @@ export async function sendAppointmentBookedAndLocationSms(params: {
       `Please arrive 10 minutes early.\n` +
       `Website: www.spiritualhomeoclinic.com\n` +
       `Phone: 9069 176 176\n` +
-      `Spiritual Homeopathy Clinics\n` +
+      `Dr.Chetan's Homeo\n` +
       `Need directions?\n` +
       `${locConfig.shortUrl}`;
 
@@ -234,7 +234,7 @@ export async function sendPaymentReceiptSms(params: {
     `Receipt No: ${params.receiptNo}\n` +
     `Date: ${formattedDate}\n` +
     `Branch: ${params.branch}\n` +
-    `Thank you for choosing Spiritual Homeopathy Clinics.\n` +
+    `Thank you for choosing Dr.Chetan's Homeo.\n` +
     `Website: www.spiritualhomeoclinic.com`;
 
   return sendSms({

@@ -26,7 +26,7 @@ export async function GET(req: NextRequest) {
       !rawBranch ||
       rawBranch.toUpperCase() === "ALL" ||
       rawBranch === "All Branches" ||
-      rawBranch === "Spiritual Homeopathy Clinic"
+      rawBranch === "Dr.Chetan's Homeo"
         ? undefined
         : rawBranch;
     const strictBranch = searchParams.get("strictBranch") === "true";

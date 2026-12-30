@@ -78,7 +78,7 @@ export async function POST(req: NextRequest) {
           amount: amountInPaise,
           currency: "INR",
           upi_link: true,
-          description: `Spiritual Homeopathy - ${appt.patientName} (${appt.branch || "Clinic"})`,
+          description: `Dr.Chetan's Homeo - ${appt.patientName} (${appt.branch || "Clinic"})`,
           customer: {
             name: appt.patientName || "Patient",
             contact: cleanPhone.length === 10 ? `+91${cleanPhone}` : undefined,

@@ -18,7 +18,7 @@ export async function POST(req: NextRequest) {
     const cleanName = (patientName || appt?.patientName || "Patient").trim();
     const rawPhone = (phone || appt?.phoneNumber || appt?.phone || "9849012345").replace(/\D/g, "");
     const cleanPhone = rawPhone.length >= 10 ? rawPhone.slice(-10) : "9849012345";
-    const paymentDesc = description || `Card Payment for ${cleanName} - Spiritual Homeopathy`;
+    const paymentDesc = description || `Card Payment for ${cleanName} - Dr.Chetan's Homeo`;
 
     let orderId = "";
     try {

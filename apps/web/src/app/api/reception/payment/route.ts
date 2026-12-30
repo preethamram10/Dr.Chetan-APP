@@ -236,7 +236,7 @@ export async function POST(req: NextRequest) {
       title: isPreConsultOnline ? "Payment Completed ✓" : "Appointment & Payment Completed ✓",
       body: isPreConsultOnline
         ? `Payment of ₹${paidAmt} received for your consultation. Thank you!`
-        : `Your appointment is completed and payment of ₹${paidAmt} received. Thank you for visiting Spiritual Homeopathy!`,
+        : `Your appointment is completed and payment of ₹${paidAmt} received. Thank you for visiting Dr.Chetan's Homeo!`,
       roles: ["PATIENT"],
       phones: [updated.phone],
       includeAllBranchesForRoles: [],

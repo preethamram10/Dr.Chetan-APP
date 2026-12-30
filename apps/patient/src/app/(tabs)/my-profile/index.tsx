@@ -186,7 +186,7 @@ export default function MyProfileScreen() {
     },
     {
       label: "About Us",
-      sub: "Spiritual Homeopathy Clinics",
+      sub: "Dr.Chetan's Homeo",
       icon: "information-outline" as const,
       color: "#65a30d",
       bg: "#f7fee7",
@@ -411,9 +411,9 @@ export default function MyProfileScreen() {
 
             {infoModal === "ABOUT" && (
               <>
-                <Text style={styles.modalTitle}>About Spiritual Homeopathy</Text>
+                <Text style={styles.modalTitle}>About Dr.Chetan's Homeo</Text>
                 <Text style={styles.modalBody}>
-                  Spiritual Homeopathy provides classical, individualized homeopathic care across
+                  Dr.Chetan's Homeo provides classical, individualized homeopathic care across
                   KPHB, Chandanagar, Dilshuknagar, and Nallagandla branches with holistic follow-up
                   and nutrition guidance.
                 </Text>

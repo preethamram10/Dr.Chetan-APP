@@ -404,7 +404,7 @@ export default function ReceptionFollowUpsScreen() {
     if (!phone) return;
     const clean = phone.replace(/\D/g, "").slice(-10);
     const text = encodeURIComponent(
-      `Hello ${patientName},\nThis is Spiritual Homeopathy Clinic. Your follow-up consultation with ${doctorName} is scheduled on ${dueDate}.\nPlease let us know if you would like to confirm your appointment.`
+      `Hello ${patientName},\nThis is Dr.Chetan's Homeo. Your follow-up consultation with ${doctorName} is scheduled on ${dueDate}.\nPlease let us know if you would like to confirm your appointment.`
     );
     Linking.openURL(`whatsapp://send?phone=+91${clean}&text=${text}`);
   };

@@ -2678,7 +2678,7 @@ export default function ReceptionBookAppointmentScreen() {
                     resizeMode="contain"
                   />
                   <View style={{ flex: 1 }}>
-                    <Text style={styles.drawerClinicName}>Spiritual Homeopathy</Text>
+                    <Text style={styles.drawerClinicName}>Dr.Chetan's Homeo</Text>
                     <View style={styles.drawerRoleBadge}>
                       <Text style={styles.drawerRoleText}>RECEPTION DESK</Text>
                     </View>

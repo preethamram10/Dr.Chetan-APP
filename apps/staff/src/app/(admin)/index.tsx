@@ -131,7 +131,7 @@ export default function AdminDashboard() {
         </TouchableOpacity>
 
         <View style={styles.topBarTitleContainer}>
-          <Text style={styles.topBarClinicName}>Spiritual Homeopathy</Text>
+          <Text style={styles.topBarClinicName}>Dr.Chetan's Homeo</Text>
           <View style={styles.adminPill}>
             <Text style={styles.adminPillText}>ADMIN PORTAL</Text>
           </View>
@@ -479,7 +479,7 @@ export default function AdminDashboard() {
                   resizeMode="contain"
                 />
                 <View style={styles.drawerTitleBox}>
-                  <Text style={styles.drawerClinicName}>Spiritual Homeopathy</Text>
+                  <Text style={styles.drawerClinicName}>Dr.Chetan's Homeo</Text>
                   <View style={styles.drawerRoleBadge}>
                     <Text style={styles.drawerRoleText}>ADMIN PORTAL</Text>
                   </View>

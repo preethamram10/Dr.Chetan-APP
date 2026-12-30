@@ -280,7 +280,7 @@ export default function TelecallerLoggedCallsPage() {
     const digits = String(log.phone || "").replace(/\D/g, "");
     const clean10 = digits.length > 10 ? digits.slice(-10) : digits;
     if (!clean10) return;
-    const msg = `Hello ${log.patientName || "Patient"}, following up from Spiritual Homeopathy Clinic (${log.branch || "Clinic"}).`;
+    const msg = `Hello ${log.patientName || "Patient"}, following up from Dr.Chetan's Homeo (${log.branch || "Clinic"}).`;
     window.open(`https://wa.me/91${clean10}?text=${encodeURIComponent(msg)}`, "_blank");
   };
 

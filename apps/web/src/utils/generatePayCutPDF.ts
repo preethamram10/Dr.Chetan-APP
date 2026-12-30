@@ -57,7 +57,7 @@ export function buildPayCutPDFBlob(cut: PayCutSlipData, emp?: PayCutEmployeeData
 
     // Header Title
     "0.06 0.09 0.16 rg",
-    `BT /F2 16 Tf 40 805 Td (${escapePdfText("SPIRITUAL HOMEOPATHY CLINICS")}) Tj ET`,
+    `BT /F2 16 Tf 40 805 Td (${escapePdfText("DR.CHETAN'S HOMEO")}) Tj ET`,
     "0.4 0.45 0.5 rg",
     `BT /F1 9 Tf 40 775 Td (${escapePdfText("Center of Excellence in Classical Homeopathy")}) Tj ET`,
 
@@ -188,7 +188,7 @@ export function buildPayCutPDFBlob(cut: PayCutSlipData, emp?: PayCutEmployeeData
     "40 120 515 1 re s",
 
     "0.4 0.45 0.5 rg",
-    "BT /F2 8 Tf 40 105 Td (Spiritual Homeopathy Administration) Tj ET",
+    "BT /F2 8 Tf 40 105 Td (Dr.Chetan's Homeo Administration) Tj ET",
     "BT /F1 7 Tf 40 93 Td (Computer-generated official disciplinary memo. Retain for personal accounting.) Tj ET",
 
     "380 120 160 1 re s",
@@ -418,7 +418,7 @@ export function printPayCutSlip(cut: PayCutSlipData, emp?: PayCutEmployeeData | 
   <div class="header">
     <div class="logo-container">
       <img src="${CLINIC_LOGO_BASE64}" alt="Logo" />
-      <div class="clinic-title">Spiritual Homeopathy Clinics</div>
+      <div class="clinic-title">Dr.Chetan's Homeo</div>
       <div class="clinic-sub">Center of Excellence in Classical Homeopathy</div>
     </div>
     <div class="clinic-info">
@@ -517,7 +517,7 @@ export function printPayCutSlip(cut: PayCutSlipData, emp?: PayCutEmployeeData | 
 
   <div class="footer">
     <div>
-      <p style="font-weight: 800; color: #334155;">Spiritual Homeopathy Administration</p>
+      <p style="font-weight: 800; color: #334155;">Dr.Chetan's Homeo Administration</p>
       <p style="font-style: italic;">Computer-generated official disciplinary memo. Retain for tax &amp; accounting records.</p>
     </div>
     <div class="sign-box">

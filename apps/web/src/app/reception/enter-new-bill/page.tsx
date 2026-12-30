@@ -454,7 +454,7 @@ export default function ReceptionEnterNewBillPage() {
 
   const handleShareWhatsApp = (inv: ManualBillRecord) => {
     const lines = [
-      `*Spiritual Homeopathy Clinic (${inv.branch})*`,
+      `*Dr.Chetan's Homeo (${inv.branch})*`,
       `Invoice #: ${inv.invoiceId}`,
       `Patient: ${inv.patientName}${inv.registrationId ? ` (Reg ID: ${inv.registrationId})` : ""}`,
       `Doctor: ${inv.doctorName}`,
@@ -1048,7 +1048,7 @@ export default function ReceptionEnterNewBillPage() {
             <div className="p-6 space-y-5 text-xs">
               <div className="flex items-start justify-between border-b border-slate-200 pb-4">
                 <div>
-                  <h3 className="text-base font-black text-slate-900">SPIRITUAL HOMEOPATHY</h3>
+                  <h3 className="text-base font-black text-slate-900">DR.CHETAN'S HOMEO</h3>
                   <p className="text-[11px] text-slate-500 font-semibold">{activeInvoice.branch}</p>
                 </div>
                 <div className="text-right">

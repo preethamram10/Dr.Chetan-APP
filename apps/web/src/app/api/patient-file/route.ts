@@ -208,7 +208,7 @@ export async function POST(req: NextRequest) {
       await sendConsultationCompletedNotifications(updated);
       sendFcmNotification({
         title: "Appointment Completed ✓",
-        body: `Your consultation at ${updated.branch || "Spiritual Homeopathy"} is completed. Thank you!`,
+        body: `Your consultation at ${updated.branch || "Dr.Chetan's Homeo"} is completed. Thank you!`,
         roles: ["PATIENT"],
         phones: [updated.phone],
         includeAllBranchesForRoles: [],
@@ -219,7 +219,7 @@ export async function POST(req: NextRequest) {
     if (dietPlan && String(dietPlan).trim().length > 0) {
       sendFcmNotification({
         title: "Diet Plan Shared ✓",
-        body: "Your personalized diet plan has been updated in the Spiritual Homeopathy app.",
+        body: "Your personalized diet plan has been updated in the Dr.Chetan's Homeo app.",
         roles: ["PATIENT"],
         phones: [updated.phone],
         includeAllBranchesForRoles: [],

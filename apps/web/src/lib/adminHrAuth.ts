@@ -155,12 +155,12 @@ export async function requestAdminHrPasswordReset(emailInput: string): Promise<{
 
   const mailRes = await sendEmail({
     to: matched.email,
-    subject: `Spiritual Homeopathy ${matched.role} Password Reset Code`,
+    subject: `Dr.Chetan's Homeo ${matched.role} Password Reset Code`,
     text:
       `Hello ${matched.name},\n\n` +
       `Your 6-digit password reset verification code is: ${code}\n` +
       `This code is valid for 10 minutes. Do not share it with anyone.\n\n` +
-      `Spiritual Homeopathy Clinics`,
+      `Dr.Chetan's Homeo`,
   });
 
   if (!mailRes.ok) {

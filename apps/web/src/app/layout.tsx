@@ -4,7 +4,7 @@ import NetworkBanner from "@/components/NetworkBanner";
 import AuthGuard from "@/components/AuthGuard";
 
 export const metadata: Metadata = {
-  title: "Spiritual Homeopathy - Clinic Administration",
+  title: "Dr.Chetan's Homeo - Clinic Administration",
   description: "Hospital & Clinic ERP Management Portal",
   icons: {
     icon: "/favicon.png",

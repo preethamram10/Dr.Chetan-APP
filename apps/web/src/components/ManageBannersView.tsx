@@ -348,7 +348,7 @@ export default function ManageBannersView() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/assets/SH logo.png"
-              alt="Spiritual Homeopathy"
+              alt="Dr.Chetan's Homeo"
               className="h-9 w-auto object-contain"
             />
             <div>

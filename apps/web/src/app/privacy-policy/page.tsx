@@ -1,8 +1,8 @@
 import React from "react";
 
 export const metadata = {
-  title: "Privacy Policy | Spiritual Homeopathy",
-  description: "Privacy Policy for Spiritual Homeopathy Clinics & CRM Services.",
+  title: "Privacy Policy | Dr.Chetan's Homeo",
+  description: "Privacy Policy for Dr.Chetan's Homeo & CRM Services.",
 };
 
 export default function PrivacyPolicyPage() {
@@ -11,13 +11,13 @@ export default function PrivacyPolicyPage() {
       <div className="max-w-3xl mx-auto bg-white rounded-2xl border border-slate-200 p-8 shadow-xs space-y-6 text-slate-700 text-sm leading-relaxed">
         <div>
           <h1 className="text-2xl font-extrabold text-slate-900">Privacy Policy</h1>
-          <p className="text-xs text-slate-500 mt-1">Spiritual Homeopathy Clinics</p>
+          <p className="text-xs text-slate-500 mt-1">Dr.Chetan's Homeo</p>
         </div>
 
         <section className="space-y-2">
           <h2 className="text-base font-bold text-slate-900">1. Information We Collect</h2>
           <p>
-            Spiritual Homeopathy collects contact and consultation information that you voluntarily
+            Dr.Chetan's Homeo collects contact and consultation information that you voluntarily
             provide through our clinic websites, mobile applications, appointment forms, and
             Meta (Facebook/Instagram) Lead Forms, including your name, phone number, email address,
             preferred clinic branch, and health consultation enquiry details.
@@ -46,7 +46,7 @@ export default function PrivacyPolicyPage() {
           <h2 className="text-base font-bold text-slate-900">4. Data Deletion &amp; Contact</h2>
           <p>
             You may request access, correction, or deletion of your account and personal enquiry data
-            at any time via the Spiritual Homeopathy Patient App or by contacting us at{" "}
+            at any time via the Dr.Chetan's Homeo Patient App or by contacting us at{" "}
             <a href="mailto:support@spiritualhomeo.com" className="text-sky-600 font-semibold underline">
               support@spiritualhomeo.com
             </a>

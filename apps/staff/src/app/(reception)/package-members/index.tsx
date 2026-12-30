@@ -97,7 +97,7 @@ export default function ReceptionPackageMembersScreen() {
     if (!digits) return;
     const waPhone = digits.length === 10 ? `91${digits}` : digits;
     const msg = encodeURIComponent(
-      `Hello ${name || "Patient"}, greeting from Spiritual Homeopathy (${branchName || "Clinic"}).`
+      `Hello ${name || "Patient"}, greeting from Dr.Chetan's Homeo (${branchName || "Clinic"}).`
     );
     Linking.openURL(`https://wa.me/${waPhone}?text=${msg}`).catch(() => {
       Alert.alert("WhatsApp Unavailable", "Could not open WhatsApp on this device.");

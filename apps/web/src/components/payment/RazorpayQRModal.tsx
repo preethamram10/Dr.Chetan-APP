@@ -239,7 +239,7 @@ export const RazorpayQRModal: React.FC<RazorpayQRModalProps> = ({
     const cleanPh = (phone || "").replace(/\D/g, "").slice(-10);
     const link = qrData.shortUrl || qrData.upiIntentUri;
     const msg = encodeURIComponent(
-      `Hello ${patientName},\n\nPlease complete your consultation / treatment payment of *₹${amount}* for *Spiritual Homeopathy* using this secure UPI link:\n${link}\n\nThank you!`
+      `Hello ${patientName},\n\nPlease complete your consultation / treatment payment of *₹${amount}* for *Dr.Chetan's Homeo* using this secure UPI link:\n${link}\n\nThank you!`
     );
     window.open(`https://wa.me/91${cleanPh}?text=${msg}`, "_blank");
   };
@@ -264,7 +264,7 @@ export const RazorpayQRModal: React.FC<RazorpayQRModalProps> = ({
                 Scan UPI QR to Pay
               </h3>
               <p className="text-[11px] text-slate-500 font-semibold">
-                Spiritual Homeopathy • Powered by Razorpay
+                Dr.Chetan's Homeo • Powered by Razorpay
               </p>
             </div>
           </div>

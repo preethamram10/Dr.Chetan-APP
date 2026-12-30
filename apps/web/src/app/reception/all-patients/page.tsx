@@ -90,7 +90,7 @@ export default function ReceptionAllPatientsPage() {
   const [searchQuery, setSearchQuery] = useState("");
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [mobileModalPatient, setMobileModalPatient] = useState<Patient | null>(null);
-  const [branchName, setBranchName] = useState("Spiritual Homeopathy Clinic");
+  const [branchName, setBranchName] = useState("Dr.Chetan's Homeo");
   const [branches, setBranches] = useState<string[]>([]);
   const [selectedBranch, setSelectedBranch] = useState<string>("ALL");
 

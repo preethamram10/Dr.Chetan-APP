@@ -151,7 +151,7 @@ export const generateMedicineRequestHTML = (req: MedicineRequest): string => {
     <body>
       <div class="top-banner">
         <div class="logo-container">
-          <img src="${CLINIC_LOGO_BASE64}" alt="Spiritual Homeopathy Logo" style="height: 50px; width: auto; object-fit: contain;" />
+          <img src="${CLINIC_LOGO_BASE64}" alt="Dr.Chetan's Homeo Logo" style="height: 50px; width: auto; object-fit: contain;" />
         </div>
         <div class="top-info-box">
           <div class="top-web-link">spiritualhomeoclinic.com</div>
@@ -166,7 +166,7 @@ export const generateMedicineRequestHTML = (req: MedicineRequest): string => {
         <div class="cert-title">TO WHOM SO EVER IT MAY CONCERN</div>
         <div class="cert-para">
           THIS IS TO CERTIFY THAT <strong>${title} ${patUpper}</strong>${ageVal ? ` AGED ABOUT <strong>${ageVal} YEARS</strong>,` : ""
-    } HAS BEEN UNDER OUR TREATMENT AT SPIRITUAL HOMEOPATHY (${branchDisplay}).
+    } HAS BEEN UNDER OUR TREATMENT AT DR.CHETAN'S HOMEO (${branchDisplay}).
         </div>
         <div class="cert-para">
           ${cleanDuration
@@ -285,7 +285,7 @@ export const generateMedicineRequestPDF = async (req: MedicineRequest): Promise<
       Share.share({
         title: `Medicine Certificate - ${req.patientName}`,
         message:
-          `*SPIRITUAL HOMEOPATHY CLINICS*\n` +
+          `*DR.CHETAN'S HOMEO*\n` +
           `*Medicine Request Certificate*\n` +
           `Patient: ${req.gender || "Mr."} ${req.patientName}\n` +
           `Branch: ${req.branchName}\n` +

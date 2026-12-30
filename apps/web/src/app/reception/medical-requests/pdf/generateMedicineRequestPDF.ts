@@ -340,7 +340,7 @@ export const generateMedicineRequestHTML = (req: MedicineRequest): string => {
       <!-- TOP BLUE BANNER WITH LOGO BADGE, BRANCH & RECEPTION PHONE -->
       <div class="top-banner">
         <div class="logo-container">
-          <img src="${CLINIC_LOGO_BASE64}" alt="Spiritual Homeopathy Logo" style="height: 52px; width: auto; object-fit: contain;" />
+          <img src="${CLINIC_LOGO_BASE64}" alt="Dr.Chetan's Homeo Logo" style="height: 52px; width: auto; object-fit: contain;" />
         </div>
         <div class="top-info-box">
           <div class="top-web-link">
@@ -372,7 +372,7 @@ export const generateMedicineRequestHTML = (req: MedicineRequest): string => {
 
         <div class="cert-para">
           THIS IS TO CERTIFY THAT <strong>${title} ${patUpper}</strong>${ageVal ? ` AGED ABOUT <strong>${ageVal} YEARS</strong>,` : ""
-    } HAS BEEN UNDER OUR TREATMENT AT SPIRITUAL HOMEOPATHY (${branchDisplay}).
+    } HAS BEEN UNDER OUR TREATMENT AT DR.CHETAN'S HOMEO (${branchDisplay}).
         </div>
 
         <div class="cert-para">

@@ -22,7 +22,7 @@ function buildMedicalRequestPdfBuffer(reqItem: any): Buffer {
   // Top Blue Header
   ops.push("0.114 0.557 0.804 rg 36 770 523 48 re f");
   ops.push("1 1 1 rg");
-  text(50, 790, "SPIRITUAL HOMEOPATHY CLINICS", 14, true);
+  text(50, 790, "DR.CHETAN'S HOMEO", 14, true);
   text(415, 790, "spiritualhomeoclinic.com", 9, false);
 
   // Title & Date

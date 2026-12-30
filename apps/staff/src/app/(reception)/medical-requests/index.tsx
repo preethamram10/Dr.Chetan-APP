@@ -313,7 +313,7 @@ export default function MedicalRequestsScreen() {
       : "";
 
     const text = encodeURIComponent(
-      `*SPIRITUAL HOMEOPATHY CLINICS*\n` +
+      `*DR.CHETAN'S HOMEO*\n` +
       `*Official Medical Request & Remedy Slip*\n` +
       `--------------------------------\n` +
       `*Patient:* ${sharePopupData.gender} ${sharePopupData.patientName} ${sharePopupData.age ? `(${sharePopupData.age}y)` : ""}\n` +
@@ -325,7 +325,7 @@ export default function MedicalRequestsScreen() {
       `${notesBlock}` +
       `*Prescribed Remedies:*\n\n${medsList}\n\n` +
       `--------------------------------\n` +
-      `Spiritual Homeopathy Clinics (${sharePopupData.branchName || "Clinic"})\nHelpline: ${getBranchPhone(sharePopupData.branchName)} | spiritualhomeoclinic.com`
+      `Dr.Chetan's Homeo (${sharePopupData.branchName || "Clinic"})\nHelpline: ${getBranchPhone(sharePopupData.branchName)} | spiritualhomeoclinic.com`
     );
 
     Linking.openURL(`https://wa.me/91${cleanP}?text=${text}`).catch(() => {
@@ -997,7 +997,7 @@ export default function MedicalRequestsScreen() {
                         return `${sal.toUpperCase()} ${clean}`.trim();
                       })()}
                     </Text>
-                    {sharePopupData?.age ? ` AGED ABOUT ${sharePopupData.age} YEARS,` : ""} HAS BEEN UNDER OUR TREATMENT AT SPIRITUAL HOMEOPATHY ({sharePopupData?.branchName}).
+                    {sharePopupData?.age ? ` AGED ABOUT ${sharePopupData.age} YEARS,` : ""} HAS BEEN UNDER OUR TREATMENT AT DR.CHETAN'S HOMEO ({sharePopupData?.branchName}).
                   </Text>
 
                   <Text style={styles.certPara}>
