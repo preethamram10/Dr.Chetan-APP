@@ -100,13 +100,7 @@ const renderVisitBadge = (appt: any) => {
   );
 };
 
-const DEFAULT_BRANCHES = [
-  "All Branches",
-  "",
-  "",
-  "",
-  "",
-];
+const DEFAULT_BRANCHES = ["All Branches"];
 
 const toDDMMYYYY = (date: Date) => {
   const d = String(date.getDate()).padStart(2, "0");

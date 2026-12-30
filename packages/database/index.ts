@@ -146,61 +146,7 @@ function saveBranchesToDisk(branches: BranchRecord[]): void {
   }
 }
 
-const DEFAULT_BRANCHES_STORE: BranchRecord[] = [
-  {
-    id: "b-kphb",
-    name: "",
-    phone: "+91 90301 76176",
-    address: "Road No. 1, KPHB Colony",
-    city: "Hyderabad",
-    timings: "9:00 AM - 8:30 PM",
-    photoUrl: "",
-    doctorsCount: 1,
-    isActive: true,
-    createdAt: new Date().toISOString(),
-  },
-  {
-    id: "b-chn",
-    name: "",
-    phone: "+91 95531 76176",
-    address: "Main Road, Chandanagar",
-    city: "Hyderabad",
-    timings: "9:00 AM - 8:30 PM",
-    photoUrl: "",
-    doctorsCount: 1,
-    isActive: true,
-    createdAt: new Date().toISOString(),
-  },
-  {
-    id: "b-dil",
-    name: "",
-    phone: "+91 98041 76176",
-    address: "Near Metro, Dilshuknagar",
-    city: "Hyderabad",
-    timings: "9:00 AM - 8:30 PM",
-    photoUrl: "",
-    doctorsCount: 2,
-    isActive: true,
-    latitude: 17.368895081001,
-    longitude: 78.5261365386328,
-    allowedRadiusMeters: 150,
-    geoLockEnabled: false,
-    allowedIps: [],
-    createdAt: new Date().toISOString(),
-  },
-  {
-    id: "b-ngl",
-    name: "",
-    phone: "+91 91321 76176",
-    address: "HUDA Layout, Nallagandla",
-    city: "Hyderabad",
-    timings: "9:00 AM - 8:30 PM",
-    photoUrl: "",
-    doctorsCount: 1,
-    isActive: true,
-    createdAt: new Date().toISOString(),
-  },
-];
+const DEFAULT_BRANCHES_STORE: BranchRecord[] = [];
 
 async function cascadeBranchRename(oldName: string, newName: string): Promise<void> {
   if (!oldName || !newName) return;

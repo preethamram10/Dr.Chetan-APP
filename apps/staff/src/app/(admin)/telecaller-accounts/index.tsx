@@ -15,13 +15,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { Ionicons } from "@expo/vector-icons";
 import { API_BASE_URL } from "../../../config/api";
 
-const DEFAULT_BRANCH_OPTIONS = [
-  "All Branches",
-  "",
-  "",
-  "",
-  "",
-];
+const DEFAULT_BRANCH_OPTIONS = ["All Branches"];
 
 export default function MobileTelecallerAccountsScreen() {
   const router = useRouter();

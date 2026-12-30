@@ -46,13 +46,7 @@ export interface FollowUpItem {
   status: "Due Today" | "Due Tomorrow" | "Overdue" | "Upcoming" | "Confirmed" | "Scheduled" | "Completed" | string;
 }
 
-const DEFAULT_BRANCH_OPTIONS = [
-  "All Branches",
-  "",
-  "",
-  "",
-  "",
-];
+const DEFAULT_BRANCH_OPTIONS = ["All Branches"];
 
 const STANDARD_TIME_SLOTS = [
   "10:00 AM",

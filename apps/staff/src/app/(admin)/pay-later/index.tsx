@@ -47,13 +47,7 @@ function normalizeBranchKey(str: string): string {
   return c;
 }
 
-const DEFAULT_BRANCHES = [
-  "All",
-  "",
-  "",
-  "",
-  "",
-];
+const DEFAULT_BRANCHES = ["All"];
 
 type DateFilterPreset = "THIS_MONTH" | "LAST_MONTH" | "ALL_HISTORY" | "CUSTOM";
 
